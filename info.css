@@ -1,0 +1,99 @@
+/* Page Infos (3 décembre 2026, demande de CilMac : « triste et peu exploitable ») : fenêtre plein écran,
+   deux onglets, un schéma interactif dans chacun. Remplace les règles de la fenêtre « À propos » de fidelite.css. */
+dialog.info-modal{--ip-lecons:#e4ede0;--ip-lecons-s:#52664d;--ip-dico:#deebf2;--ip-dico-s:#3f6577;--ip-expr:#ebe4f3;--ip-expr-s:#665683;--ip-gram:#f3e8d3;--ip-gram-s:#80632f;--ip-atel:#f6e1d8;--ip-atel-s:#8a4a35;--ip-guide:#efebd5;--ip-guide-s:#6a6131;
+ width:min(1120px,calc(100vw - 24px));height:calc(100dvh - 24px);max-height:none;margin:auto;padding:0;overflow:hidden;background:#fbfaf6;box-shadow:0 16px 70px #343c3835}
+dialog.info-modal[open]{display:flex;flex-direction:column}
+.info-head{display:flex;align-items:center;gap:18px;padding:14px 22px;border-bottom:1px solid var(--line);background:var(--surface)}
+.info-title-wrap{flex:1 1 auto;min-width:0}
+.info-kicker{margin:0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.info-head h2{margin:2px 0 0;font:400 26px/1.25 Georgia,serif}
+.info-close{flex:none;width:44px;height:44px;padding:0;border-radius:50%}
+.info-tabs{display:flex;gap:4px;padding:4px;border-radius:14px;background:#eceee6;border:1px solid var(--line)}
+.info-tab{min-height:42px;padding:8px 18px;border:0;border-radius:10px;background:transparent;font-size:16px;color:#4c5a4a;cursor:pointer;white-space:nowrap}
+.info-tab:hover{background:#e2e6da}
+.info-tab[aria-selected="true"]{background:var(--surface);color:#2f3c2e;font-weight:600;box-shadow:0 1px 4px #343c3826}
+/* Onglet « Mode d’emploi » : la page mode-emploi.html dans un cadre qui occupe toute la fenêtre (6 décembre 2026). */
+.info-body.is-frame{padding:0;overflow:hidden}
+.info-body section.info-frame-panel{max-width:none;height:100%}
+.info-frame{display:block;width:100%;height:100%;border:0;background:#f6f3eb}
+.info-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:6px 28px 28px;overscroll-behavior:contain}
+.info-body section{max-width:1040px;margin:0 auto}
+.info-body p,.info-body li{font-size:16px;line-height:1.6}
+.info-body code{padding:1px 5px;border-radius:5px;background:var(--sage);font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.info-foot{padding:10px 22px 12px;border-top:1px solid var(--line);background:var(--surface)}
+.info-foot p{margin:0;text-align:center;color:var(--muted);font-size:14px}
+.ip-h{margin:34px 0 4px;font:400 23px/1.3 Georgia,serif;color:#2f3c2e}
+.ip-hint{margin:0 0 14px;color:var(--muted);font-size:14px!important}
+.ip-lead{font:19px/1.55 Georgia,serif!important;color:#3e4a3c;margin:18px 0 12px}
+.ip-warn{display:inline-block;margin:10px 0 0;padding:4px 10px;border-radius:8px;background:#fbefe9;color:#7a4434;font-size:14px!important}
+/* Chiffres d’accueil */
+/* Sous le capot : schéma en trois colonnes */
+.en-arch{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr);align-items:center;gap:6px;padding:18px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.en-col{display:flex;flex-direction:column;gap:8px}
+.en-col-title{margin:0 0 2px;text-align:center;font-size:12px!important;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.en-arrow{text-align:center;font-size:28px;color:#9aa693}
+.en-node{display:flex;flex-direction:column;gap:1px;padding:9px 12px;border-radius:12px;text-align:left;font-weight:600;font-size:15px;line-height:1.3}
+.en-node small{font-weight:400;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.en-data{background:#f6f1e4;border-color:#e6dcc2}
+.en-code{background:#e4ede0;border-color:#cfdcc8}
+.en-browser{background:#deebf2;border-color:#c7d8e3}
+.en-node[aria-pressed="true"]{box-shadow:0 0 0 3px #2f3c2e}
+.en-detail-zone{margin-top:12px}
+.en-detail{padding:14px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.en-detail h4{margin:0 0 6px;font:400 20px Georgia,serif}
+.en-detail p{margin:0}
+.en-empty{color:var(--muted);text-align:center}
+.en-figures{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.en-figures div{display:flex;flex-direction:column;padding:12px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.en-figures strong{font:400 28px/1.1 Georgia,serif;color:#2f4a2c}
+.en-figures span{font-size:14px;color:var(--muted);margin-top:4px}
+.en-data-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:10px;margin-bottom:10px}
+.en-box{display:flex;flex-direction:column;padding:12px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-align:center}
+.en-box span{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.en-file{background:#f6f1e4;border-color:#e6dcc2}
+.en-flow-arrow{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#52664d;font-weight:600;text-align:center}
+.en-pipeline{display:flex;gap:8px;margin:0 0 10px;padding:0;list-style:none;counter-reset:p}
+.en-pipeline li{position:relative;flex:1;display:flex;flex-direction:column;margin:0;padding:12px 12px 12px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);counter-increment:p}
+.en-pipeline li::before{content:counter(p);position:absolute;top:-10px;left:-6px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#5d8a57;color:#fff;font-size:13px;font-weight:600}
+.en-pipeline li span{font-size:13px;color:var(--muted);line-height:1.4}
+.en-timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none}
+.en-timeline::before{content:'';position:absolute;left:8px;top:6px;bottom:6px;width:3px;border-radius:2px;background:#d7ddd0}
+.en-timeline li{position:relative;margin:0 0 14px}
+.en-timeline li::before{content:'';position:absolute;left:-24px;top:6px;width:13px;height:13px;border-radius:50%;background:#5d8a57;border:3px solid #fbfaf6}
+.en-timeline time{font-weight:600;color:#2f4a2c}
+.en-timeline p{margin:2px 0 0}
+@media(max-width:900px){
+ .en-arch{grid-template-columns:1fr}.en-arrow{transform:rotate(90deg);line-height:1}
+ .en-data-flow{grid-template-columns:1fr}.en-flow-arrow{flex-direction:row;justify-content:center;gap:16px}
+ .en-pipeline{flex-direction:column;gap:12px}
+}
+@media(max-width:600px){
+ dialog.info-modal{width:100vw;height:100dvh;max-width:100vw;border-radius:0;border:0}
+ .info-head{flex-wrap:wrap;gap:10px;padding:10px 14px}
+ .info-tabs{order:3;flex:1 1 100%}.info-tab{flex:1;padding:8px 6px;font-size:15px}
+ .info-head h2{font-size:21px}
+ .info-body{padding:4px 14px 22px}
+}
+
+/* Fiche d'une rubrique, ouverte par le petit « i » à côté de son titre (3 décembre 2026). */
+dialog.rubric-help{--ip-lecons:#e4ede0;--ip-lecons-s:#52664d;--ip-dico:#deebf2;--ip-dico-s:#3f6577;--ip-expr:#ebe4f3;--ip-expr-s:#665683;--ip-gram:#f3e8d3;--ip-gram-s:#80632f;--ip-atel:#f6e1d8;--ip-atel-s:#8a4a35;--ip-guide:#efebd5;--ip-guide-s:#6a6131;width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 40px);padding:0;overflow:hidden;background:#fbfaf6;box-shadow:0 16px 60px #343c3835}
+dialog.rubric-help[open]{display:flex;flex-direction:column}
+.rh-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 10px 20px;border-bottom:1px solid var(--line);background:var(--surface)}
+.rh-kicker{margin:0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.rubric-help .rh-close{float:none;margin:0;min-width:44px;min-height:44px;padding:0;border-radius:12px;font-size:18px}
+.rh-body{overflow:auto;padding:14px 16px}
+/* La fiche vient de mode-emploi.html (carte de la rubrique, data-rubrique), seul texte à tenir à jour (6 décembre 2026). */
+.rh-body .card{--c:#3f5a3a;margin:0;padding:4px 6px;border:0;border-radius:0;background:none;box-shadow:none}
+.rh-body .card.expr{--c:#665683}.rh-body .card.guide{--c:#6a6131}.rh-body .card.atelier{--c:#8a4f3d}
+.rh-body .card .tag{display:inline-block;margin:0 0 6px;font-size:12px;font-weight:650;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.rh-body .card h3{margin:0 0 8px;font:400 24px/1.25 Georgia,serif;color:var(--c)}
+.rh-body .card p,.rh-body .card li{font-size:16px;line-height:1.55}
+.rh-body .card ul{margin:8px 0 0;padding-left:20px}
+.rh-body .card li{margin:5px 0}
+.rh-body .rh-error{color:var(--muted)}
+a.rh-more{display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border:1px solid var(--line);background:#eef3ea;color:inherit;text-decoration:none}
+dialog.rubric-help{border-top:6px solid var(--rh-c,#91a583)}
+.rh-foot{display:flex;justify-content:flex-end;padding:10px 16px 14px;border-top:1px solid var(--line);background:var(--surface)}
+.rh-more{min-height:44px;border-radius:12px;font-weight:600}
+@media(max-width:600px){.rh-body{padding:10px}.rh-foot .rh-more{width:100%}}
+

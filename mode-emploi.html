@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3eb">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>English — mode d’emploi</title>
+<script>
+// Affichée dans l’onglet « Mode d’emploi » de la fenêtre Infos du carnet (cadre) : sans bouton retour, en-tête ni lien « Sous le capot ».
+try { if (window.top !== window.self) document.documentElement.classList.add('embed'); } catch (_) { document.documentElement.classList.add('embed'); }
+</script>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+.screen-only{display:none}
+@media screen{
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 -apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#343c38;background:#f6f3eb}
+.screen-only{display:flex}
+.screen-bar{position:sticky;top:0;z-index:5;max-width:1040px;margin:0 auto;padding:12px 20px;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#f6f3ebf2;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.return-pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 7px;border-radius:999px;background:#3f5a3a;color:#fff;font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 2px 6px #343c3826}
+.return-pill .rp-arrow{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#ffffff2e;font-size:17px;line-height:1}
+.pdf-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;background:#efe7d8;border:1px solid #d9cbb1;color:#5b4a33;font-weight:600;font-size:15px;text-decoration:none}
+.return-pill:hover,.pdf-btn:hover{filter:brightness(1.06)}
+.return-pill:focus-visible,.pdf-btn:focus-visible,a:focus-visible{outline:3px solid #698794;outline-offset:3px}
+.page{max-width:1040px;margin:0 auto;padding:8px 20px 28px;display:flex;flex-direction:column;gap:30px}
+.page+.page{padding-top:0}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0;color:#2f3a33}
+h1{font-size:34px;line-height:1.15}
+h2{font-size:25px;line-height:1.25;margin-bottom:12px}
+h2 small{display:inline-block;font:600 11px -apple-system,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#7a8273;margin-left:8px;vertical-align:3px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0}
+ul{margin:6px 0 0;padding-left:20px}
+li{margin:4px 0}
+b{font-weight:650;color:#2f3a33}
+.it{color:#3f5a3a;font-style:italic}
+a{color:#3f6577}
+.top{display:flex;align-items:center;gap:18px;padding-bottom:18px;border-bottom:1.5px solid #d8d6c8}
+.top img{width:60px;height:60px;border-radius:15px;flex:none}
+.top .sub{font-size:16px;color:#646e63;margin-top:4px}
+.top .url{margin-left:auto;text-align:right;font-size:13px;color:#646e63}
+.top .url a{display:block;font:18px Georgia,serif;color:#3f6577;text-underline-offset:4px;margin-top:2px}
+.qr-link{flex:none;line-height:0}
+.qr{width:92px;height:92px;border-radius:6px;border:1px solid #dedfd5}
+.lead{font:19px/1.5 Georgia,serif;color:#3d463f}
+.figures{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.figures span{background:#fffefb;border:1px solid #dedfd5;border-radius:999px;padding:4px 12px;font-size:14px;color:#555e55}
+.figures b{color:#2f3a33}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fffefb;border:1px solid #dedfd5;border-left:8px solid var(--c);border-radius:14px;padding:16px 18px 16px 20px;position:relative;scroll-margin-top:84px}
+.card h3{color:var(--c);padding-right:120px}
+.card .tag{position:absolute;top:16px;right:16px;font-size:11px;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:999px;padding:2px 10px}
+.card p,.card ul{font-size:15.5px}
+.methode{--c:#3f5a3a;--bg:#e4ede0}.guide{--c:#6a6131;--bg:#efe9cf}.expr{--c:#665683;--bg:#ebe4f3}.atelier{--c:#8a4f3d;--bg:#f3e1da}
+.wide{grid-column:1/-1}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tool{display:flex;gap:12px;align-items:flex-start;background:#fffefb;border:1px solid #dedfd5;border-radius:12px;padding:12px 14px}
+.tool .ic{flex:none;width:36px;height:36px;border-radius:9px;background:#eef3ea;border:1px solid #d5dccf;display:grid;place-items:center;font-size:18px;line-height:1}
+.tool p{font-size:14.5px;line-height:1.45}
+.tool b{display:block;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.step{background:#fffefb;border:1px solid #dedfd5;border-radius:12px;padding:14px}
+.step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#3f5a3a;color:#fff;font:600 16px Georgia,serif;margin-bottom:8px}
+.step h3{font-size:18px;color:#3f5a3a}
+.step p{font-size:14.5px;line-height:1.45}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#fffefb;border:1px solid #dedfd5;border-radius:14px;padding:18px 20px}
+.box ul{font-size:15.5px}
+.faq p{font-size:15.5px;margin-top:10px}
+.faq p b{display:block;color:#3f6577}
+.note{background:#efe7d8;border:1px solid #d9cbb1;border-radius:14px;padding:16px 20px;color:#4f4130;font-size:15.5px}
+.note b{color:#4f4130}
+.foot{display:none}
+.capot{justify-content:center;font-size:14px}
+.embed .return-pill,.embed .capot,.embed .top{display:none}
+.embed .screen-bar{justify-content:flex-end;padding-top:10px;padding-bottom:10px}
+.embed .page{padding-top:0}
+.capot a{color:#646e63;text-underline-offset:3px}
+.key{display:inline-block;border:1px solid #c9cfc2;background:#fff;border-radius:6px;padding:0 6px;font-size:14px;line-height:1.4}
+.page:last-of-type::after{content:"";display:block}
+@media(max-width:900px){.qr-link{display:none}.steps{grid-template-columns:repeat(2,1fr)}.steps .step:last-child{grid-column:1/-1}.tools{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+@media(max-width:700px){
+ .page{padding:6px 16px 24px;gap:26px}
+ .screen-bar{padding:10px 16px}
+ .top{flex-wrap:wrap;gap:12px}
+ .top>div:not(.url){flex:1;min-width:0}
+ .top img{width:48px;height:48px;border-radius:12px}
+ h1{font-size:27px}
+ .top .url{margin-left:0;text-align:left;width:100%}
+ .qr-link{display:none}
+ .lead{font-size:17.5px}
+ .grid,.tools{grid-template-columns:1fr}
+ .card h3{padding-right:0}
+ .card .tag{position:static;display:inline-block;margin-bottom:6px}
+ h2 small{display:block;margin:4px 0 0}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.steps .step:last-child{grid-column:auto}.return-pill,.pdf-btn{font-size:14px}.pdf-long{display:none}.screen-bar{flex-wrap:nowrap}.step{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:12px 14px}.step .n{margin:0}.step h3{margin:0}.step p{grid-column:1/-1;margin-top:6px}}
+}
+@media print{
+
+html,body{margin:0;padding:0}
+body{font:9.6pt/1.42 -apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#343c38;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:12mm 13mm 10mm;position:relative;overflow:hidden;background:#f6f3eb;page-break-after:always;display:flex;flex-direction:column;gap:4.2mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0;color:#2f3a33}
+h2{font-size:15pt;margin-bottom:2.2mm}
+h2 small{font:600 7.5pt -apple-system,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#7a8273;margin-left:2mm}
+h3{font-size:11.5pt;margin-bottom:1mm}
+p{margin:0}
+ul{margin:1mm 0 0;padding-left:4.2mm}
+li{margin:.6mm 0}
+b{font-weight:650;color:#2f3a33}
+.it{color:#3f5a3a;font-style:italic}
+
+/* En-tête */
+.top{display:flex;align-items:center;gap:5mm;padding-bottom:3mm;border-bottom:1.2pt solid #d8d6c8}
+.top img{width:17mm;height:17mm;border-radius:4mm}
+.top h1{font-size:25pt;line-height:1.05}
+.top .sub{font-size:10.5pt;color:#646e63;margin-top:1mm}
+.top .url{margin-left:auto;text-align:right;font-size:8.5pt;color:#646e63}
+.top .url a{display:block;font:11pt Georgia,serif;color:#3f6577;text-decoration:underline;text-decoration-thickness:.6pt;text-underline-offset:1.2mm;margin:.6mm 0 1mm}
+.top .url small{display:block;font-size:7.6pt;color:#868d82}
+.qr-link{flex:none;display:block;line-height:0}
+.p1 .top{gap:4mm}
+.p1 .top>div:not(.url){flex:none}
+.p1 .top h1,.p1 .top .sub{white-space:nowrap}
+.p1 .top .sub{font-size:9.6pt}
+.p1 .top .url{flex:1;min-width:0}
+.p1 .top .url small{max-width:40mm;margin-left:auto}
+.qr{width:21mm;height:21mm;border-radius:1.5mm;border:.7pt solid #dedfd5}
+
+.lead{font:11pt/1.45 Georgia,serif;color:#3d463f}
+.figures{display:flex;gap:2mm;flex-wrap:wrap;margin-top:2.4mm}
+.figures span{background:#fffefb;border:.7pt solid #dedfd5;border-radius:20mm;padding:.8mm 3mm;font-size:8.6pt;color:#555e55}
+.figures b{color:#2f3a33}
+
+/* Cartes des rubriques */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.card{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3.5mm;padding:3mm 3.6mm 3.2mm 4.4mm;border-left:2.2mm solid var(--c);position:relative}
+.card h3{color:var(--c)}
+.card .tag{position:absolute;top:3mm;right:3.4mm;font-size:7.2pt;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:10mm;padding:.5mm 2.4mm}
+.card p{font-size:9.2pt}
+.card ul{font-size:9pt}
+.methode{--c:#3f5a3a;--bg:#e4ede0}
+.guide{--c:#6a6131;--bg:#efe9cf}
+.expr{--c:#665683;--bg:#ebe4f3}
+.outils{--c:#3f6577;--bg:#deebf2}
+.atelier{--c:#8a4f3d;--bg:#f3e1da}
+.wide{grid-column:1 / -1}
+
+/* Outils du haut */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm 3mm}
+.tool{display:flex;gap:2.4mm;align-items:flex-start;background:#fffefb;border:.7pt solid #dedfd5;border-radius:3mm;padding:2.2mm 2.8mm}
+.tool .ic{flex:none;width:7.5mm;height:7.5mm;border-radius:2mm;background:#eef3ea;border:.7pt solid #d5dccf;display:grid;place-items:center;font-size:11pt;line-height:1}
+.tool p{font-size:8.6pt;line-height:1.36}
+.tool b{display:block;font-size:9.2pt}
+
+/* Parcours */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:2.4mm;counter-reset:s}
+.step{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3mm;padding:3mm 2.8mm 2.8mm;position:relative}
+.step .n{display:inline-grid;place-items:center;width:6.5mm;height:6.5mm;border-radius:50%;background:#3f5a3a;color:#fff;font:600 9.5pt Georgia,serif;margin-bottom:1.4mm}
+.step h3{font-size:10.5pt;color:#3f5a3a}
+.step p{font-size:8.5pt;line-height:1.38}
+
+.two{display:grid;grid-template-columns:1.08fr 1fr;gap:3.5mm}
+.box{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3.5mm;padding:3.2mm 3.8mm}
+.box ul{font-size:9pt}
+.faq p{font-size:8.9pt;margin-top:1.6mm}
+.faq p b{display:block;color:#3f6577;font-size:9.2pt}
+.note{background:#efe7d8;border:.7pt solid #d9cbb1;border-radius:3.5mm;padding:3mm 4mm;color:#4f4130;font-size:8.8pt}
+.note b{color:#4f4130}
+.foot{margin-top:auto;display:flex;justify-content:space-between;font-size:7.6pt;color:#868d82;border-top:.7pt solid #dedfd5;padding-top:2mm}
+.key{display:inline-block;border:.7pt solid #c9cfc2;background:#fff;border-radius:1.4mm;padding:0 1.3mm;font-size:8.2pt;line-height:1.35;white-space:nowrap}
+
+/* Page 1, plus dense */
+.p1{gap:3.2mm;padding-top:10mm}
+.p1 .top{padding-bottom:2.4mm}
+.p1 .top img{width:14mm;height:14mm;border-radius:3.4mm}
+.p1 .top h1{font-size:22pt}
+.p1 .lead{font-size:10pt;line-height:1.4}
+.p1 .figures{margin-top:1.8mm;gap:1.5mm}
+.p1 .figures span{font-size:7.9pt;padding:.5mm 2.4mm}
+.p1 h2{margin-bottom:1.6mm}
+.p1 .grid{gap:2.4mm}
+.p1 .card{padding:2.3mm 3.2mm 2.4mm 4mm}
+.p1 .card h3{margin-bottom:.6mm}
+.p1 .card p,.p1 .card ul{font-size:8.6pt;line-height:1.36}
+.p1 .card ul{margin-top:.6mm}
+.p1 .card li{margin:.3mm 0}
+.p1 .tools{gap:2mm 2.4mm}
+.p1 .tool{padding:1.8mm 2.4mm}
+.p1 .tool p{font-size:8.2pt;line-height:1.32}
+
+}
+</style>
+</head>
+<body>
+
+<nav class="screen-bar screen-only" aria-label="Navigation">
+  <a class="return-pill" href="index.html" data-back><span class="rp-arrow" aria-hidden="true">←</span><span>Retour au carnet</span></a>
+</nav>
+
+<main>
+<!-- ============ PAGE 1 ============ -->
+<section class="page p1">
+  <header class="top">
+    <img src="icon-192.png" alt="">
+    <div>
+      <h1>English · mode d’emploi</h1>
+      <div class="sub">Ton carnet pour apprendre l’anglais britannique, rubrique par rubrique</div>
+    </div>
+  </header>
+
+  <div>
+    <p class="lead">110 leçons à suivre à ton rythme, avec un dictionnaire et des expressions. La grammaire s’enrichit par lots ; l’atelier et le guide de conversation viendront ensuite.</p>
+    <div class="figures"><span><b>110</b> leçons</span><span><b>1 674</b> mots</span><span><b>365</b> expressions</span><span><b>475</b> phrases d’exercice</span></div>
+  </div>
+
+  <div>
+    <h2>Les six rubriques <small>où aller, pour quoi faire</small></h2>
+    <div class="grid">
+      <div class="card methode wide" id="rubrique-lecons" data-rubrique="lecons"><span class="tag">Le cœur</span>
+        <h3>Leçons</h3>
+        <p>Chaque leçon : ses dialogues, ses notes et ses exercices de traduction. Choisis une leçon (ou une plage, par exemple 10 à 15), puis un affichage : <b>Normal</b>, <b>Compact</b> ou <b>Liste compressée</b>.</p>
+        <ul>
+          <li><b>▶ Écouter la leçon</b> enchaîne toutes les phrases ; la phrase lue reste surlignée à l’écran, le bouton rond suspend ou reprend.</li>
+          <li><b>Décortiquer cette phrase</b> : chaque mot relié à sa fiche du dictionnaire (même conjugué, au pluriel ou contracté : don’t, it’s…), plus les constructions repérées.</li>
+          <li>Dans les exercices, le français est masqué : l’<b>œil</b> le révèle ligne par ligne.</li>
+          <li>L’encart à droite (ou en bas sur téléphone) mène au vocabulaire et aux expressions de la leçon.</li>
+        </ul>
+      </div>
+      <div class="card methode" id="rubrique-dictionnaire" data-rubrique="dictionnaire"><span class="tag">Méthode</span>
+        <h3>Dictionnaire</h3>
+        <p>Les 1 674 mots des leçons, avec traduction, nature et un exemple tiré de la méthode.</p>
+        <ul><li>Filtres combinables : leçon, plage, catégorie (nom, verbe…), favoris.</li><li>Mode compressé : une ligne par mot, pour parcourir vite.</li></ul>
+      </div>
+      <div class="card methode" id="rubrique-grammaire" data-rubrique="grammaire"><span class="tag">En cours</span>
+        <h3>Grammaire</h3>
+        <p>Les fiches arrivent par lots : 15 pour l’instant, sur 47 prévues.</p>
+        <ul><li>Commence par <b>L’anglais quand on parle français</b> : ce qui marche pareil, 21 pièges classés, un ordre de lecture.</li><li>Chaque fiche : synthèse, explication, exercices corrigés, pièges et exemples des leçons.</li><li>Tu la retrouves aussi dans les leçons qu’elle cite.</li></ul>
+      </div>
+      <div class="card expr" id="rubrique-expressions" data-rubrique="expressions"><span class="tag">Méthode</span>
+        <h3>Expressions</h3>
+        <p>365 tournures de la méthode, avec leur exemple et le retour à la phrase de la leçon.</p>
+        <ul><li>Filtres : leçon, favoris, recherche en anglais ou en français.</li><li>Mode compressé : une ligne par expression.</li></ul>
+      </div>
+      <div class="card guide" id="rubrique-guide" data-rubrique="guide"><span class="tag">À venir</span>
+        <h3>Guide de conversation</h3>
+        <p>Contenu à venir : des situations et des thèmes, indépendants des leçons.</p>
+      </div>
+      <div class="card atelier wide" id="rubrique-atelier" data-rubrique="atelier"><span class="tag">À venir</span>
+        <h3>Atelier</h3>
+        <p>Rubrique à construire : traduire, réviser les mots, s’entraîner à l’écoute.</p>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h2>Les boutons du haut <small>disponibles partout</small></h2>
+    <div class="tools">
+      <div class="tool"><span class="ic">🔍</span><p><b>Loupe</b>Cherche un mot, en anglais ou en français, dans tout le carnet. « went » trouve aussi « go ».</p></div>
+      <div class="tool"><span class="ic">👁</span><p><b>Œil</b>Affiche l’anglais, le français ou les deux. Un texte masqué se révèle d’un clic.</p></div>
+      <div class="tool"><span class="ic">☆</span><p><b>Favoris</b>L’étoile met de côté un mot, une phrase, une expression ; celle du haut les ouvre.</p></div>
+      <div class="tool"><span class="ic">⚙</span><p><b>Réglages</b>Taille du texte, voix, vitesse, pause entre les phrases, sauvegarde du carnet.</p></div>
+      <div class="tool"><span class="ic">🔊</span><p><b>Écoute</b>Tout texte anglais en vert se lit d’un clic, avec une voix britannique.</p></div>
+      <div class="tool"><span class="ic">🎙</span><p><b>Micro</b>À côté des champs de recherche : dicte ton mot en anglais (EN) ou en français (FR).</p></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>English — mode d’emploi pour les apprenants</span><span>1 / 2</span></div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+  <div>
+    <h2>Une leçon, de bout en bout <small>un parcours qui marche bien</small></h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Écouter</h3><p>Ouvre la leçon et lance <b>Écouter la leçon</b> sans lire. Avec l’œil, masque le français : qu’as-tu compris à l’oreille&nbsp;?</p></div>
+      <div class="step"><span class="n">2</span><h3>Comprendre</h3><p>Sur une phrase qui résiste : <b>Décortiquer cette phrase</b>. Chaque mot a sa fiche, la construction est expliquée.</p></div>
+      <div class="step"><span class="n">3</span><h3>Approfondir</h3><p>Cherche un mot à la loupe pour le voir dans d’autres leçons, ou ouvre le vocabulaire de la leçon.</p></div>
+      <div class="step"><span class="n">4</span><h3>S’entraîner</h3><p>Arrive aux exercices : traduis chaque phrase en français, puis vérifie avec l’<b>œil</b>.</p></div>
+      <div class="step"><span class="n">5</span><h3>Revoir</h3><p>Les jours suivants, relis tes <b>favoris</b> : mets une étoile à ce qui t’a résisté.</p></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h2>Petites astuces <small>pour l’anglais</small></h2>
+      <ul>
+        <li>Les contractions comptent pour un mot : <b>don’t</b>, <b>it’s</b>, <b>we’ll</b> ouvrent les fiches de leurs deux éléments.</li>
+        <li>Dans la loupe, l’apostrophe est facultative : « dont » trouve « don’t ».</li>
+        <li>Les notes du dictionnaire signalent les <b>verbes irréguliers</b>, les <b>faux amis</b> et les mots propres à l’anglais britannique.</li>
+        <li>Écoute d’abord, lis ensuite : l’orthographe anglaise dit mal le son.</li>
+        <li>Des séances courtes et régulières valent mieux qu’une longue séance de temps en temps.</li>
+      </ul>
+    </div>
+    <div class="box faq">
+      <h2>Questions fréquentes</h2>
+      <p><b>Comment entendre plus lentement&nbsp;?</b>Réglages → vitesse « Lente » ou « Tranquille ».</p>
+      <p><b>Retrouver un verbe à partir d’une forme conjuguée&nbsp;?</b>Tape la forme dans la loupe, « Toutes les formes » cochée : « went » mène à « go ».</p>
+      <p><b>Revenir là où j’étais&nbsp;?</b>Le bouton de retour en haut à gauche (« Retour à la recherche », « Retour à la leçon »…) te ramène exactement où tu étais, filtres compris.</p>
+      <p><b>Le micro ne réagit pas&nbsp;?</b>Autorise le micro dans ton navigateur. Dans Safari, la Dictée ou Siri doit être activé dans les réglages de l’appareil.</p>
+      <p><b>Une plus belle voix britannique&nbsp;?</b>Sur Mac : Réglages Système → Accessibilité → Lire et énoncer, puis le bouton à côté de « Voix système », pour télécharger une voix « Anglais (Royaume-Uni) ». Safari peut ne pas la proposer : utilise alors Chrome.</p>
+      <p><b>Que veut dire « À compléter »&nbsp;?</b>Le mot n’a pas été relié à une fiche du dictionnaire de la méthode.</p>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h2>Tes données <small>à savoir</small></h2>
+      <ul>
+        <li>Favoris, réglages et recherches récentes restent <b>dans ton navigateur</b>, sur ton appareil.</li>
+        <li>Ils ne passent pas tout seuls de ton ordinateur à ton téléphone. Pour les transférer : <b>Réglages → Mes données → Sauvegarder mon carnet</b> crée un fichier ; sur l’autre appareil, <b>Restaurer depuis un fichier</b>.</li>
+        <li>Fais une sauvegarde de temps en temps : vider les données du navigateur efface aussi le carnet.</li>
+        <li>Il faut une connexion Internet : le carnet est un site, il se charge à chaque visite.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Sur téléphone et tablette</h2>
+      <ul>
+        <li>Le bouton <b>Rubriques</b>, en haut, affiche la rubrique où tu es ; touche-le pour changer de rubrique.</li>
+        <li>En descendant, la ligne des icônes s’efface pour laisser de la place ; elle revient dès que tu remontes.</li>
+        <li>Dans une leçon, <b>Mots et expressions ↓</b> descend directement à l’encart.</li>
+        <li>Le bouton rond <b>↑</b>, en bas à droite, ramène en haut de la page.</li>
+        <li>Le petit <span class="key">i</span> à côté du titre de chaque rubrique explique à quoi elle sert. Le bouton <span class="key">ⓘ</span> du haut ouvre ce mode d’emploi.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note"><b>Une précaution honnête.</b> Le dictionnaire, les notes et les expressions ont été préparés pour ce carnet ; le décorticage des phrases est fait automatiquement. Rien de tout cela <b>n’a été relu par un linguiste</b>. En cas de doute, fie-toi à ton professeur. <span class="it">Enjoy your English!</span></div>
+
+  <p class="capot screen-only"><a href="index.html?infos">Sous le capot : comment le carnet est fait, et sa dernière mise à jour →</a></p>
+
+  <div class="foot"><span>English — mode d’emploi pour les apprenants</span><span>2 / 2</span></div>
+</section>
+</main>
+<script>
+// Page autonome (6 décembre 2026, demande de CilMac) : elle a son propre retour, pour ne pas rester coincé
+// quand le carnet est installé en appli sur l’écran d’accueil (pas de barre ni de bouton retour du navigateur).
+(function () {
+  const back = document.querySelector('[data-back]');
+  back.addEventListener('click', (e) => {
+    let fromCarnet = false;
+    try { fromCarnet = !!document.referrer && new URL(document.referrer).pathname.replace(/[^/]*$/, '') === location.pathname.replace(/[^/]*$/, ''); } catch (_) {}
+    if (fromCarnet && history.length > 1) { e.preventDefault(); history.back(); }
+  });
+})();
+</script>
+</body>
+</html>

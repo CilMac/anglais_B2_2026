@@ -1,0 +1,6416 @@
+{
+ "version": "1.0",
+ "date": "2026-12-19",
+ "titre": "Grammaire des leçons — 15 fiches",
+ "langue_explications": "fr",
+ "audio": {
+  "langue": "en-GB",
+  "champ_a_lire": "en",
+  "implementation": "synthèse native du navigateur, comme le reste du site"
+ },
+ "conventions": {
+  "exemples": "Les phrases et leurs traductions viennent de methode_anglais_phrases.json (référence leçon-ligne, S = dialogue, T = exercice de traduction) ; les cibles et commentaires sont rédigés pour la grammaire.",
+  "exercices": "Créés pour le module, distincts des citations des leçons.",
+  "liens": "Les liens de leçons sont une sélection pédagogique, pas un index exhaustif de toutes les occurrences.",
+  "redaction": "Explications, pièges, synthèses et exercices rédigés pour ce projet par Claude Opus 5.5 ; ils ne constituent pas une validation linguistique."
+ },
+ "fiches": [
+  {
+   "id": "G01",
+   "ordre": 1,
+   "titre": "Be au présent : dire qui l’on est et comment on est",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Se présenter, situer et décrire quelqu’un ou quelque chose avec le verbe be.",
+   "explication": [
+    {
+     "titre": "Le verbe « être »",
+     "points": [
+      "*be* correspond au verbe « être ». Au présent, il n’a que trois formes : *am*, *is*, *are*.",
+      "Le sujet est toujours exprimé : *She’s at the office*. On ne dit pas *is at the office* tout seul."
+     ]
+    },
+    {
+     "titre": "À l’oral, on contracte",
+     "points": [
+      "*I am* devient *I’m*, *she is* devient *she’s*, *we are* devient *we’re*.",
+      "Après un nom aussi, *is* se contracte souvent : *My daughter’s at school*."
+     ]
+    },
+    {
+     "titre": "Là où le français dit « avoir » ou « faire »",
+     "points": [
+      "L’âge : *I’m thirty-two*, « j’ai trente-deux ans ».",
+      "La faim, la soif, la chance : *I’m hungry*, *I’m thirsty*, *I’m lucky*.",
+      "Le temps qu’il fait : *It’s hot and sunny*."
+     ]
+    },
+    {
+     "titre": "À la forme négative",
+     "points": [
+      "*not* se place après *be* : *I’m not*, *he isn’t* ou *he’s not*, *they aren’t* ou *they’re not*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "She’s a baker.",
+     "fr": "Elle est boulangère. Devant un métier au singulier, l’anglais met a ou an."
+    },
+    {
+     "en": "He’s very lucky.",
+     "fr": "Il a beaucoup de chance. L’anglais dit « il est chanceux »."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Be au présent : forme pleine et forme contractée.",
+     "formes": [
+      {
+       "en": "I am, I’m",
+       "fr": "je suis"
+      },
+      {
+       "en": "you are, you’re",
+       "fr": "tu es, vous êtes"
+      },
+      {
+       "en": "he is, he’s",
+       "fr": "il est"
+      },
+      {
+       "en": "she is, she’s",
+       "fr": "elle est"
+      },
+      {
+       "en": "it is, it’s",
+       "fr": "il, elle est (chose, animal) ; c’est"
+      },
+      {
+       "en": "we are, we’re",
+       "fr": "nous sommes"
+      },
+      {
+       "en": "they are, they’re",
+       "fr": "ils, elles sont"
+      }
+     ]
+    },
+    {
+     "texte": "La négation : not après be.",
+     "formes": [
+      {
+       "en": "I’m not",
+       "fr": "je ne suis pas (une seule contraction possible)"
+      },
+      {
+       "en": "she isn’t, she’s not",
+       "fr": "elle n’est pas"
+      },
+      {
+       "en": "we aren’t, we’re not",
+       "fr": "nous ne sommes pas"
+      }
+     ]
+    },
+    {
+     "texte": "La question : be passe devant le sujet.",
+     "formes": [
+      {
+       "en": "Are you free?",
+       "fr": "Tu es libre ?"
+      },
+      {
+       "en": "Is she at the office?",
+       "fr": "Est-elle au bureau ?"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "L’âge se dit avec *be* : *I’m thirty-two*, jamais *~I have thirty-two*.",
+    "Devant un métier au singulier, n’oublie pas *a* ou *an* : *he’s an accountant*, pas *~he’s accountant*.",
+    "L’adjectif ne change jamais : *a small town*, *small towns*. Il ne prend pas de *~s* au pluriel.",
+    "*It’s*, avec apostrophe, signifie *it is*. *Its*, sans apostrophe, signifie « son, sa, ses ».",
+    "*You* ne distingue ni « tu » et « vous », ni une et plusieurs personnes : c’est toujours *you are*."
+   ],
+   "exemples": [
+    {
+     "source": "N1-S04",
+     "cible": {
+      "en": "I'm very well",
+      "fr": "Je vais très bien"
+     },
+     "commentaire": "Pour la santé, l’anglais emploie be là où le français emploie « aller ».",
+     "en": "I'm very well.",
+     "fr": "Je vais très bien."
+    },
+    {
+     "source": "N5-S04",
+     "cible": {
+      "en": "he's an accountant",
+      "fr": "il est comptable"
+     },
+     "commentaire": "Un métier au singulier : an devant une voyelle.",
+     "en": "I'm a lawyer and he's an accountant.",
+     "fr": "Je suis avocat et il est comptable."
+    },
+    {
+     "source": "N2-S02",
+     "cible": {
+      "en": "She's at the office",
+      "fr": "Elle est au bureau"
+     },
+     "commentaire": "Be situe une personne dans un lieu.",
+     "en": "She's at the office.",
+     "fr": "Elle est au bureau."
+    },
+    {
+     "source": "N9-S03",
+     "cible": {
+      "en": "I'm thirty-two",
+      "fr": "j'ai trente-deux ans"
+     },
+     "commentaire": "L’âge : be, et non have.",
+     "en": "But OK, I'm thirty-two.",
+     "fr": "Mais d'accord, j'ai trente-deux ans."
+    },
+    {
+     "source": "N15-S06",
+     "cible": {
+      "en": "I'm really hungry",
+      "fr": "J'ai vraiment faim"
+     },
+     "commentaire": "Hungry est un adjectif : « je suis affamé ».",
+     "en": "I'm really hungry.",
+     "fr": "J'ai vraiment faim."
+    },
+    {
+     "source": "N10-S05",
+     "cible": {
+      "en": "It's hot and sunny",
+      "fr": "Il fait chaud et il y a du soleil"
+     },
+     "commentaire": "Pour le temps qu’il fait : it + be + adjectif.",
+     "en": "Great. It's hot and sunny.",
+     "fr": "Super. Il fait chaud et il y a du soleil."
+    },
+    {
+     "source": "N5-T04",
+     "cible": {
+      "en": "We're not lawyers",
+      "fr": "Nous ne sommes pas avocats"
+     },
+     "commentaire": "Not suit be, ici contracté avec we. Au pluriel, le métier n’a pas d’article.",
+     "en": "We're not lawyers, we're accountants.",
+     "fr": "Nous ne sommes pas avocats, nous sommes comptables."
+    },
+    {
+     "source": "N11-S04",
+     "cible": {
+      "en": "The children aren't too happy",
+      "fr": "Les enfants ne sont pas très contents"
+     },
+     "commentaire": "Children est un pluriel : are, et happy reste invariable.",
+     "en": "The children aren't too happy.",
+     "fr": "Les enfants ne sont pas très contents."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « J’ai vingt ans » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I have twenty.",
+       "fr": "forme incorrecte pour l’âge (« j’en ai vingt »)"
+      },
+      {
+       "id": "choix-2",
+       "en": "I’m twenty.",
+       "fr": "J’ai vingt ans."
+      },
+      {
+       "id": "choix-3",
+       "en": "I’ve twenty years.",
+       "fr": "forme incorrecte : calque du français"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "L’âge s’exprime avec be. On peut aussi dire I’m twenty years old.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme complète « My parents … in Scotland » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "is",
+       "fr": "est (he, she, it)"
+      },
+      {
+       "id": "choix-2",
+       "en": "am",
+       "fr": "suis (I)"
+      },
+      {
+       "id": "choix-3",
+       "en": "are",
+       "fr": "sont, êtes, sommes (you, we, they)"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "My parents équivaut à they : on emploie are.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle est avocate » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "She’s a lawyer.",
+       "fr": "Elle est avocate."
+      },
+      {
+       "id": "choix-2",
+       "en": "She’s lawyer.",
+       "fr": "forme incorrecte : il manque l’article"
+      },
+      {
+       "id": "choix-3",
+       "en": "She has a lawyer.",
+       "fr": "Elle a un avocat."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Devant un nom de métier au singulier, l’anglais met a ou an.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0111",
+     "mot": "be",
+     "fr": "être"
+    },
+    {
+     "id": "vocab-0977",
+     "mot": "not",
+     "fr": "ne… pas"
+    },
+    {
+     "id": "vocab-0845",
+     "mot": "lucky",
+     "fr": "chanceux"
+    },
+    {
+     "id": "vocab-0697",
+     "mot": "hungry",
+     "fr": "affamé"
+    },
+    {
+     "id": "vocab-1463",
+     "mot": "thirsty",
+     "fr": "assoiffé"
+    },
+    {
+     "id": "vocab-1002",
+     "mot": "old",
+     "fr": "vieux, ancien ; âgé"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Be",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/be",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [],
+   "pour_aller_plus_loin": "Pour les questions avec be, voir la fiche G02 ; pour la négation et les réponses courtes, la fiche G03 ; pour « il y a », la fiche G04 ; pour a et an, la fiche G05.",
+   "synthese": {
+    "reperes": [
+     "I am, he / she / it is, you / we / they are ; à l’oral : I’m, she’s, we’re.",
+     "Âge, faim, soif, chance, temps qu’il fait : be, et non have."
+    ],
+    "lignes": [
+     {
+      "usage": "Se présenter",
+      "exemple": {
+       "en": "I’m Matthew.",
+       "fr": "Je suis Matthew."
+      }
+     },
+     {
+      "usage": "Donner un métier",
+      "exemple": {
+       "en": "She’s a baker.",
+       "fr": "Elle est boulangère."
+      }
+     },
+     {
+      "usage": "Donner un âge",
+      "exemple": {
+       "en": "I’m thirty-two.",
+       "fr": "J’ai trente-deux ans."
+      }
+     },
+     {
+      "usage": "Situer",
+      "exemple": {
+       "en": "My daughter’s at school.",
+       "fr": "Ma fille est à l’école."
+      }
+     },
+     {
+      "usage": "Nier",
+      "exemple": {
+       "en": "It’s not very big.",
+       "fr": "Il n’est pas très grand."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N1",
+    "N5",
+    "N2",
+    "N9",
+    "N15",
+    "N10",
+    "N11"
+   ]
+  },
+  {
+   "id": "G02",
+   "ordre": 2,
+   "titre": "Poser une question : l’inversion, do et les mots interrogatifs",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Construire une question fermée (oui ou non) ou ouverte (what, where, who, how…).",
+   "explication": [
+    {
+     "titre": "Un auxiliaire passe devant le sujet",
+     "points": [
+      "Avec *be*, *can*, *will* ou *have got*, on inverse : *Are you free?*, *Can I help?*, *Have you got any change?*"
+     ]
+    },
+    {
+     "titre": "Sinon, on ajoute do",
+     "points": [
+      "Avec les autres verbes, on met *do* devant le sujet, *does* à la troisième personne du singulier : *Do you like musicals?*",
+      "Le verbe garde alors sa forme de base : *What does she do?*, sans *~s* au verbe principal.",
+      "Au passé, *do* et *does* deviennent *did* : *Where did you stay?*"
+     ]
+    },
+    {
+     "titre": "Le mot interrogatif vient en tête",
+     "points": [
+      "L’ordre est : mot interrogatif, auxiliaire, sujet, verbe : *When do you want to fly?*",
+      "*How* se combine avec un adjectif ou une quantité : *how old*, *how far*, *how much*, *how many*."
+     ]
+    },
+    {
+     "titre": "Quand le mot interrogatif est le sujet",
+     "points": [
+      "Pas de *do*, et l’ordre reste celui d’une affirmation : *How many people live in the London area?*"
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "Do you like skiing?",
+     "fr": "Tu aimes le ski ? Like n’est pas un auxiliaire : on ajoute do."
+    },
+    {
+     "en": "Where are you from?",
+     "fr": "D’où êtes-vous ? La préposition from reste à la fin."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Question fermée : auxiliaire + sujet + suite.",
+     "formes": [
+      {
+       "en": "Are you on holiday?",
+       "fr": "Êtes-vous en vacances ?"
+      },
+      {
+       "en": "Can I help you?",
+       "fr": "Je peux vous aider ?"
+      },
+      {
+       "en": "Do they like house music?",
+       "fr": "Aiment-ils la house ?"
+      },
+      {
+       "en": "Does she work here?",
+       "fr": "Est-ce qu’elle travaille ici ?"
+      }
+     ]
+    },
+    {
+     "texte": "Les mots interrogatifs.",
+     "formes": [
+      {
+       "en": "what",
+       "fr": "que, quoi, quel"
+      },
+      {
+       "en": "which",
+       "fr": "quel, lequel (parmi un choix limité)"
+      },
+      {
+       "en": "who",
+       "fr": "qui"
+      },
+      {
+       "en": "whose",
+       "fr": "à qui"
+      },
+      {
+       "en": "where",
+       "fr": "où"
+      },
+      {
+       "en": "when",
+       "fr": "quand"
+      },
+      {
+       "en": "why",
+       "fr": "pourquoi"
+      },
+      {
+       "en": "how",
+       "fr": "comment"
+      },
+      {
+       "en": "how much",
+       "fr": "combien (quantité, prix)"
+      },
+      {
+       "en": "how many",
+       "fr": "combien (nombre, devant un pluriel)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Pas de *do* avec *be* : *Are you free?*, jamais *~Do you are free?*",
+    "Après *does* et *did*, le verbe perd sa marque : *What does she eat?*, jamais *~What does she eats?*",
+    "La préposition se place d’ordinaire à la fin : *Where are you from?*, *Which station are you leaving from?*",
+    "*How much* devant un indénombrable (*tea*), *how many* devant un pluriel (*people*).",
+    "*What does he do?* demande le métier ; *What is he doing?* demande ce qu’il fait en ce moment."
+   ],
+   "exemples": [
+    {
+     "source": "N5-S02",
+     "cible": {
+      "en": "Are you on holiday?",
+      "fr": "Êtes-vous en vacances ?"
+     },
+     "commentaire": "Be passe devant le sujet.",
+     "en": "Are you on holiday?",
+     "fr": "Êtes-vous en vacances ?"
+    },
+    {
+     "source": "N16-S03",
+     "cible": {
+      "en": "Can I help?",
+      "fr": "Je peux t'aider ?"
+     },
+     "commentaire": "Can est un auxiliaire : inversion, sans do.",
+     "en": "Can I help?",
+     "fr": "Je peux t'aider ?"
+    },
+    {
+     "source": "N20-S01",
+     "cible": {
+      "en": "Have you got any change?",
+      "fr": "Avez-vous de la monnaie ?"
+     },
+     "commentaire": "Avec have got, c’est have qui passe devant le sujet.",
+     "en": "Have you got any change?",
+     "fr": "Avez-vous de la monnaie ?"
+    },
+    {
+     "source": "N30-S01",
+     "cible": {
+      "en": "do you like musicals?",
+      "fr": "tu aimes les comédies musicales ?"
+     },
+     "commentaire": "Verbe ordinaire : on ajoute do.",
+     "en": "Sarah, do you like musicals?",
+     "fr": "Sarah, tu aimes les comédies musicales ?"
+    },
+    {
+     "source": "N38-T05",
+     "cible": {
+      "en": "What does she do?",
+      "fr": "Qu'est-ce qu'elle fait ?"
+     },
+     "commentaire": "Does est l’auxiliaire, do le verbe « faire ». La réponse porte ici sur son métier.",
+     "en": "What does she do? - Actually, she robs banks!",
+     "fr": "Qu'est-ce qu'elle fait ? - En fait, elle braque des banques !"
+    },
+    {
+     "source": "N48-S03",
+     "cible": {
+      "en": "When do you want to fly?",
+      "fr": "Quand voulez-vous partir ?"
+     },
+     "commentaire": "Mot interrogatif, do, sujet, verbe.",
+     "en": "Certainly. When do you want to fly?",
+     "fr": "Certainement. Quand voulez-vous partir ?"
+    },
+    {
+     "source": "N9-S01",
+     "cible": {
+      "en": "how old are you?",
+      "fr": "quel âge avez-vous ?"
+     },
+     "commentaire": "How + adjectif, puis be et le sujet.",
+     "en": "Tell me, how old are you?",
+     "fr": "Dites-moi, quel âge avez-vous ?"
+    },
+    {
+     "source": "N33-T02",
+     "cible": {
+      "en": "How much tea do they drink",
+      "fr": "Quelle quantité de thé boit-on"
+     },
+     "commentaire": "How much tea est complément : il faut do.",
+     "en": "How much tea do they drink in England?",
+     "fr": "Quelle quantité de thé boit-on en Angleterre ?"
+    },
+    {
+     "source": "N33-S05",
+     "cible": {
+      "en": "How many people live in the London area?",
+      "fr": "Combien de personnes vivent dans la région de Londres ?"
+     },
+     "commentaire": "How many people est le sujet de live : pas de do.",
+     "en": "Correct! How many people live in the London area?",
+     "fr": "Exact ! Combien de personnes vivent dans la région de Londres ?"
+    },
+    {
+     "source": "N4-S01",
+     "cible": {
+      "en": "Where are you from?",
+      "fr": "D'où êtes-vous ?"
+     },
+     "commentaire": "La préposition from termine la question.",
+     "en": "Where are you from?",
+     "fr": "D'où êtes-vous ?"
+    },
+    {
+     "source": "N56-S03",
+     "cible": {
+      "en": "Where did you stay?",
+      "fr": "Où avez-vous logé ?"
+     },
+     "commentaire": "Au passé, did ; stay reste à la forme de base.",
+     "en": "Where did you stay? In a hotel?",
+     "fr": "Où avez-vous logé ? À l'hôtel ?"
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Est-ce qu’il aime son travail ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Does he likes his job?",
+       "fr": "forme incorrecte : likes doit perdre son s après does"
+      },
+      {
+       "id": "choix-2",
+       "en": "Likes he his job?",
+       "fr": "forme incorrecte : like n’est pas un auxiliaire"
+      },
+      {
+       "id": "choix-3",
+       "en": "Does he like his job?",
+       "fr": "Est-ce qu’il aime son travail ?"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Does porte déjà la marque de la troisième personne : le verbe garde sa forme de base.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Es-tu fatigué ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Are you tired?",
+       "fr": "Es-tu fatigué ?"
+      },
+      {
+       "id": "choix-2",
+       "en": "Do you are tired?",
+       "fr": "forme incorrecte : pas de do avec be"
+      },
+      {
+       "id": "choix-3",
+       "en": "Do you tired?",
+       "fr": "forme incorrecte : il manque be"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Be passe lui-même devant le sujet, sans do.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Qui habite ici ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Who does live here?",
+       "fr": "possible seulement pour insister : « mais qui donc habite ici ? »"
+      },
+      {
+       "id": "choix-2",
+       "en": "Who lives here?",
+       "fr": "Qui habite ici ?"
+      },
+      {
+       "id": "choix-3",
+       "en": "Who do live here?",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Who est le sujet de lives : la question se construit comme une affirmation, sans do.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1612",
+     "mot": "what",
+     "fr": "quel, quelle ; que, quoi ; ce qui, ce que"
+    },
+    {
+     "id": "vocab-1620",
+     "mot": "which",
+     "fr": "quel, lequel ; qui, que"
+    },
+    {
+     "id": "vocab-1625",
+     "mot": "who",
+     "fr": "qui"
+    },
+    {
+     "id": "vocab-1629",
+     "mot": "whose",
+     "fr": "à qui ; dont"
+    },
+    {
+     "id": "vocab-1616",
+     "mot": "where",
+     "fr": "où"
+    },
+    {
+     "id": "vocab-1614",
+     "mot": "when",
+     "fr": "quand, lorsque"
+    },
+    {
+     "id": "vocab-1630",
+     "mot": "why",
+     "fr": "pourquoi"
+    },
+    {
+     "id": "vocab-0691",
+     "mot": "how",
+     "fr": "comment ; combien ; comme"
+    },
+    {
+     "id": "vocab-0382",
+     "mot": "do",
+     "fr": "faire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Questions: yes-no questions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/questions-yes-no-questions-are-you-feeling-cold",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Questions: wh- questions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/questions-wh-questions",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Pour répondre, voir la fiche G03 ; pour do et does au présent, la fiche G12. Les questions avec there is et there are sont présentées dans la fiche G04, whose dans la fiche G09.",
+   "synthese": {
+    "reperes": [
+     "Be, can, will, have got : on inverse. Les autres verbes : do, does ou did devant le sujet.",
+     "Après do, does et did, le verbe garde sa forme de base."
+    ],
+    "lignes": [
+     {
+      "usage": "Question avec be",
+      "exemple": {
+       "en": "Are you free this evening?",
+       "fr": "Tu es libre ce soir ?"
+      }
+     },
+     {
+      "usage": "Question avec un verbe ordinaire",
+      "exemple": {
+       "en": "Do you like musicals?",
+       "fr": "Tu aimes les comédies musicales ?"
+      }
+     },
+     {
+      "usage": "Question avec un mot interrogatif",
+      "exemple": {
+       "en": "Why do you ask?",
+       "fr": "Pourquoi tu me demandes ça ?"
+      }
+     },
+     {
+      "usage": "Demander un prix",
+      "exemple": {
+       "en": "How much does it cost?",
+       "fr": "Combien ça coûte ?"
+      }
+     },
+     {
+      "usage": "Mot interrogatif sujet",
+      "exemple": {
+       "en": "How many people live here?",
+       "fr": "Combien de personnes vivent ici ?"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N5",
+    "N16",
+    "N20",
+    "N30",
+    "N38",
+    "N48",
+    "N9",
+    "N33",
+    "N4",
+    "N56"
+   ]
+  },
+  {
+   "id": "G03",
+   "ordre": 3,
+   "titre": "La négation avec not, et les réponses courtes",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Dire non avec not ou never, et répondre brièvement : Yes, I do ; No, she isn’t.",
+   "explication": [
+    {
+     "titre": "Not suit un auxiliaire",
+     "points": [
+      "Avec *be*, *can*, *will* ou *have got*, *not* se place juste après : *They’re not in my pocket*, *I can’t find them*.",
+      "À l’oral, *not* se contracte en *~n’t* et se colle à l’auxiliaire : *isn’t*, *can’t*, *haven’t*. *Will not* devient *won’t*."
+     ]
+    },
+    {
+     "titre": "Sinon, on ajoute do",
+     "points": [
+      "Avec les autres verbes : *don’t*, *doesn’t* ou, au passé, *didn’t*, puis le verbe à la forme de base : *He doesn’t like his school*."
+     ]
+    },
+    {
+     "titre": "Une seule négation suffit",
+     "points": [
+      "*Never*, *nobody* et *nothing* sont déjà négatifs : le verbe reste à la forme affirmative. *I never put them in my coat*.",
+      "Avec *not*, « rien », « personne » et « nulle part » se disent *anything*, *anybody* et *anywhere* : *I can’t find them anywhere*."
+     ]
+    },
+    {
+     "titre": "La réponse courte",
+     "points": [
+      "On reprend le sujet et l’auxiliaire de la question : *Is she at the office? Yes, she is*.",
+      "Pour contredire une phrase négative, « si » se dit aussi *yes* : *You don’t take any exercise. Yes I do*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "Don’t worry!",
+     "fr": "Ne t’inquiète pas ! Pour interdire ou rassurer : don’t + verbe, sans sujet."
+    },
+    {
+     "en": "Of course not.",
+     "fr": "Bien sûr que non. Not peut nier toute une réponse."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "La négation selon l’auxiliaire.",
+     "formes": [
+      {
+       "en": "I’m not, he isn’t, they aren’t",
+       "fr": "be : je ne suis pas, il n’est pas, ils ne sont pas"
+      },
+      {
+       "en": "I don’t know, she doesn’t know",
+       "fr": "présent : je ne sais pas, elle ne sait pas"
+      },
+      {
+       "en": "I didn’t go",
+       "fr": "passé : je n’y suis pas allé"
+      },
+      {
+       "en": "I haven’t got",
+       "fr": "have got : je n’ai pas"
+      },
+      {
+       "en": "I can’t, I cannot",
+       "fr": "can : je ne peux pas (cannot s’écrit en un mot)"
+      },
+      {
+       "en": "I won’t",
+       "fr": "will : je ne… pas (futur)"
+      }
+     ]
+    },
+    {
+     "texte": "La réponse courte.",
+     "formes": [
+      {
+       "en": "Yes, I am. No, I’m not.",
+       "fr": "à une question avec be"
+      },
+      {
+       "en": "Yes, he does. No, he doesn’t.",
+       "fr": "à une question avec does"
+      },
+      {
+       "en": "Yes, I have. No, I haven’t.",
+       "fr": "à une question avec have got"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Après *doesn’t* et *didn’t*, le verbe garde sa forme de base : *he doesn’t like*, jamais *~he doesn’t likes* ; *I didn’t go*, jamais *~I didn’t went*.",
+    "Pas de double négation : *I can’t see anything* ou *I can see nothing*, jamais *~I can’t see nothing*.",
+    "Après *yes*, pas de contraction : *Yes, she is*, jamais *~Yes, she’s*. Après *no*, la contraction est normale : *No, she isn’t*.",
+    "Répondre seulement *yes* ou *no* peut paraître sec : la réponse courte est plus naturelle.",
+    "*Never* se place avant le verbe, mais après *be* : *I never go*, *I’m never late*."
+   ],
+   "exemples": [
+    {
+     "source": "N28-S02",
+     "cible": {
+      "en": "he doesn't like his school",
+      "fr": "il n'aime pas son école"
+     },
+     "commentaire": "Likes perd son s après doesn’t.",
+     "en": "He likes his job, but he doesn't like his school.",
+     "fr": "Il aime son travail, mais il n'aime pas son école."
+    },
+    {
+     "source": "N23-T03",
+     "cible": {
+      "en": "She does not play the guitar",
+      "fr": "Elle ne joue pas de la guitare"
+     },
+     "commentaire": "Forme pleine, plus soignée ou plus insistante que doesn’t.",
+     "en": "She does not play the guitar.",
+     "fr": "Elle ne joue pas de la guitare."
+    },
+    {
+     "source": "N28-S06",
+     "cible": {
+      "en": "They're not in my pocket",
+      "fr": "Elles ne sont pas dans ma poche"
+     },
+     "commentaire": "Avec be : not après are, ici contracté avec they.",
+     "en": "They're not in my pocket.",
+     "fr": "Elles ne sont pas dans ma poche."
+    },
+    {
+     "source": "N27-T04",
+     "cible": {
+      "en": "I can't find them anywhere",
+      "fr": "Je ne les trouve nulle part"
+     },
+     "commentaire": "Can’t porte la négation ; « nulle part » devient anywhere.",
+     "en": "I can't find them anywhere.",
+     "fr": "Je ne les trouve nulle part."
+    },
+    {
+     "source": "N53-S02",
+     "cible": {
+      "en": "I didn't go shopping yesterday",
+      "fr": "Je ne suis pas allé faire les courses hier"
+     },
+     "commentaire": "Au passé : didn’t, puis go à la forme de base.",
+     "en": "Sorry, love. I didn't go shopping yesterday.",
+     "fr": "Désolé, mon amour. Je ne suis pas allé faire les courses hier."
+    },
+    {
+     "source": "N24-S04",
+     "cible": {
+      "en": "I never put them in my coat",
+      "fr": "Je ne les mets jamais dans mon manteau"
+     },
+     "commentaire": "Never suffit : ni not, ni do.",
+     "en": "Of course not. I never put them in my coat.",
+     "fr": "Bien sûr que non. Je ne les mets jamais dans mon manteau."
+    },
+    {
+     "source": "N27-T05",
+     "cible": {
+      "en": "Don't worry",
+      "fr": "Ne t'inquiète pas"
+     },
+     "commentaire": "Impératif négatif : don’t + verbe.",
+     "en": "Don't worry. They're OK.",
+     "fr": "Ne t'inquiète pas. Ils vont bien."
+    },
+    {
+     "source": "N7-S04",
+     "cible": {
+      "en": "Yes, she is",
+      "fr": "Oui"
+     },
+     "commentaire": "Réponse à « Is she at the office? », sans contraction après yes.",
+     "en": "Yes, she is.",
+     "fr": "Oui."
+    },
+    {
+     "source": "N20-S02",
+     "cible": {
+      "en": "No, I haven't",
+      "fr": "Non, je n'en ai pas"
+     },
+     "commentaire": "Réponse à « Have you got any change? » : on reprend have, sans got.",
+     "en": "No, I haven't.",
+     "fr": "Non, je n'en ai pas."
+    },
+    {
+     "source": "N29-S07",
+     "cible": {
+      "en": "Yes I do",
+      "fr": "Mais si"
+     },
+     "commentaire": "Yes contredit ici une phrase négative.",
+     "en": "Yes I do. I have breakfast in bed on Sundays.",
+     "fr": "Mais si. Je prends mon petit déjeuner au lit le dimanche."
+    },
+    {
+     "source": "N78-T04",
+     "cible": {
+      "en": "He won't be very long",
+      "fr": "Il n'en a pas pour très longtemps"
+     },
+     "commentaire": "Won’t est la contraction de will not.",
+     "en": "He won't be very long.",
+     "fr": "Il n'en a pas pour très longtemps."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle ne travaille pas ici » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "She doesn’t works here.",
+       "fr": "forme incorrecte : le verbe perd son s après doesn’t"
+      },
+      {
+       "id": "choix-2",
+       "en": "She not works here.",
+       "fr": "forme incorrecte : il manque does"
+      },
+      {
+       "id": "choix-3",
+       "en": "She doesn’t work here.",
+       "fr": "Elle ne travaille pas ici."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Work n’est pas un auxiliaire : on ajoute does, qui porte déjà la marque de she.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "On te demande : « Do you like tea? » Comment répondre non, brièvement ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "No, I’m not.",
+       "fr": "Non, je ne le suis pas. Répond à une question avec be."
+      },
+      {
+       "id": "choix-2",
+       "en": "No, I don’t.",
+       "fr": "Non."
+      },
+      {
+       "id": "choix-3",
+       "en": "No, I like not.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "La question contient do : la réponse reprend do, à la forme négative.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je ne vois rien » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I can’t see anything.",
+       "fr": "Je ne vois rien."
+      },
+      {
+       "id": "choix-2",
+       "en": "I can’t see nothing.",
+       "fr": "forme incorrecte en anglais standard : double négation"
+      },
+      {
+       "id": "choix-3",
+       "en": "I can see anything.",
+       "fr": "Je peux voir n’importe quoi."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Une seule négation par proposition : can’t… anything.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0977",
+     "mot": "not",
+     "fr": "ne… pas"
+    },
+    {
+     "id": "vocab-0949",
+     "mot": "never",
+     "fr": "jamais"
+    },
+    {
+     "id": "vocab-0965",
+     "mot": "nobody",
+     "fr": "personne"
+    },
+    {
+     "id": "vocab-0978",
+     "mot": "nothing",
+     "fr": "rien"
+    },
+    {
+     "id": "vocab-1665",
+     "mot": "yes",
+     "fr": "oui ; si"
+    },
+    {
+     "id": "vocab-0962",
+     "mot": "no",
+     "fr": "non"
+    },
+    {
+     "id": "vocab-0382",
+     "mot": "do",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-0213",
+     "mot": "can",
+     "fr": "pouvoir ; savoir (faire)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Forming negative statements, questions and imperatives",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/forming-negative-statements-questions-and-imperatives",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Negation: two negatives",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/negation-two-negatives",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01",
+    "G02"
+   ],
+   "pour_aller_plus_loin": "La réponse courte avec there is et there are est présentée dans la fiche G04 ; nobody et nothing dans la fiche G10 ; la place de never dans la fiche G13.",
+   "synthese": {
+    "reperes": [
+     "Not après l’auxiliaire ; sans auxiliaire, don’t, doesn’t ou didn’t + forme de base.",
+     "Une seule négation : never ou not… anything, pas les deux."
+    ],
+    "lignes": [
+     {
+      "usage": "Nier avec be",
+      "exemple": {
+       "en": "It’s not very hot.",
+       "fr": "Il n’est pas très chaud."
+      }
+     },
+     {
+      "usage": "Nier avec un verbe ordinaire",
+      "exemple": {
+       "en": "He doesn’t like his school.",
+       "fr": "Il n’aime pas son école."
+      }
+     },
+     {
+      "usage": "Dire « jamais »",
+      "exemple": {
+       "en": "I never put them in my coat.",
+       "fr": "Je ne les mets jamais dans mon manteau."
+      }
+     },
+     {
+      "usage": "Répondre oui",
+      "exemple": {
+       "en": "Yes, she is.",
+       "fr": "Oui (elle y est)."
+      }
+     },
+     {
+      "usage": "Répondre non",
+      "exemple": {
+       "en": "No, I haven’t.",
+       "fr": "Non, je n’en ai pas."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N28",
+    "N23",
+    "N27",
+    "N53",
+    "N24",
+    "N7",
+    "N20",
+    "N29",
+    "N78"
+   ]
+  },
+  {
+   "id": "G04",
+   "ordre": 4,
+   "titre": "There is, there are : dire qu’il y a",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Signaler la présence de quelque chose ou de quelqu’un avec there is et there are.",
+   "explication": [
+    {
+     "titre": "There is ou there are",
+     "points": [
+      "*there is* devant un singulier ou un indénombrable, *there are* devant un pluriel : *be* s’accorde avec ce qui suit.",
+      "À l’oral, *there is* devient *there’s*."
+     ]
+    },
+    {
+     "titre": "Pour une chose déjà connue",
+     "points": [
+      "On passe à *it* ou *they* : *There’s a famous university in Durham. It’s in the centre.*"
+     ]
+    },
+    {
+     "titre": "Question et réponse",
+     "points": [
+      "*Be* passe devant *there* : *Is there a bus station?*, *Are there any museums?*",
+      "La réponse courte reprend *there* et *be* : *Yes, there is*, *No, there aren’t*."
+     ]
+    },
+    {
+     "titre": "Aux autres temps",
+     "points": [
+      "Seul *be* change : *there was*, *there were*, *there will be*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "There’s a station.",
+     "fr": "Il y a une gare. On signale qu’elle existe."
+    },
+    {
+     "en": "It’s near the river.",
+     "fr": "Elle est près de la rivière. On situe la gare dont on vient de parler."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Accord avec ce qui suit.",
+     "formes": [
+      {
+       "en": "there is a castle",
+       "fr": "il y a un château (singulier)"
+      },
+      {
+       "en": "there is too much traffic",
+       "fr": "il y a trop de circulation (indénombrable)"
+      },
+      {
+       "en": "there are three bridges",
+       "fr": "il y a trois ponts (pluriel)"
+      }
+     ]
+    },
+    {
+     "texte": "Négation, question et réponse courte.",
+     "formes": [
+      {
+       "en": "there isn’t a station",
+       "fr": "il n’y a pas de gare"
+      },
+      {
+       "en": "there aren’t any eggs",
+       "fr": "il n’y a pas d’œufs"
+      },
+      {
+       "en": "Are there any airports?",
+       "fr": "Y a-t-il des aéroports ?"
+      },
+      {
+       "en": "Yes, there are. No, there aren’t.",
+       "fr": "Oui, il y en a. Non, il n’y en a pas."
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "« Il y a » ne se traduit jamais par *~it has* : *there is a castle*.",
+    "Accord obligatoire à l’écrit : *there are three bridges*. À l’oral familier, on entend *there’s* devant un pluriel ; évite-le dans un texte soigné.",
+    "« Il y a six mois », dans le temps, se dit avec *ago* : *six months ago*, et non avec *there is*.",
+    "Après *yes*, pas de contraction : *Yes, there is*, jamais *~Yes, there’s*.",
+    "*There’s the door!*, avec *there* accentué, montre du doigt : « voilà la porte ! »"
+   ],
+   "exemples": [
+    {
+     "source": "N12-S03",
+     "cible": {
+      "en": "there is also a majestic castle",
+      "fr": "il y a aussi un château majestueux"
+     },
+     "commentaire": "Castle est singulier : there is.",
+     "en": "and there is also a majestic castle.",
+     "fr": "et il y a aussi un château majestueux."
+    },
+    {
+     "source": "N12-S04",
+     "cible": {
+      "en": "There are three old stone bridges",
+      "fr": "Il y a trois vieux ponts de pierre"
+     },
+     "commentaire": "Bridges est pluriel : there are.",
+     "en": "There are three old stone bridges across a wide river",
+     "fr": "Il y a trois vieux ponts de pierre sur une large rivière"
+    },
+    {
+     "source": "N13-S01",
+     "cible": {
+      "en": "Is there a river in Durham?",
+      "fr": "Y a-t-il une rivière à Durham ?"
+     },
+     "commentaire": "Dans la question, is passe devant there.",
+     "en": "Is there a river in Durham?",
+     "fr": "Y a-t-il une rivière à Durham ?"
+    },
+    {
+     "source": "N13-S02",
+     "cible": {
+      "en": "Yes, there is. It's called the River Wear.",
+      "fr": "Oui, il y en a une. Elle s'appelle la Wear."
+     },
+     "commentaire": "Réponse courte sans contraction, puis it pour la rivière déjà mentionnée.",
+     "en": "Yes, there is. It's called the River Wear.",
+     "fr": "Oui, il y en a une. Elle s'appelle la Wear."
+    },
+    {
+     "source": "N13-S06",
+     "cible": {
+      "en": "No, there isn't.",
+      "fr": "Non, il n'y en a pas."
+     },
+     "commentaire": "Réponse courte négative : there + isn’t.",
+     "en": "No, there isn't.",
+     "fr": "Non, il n'y en a pas."
+    },
+    {
+     "source": "N15-S03",
+     "cible": {
+      "en": "Are there any eggs?",
+      "fr": "Y a-t-il des œufs ?"
+     },
+     "commentaire": "Any devant un pluriel dans une question : « des ».",
+     "en": "Thank you. Are there any eggs?",
+     "fr": "Merci. Y a-t-il des œufs ?"
+    },
+    {
+     "source": "N32-S04",
+     "cible": {
+      "en": "There's too much fat.",
+      "fr": "Il y a trop de matières grasses."
+     },
+     "commentaire": "Fat est ici indénombrable : le verbe est au singulier, même si le français met un pluriel.",
+     "en": "Not for me. There's too much fat.",
+     "fr": "Pas pour moi. Il y a trop de matières grasses."
+    },
+    {
+     "source": "N33-S01",
+     "cible": {
+      "en": "How many counties are there in Great Britain?",
+      "fr": "Combien de comtés y a-t-il en Grande-Bretagne ?"
+     },
+     "commentaire": "How many et le nom viennent en tête, puis are there.",
+     "en": "How many counties are there in Great Britain?",
+     "fr": "Combien de comtés y a-t-il en Grande-Bretagne ?"
+    },
+    {
+     "source": "N60-T01",
+     "cible": {
+      "en": "There were quite a lot of people",
+      "fr": "Il y avait pas mal de monde"
+     },
+     "commentaire": "Au passé ; people est un pluriel : were.",
+     "en": "There were quite a lot of people at the concert: five hundred or so.",
+     "fr": "Il y avait pas mal de monde au concert : cinq cents personnes environ."
+    },
+    {
+     "source": "N6-S04",
+     "cible": {
+      "en": "there's the door!",
+      "fr": "voilà la porte !"
+     },
+     "commentaire": "Emploi différent : there signifie « là » et montre un objet précis.",
+     "en": "Here's the phone - and there's the door!",
+     "fr": "Voici le téléphone - et voilà la porte !"
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il y a deux musées » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "There are two museums.",
+       "fr": "Il y a deux musées."
+      },
+      {
+       "id": "choix-2",
+       "en": "It has two museums.",
+       "fr": "Elle a deux musées (en parlant d’une ville)."
+      },
+      {
+       "id": "choix-3",
+       "en": "They are two museums.",
+       "fr": "Ce sont deux musées."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Pour signaler une présence, on emploie there + be ; museums est pluriel, donc there are.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "On te demande : « Is there a bank near here? » Comment répondre oui ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Yes, it is.",
+       "fr": "Oui, ça l’est. Ne répond pas à is there."
+      },
+      {
+       "id": "choix-2",
+       "en": "Yes, there’s.",
+       "fr": "forme incorrecte : pas de contraction en fin de réponse courte"
+      },
+      {
+       "id": "choix-3",
+       "en": "Yes, there is.",
+       "fr": "Oui, il y en a une."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "La réponse courte reprend there et be, sans contraction après yes.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle phrase convient pour « Il y a trop de circulation » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "There are too much traffic.",
+       "fr": "forme incorrecte : traffic est indénombrable"
+      },
+      {
+       "id": "choix-2",
+       "en": "There’s too much traffic.",
+       "fr": "Il y a trop de circulation."
+      },
+      {
+       "id": "choix-3",
+       "en": "It’s too much traffic.",
+       "fr": "C’est trop de circulation. Ne signale pas une présence."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Traffic est indénombrable : le verbe est au singulier, there is ou there’s.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1457",
+     "mot": "there",
+     "fr": "là, là-bas"
+    },
+    {
+     "id": "vocab-0111",
+     "mot": "be",
+     "fr": "être"
+    },
+    {
+     "id": "vocab-0062",
+     "mot": "any",
+     "fr": "du, de la, des (question) ; (not any) pas de ; n'importe quel"
+    },
+    {
+     "id": "vocab-0863",
+     "mot": "many",
+     "fr": "beaucoup de ; (how many) combien de"
+    },
+    {
+     "id": "vocab-0927",
+     "mot": "much",
+     "fr": "beaucoup de ; (how much) combien"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — There is, there’s and there are",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-are",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Pour l’ordre des mots dans les questions, voir la fiche G02 ; pour les noms indénombrables, la fiche G06.",
+   "synthese": {
+    "reperes": [
+     "There is + singulier ou indénombrable ; there are + pluriel.",
+     "There signale une présence ; ensuite, on reprend avec it ou they."
+    ],
+    "lignes": [
+     {
+      "usage": "Singulier",
+      "exemple": {
+       "en": "There’s a station.",
+       "fr": "Il y a une gare."
+      }
+     },
+     {
+      "usage": "Pluriel",
+      "exemple": {
+       "en": "There are three bridges.",
+       "fr": "Il y a trois ponts."
+      }
+     },
+     {
+      "usage": "Question",
+      "exemple": {
+       "en": "Is there any tea?",
+       "fr": "Y a-t-il du thé ?"
+      }
+     },
+     {
+      "usage": "Négation",
+      "exemple": {
+       "en": "There isn’t much taste.",
+       "fr": "Il n’y a pas beaucoup de goût."
+      }
+     },
+     {
+      "usage": "Passé",
+      "exemple": {
+       "en": "There were a lot of people.",
+       "fr": "Il y avait beaucoup de monde."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N12",
+    "N13",
+    "N15",
+    "N32",
+    "N33",
+    "N60",
+    "N6"
+   ]
+  },
+  {
+   "id": "G05",
+   "ordre": 5,
+   "titre": "A, an, the, ou pas d’article",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Choisir entre a, an et the, et savoir quand l’anglais se passe d’article.",
+   "explication": [
+    {
+     "titre": "A et an : « un, une »",
+     "points": [
+      "Devant un nom au singulier qu’on peut compter, et dont on parle pour la première fois : *a station*, *an airport*.",
+      "On choisit selon le son qui suit : *a* devant une consonne, *an* devant une voyelle."
+     ]
+    },
+    {
+     "titre": "The : « le, la, les »",
+     "points": [
+      "*The* ne change jamais : *the castle*, *the car keys*.",
+      "On l’emploie quand les deux interlocuteurs savent de quoi il s’agit : *Where are the car keys?*"
+     ]
+    },
+    {
+     "titre": "Pas d’article pour une généralité",
+     "points": [
+      "Avec un pluriel ou un nom qu’on ne peut pas compter, pris en général : *Money can’t buy everything*, *I like musicals*."
+     ]
+    },
+    {
+     "titre": "Pas d’article dans des expressions courantes",
+     "points": [
+      "Les repas : *for breakfast*, *for lunch*.",
+      "Les lieux, quand on parle de l’activité : *at school*, *to university*, *in bed*, *at home*, *at work*.",
+      "Les jours et les mois : *on Sundays*, *in March*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "She’s an accountant.",
+     "fr": "Elle est comptable. Un métier au singulier prend a ou an."
+    },
+    {
+     "en": "She plays the guitar.",
+     "fr": "Elle joue de la guitare. Un instrument de musique prend souvent the."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "A ou an : c’est le son qui compte, pas la lettre.",
+     "formes": [
+      {
+       "en": "a house, a big office",
+       "fr": "une maison, un grand bureau"
+      },
+      {
+       "en": "a university",
+       "fr": "une université (on entend « you »)"
+      },
+      {
+       "en": "an idea, an old house",
+       "fr": "une idée, une vieille maison"
+      },
+      {
+       "en": "an hour",
+       "fr": "une heure (le h est muet)"
+      }
+     ]
+    },
+    {
+     "texte": "Avec ou sans the.",
+     "formes": [
+      {
+       "en": "I like books.",
+       "fr": "J’aime les livres (en général)."
+      },
+      {
+       "en": "The books are on the table.",
+       "fr": "Les livres sont sur la table (ceux dont on parle)."
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "« Les » du français ne devient pas toujours *the* : *I like musicals*, « j’aime les comédies musicales ».",
+    "*A university*, mais *an hour* : fie-toi au son, pas à l’orthographe.",
+    "N’oublie pas *a* ou *an* devant un métier : *he’s a teacher*, pas *~he’s teacher*.",
+    "*A* et *an* n’ont pas de pluriel : « des » se traduit par *some*, *any* ou rien du tout, selon la phrase.",
+    "On ne met pas *a* devant un nom indénombrable : *some advice*, jamais *~an advice*. Voir la fiche G06."
+   ],
+   "exemples": [
+    {
+     "source": "N14-S02",
+     "cible": {
+      "en": "She's an accountant",
+      "fr": "Elle est comptable"
+     },
+     "commentaire": "Métier au singulier ; an devant la voyelle de accountant.",
+     "en": "That's Karen. She's an accountant.",
+     "fr": "C'est Karen. Elle est comptable."
+    },
+    {
+     "source": "N14-S06",
+     "cible": {
+      "en": "Is there a university in Durham?",
+      "fr": "Y a-t-il une université à Durham ?"
+     },
+     "commentaire": "A, parce que university commence par le son « you ».",
+     "en": "Is there a university in Durham?",
+     "fr": "Y a-t-il une université à Durham ?"
+    },
+    {
+     "source": "N85-S03",
+     "cible": {
+      "en": "half an hour",
+      "fr": "une demi-heure"
+     },
+     "commentaire": "An, parce que le h de hour est muet.",
+     "en": "You'll have to wait for half an hour while we clear the road.",
+     "fr": "Vous allez devoir attendre une demi-heure pendant que nous dégageons la route."
+    },
+    {
+     "source": "N24-S01",
+     "cible": {
+      "en": "where are the car keys?",
+      "fr": "où sont les clés de la voiture ?"
+     },
+     "commentaire": "The : tous deux savent de quelles clés il s’agit.",
+     "en": "Cathy, where are the car keys?",
+     "fr": "Cathy, où sont les clés de la voiture ?"
+    },
+    {
+     "source": "N23-S04",
+     "cible": {
+      "en": "plays the guitar",
+      "fr": "joue de la guitare"
+     },
+     "commentaire": "The devant l’instrument.",
+     "en": "she sings and plays the guitar;",
+     "fr": "elle chante et joue de la guitare ;"
+    },
+    {
+     "source": "N65-S08",
+     "cible": {
+      "en": "Money can't buy everything",
+      "fr": "L'argent n'achète pas tout"
+     },
+     "commentaire": "L’argent en général : pas d’article.",
+     "en": "You needn't worry, darling. Money can't buy everything.",
+     "fr": "Inutile de t'inquiéter, mon chéri. L'argent n'achète pas tout."
+    },
+    {
+     "source": "N26-T03",
+     "cible": {
+      "en": "restaurants never close",
+      "fr": "les restaurants ne ferment jamais"
+     },
+     "commentaire": "Pluriel pris en général : pas d’article, là où le français met « les ».",
+     "en": "In big cities, restaurants never close at the weekend.",
+     "fr": "Dans les grandes villes, les restaurants ne ferment jamais le week-end."
+    },
+    {
+     "source": "N2-S05",
+     "cible": {
+      "en": "My daughter's at school",
+      "fr": "Ma fille est à l'école"
+     },
+     "commentaire": "On parle de l’activité, pas du bâtiment : pas d’article.",
+     "en": "My daughter's at school.",
+     "fr": "Ma fille est à l'école."
+    },
+    {
+     "source": "N92-S04",
+     "cible": {
+      "en": "a cup of tea for breakfast",
+      "fr": "une tasse de thé au petit déjeuner"
+     },
+     "commentaire": "Pas d’article devant le nom du repas.",
+     "en": "I have a bowl of cereal and a cup of tea for breakfast.",
+     "fr": "Je prends un bol de céréales et une tasse de thé au petit déjeuner."
+    },
+    {
+     "source": "N29-S07",
+     "cible": {
+      "en": "in bed on Sundays",
+      "fr": "au lit le dimanche"
+     },
+     "commentaire": "Ni in bed ni on Sundays ne prennent d’article.",
+     "en": "Yes I do. I have breakfast in bed on Sundays.",
+     "fr": "Mais si. Je prends mon petit déjeuner au lit le dimanche."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « J’aime les chiens », en général ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I like the dogs.",
+       "fr": "J’aime les chiens (ceux dont on parle)."
+      },
+      {
+       "id": "choix-2",
+       "en": "I like dogs.",
+       "fr": "J’aime les chiens (en général)."
+      },
+      {
+       "id": "choix-3",
+       "en": "I like some dogs.",
+       "fr": "J’aime certains chiens."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Pour une généralité au pluriel, l’anglais ne met pas d’article.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme complète « The train leaves in … » pour dire « dans une heure » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "an hour",
+       "fr": "une heure"
+      },
+      {
+       "id": "choix-2",
+       "en": "a hour",
+       "fr": "forme incorrecte : le h de hour est muet"
+      },
+      {
+       "id": "choix-3",
+       "en": "hour",
+       "fr": "forme incorrecte : il manque l’article"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Hour commence par un son de voyelle : an.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Les enfants sont à l’école » (en classe) ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "The children are at the school.",
+       "fr": "Les enfants sont à l’école (dans ce bâtiment-là)."
+      },
+      {
+       "id": "choix-2",
+       "en": "Children are at the school.",
+       "fr": "Des enfants sont à l’école (dans ce bâtiment-là)."
+      },
+      {
+       "id": "choix-3",
+       "en": "The children are at school.",
+       "fr": "Les enfants sont à l’école (en classe)."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "At school, sans article, désigne l’activité ; the children, parce qu’on sait de quels enfants on parle.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0001",
+     "mot": "a",
+     "fr": "un, une"
+    },
+    {
+     "id": "vocab-1451",
+     "mot": "the",
+     "fr": "le, la, les"
+    },
+    {
+     "id": "vocab-1241",
+     "mot": "school",
+     "fr": "école"
+    },
+    {
+     "id": "vocab-0679",
+     "mot": "home",
+     "fr": "maison, chez-soi"
+    },
+    {
+     "id": "vocab-0619",
+     "mot": "guitar",
+     "fr": "guitare"
+    },
+    {
+     "id": "vocab-0910",
+     "mot": "money",
+     "fr": "argent"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — A/an and the",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Les noms qu’on ne peut pas compter sont présentés dans la fiche G06.",
+   "synthese": {
+    "reperes": [
+     "A devant un son de consonne, an devant un son de voyelle ; the pour ce qui est déjà connu.",
+     "Une généralité ne prend pas d’article : money, people, restaurants."
+    ],
+    "lignes": [
+     {
+      "usage": "Première mention",
+      "exemple": {
+       "en": "There’s a station.",
+       "fr": "Il y a une gare."
+      }
+     },
+     {
+      "usage": "Chose connue",
+      "exemple": {
+       "en": "Where are the car keys?",
+       "fr": "Où sont les clés de la voiture ?"
+      }
+     },
+     {
+      "usage": "Métier",
+      "exemple": {
+       "en": "She’s an accountant.",
+       "fr": "Elle est comptable."
+      }
+     },
+     {
+      "usage": "Généralité",
+      "exemple": {
+       "en": "Money can’t buy everything.",
+       "fr": "L’argent n’achète pas tout."
+      }
+     },
+     {
+      "usage": "Lieu et activité",
+      "exemple": {
+       "en": "He’s at school.",
+       "fr": "Il est à l’école."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N14",
+    "N85",
+    "N24",
+    "N23",
+    "N65",
+    "N26",
+    "N2",
+    "N92",
+    "N29"
+   ]
+  },
+  {
+   "id": "G06",
+   "ordre": 6,
+   "titre": "Pluriels, pluriels irréguliers et noms indénombrables",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Former le pluriel des noms et reconnaître ceux qu’on ne peut pas compter.",
+   "explication": [
+    {
+     "titre": "Le cas général",
+     "points": [
+      "On ajoute *~s* : *two sons*, *four languages*.",
+      "L’adjectif et *the* ne changent pas : *the old bridges*."
+     ]
+    },
+    {
+     "titre": "Quelques pluriels irréguliers",
+     "points": [
+      "Ils sont peu nombreux mais très courants : *child, children* ; *man, men* ; *woman, women* ; *foot, feet* ; *tooth, teeth*.",
+      "*People*, « les gens », est un pluriel : *many people prefer the coach*."
+     ]
+    },
+    {
+     "titre": "Les noms indénombrables",
+     "points": [
+      "Ils n’ont ni *a*, ni pluriel, et le verbe est au singulier : *advice*, *news*, *money*, *information*, *traffic*, *hair*.",
+      "Beaucoup correspondent à un pluriel français : « des conseils », *some advice* ; « les cheveux », *hair*.",
+      "Pour en compter un élément, on emploie *a piece of* : *a piece of cheese*, *a piece of advice*."
+     ]
+    },
+    {
+     "titre": "Les noms toujours au pluriel",
+     "points": [
+      "*Trousers*, *jeans* : le verbe et le pronom sont au pluriel. Pour les compter : *a pair of jeans*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "Her hair is black.",
+     "fr": "Elle a les cheveux noirs. Hair, au singulier, désigne toute la chevelure."
+    },
+    {
+     "en": "My trousers are blue.",
+     "fr": "Mon pantalon est bleu. Trousers est toujours un pluriel."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "L’orthographe du pluriel.",
+     "formes": [
+      {
+       "en": "son, sons",
+       "fr": "cas général : + s"
+      },
+      {
+       "en": "sandwich, sandwiches",
+       "fr": "après ch, s, sh, x, z : + es"
+      },
+      {
+       "en": "country, countries",
+       "fr": "consonne + y : -ies"
+      },
+      {
+       "en": "day, days",
+       "fr": "voyelle + y : + s"
+      },
+      {
+       "en": "knife, knives",
+       "fr": "certains noms en -f ou -fe : -ves"
+      },
+      {
+       "en": "potato, potatoes",
+       "fr": "certains noms en -o : + es"
+      }
+     ]
+    },
+    {
+     "texte": "Les irréguliers à connaître.",
+     "formes": [
+      {
+       "en": "child, children",
+       "fr": "enfant, enfants"
+      },
+      {
+       "en": "man, men",
+       "fr": "homme, hommes"
+      },
+      {
+       "en": "woman, women",
+       "fr": "femme, femmes"
+      },
+      {
+       "en": "foot, feet",
+       "fr": "pied, pieds"
+      },
+      {
+       "en": "tooth, teeth",
+       "fr": "dent, dents"
+      },
+      {
+       "en": "person, people",
+       "fr": "personne, gens"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "*News* a un *~s* mais reste singulier : *the news is good*, jamais *~the news are good*.",
+    "*Advice*, *information* et *furniture* n’ont pas de pluriel : *some information*, jamais *~informations*.",
+    "*Children*, *men* et *people* sont déjà des pluriels : on ne leur ajoute pas de *~s*.",
+    "*~Womens* ou *~childrens*, sans apostrophe, n’existent pas.",
+    "*Women* se prononce à peu près « wimin » : la première syllabe change, alors qu’on lit un *~o*."
+   ],
+   "exemples": [
+    {
+     "source": "N23-S03",
+     "cible": {
+      "en": "four languages",
+      "fr": "quatre langues"
+     },
+     "commentaire": "Pluriel régulier en s.",
+     "en": "She speaks four languages fluently;",
+     "fr": "Elle parle couramment quatre langues ;"
+    },
+    {
+     "source": "N38-S04",
+     "cible": {
+      "en": "exciting countries",
+      "fr": "des pays passionnants"
+     },
+     "commentaire": "Country devient countries ; exciting ne change pas.",
+     "en": "He often travels abroad and visits exciting countries.",
+     "fr": "Il voyage souvent à l'étranger et visite des pays passionnants."
+    },
+    {
+     "source": "N106-S10",
+     "cible": {
+      "en": "the knives and forks",
+      "fr": "les couteaux et les fourchettes"
+     },
+     "commentaire": "Knife devient knives ; fork suit la règle générale.",
+     "en": "Simon, will you fetch the knives and forks? And some plates, too.",
+     "fr": "Simon, tu veux bien aller chercher les couteaux et les fourchettes ? Et des assiettes, aussi."
+    },
+    {
+     "source": "N76-T02",
+     "cible": {
+      "en": "Children under eighteen",
+      "fr": "Les enfants de moins de dix-huit ans"
+     },
+     "commentaire": "Pluriel irrégulier de child.",
+     "en": "Children under eighteen are not admitted.",
+     "fr": "Les enfants de moins de dix-huit ans ne sont pas admis."
+    },
+    {
+     "source": "N71-S03",
+     "cible": {
+      "en": "my hands and feet are freezing",
+      "fr": "j'ai les mains et les pieds gelés"
+     },
+     "commentaire": "Feet est le pluriel de foot.",
+     "en": "My head aches, my hands and feet are freezing,",
+     "fr": "J'ai mal à la tête, j'ai les mains et les pieds gelés,"
+    },
+    {
+     "source": "N44-T04",
+     "cible": {
+      "en": "more ambitious than other women",
+      "fr": "plus ambitieuse que les autres femmes"
+     },
+     "commentaire": "Women est le pluriel de woman ; other ne prend pas de s devant un nom.",
+     "en": "So what? I'm more ambitious than other women.",
+     "fr": "Et alors ? Je suis plus ambitieuse que les autres femmes."
+    },
+    {
+     "source": "N61-T02",
+     "cible": {
+      "en": "many people prefer the coach",
+      "fr": "beaucoup de gens préfèrent le car"
+     },
+     "commentaire": "People est un pluriel : prefer, sans s.",
+     "en": "Even though the trains are efficient, many people prefer the coach.",
+     "fr": "Même si les trains sont efficaces, beaucoup de gens préfèrent le car."
+    },
+    {
+     "source": "N45-T04",
+     "cible": {
+      "en": "The news starts at six",
+      "fr": "Les informations commencent à six heures"
+     },
+     "commentaire": "News est singulier : starts.",
+     "en": "The news starts at six and there's a movie at a quarter past nine.",
+     "fr": "Les informations commencent à six heures et il y a un film à neuf heures et quart."
+    },
+    {
+     "source": "N96-S02",
+     "cible": {
+      "en": "we need some advice",
+      "fr": "nous avons besoin de conseils"
+     },
+     "commentaire": "Advice est indénombrable : some, et pas de s.",
+     "en": "so we need some advice about places to stay and things to do.",
+     "fr": "alors nous avons besoin de conseils sur les endroits où loger et les choses à faire."
+    },
+    {
+     "source": "N41-T03",
+     "cible": {
+      "en": "Her hair is black",
+      "fr": "Elle a les cheveux noirs"
+     },
+     "commentaire": "Hair est indénombrable : is.",
+     "en": "Her hair is black and her eyes are blue.",
+     "fr": "Elle a les cheveux noirs et les yeux bleus."
+    },
+    {
+     "source": "N43-T04",
+     "cible": {
+      "en": "a piece of cheese",
+      "fr": "un morceau de fromage"
+     },
+     "commentaire": "Pour prendre une partie d’un indénombrable.",
+     "en": "Cut her a piece of cheese, please.",
+     "fr": "Coupe-lui un morceau de fromage, s'il te plaît."
+    },
+    {
+     "source": "N59-S05",
+     "cible": {
+      "en": "a pair of jeans",
+      "fr": "un jean"
+     },
+     "commentaire": "Jeans est toujours pluriel ; a pair of permet d’en compter un.",
+     "en": "Then why not wear a pair of jeans and a sweater?",
+     "fr": "Alors pourquoi pas un jean et un pull ?"
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il me donne des conseils » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "He gives me some advices.",
+       "fr": "forme incorrecte : advice n’a pas de pluriel"
+      },
+      {
+       "id": "choix-2",
+       "en": "He gives me an advice.",
+       "fr": "forme incorrecte : advice est indénombrable"
+      },
+      {
+       "id": "choix-3",
+       "en": "He gives me some advice.",
+       "fr": "Il me donne des conseils."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Advice est indénombrable : ni an, ni s. Pour un seul conseil : a piece of advice.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme complète « There are three … in the office » pour parler de femmes ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "women",
+       "fr": "femmes"
+      },
+      {
+       "id": "choix-2",
+       "en": "womans",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "en": "womens",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Woman a un pluriel irrégulier : women.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Les nouvelles sont bonnes » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "The news are good.",
+       "fr": "forme incorrecte : news s’accorde au singulier"
+      },
+      {
+       "id": "choix-2",
+       "en": "The news is good.",
+       "fr": "Les nouvelles sont bonnes."
+      },
+      {
+       "id": "choix-3",
+       "en": "The new is good.",
+       "fr": "Le neuf est bien. Ce n’est pas le nom news."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "News se termine par s mais s’accorde au singulier.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0254",
+     "mot": "child",
+     "fr": "enfant"
+    },
+    {
+     "id": "vocab-0551",
+     "mot": "foot",
+     "fr": "pied ; pied (mesure, environ 30 cm)"
+    },
+    {
+     "id": "vocab-1490",
+     "mot": "tooth",
+     "fr": "dent"
+    },
+    {
+     "id": "vocab-0858",
+     "mot": "man",
+     "fr": "homme"
+    },
+    {
+     "id": "vocab-1643",
+     "mot": "woman",
+     "fr": "femme"
+    },
+    {
+     "id": "vocab-1066",
+     "mot": "people",
+     "fr": "gens, personnes"
+    },
+    {
+     "id": "vocab-0951",
+     "mot": "news",
+     "fr": "informations, nouvelle, nouvelles"
+    },
+    {
+     "id": "vocab-0024",
+     "mot": "advice",
+     "fr": "conseils"
+    },
+    {
+     "id": "vocab-0623",
+     "mot": "hair",
+     "fr": "cheveux"
+    },
+    {
+     "id": "vocab-1514",
+     "mot": "trousers",
+     "fr": "pantalon"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Nouns: form",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-form",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Nouns: countable and uncountable",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-countable-and-uncountable",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G05"
+   ],
+   "pour_aller_plus_loin": "Le choix entre a, an, the et l’absence d’article est présenté dans la fiche G05 ; much et many, dans la fiche G11.",
+   "synthese": {
+    "reperes": [
+     "Pluriel en s, avec quelques irréguliers : children, men, women, feet, teeth, people.",
+     "Advice, news, money, information, hair : ni a, ni pluriel, verbe au singulier."
+    ],
+    "lignes": [
+     {
+      "usage": "Pluriel régulier",
+      "exemple": {
+       "en": "four languages",
+       "fr": "quatre langues"
+      }
+     },
+     {
+      "usage": "Pluriel en -ies",
+      "exemple": {
+       "en": "exciting countries",
+       "fr": "des pays passionnants"
+      }
+     },
+     {
+      "usage": "Pluriel irrégulier",
+      "exemple": {
+       "en": "my hands and feet",
+       "fr": "mes mains et mes pieds"
+      }
+     },
+     {
+      "usage": "Indénombrable",
+      "exemple": {
+       "en": "The news is good.",
+       "fr": "Les nouvelles sont bonnes."
+      }
+     },
+     {
+      "usage": "Toujours pluriel",
+      "exemple": {
+       "en": "My trousers are blue.",
+       "fr": "Mon pantalon est bleu."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N23",
+    "N38",
+    "N106",
+    "N76",
+    "N71",
+    "N44",
+    "N61",
+    "N45",
+    "N96",
+    "N41",
+    "N43",
+    "N59"
+   ]
+  },
+  {
+   "id": "G07",
+   "ordre": 7,
+   "titre": "This, that, these, those : montrer et présenter",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Désigner ce qui est proche ou plus éloigné, et présenter quelqu’un.",
+   "explication": [
+    {
+     "titre": "Proche ou éloigné",
+     "points": [
+      "*this* (singulier) et *these* (pluriel) : près de moi.",
+      "*that* (singulier) et *those* (pluriel) : plus loin, ou plus près de toi."
+     ]
+    },
+    {
+     "titre": "Avec ou sans nom",
+     "points": [
+      "Devant un nom, c’est « ce, cet, cette, ces » : *this camera*, *these photos*.",
+      "Seul, c’est « ceci, cela, ça » : *What are these?*"
+     ]
+    },
+    {
+     "titre": "Présenter quelqu’un",
+     "points": [
+      "On emploie *this is* : *This is my husband*. On ne dit pas *he is my husband* pour faire les présentations."
+     ]
+    },
+    {
+     "titre": "Dans le temps et dans la conversation",
+     "points": [
+      "*this* pour la période en cours ou à venir : *this evening*, *this week*.",
+      "*that* pour reprendre ce qui vient d’être dit : *That’s a great idea*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "This is my desk and that’s my computer.",
+     "fr": "Voici mon bureau et voilà mon ordinateur. This près de moi, that plus loin."
+    },
+    {
+     "en": "That’s right.",
+     "fr": "C’est exact. That reprend ce qu’on vient d’entendre."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les quatre formes.",
+     "formes": [
+      {
+       "en": "this camera",
+       "fr": "cet appareil photo(-ci) : singulier, proche"
+      },
+      {
+       "en": "that camera",
+       "fr": "cet appareil photo(-là) : singulier, éloigné"
+      },
+      {
+       "en": "these photos",
+       "fr": "ces photos(-ci) : pluriel, proche"
+      },
+      {
+       "en": "those photos",
+       "fr": "ces photos(-là) : pluriel, éloigné"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le singulier et le pluriel s’accordent avec le nom : *these photos*, jamais *~this photos*.",
+    "*This is* et *these are* : le verbe suit aussi. *These are my keys*.",
+    "*This* (*~i* bref) et *these* (*~i* long, son *~z* à la fin) se prononcent différemment : entraîne-toi à les distinguer.",
+    "*That is* se contracte en *that’s* ; *this is*, *these are* et *those are* s’écrivent en entier.",
+    "*That* a d’autres emplois : « que » dans *I know that…*, « qui, que » après un nom."
+   ],
+   "exemples": [
+    {
+     "source": "N3-S02",
+     "cible": {
+      "en": "This is my husband Steve",
+      "fr": "Voici mon mari Steve"
+     },
+     "commentaire": "This is sert à présenter quelqu’un.",
+     "en": "My name's Sally. This is my husband Steve.",
+     "fr": "Je m'appelle Sally. Voici mon mari Steve."
+    },
+    {
+     "source": "N6-S03",
+     "cible": {
+      "en": "This is my desk and that's my computer",
+      "fr": "Voici ma table de travail et voilà mon ordinateur"
+     },
+     "commentaire": "This près de soi, that plus loin.",
+     "en": "This is my desk and that's my computer.",
+     "fr": "Voici ma table de travail et voilà mon ordinateur."
+    },
+    {
+     "source": "N16-S04",
+     "cible": {
+      "en": "This camera's broken",
+      "fr": "Cet appareil photo est cassé"
+     },
+     "commentaire": "This devant un nom singulier.",
+     "en": "This camera's broken.",
+     "fr": "Cet appareil photo est cassé."
+    },
+    {
+     "source": "N8-S01",
+     "cible": {
+      "en": "that pretty girl in the blue dress",
+      "fr": "cette jolie fille en robe bleue"
+     },
+     "commentaire": "La personne est un peu plus loin : that.",
+     "en": "Who's that pretty girl in the blue dress?",
+     "fr": "Qui est cette jolie fille en robe bleue ?"
+    },
+    {
+     "source": "N24-T05",
+     "cible": {
+      "en": "These are my keys and those are your keys",
+      "fr": "Celles-ci sont mes clés et celles-là sont les tiennes"
+     },
+     "commentaire": "Keys est pluriel : these et those.",
+     "en": "These are my keys and those are your keys.",
+     "fr": "Celles-ci sont mes clés et celles-là sont les tiennes."
+    },
+    {
+     "source": "N86-T03",
+     "cible": {
+      "en": "Look at these photos",
+      "fr": "Regarde ces photos"
+     },
+     "commentaire": "These devant un nom pluriel.",
+     "en": "Look at these photos. Which ones do you like best?",
+     "fr": "Regarde ces photos. Lesquelles préfères-tu ?"
+    },
+    {
+     "source": "N24-S05",
+     "cible": {
+      "en": "what are these?",
+      "fr": "qu'est-ce que c'est que ça ?"
+     },
+     "commentaire": "Pour plusieurs objets, l’anglais met le pluriel là où le français dit « ça ».",
+     "en": "In that case, what are these?",
+     "fr": "Dans ce cas, qu'est-ce que c'est que ça ?"
+    },
+    {
+     "source": "N45-S01",
+     "cible": {
+      "en": "this evening",
+      "fr": "ce soir"
+     },
+     "commentaire": "This pour la soirée qui vient.",
+     "en": "What's on television this evening?",
+     "fr": "Qu'est-ce qu'il y a à la télévision ce soir ?"
+    },
+    {
+     "source": "N9-S02",
+     "cible": {
+      "en": "That's a very personal question",
+      "fr": "C'est une question très personnelle"
+     },
+     "commentaire": "That reprend ce que l’autre vient de dire.",
+     "en": "That's a very personal question.",
+     "fr": "C'est une question très personnelle."
+    },
+    {
+     "source": "N80-T01",
+     "cible": {
+      "en": "That money",
+      "fr": "Cet argent"
+     },
+     "commentaire": "Money est indénombrable : that, au singulier.",
+     "en": "That money should last them a week.",
+     "fr": "Cet argent devrait leur durer une semaine."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Tu tiens des chaussures à la main. Comment dire « ces chaussures » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "this shoes",
+       "fr": "forme incorrecte : shoes est pluriel"
+      },
+      {
+       "id": "choix-2",
+       "en": "these shoes",
+       "fr": "ces chaussures(-ci)"
+      },
+      {
+       "id": "choix-3",
+       "en": "those shoes",
+       "fr": "ces chaussures(-là), plus loin"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Shoes est pluriel et les chaussures sont près de toi : these.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « ce soir » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "that evening",
+       "fr": "ce soir-là"
+      },
+      {
+       "id": "choix-2",
+       "en": "the evening",
+       "fr": "le soir, la soirée"
+      },
+      {
+       "id": "choix-3",
+       "en": "this evening",
+       "fr": "ce soir"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "This désigne la période en cours ou qui vient ; that evening renvoie à une soirée passée.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Ton amie Anna est à côté de toi. Comment la présenter ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "This is Anna.",
+       "fr": "Voici Anna."
+      },
+      {
+       "id": "choix-2",
+       "en": "These are Anna.",
+       "fr": "forme incorrecte : une seule personne"
+      },
+      {
+       "id": "choix-3",
+       "en": "Here Anna.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Pour faire les présentations, on emploie this is.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1466",
+     "mot": "this",
+     "fr": "ce, cet, cette ; ceci"
+    },
+    {
+     "id": "vocab-1448",
+     "mot": "that",
+     "fr": "ce, cet, cette ; ça, cela"
+    },
+    {
+     "id": "vocab-1458",
+     "mot": "these",
+     "fr": "ces ; ceux-ci"
+    },
+    {
+     "id": "vocab-1467",
+     "mot": "those",
+     "fr": "ces ; ceux-là"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — This, that, these, those",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/this-that-these-those",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Pour l’accord avec un nom indénombrable, voir la fiche G06.",
+   "synthese": {
+    "reperes": [
+     "Près : this, these. Plus loin : that, those.",
+     "This is pour présenter ; that’s pour reprendre ce qui vient d’être dit."
+    ],
+    "lignes": [
+     {
+      "usage": "Singulier, proche",
+      "exemple": {
+       "en": "this camera",
+       "fr": "cet appareil photo"
+      }
+     },
+     {
+      "usage": "Singulier, éloigné",
+      "exemple": {
+       "en": "that pretty girl",
+       "fr": "cette jolie fille, là-bas"
+      }
+     },
+     {
+      "usage": "Pluriel, proche",
+      "exemple": {
+       "en": "these photos",
+       "fr": "ces photos"
+      }
+     },
+     {
+      "usage": "Pluriel, éloigné",
+      "exemple": {
+       "en": "those keys",
+       "fr": "ces clés, là-bas"
+      }
+     },
+     {
+      "usage": "Présenter",
+      "exemple": {
+       "en": "This is my husband.",
+       "fr": "Voici mon mari."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N3",
+    "N6",
+    "N16",
+    "N8",
+    "N24",
+    "N86",
+    "N45",
+    "N9",
+    "N80"
+   ]
+  },
+  {
+   "id": "G08",
+   "ordre": 8,
+   "titre": "My, his, her… et mine, yours, hers",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Dire à qui appartient une chose, avec ou sans répéter le nom.",
+   "explication": [
+    {
+     "titre": "Devant un nom",
+     "points": [
+      "*my, your, his, her, its, our, their* : la forme ne change pas au pluriel. *My son, my sons*."
+     ]
+    },
+    {
+     "titre": "His ou her : on regarde le possesseur",
+     "points": [
+      "*his* si c’est un homme, *her* si c’est une femme, quelle que soit la chose possédée.",
+      "Ainsi *her father* signifie « son père, à elle », et *his wife* « sa femme, à lui »."
+     ]
+    },
+    {
+     "titre": "Sans nom",
+     "points": [
+      "*mine, yours, his, hers, ours, theirs* remplacent le nom : *It’s mine*, « c’est le mien ».",
+      "On n’ajoute pas *the* : *compare their car with ours*."
+     ]
+    },
+    {
+     "titre": "Avec les parties du corps",
+     "points": [
+      "L’anglais met le possessif là où le français met l’article : *I clean my teeth*, « je me brosse les dents »."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "He loves his mother.",
+     "fr": "Il aime sa mère. His, parce que le possesseur est un homme."
+    },
+    {
+     "en": "a friend of mine",
+     "fr": "un ami à moi, un de mes amis. On emploie mine, et non me."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Devant un nom, ou seul.",
+     "formes": [
+      {
+       "en": "my, mine",
+       "fr": "mon, ma, mes ; le mien"
+      },
+      {
+       "en": "your, yours",
+       "fr": "ton, votre ; le tien, le vôtre"
+      },
+      {
+       "en": "his, his",
+       "fr": "son, sa, ses (à lui) ; le sien"
+      },
+      {
+       "en": "her, hers",
+       "fr": "son, sa, ses (à elle) ; le sien"
+      },
+      {
+       "en": "its",
+       "fr": "son, sa, ses (chose, animal) ; rarement employé seul"
+      },
+      {
+       "en": "our, ours",
+       "fr": "notre, nos ; le nôtre"
+      },
+      {
+       "en": "their, theirs",
+       "fr": "leur, leurs ; le leur"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "« Son père » se dit *his father* ou *her father* selon le possesseur, jamais selon le mot père.",
+    "*Its* (son, sa, ses) n’a pas d’apostrophe ; *it’s* signifie *it is* ou *it has*.",
+    "Pas d’apostrophe non plus à *yours*, *hers*, *ours*, *theirs*.",
+    "*Their* (leur) et *they’re* (ils sont) se prononcent de la même façon, tout comme *there*.",
+    "*Her* est aussi un pronom complément : *I can’t bear her*, « je ne la supporte pas »."
+   ],
+   "exemples": [
+    {
+     "source": "N8-S07",
+     "cible": {
+      "en": "His name's Lenny",
+      "fr": "Il s'appelle Lenny"
+     },
+     "commentaire": "His : il s’agit d’un homme.",
+     "en": "His name's Lenny.",
+     "fr": "Il s'appelle Lenny."
+    },
+    {
+     "source": "N8-S02",
+     "cible": {
+      "en": "Her name's Karen",
+      "fr": "Elle s'appelle Karen"
+     },
+     "commentaire": "Her : il s’agit d’une femme.",
+     "en": "Her name's Karen.",
+     "fr": "Elle s'appelle Karen."
+    },
+    {
+     "source": "N92-T04",
+     "cible": {
+      "en": "her father",
+      "fr": "son père"
+     },
+     "commentaire": "Father est masculin, mais le possesseur est une femme : her.",
+     "en": "I get on very well with her father.",
+     "fr": "Je m'entends très bien avec son père."
+    },
+    {
+     "source": "N28-S02",
+     "cible": {
+      "en": "He likes his job",
+      "fr": "Il aime son travail"
+     },
+     "commentaire": "Le possesseur est un homme : his.",
+     "en": "He likes his job, but he doesn't like his school.",
+     "fr": "Il aime son travail, mais il n'aime pas son école."
+    },
+    {
+     "source": "N11-S05",
+     "cible": {
+      "en": "Their room's on the fourth floor",
+      "fr": "Leur chambre est au quatrième étage"
+     },
+     "commentaire": "Their, « leur », suivi de ’s pour is.",
+     "en": "Their room's on the fourth floor.",
+     "fr": "Leur chambre est au quatrième étage."
+    },
+    {
+     "source": "N46-S02",
+     "cible": {
+      "en": "It's mine",
+      "fr": "C'est le mien"
+     },
+     "commentaire": "Mine remplace my pen, sans article.",
+     "en": "It's mine. It's got my name on it.",
+     "fr": "C'est le mien. Il y a mon nom dessus."
+    },
+    {
+     "source": "N46-S05",
+     "cible": {
+      "en": "if you can borrow hers",
+      "fr": "si tu peux emprunter le sien"
+     },
+     "commentaire": "Hers : celui de Kate.",
+     "en": "Ask Kate if you can borrow hers.",
+     "fr": "Demande à Kate si tu peux emprunter le sien."
+    },
+    {
+     "source": "N47-T01",
+     "cible": {
+      "en": "compare their car with ours",
+      "fr": "comparer leur voiture avec la nôtre"
+     },
+     "commentaire": "Their devant le nom, ours à la place du nom.",
+     "en": "I want to compare their car with ours before I buy a new one.",
+     "fr": "Je veux comparer leur voiture avec la nôtre avant d'en acheter une nouvelle."
+    },
+    {
+     "source": "N99-S03",
+     "cible": {
+      "en": "it was his fault, not mine",
+      "fr": "c'était sa faute, pas la mienne"
+     },
+     "commentaire": "Les deux emplois dans la même phrase.",
+     "en": "But it was his fault, not mine. He didn't brake in time.",
+     "fr": "Mais c'était sa faute, pas la mienne. Il n'a pas freiné à temps."
+    },
+    {
+     "source": "N92-S03",
+     "cible": {
+      "en": "I clean my teeth",
+      "fr": "Je me brosse les dents"
+     },
+     "commentaire": "Possessif devant une partie du corps.",
+     "en": "I clean my teeth, shave and take a shower.",
+     "fr": "Je me brosse les dents, je me rase et je prends une douche."
+    },
+    {
+     "source": "N103-S02",
+     "cible": {
+      "en": "a friend of mine",
+      "fr": "un ami"
+     },
+     "commentaire": "Littéralement « un ami des miens ».",
+     "en": "Let me tell you a story I heard from a friend of mine.",
+     "fr": "Laisse-moi te raconter une histoire que m'a racontée un ami."
+    },
+    {
+     "source": "N88-T04",
+     "cible": {
+      "en": "her own bookstore",
+      "fr": "sa propre librairie"
+     },
+     "commentaire": "Own renforce le possessif : « à elle ».",
+     "en": "She owns her own bookstore in the centre of the town.",
+     "fr": "Elle possède sa propre librairie dans le centre de la ville."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Paul parle de sa sœur. Que dit-on ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Paul loves her sister.",
+       "fr": "Paul aime sa sœur (la sœur d’une autre femme)."
+      },
+      {
+       "id": "choix-2",
+       "en": "Paul loves his sister.",
+       "fr": "Paul aime sa sœur (la sienne)."
+      },
+      {
+       "id": "choix-3",
+       "en": "Paul loves its sister.",
+       "fr": "forme inadaptée : its renvoie à une chose ou à un animal"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Le possesseur est Paul, un homme : his, même si sister désigne une femme.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Ce livre est le mien » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "This book is mine.",
+       "fr": "Ce livre est le mien."
+      },
+      {
+       "id": "choix-2",
+       "en": "This book is my.",
+       "fr": "forme incorrecte : my doit être suivi d’un nom"
+      },
+      {
+       "id": "choix-3",
+       "en": "This book is the mine.",
+       "fr": "forme incorrecte : pas de the devant mine"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Mine s’emploie seul, sans nom et sans article.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle se lave les mains » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "She washes the hands.",
+       "fr": "forme peu naturelle : il manque le possessif"
+      },
+      {
+       "id": "choix-2",
+       "en": "She washes hers hands.",
+       "fr": "forme incorrecte : hers ne se met pas devant un nom"
+      },
+      {
+       "id": "choix-3",
+       "en": "She washes her hands.",
+       "fr": "Elle se lave les mains."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Devant une partie du corps, l’anglais emploie le possessif.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0935",
+     "mot": "my",
+     "fr": "mon, ma, mes"
+    },
+    {
+     "id": "vocab-1671",
+     "mot": "your",
+     "fr": "ton, ta, tes ; votre, vos"
+    },
+    {
+     "id": "vocab-0669",
+     "mot": "his",
+     "fr": "son, sa, ses ; le sien, la sienne (possesseur masculin)"
+    },
+    {
+     "id": "vocab-0657",
+     "mot": "her",
+     "fr": "son, sa, ses (possesseur féminin)"
+    },
+    {
+     "id": "vocab-1023",
+     "mot": "our",
+     "fr": "notre, nos"
+    },
+    {
+     "id": "vocab-1453",
+     "mot": "their",
+     "fr": "leur, leurs"
+    },
+    {
+     "id": "vocab-0898",
+     "mot": "mine",
+     "fr": "le mien, la mienne"
+    },
+    {
+     "id": "vocab-1672",
+     "mot": "yours",
+     "fr": "le tien, la tienne ; le vôtre, la vôtre"
+    },
+    {
+     "id": "vocab-0659",
+     "mot": "hers",
+     "fr": "le sien, la sienne (possesseur féminin)"
+    },
+    {
+     "id": "vocab-1032",
+     "mot": "own",
+     "fr": "propre, à soi"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Pronouns: possessive (my, mine, your, yours, etc.)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive-my-mine-your-yours-etc",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G05"
+   ],
+   "pour_aller_plus_loin": "Pour dire « le livre de Kate », voir la fiche G09.",
+   "synthese": {
+    "reperes": [
+     "His pour un possesseur homme, her pour une femme : la chose possédée ne compte pas.",
+     "My + nom ; mine tout seul, sans the."
+    ],
+    "lignes": [
+     {
+      "usage": "Possesseur homme",
+      "exemple": {
+       "en": "his wife",
+       "fr": "sa femme"
+      }
+     },
+     {
+      "usage": "Possesseur femme",
+      "exemple": {
+       "en": "her father",
+       "fr": "son père"
+      }
+     },
+     {
+      "usage": "Sans répéter le nom",
+      "exemple": {
+       "en": "It’s mine.",
+       "fr": "C’est le mien."
+      }
+     },
+     {
+      "usage": "Parties du corps",
+      "exemple": {
+       "en": "I clean my teeth.",
+       "fr": "Je me brosse les dents."
+      }
+     },
+     {
+      "usage": "Un parmi d’autres",
+      "exemple": {
+       "en": "a friend of mine",
+       "fr": "un de mes amis"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N8",
+    "N92",
+    "N28",
+    "N11",
+    "N46",
+    "N47",
+    "N99",
+    "N103",
+    "N88"
+   ]
+  },
+  {
+   "id": "G09",
+   "ordre": 9,
+   "titre": "Le génitif ’s et whose : à qui est-ce ?",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Relier un possesseur et ce qu’il possède avec ’s, et demander à qui est une chose.",
+   "explication": [
+    {
+     "titre": "Le possesseur vient en premier",
+     "points": [
+      "L’ordre est l’inverse du français : *Kate’s car*, « la voiture de Kate ».",
+      "Le nom qui suit perd son article : *Simon’s wife*, et non *~Simon’s the wife*."
+     ]
+    },
+    {
+     "titre": "’s ou seulement l’apostrophe",
+     "points": [
+      "Après un singulier : *my sister’s camera*.",
+      "Après un pluriel en *~s*, l’apostrophe seule : *my parents’ house*.",
+      "Après un pluriel irrégulier, *~’s* : *the children’s room*."
+     ]
+    },
+    {
+     "titre": "Pour les personnes, et aussi pour le temps",
+     "points": [
+      "On l’emploie surtout pour des personnes, des animaux, des villes ou des pays : *London’s status*.",
+      "Et pour une durée : *a week’s work*, « une semaine de travail ».",
+      "Pour les choses, on préfère *of* ou deux noms côte à côte : *a view of the lake*, *the car keys*."
+     ]
+    },
+    {
+     "titre": "Demander à qui",
+     "points": [
+      "*Whose* peut précéder le nom ou s’employer seul : *Whose pen is this?* ou *Whose is this pen?*"
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "It’s Laura’s birthday.",
+     "fr": "C’est l’anniversaire de Laura. Le premier ’s est is, le second marque la possession."
+    },
+    {
+     "en": "It’s Kate’s.",
+     "fr": "C’est à Kate. On peut omettre le nom s’il est évident."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Où placer l’apostrophe.",
+     "formes": [
+      {
+       "en": "my brother’s room",
+       "fr": "la chambre de mon frère"
+      },
+      {
+       "en": "my brothers’ room",
+       "fr": "la chambre de mes frères"
+      },
+      {
+       "en": "the children’s room",
+       "fr": "la chambre des enfants"
+      },
+      {
+       "en": "James’s car, James’ car",
+       "fr": "la voiture de James (les deux s’écrivent)"
+      }
+     ]
+    },
+    {
+     "texte": "’s ou of.",
+     "formes": [
+      {
+       "en": "my father’s birthday",
+       "fr": "l’anniversaire de mon père (une personne)"
+      },
+      {
+       "en": "the centre of the town",
+       "fr": "le centre de la ville (une chose)"
+      },
+      {
+       "en": "the car keys",
+       "fr": "les clés de la voiture (deux noms accolés)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le *~’s* peut aussi être la contraction de *is* ou de *has* : *My daughter’s at school* signifie *my daughter is at school*.",
+    "Ne mets pas *the* devant un prénom : *Laura’s birthday*, jamais *~the Laura’s birthday*.",
+    "*Whose* (à qui, dont) et *who’s* (*who is*) se prononcent de la même façon, mais ne s’écrivent pas de la même façon.",
+    "*My sister’s friends* : une seule sœur. *My sisters’ friends* : plusieurs sœurs. À l’oral, on entend la même chose.",
+    "Le nom d’un commerce peut être omis : *the butcher’s*, « la boucherie », pour *the butcher’s shop*."
+   ],
+   "exemples": [
+    {
+     "source": "N16-S05",
+     "cible": {
+      "en": "your sister's camera",
+      "fr": "l'appareil photo de ta sœur"
+     },
+     "commentaire": "Le possesseur, your sister, vient en premier.",
+     "en": "But that's your sister's camera.",
+     "fr": "Mais c'est l'appareil photo de ta sœur."
+    },
+    {
+     "source": "N19-T01",
+     "cible": {
+      "en": "It's Laura's birthday",
+      "fr": "C'est l'anniversaire de Laura"
+     },
+     "commentaire": "It’s signifie it is ; Laura’s marque la possession.",
+     "en": "It's Laura's birthday.",
+     "fr": "C'est l'anniversaire de Laura."
+    },
+    {
+     "source": "N23-S01",
+     "cible": {
+      "en": "Simon's wife",
+      "fr": "la femme de Simon"
+     },
+     "commentaire": "Pas de the devant wife.",
+     "en": "Cathy Barnes is Simon's wife.",
+     "fr": "Cathy Barnes est la femme de Simon."
+    },
+    {
+     "source": "N49-S09",
+     "cible": {
+      "en": "Kate's car",
+      "fr": "la voiture de Kate"
+     },
+     "commentaire": "Ordre inverse du français.",
+     "en": "Let's borrow Kate's car.",
+     "fr": "Empruntons la voiture de Kate."
+    },
+    {
+     "source": "N54-T04",
+     "cible": {
+      "en": "my father's birthday",
+      "fr": "l'anniversaire de mon père"
+     },
+     "commentaire": "Tout le groupe my father est possesseur.",
+     "en": "Once I forgot my father's birthday. But only once!",
+     "fr": "Une fois, j'ai oublié l'anniversaire de mon père. Mais une seule fois !"
+    },
+    {
+     "source": "N108-T04",
+     "cible": {
+      "en": "a week's work",
+      "fr": "une semaine de travail"
+     },
+     "commentaire": "Génitif de durée.",
+     "en": "Worst of all, he hadn't made a backup copy, so he lost a week's work.",
+     "fr": "Pire que tout, il n'avait pas fait de copie de sauvegarde, alors il a perdu une semaine de travail."
+    },
+    {
+     "source": "N104-S09",
+     "cible": {
+      "en": "three days' rental",
+      "fr": "trois jours de location"
+     },
+     "commentaire": "Days est un pluriel en s : l’apostrophe seule.",
+     "en": "It includes three days' rental, insurance and unlimited mileage.",
+     "fr": "Elle comprend trois jours de location, l'assurance et le kilométrage illimité."
+    },
+    {
+     "source": "N100-S13",
+     "cible": {
+      "en": "London's status",
+      "fr": "le statut de Londres"
+     },
+     "commentaire": "Possible avec une ville.",
+     "en": "to reflect London's status as the capital of the British Empire.",
+     "fr": "pour refléter le statut de Londres, capitale de l'Empire britannique."
+    },
+    {
+     "source": "N42-S03",
+     "cible": {
+      "en": "the butcher's",
+      "fr": "la boucherie"
+     },
+     "commentaire": "Le mot shop est sous-entendu.",
+     "en": "There's one next to the butcher's.",
+     "fr": "Il y en a une à côté de la boucherie."
+    },
+    {
+     "source": "N87-S08",
+     "cible": {
+      "en": "view of the lake",
+      "fr": "vue magnifique sur le lac"
+     },
+     "commentaire": "Pour une chose, of.",
+     "en": "with a fabulous view of the lake and the hills behind.",
+     "fr": "avec une vue magnifique sur le lac et les collines derrière."
+    },
+    {
+     "source": "N46-S01",
+     "cible": {
+      "en": "Whose pen is this?",
+      "fr": "À qui est ce stylo ?"
+     },
+     "commentaire": "Whose devant le nom.",
+     "en": "Whose pen is this?",
+     "fr": "À qui est ce stylo ?"
+    },
+    {
+     "source": "N46-T02",
+     "cible": {
+      "en": "Whose is this pen?",
+      "fr": "À qui est ce stylo ?"
+     },
+     "commentaire": "Même question, avec whose employé seul.",
+     "en": "Whose is this pen? - I think it's mine.",
+     "fr": "À qui est ce stylo ? - Je crois que c'est le mien."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « la voiture de mes parents » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "my parents’ car",
+       "fr": "la voiture de mes parents"
+      },
+      {
+       "id": "choix-2",
+       "en": "my parent’s car",
+       "fr": "la voiture de mon père ou de ma mère (un seul parent)"
+      },
+      {
+       "id": "choix-3",
+       "en": "the car’s my parents",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Parents est un pluriel en s : on ajoute seulement l’apostrophe.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « À qui est ce sac ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Who’s bag is this?",
+       "fr": "forme incorrecte : who’s signifie who is"
+      },
+      {
+       "id": "choix-2",
+       "en": "Who is this bag?",
+       "fr": "Qui est ce sac ? Ne convient pas."
+      },
+      {
+       "id": "choix-3",
+       "en": "Whose bag is this?",
+       "fr": "À qui est ce sac ?"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Whose interroge sur le possesseur ; who’s est la contraction de who is.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Dans quelle phrase ’s est-il la contraction de is ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Kate’s car is red.",
+       "fr": "La voiture de Kate est rouge."
+      },
+      {
+       "id": "choix-2",
+       "en": "Kate’s my sister.",
+       "fr": "Kate est ma sœur."
+      },
+      {
+       "id": "choix-3",
+       "en": "I like Kate’s car.",
+       "fr": "J’aime la voiture de Kate."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Kate’s my sister signifie Kate is my sister. Dans les deux autres phrases, ’s marque la possession.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1629",
+     "mot": "whose",
+     "fr": "à qui ; dont"
+    },
+    {
+     "id": "vocab-1297",
+     "mot": "sister",
+     "fr": "sœur"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Possession (John’s car, a friend of mine)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/possession-john-s-car-a-friend-of-mine",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Whose",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/whose",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G05",
+    "G08"
+   ],
+   "pour_aller_plus_loin": "Pour remplacer le nom (mine, yours, hers), voir la fiche G08.",
+   "synthese": {
+    "reperes": [
+     "Possesseur + ’s + chose possédée : Kate’s car. Pluriel en s : apostrophe seule.",
+     "Personnes : ’s. Choses : plutôt of, ou deux noms accolés."
+    ],
+    "lignes": [
+     {
+      "usage": "Une personne",
+      "exemple": {
+       "en": "Kate’s car",
+       "fr": "la voiture de Kate"
+      }
+     },
+     {
+      "usage": "Plusieurs personnes",
+      "exemple": {
+       "en": "my parents’ house",
+       "fr": "la maison de mes parents"
+      }
+     },
+     {
+      "usage": "Une durée",
+      "exemple": {
+       "en": "a week’s work",
+       "fr": "une semaine de travail"
+      }
+     },
+     {
+      "usage": "Une chose",
+      "exemple": {
+       "en": "the centre of the town",
+       "fr": "le centre de la ville"
+      }
+     },
+     {
+      "usage": "Demander à qui",
+      "exemple": {
+       "en": "Whose pen is this?",
+       "fr": "À qui est ce stylo ?"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N16",
+    "N19",
+    "N23",
+    "N49",
+    "N54",
+    "N108",
+    "N104",
+    "N100",
+    "N42",
+    "N87",
+    "N46"
+   ]
+  },
+  {
+   "id": "G10",
+   "ordre": 10,
+   "titre": "Some, any, no, et leurs composés",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Dire « du, de la, des », « pas de », « quelqu’un », « rien » ou « nulle part ».",
+   "explication": [
+    {
+     "titre": "Some dans une affirmation",
+     "points": [
+      "*some* désigne une quantité non précisée : *some bread*, « du pain » ; *some eggs*, « des œufs ».",
+      "On le garde dans une offre ou une demande, quand on s’attend à un oui : *Can you lend me some money?*"
+     ]
+    },
+    {
+     "titre": "Any dans une négation ou une question",
+     "points": [
+      "Avec *not* : *I haven’t got any money*, « je n’ai pas d’argent ».",
+      "Dans une vraie question : *Is there any tea?*, « y a-t-il du thé ? »"
+     ]
+    },
+    {
+     "titre": "No suffit à nier",
+     "points": [
+      "*no* + nom équivaut à *not any*, en plus net. Le verbe reste à la forme affirmative : *There’s no grass*."
+     ]
+    },
+    {
+     "titre": "Les composés",
+     "points": [
+      "*some*, *any*, *no* et *every* se combinent avec *body* ou *one* (personne), *thing* (chose) et *where* (lieu).",
+      "Ils suivent la même règle : *I need something*, *I don’t need anything*, *I need nothing*.",
+      "Avec eux, le verbe est au singulier : *Everything is fully booked*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "No problem.",
+     "fr": "Pas de problème. No + nom forme à lui seul une réponse."
+    },
+    {
+     "en": "something nice",
+     "fr": "quelque chose de joli. L’adjectif suit le composé, sans « de »."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les composés.",
+     "formes": [
+      {
+       "en": "somebody, someone, something, somewhere",
+       "fr": "quelqu’un, quelqu’un, quelque chose, quelque part"
+      },
+      {
+       "en": "anybody, anyone, anything, anywhere",
+       "fr": "dans une question ou après not"
+      },
+      {
+       "en": "nobody, no one, nothing, nowhere",
+       "fr": "personne, personne, rien, nulle part"
+      },
+      {
+       "en": "everybody, everyone, everything, everywhere",
+       "fr": "tout le monde, tout le monde, tout, partout"
+      }
+     ]
+    },
+    {
+     "texte": "Trois phrases, trois mots.",
+     "formes": [
+      {
+       "en": "I’ve got some money.",
+       "fr": "J’ai de l’argent."
+      },
+      {
+       "en": "Have you got any money?",
+       "fr": "As-tu de l’argent ?"
+      },
+      {
+       "en": "I’ve got no money.",
+       "fr": "Je n’ai pas d’argent."
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Une seule négation : *I haven’t got any money* ou *I’ve got no money*, jamais *~I haven’t got no money*.",
+    "Dans une affirmation, *any* signifie « n’importe quel » : *any time*, « n’importe quand » ; *anything*, « n’importe quoi ».",
+    "*Everybody* est singulier : *everybody knows*, jamais *~everybody know*.",
+    "*No one* s’écrit en deux mots, ou avec un trait d’union.",
+    "Pour une généralité, pas de *some* : *I like cheese*, « j’aime le fromage ». Voir la fiche G05."
+   ],
+   "exemples": [
+    {
+     "source": "N32-S03",
+     "cible": {
+      "en": "some bread and cheese",
+      "fr": "du pain et du fromage"
+     },
+     "commentaire": "Affirmation : some, là où le français met « du ».",
+     "en": "Then have some bread and cheese.",
+     "fr": "Alors prends du pain et du fromage."
+    },
+    {
+     "source": "N42-S05",
+     "cible": {
+      "en": "Can you lend me some money?",
+      "fr": "Pouvez-vous me prêter de l'argent ?"
+     },
+     "commentaire": "Une demande : some, malgré la question.",
+     "en": "That's too far. Can you lend me some money?",
+     "fr": "C'est trop loin. Pouvez-vous me prêter de l'argent ?"
+    },
+    {
+     "source": "N15-S01",
+     "cible": {
+      "en": "Is there any tea?",
+      "fr": "Y a-t-il du thé ?"
+     },
+     "commentaire": "Vraie question : any.",
+     "en": "Good morning. Is there any tea?",
+     "fr": "Bonjour. Y a-t-il du thé ?"
+    },
+    {
+     "source": "N21-S09",
+     "cible": {
+      "en": "I haven't got any money",
+      "fr": "Je n'ai pas d'argent"
+     },
+     "commentaire": "Négation avec not : any.",
+     "en": "I haven't got any money.",
+     "fr": "Je n'ai pas d'argent."
+    },
+    {
+     "source": "N102-S14",
+     "cible": {
+      "en": "there's no grass",
+      "fr": "il n'y a pas d'herbe"
+     },
+     "commentaire": "No nie à lui seul : pas de not.",
+     "en": "Why would it stay in the field if there's no grass?",
+     "fr": "Pourquoi resterait-elle dans le pré s'il n'y a pas d'herbe ?"
+    },
+    {
+     "source": "N19-S02",
+     "cible": {
+      "en": "something nice",
+      "fr": "quelque chose de joli"
+     },
+     "commentaire": "L’adjectif vient après something, sans préposition.",
+     "en": "Let's buy her something nice.",
+     "fr": "Achetons-lui quelque chose de joli."
+    },
+    {
+     "source": "N28-S05",
+     "cible": {
+      "en": "I can't find them anywhere",
+      "fr": "Je ne les trouve nulle part"
+     },
+     "commentaire": "Not… anywhere : « nulle part ».",
+     "en": "I can't find them anywhere.",
+     "fr": "Je ne les trouve nulle part."
+    },
+    {
+     "source": "N40-S03",
+     "cible": {
+      "en": "Is there anyone with him",
+      "fr": "Y a-t-il quelqu'un avec lui"
+     },
+     "commentaire": "Question : anyone, « quelqu’un ».",
+     "en": "Is there anyone with him, constable?",
+     "fr": "Y a-t-il quelqu'un avec lui, agent ?"
+    },
+    {
+     "source": "N73-T04",
+     "cible": {
+      "en": "Nobody knows",
+      "fr": "Personne ne sait"
+     },
+     "commentaire": "Nobody est déjà négatif et s’accorde au singulier : knows.",
+     "en": "Nobody knows where they are.",
+     "fr": "Personne ne sait où ils sont."
+    },
+    {
+     "source": "N48-T04",
+     "cible": {
+      "en": "everything is fully booked",
+      "fr": "tout est complet"
+     },
+     "commentaire": "Everything s’accorde au singulier.",
+     "en": "I'm sorry, but everything is fully booked.",
+     "fr": "Je suis désolé, mais tout est complet."
+    },
+    {
+     "source": "N48-S04",
+     "cible": {
+      "en": "Any time",
+      "fr": "N'importe quand"
+     },
+     "commentaire": "Any dans une affirmation : « n’importe quel ».",
+     "en": "I don't mind. Any time next week.",
+     "fr": "Ça m'est égal. N'importe quand la semaine prochaine."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je n’ai pas d’amis ici » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I haven’t got some friends here.",
+       "fr": "forme incorrecte : some ne convient pas après not"
+      },
+      {
+       "id": "choix-2",
+       "en": "I haven’t got any friends here.",
+       "fr": "Je n’ai pas d’amis ici."
+      },
+      {
+       "id": "choix-3",
+       "en": "I haven’t got no friends here.",
+       "fr": "forme incorrecte en anglais standard : double négation"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Après not, on emploie any.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Tu proposes du café à un invité. Que dis-tu ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Would you like some coffee?",
+       "fr": "Voulez-vous du café ?"
+      },
+      {
+       "id": "choix-2",
+       "en": "Would you like no coffee?",
+       "fr": "forme inadaptée : no coffee nie ce que tu proposes"
+      },
+      {
+       "id": "choix-3",
+       "en": "Would you like something coffee?",
+       "fr": "forme incorrecte : something ne se met pas devant un nom"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Dans une offre, on s’attend à un oui : some.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Personne ne sait » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Nobody doesn’t know.",
+       "fr": "forme incorrecte : double négation"
+      },
+      {
+       "id": "choix-2",
+       "en": "Anybody knows.",
+       "fr": "forme incorrecte : anybody ne suffit pas à nier"
+      },
+      {
+       "id": "choix-3",
+       "en": "Nobody knows.",
+       "fr": "Personne ne sait."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Nobody contient déjà la négation, et le verbe prend s.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1328",
+     "mot": "some",
+     "fr": "du, de la, des ; certains"
+    },
+    {
+     "id": "vocab-0062",
+     "mot": "any",
+     "fr": "du, de la, des (question) ; (not any) pas de ; n'importe quel"
+    },
+    {
+     "id": "vocab-0962",
+     "mot": "no",
+     "fr": "non"
+    },
+    {
+     "id": "vocab-0965",
+     "mot": "nobody",
+     "fr": "personne"
+    },
+    {
+     "id": "vocab-0978",
+     "mot": "nothing",
+     "fr": "rien"
+    },
+    {
+     "id": "vocab-1330",
+     "mot": "something",
+     "fr": "quelque chose"
+    },
+    {
+     "id": "vocab-1332",
+     "mot": "somewhere",
+     "fr": "quelque part"
+    },
+    {
+     "id": "vocab-0065",
+     "mot": "anything",
+     "fr": "quelque chose (question) ; (not anything) rien ; n'importe quoi"
+    },
+    {
+     "id": "vocab-0064",
+     "mot": "anyone",
+     "fr": "quelqu'un (question) ; (not anyone) personne"
+    },
+    {
+     "id": "vocab-0466",
+     "mot": "everything",
+     "fr": "tout, toutes les choses"
+    },
+    {
+     "id": "vocab-0463",
+     "mot": "everybody",
+     "fr": "tout le monde"
+    },
+    {
+     "id": "vocab-0982",
+     "mot": "nowhere",
+     "fr": "nulle part"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Some and any",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/some-and-any",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — No one, nobody, nothing, nowhere",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/no-one-nobody-nothing-nowhere",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G03",
+    "G05",
+    "G06"
+   ],
+   "pour_aller_plus_loin": "Pour dire « beaucoup » ou « peu », voir la fiche G11 ; pour la négation, la fiche G03.",
+   "synthese": {
+    "reperes": [
+     "Some : affirmation, offre, demande. Any : question et négation. No : négation à lui seul.",
+     "Mêmes règles pour something, anything, nothing, et verbe au singulier."
+    ],
+    "lignes": [
+     {
+      "usage": "Affirmer",
+      "exemple": {
+       "en": "Have some bread and cheese.",
+       "fr": "Prends du pain et du fromage."
+      }
+     },
+     {
+      "usage": "Interroger",
+      "exemple": {
+       "en": "Is there any tea?",
+       "fr": "Y a-t-il du thé ?"
+      }
+     },
+     {
+      "usage": "Nier avec not",
+      "exemple": {
+       "en": "I haven’t got any money.",
+       "fr": "Je n’ai pas d’argent."
+      }
+     },
+     {
+      "usage": "Nier avec no",
+      "exemple": {
+       "en": "There’s no grass.",
+       "fr": "Il n’y a pas d’herbe."
+      }
+     },
+     {
+      "usage": "Personne",
+      "exemple": {
+       "en": "Nobody knows.",
+       "fr": "Personne ne sait."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N32",
+    "N42",
+    "N15",
+    "N21",
+    "N102",
+    "N19",
+    "N28",
+    "N40",
+    "N73",
+    "N48"
+   ]
+  },
+  {
+   "id": "G11",
+   "ordre": 11,
+   "titre": "Much, many, a lot of, few et little : beaucoup ou peu",
+   "famille": "Noms et déterminants",
+   "niveau": "débutant",
+   "objectif": "Exprimer une grande ou une petite quantité, selon que le nom se compte ou non.",
+   "explication": [
+    {
+     "titre": "Beaucoup",
+     "points": [
+      "*many* devant un pluriel : *many people*. *much* devant un nom indénombrable : *much time*.",
+      "*a lot of* et *lots of* conviennent dans les deux cas : *a lot of traffic*, *lots of restaurants*.",
+      "Dans une affirmation courante, on préfère *a lot of*. *Much* et *many* servent surtout à nier et à interroger."
+     ]
+    },
+    {
+     "titre": "Combien, trop, tant",
+     "points": [
+      "*How much money?*, mais *How many people?*",
+      "*too much pollution*, mais *too many calories*. De même : *so much*, *so many*."
+     ]
+    },
+    {
+     "titre": "Peu, un peu, quelques",
+     "points": [
+      "*a few* + pluriel : « quelques ». *a little* + indénombrable : « un peu de ».",
+      "Sans *a*, le sens devient négatif : *few people*, « peu de gens » ; *little money*, « peu d’argent »."
+     ]
+    },
+    {
+     "titre": "Moins et assez",
+     "points": [
+      "« Moins de » se dit *fewer* devant un pluriel, *less* devant un indénombrable.",
+      "« Largement assez de » se dit *plenty of* : *plenty of time*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "I’ve got a lot to do.",
+     "fr": "J’ai beaucoup à faire. Sans nom après lui, a lot perd of."
+    },
+    {
+     "en": "He likes his job very much.",
+     "fr": "Il aime beaucoup son travail. Après un verbe, on emploie very much ou a lot."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Quel mot devant quel nom.",
+     "formes": [
+      {
+       "en": "many restaurants, how many restaurants",
+       "fr": "pluriel : beaucoup de, combien de"
+      },
+      {
+       "en": "much time, how much time",
+       "fr": "indénombrable : beaucoup de, combien de"
+      },
+      {
+       "en": "a lot of restaurants, a lot of time",
+       "fr": "les deux"
+      },
+      {
+       "en": "a few restaurants, a little time",
+       "fr": "quelques restaurants, un peu de temps"
+      },
+      {
+       "en": "fewer restaurants, less time",
+       "fr": "moins de restaurants, moins de temps"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ne dis pas *~I have much money* dans une phrase affirmative ordinaire : dis *I have a lot of money*.",
+    "Le verbe s’accorde avec le nom, pas avec *a lot* : *there are a lot of people*, *there is a lot of traffic*.",
+    "*A few* et *few* n’ont pas le même sens : *a few friends*, « quelques amis » ; *few friends*, « peu d’amis ».",
+    "À l’oral, on entend souvent *less people* ; à l’écrit soigné, préfère *fewer people*.",
+    "*Much* renforce aussi un comparatif : *much better*, « bien mieux »."
+   ],
+   "exemples": [
+    {
+     "source": "N34-S04",
+     "cible": {
+      "en": "a lot of traffic",
+      "fr": "beaucoup de circulation"
+     },
+     "commentaire": "Affirmation, nom indénombrable : a lot of.",
+     "en": "so there is always a lot of traffic,",
+     "fr": "alors il y a toujours beaucoup de circulation,"
+    },
+    {
+     "source": "N35-S05",
+     "cible": {
+      "en": "lots of good restaurants",
+      "fr": "beaucoup de bons restaurants"
+     },
+     "commentaire": "Lots of devant un pluriel, un peu plus familier.",
+     "en": "And there are also lots of good restaurants.",
+     "fr": "Et il y a aussi beaucoup de bons restaurants."
+    },
+    {
+     "source": "N31-S05",
+     "cible": {
+      "en": "I don't have much time",
+      "fr": "je n'ai pas beaucoup de temps"
+     },
+     "commentaire": "Négation, indénombrable : much.",
+     "en": "and I don't have much time.",
+     "fr": "et je n'ai pas beaucoup de temps."
+    },
+    {
+     "source": "N32-S06",
+     "cible": {
+      "en": "There aren't many calories",
+      "fr": "Il n'y a pas beaucoup de calories"
+     },
+     "commentaire": "Négation, pluriel : many.",
+     "en": "There aren't many calories in that!",
+     "fr": "Il n'y a pas beaucoup de calories là-dedans !"
+    },
+    {
+     "source": "N33-S05",
+     "cible": {
+      "en": "How many people",
+      "fr": "Combien de personnes"
+     },
+     "commentaire": "People est un pluriel : how many.",
+     "en": "Correct! How many people live in the London area?",
+     "fr": "Exact ! Combien de personnes vivent dans la région de Londres ?"
+    },
+    {
+     "source": "N96-S05",
+     "cible": {
+      "en": "how much they charge",
+      "fr": "leurs tarifs"
+     },
+     "commentaire": "L’argent ne se compte pas en unités : how much.",
+     "en": "Have you any idea how much they charge?",
+     "fr": "Avez-vous une idée de leurs tarifs ?"
+    },
+    {
+     "source": "N33-S06",
+     "cible": {
+      "en": "There's too much pollution",
+      "fr": "Il y a trop de pollution"
+     },
+     "commentaire": "Trop de + indénombrable.",
+     "en": "Too many. There's too much pollution!",
+     "fr": "Trop. Il y a trop de pollution !"
+    },
+    {
+     "source": "N32-T02",
+     "cible": {
+      "en": "too many calories",
+      "fr": "trop de calories"
+     },
+     "commentaire": "Trop de + pluriel.",
+     "en": "There are too many calories!",
+     "fr": "Il y a trop de calories !"
+    },
+    {
+     "source": "N53-T04",
+     "cible": {
+      "en": "a few childhood friends",
+      "fr": "quelques amis d'enfance"
+     },
+     "commentaire": "A few : « quelques », devant un pluriel.",
+     "en": "I have a few childhood friends in Dorchester.",
+     "fr": "J'ai quelques amis d'enfance à Dorchester."
+    },
+    {
+     "source": "N53-S08",
+     "cible": {
+      "en": "a little whisky",
+      "fr": "un petit whisky"
+     },
+     "commentaire": "A little, « un peu de », devant un indénombrable ; ici, un petit verre.",
+     "en": "And I had a little whisky, too. In fact, four whiskies.",
+     "fr": "Et j'ai bu un petit whisky, aussi. En fait, quatre whiskys."
+    },
+    {
+     "source": "N86-S12",
+     "cible": {
+      "en": "there are fewer people",
+      "fr": "il y a moins de monde"
+     },
+     "commentaire": "Moins de + pluriel : fewer.",
+     "en": "Why don't we look for a village where there are fewer people?",
+     "fr": "Et si on cherchait un village où il y a moins de monde ?"
+    },
+    {
+     "source": "N72-T03",
+     "cible": {
+      "en": "plenty of time",
+      "fr": "largement le temps"
+     },
+     "commentaire": "Plenty of : plus qu’assez.",
+     "en": "We've got plenty of time before the plane leaves.",
+     "fr": "Nous avons largement le temps avant le départ de l'avion."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme complète « We haven’t got … milk » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "many",
+       "fr": "beaucoup de, devant un pluriel"
+      },
+      {
+       "id": "choix-2",
+       "en": "much",
+       "fr": "beaucoup de, devant un indénombrable"
+      },
+      {
+       "id": "choix-3",
+       "en": "a few",
+       "fr": "quelques, devant un pluriel"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Milk est indénombrable : much.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Combien de langues parles-tu ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "How much languages do you speak?",
+       "fr": "forme incorrecte : languages est un pluriel"
+      },
+      {
+       "id": "choix-2",
+       "en": "How languages do you speak?",
+       "fr": "forme incorrecte : il manque many"
+      },
+      {
+       "id": "choix-3",
+       "en": "How many languages do you speak?",
+       "fr": "Combien de langues parles-tu ?"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Languages est un pluriel : how many.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « J’ai quelques amis à Londres » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I have a few friends in London.",
+       "fr": "J’ai quelques amis à Londres."
+      },
+      {
+       "id": "choix-2",
+       "en": "I have few friends in London.",
+       "fr": "J’ai peu d’amis à Londres."
+      },
+      {
+       "id": "choix-3",
+       "en": "I have a little friends in London.",
+       "fr": "forme incorrecte : friends est un pluriel"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "A few signifie « quelques » ; few, sans a, signifie « peu de ».",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0927",
+     "mot": "much",
+     "fr": "beaucoup de ; (how much) combien"
+    },
+    {
+     "id": "vocab-0863",
+     "mot": "many",
+     "fr": "beaucoup de ; (how many) combien de"
+    },
+    {
+     "id": "vocab-0838",
+     "mot": "lot",
+     "fr": "(a lot of, lots of) beaucoup de"
+    },
+    {
+     "id": "vocab-0514",
+     "mot": "few",
+     "fr": "peu de ; (a few) quelques"
+    },
+    {
+     "id": "vocab-0823",
+     "mot": "little",
+     "fr": "petit"
+    },
+    {
+     "id": "vocab-0804",
+     "mot": "less",
+     "fr": "moins"
+    },
+    {
+     "id": "vocab-1098",
+     "mot": "plenty",
+     "fr": "(plenty of) beaucoup de, largement assez de"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Much, many, a lot of, lots of: quantifiers",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Little, a little, few, a few",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G06",
+    "G10"
+   ],
+   "pour_aller_plus_loin": "Pour savoir si un nom se compte, voir la fiche G06 ; pour some et any, la fiche G10.",
+   "synthese": {
+    "reperes": [
+     "Pluriel : many, a few, fewer. Indénombrable : much, a little, less.",
+     "Dans une affirmation courante : a lot of, devant les deux."
+    ],
+    "lignes": [
+     {
+      "usage": "Affirmer",
+      "exemple": {
+       "en": "a lot of traffic",
+       "fr": "beaucoup de circulation"
+      }
+     },
+     {
+      "usage": "Nier, indénombrable",
+      "exemple": {
+       "en": "I don’t have much time.",
+       "fr": "Je n’ai pas beaucoup de temps."
+      }
+     },
+     {
+      "usage": "Nier, pluriel",
+      "exemple": {
+       "en": "There aren’t many calories.",
+       "fr": "Il n’y a pas beaucoup de calories."
+      }
+     },
+     {
+      "usage": "Combien",
+      "exemple": {
+       "en": "How many people?",
+       "fr": "Combien de personnes ?"
+      }
+     },
+     {
+      "usage": "Quelques",
+      "exemple": {
+       "en": "a few friends",
+       "fr": "quelques amis"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N34",
+    "N35",
+    "N31",
+    "N32",
+    "N33",
+    "N96",
+    "N53",
+    "N86",
+    "N72"
+   ]
+  },
+  {
+   "id": "G12",
+   "ordre": 12,
+   "titre": "Le présent simple : habitudes et faits",
+   "famille": "Le présent",
+   "niveau": "débutant",
+   "objectif": "Parler de ce qu’on fait d’habitude et de ce qui est toujours vrai.",
+   "explication": [
+    {
+     "titre": "Une seule terminaison",
+     "points": [
+      "Le verbe ne change qu’avec *he*, *she* et *it* : on ajoute *s*. *I work*, *they work*, mais *she works*."
+     ]
+    },
+    {
+     "titre": "Quand l’employer",
+     "points": [
+      "Pour une habitude : *I get up at seven o’clock*.",
+      "Pour un fait durable : *She lives in a flat*, *He robs banks*.",
+      "Pour un goût, une opinion ou un savoir : *I like*, *I think*, *I know*.",
+      "Pour ce qui se passe en ce moment même, on emploie *be* + *-ing* : voir la fiche G15."
+     ]
+    },
+    {
+     "titre": "Interroger et nier avec do",
+     "points": [
+      "*do* ou *does* devant le sujet : *What does he do?*",
+      "*don’t* ou *doesn’t* devant le verbe : *Simon doesn’t work at the weekend*.",
+      "C’est *does* qui porte le *~s* : le verbe le perd."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "What does he do?",
+     "fr": "Qu’est-ce qu’il fait dans la vie ? La question porte sur le métier."
+    },
+    {
+     "en": "It depends.",
+     "fr": "Ça dépend. Avec it aussi, le verbe prend s."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les trois formes.",
+     "formes": [
+      {
+       "en": "I work, she works",
+       "fr": "affirmation"
+      },
+      {
+       "en": "I don’t work, she doesn’t work",
+       "fr": "négation"
+      },
+      {
+       "en": "Do you work? Does she work?",
+       "fr": "question"
+      }
+     ]
+    },
+    {
+     "texte": "L’orthographe avec he, she, it.",
+     "formes": [
+      {
+       "en": "she plays, he speaks",
+       "fr": "cas général : + s"
+      },
+      {
+       "en": "he watches, she finishes",
+       "fr": "après ch, sh, ss, x : + es"
+      },
+      {
+       "en": "he studies",
+       "fr": "consonne + y : -ies"
+      },
+      {
+       "en": "she goes, he does",
+       "fr": "go et do : + es"
+      },
+      {
+       "en": "she has",
+       "fr": "have devient has"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "N’oublie pas le *~s* avec *he*, *she* et *it* : *she lives here*, jamais *~she live here*.",
+    "Pas de double marque : *he doesn’t work*, jamais *~he doesn’t works*.",
+    "Le *~s* s’entend toujours : *works*, *lives*, *watches*. *Says* et *does* changent en plus de voyelle.",
+    "*People* est un pluriel : *people live here*, sans *~s* au verbe.",
+    "« Je travaille » se dit *I work* pour l’habitude, mais *I’m working* pour l’action en cours."
+   ],
+   "exemples": [
+    {
+     "source": "N8-T02",
+     "cible": {
+      "en": "She lives in a tiny flat",
+      "fr": "Elle habite dans un appartement minuscule"
+     },
+     "commentaire": "Fait durable ; she : + s.",
+     "en": "She lives in a tiny flat.",
+     "fr": "Elle habite dans un appartement minuscule."
+    },
+    {
+     "source": "N23-S03",
+     "cible": {
+      "en": "She speaks four languages",
+      "fr": "Elle parle couramment quatre langues"
+     },
+     "commentaire": "Une capacité permanente.",
+     "en": "She speaks four languages fluently;",
+     "fr": "Elle parle couramment quatre langues ;"
+    },
+    {
+     "source": "N92-S02",
+     "cible": {
+      "en": "I get up at seven o'clock",
+      "fr": "Je me lève à sept heures"
+     },
+     "commentaire": "Une habitude ; avec I, pas de terminaison.",
+     "en": "I get up at seven o'clock every single morning.",
+     "fr": "Je me lève à sept heures tous les matins sans exception."
+    },
+    {
+     "source": "N75-T02",
+     "cible": {
+      "en": "she plays tennis every day",
+      "fr": "elle joue au tennis tous les jours"
+     },
+     "commentaire": "Every day signale l’habitude.",
+     "en": "She's as fit as a fiddle: she plays tennis every day.",
+     "fr": "Elle est en pleine forme : elle joue au tennis tous les jours."
+    },
+    {
+     "source": "N38-S04",
+     "cible": {
+      "en": "visits exciting countries",
+      "fr": "visite des pays passionnants"
+     },
+     "commentaire": "Le second verbe prend aussi s.",
+     "en": "He often travels abroad and visits exciting countries.",
+     "fr": "Il voyage souvent à l'étranger et visite des pays passionnants."
+    },
+    {
+     "source": "N38-S06",
+     "cible": {
+      "en": "What does he do?",
+      "fr": "Qu'est-ce qu'il fait ?"
+     },
+     "commentaire": "Does devant le sujet, puis do sans marque.",
+     "en": "Wow, that sounds great. What does he do?",
+     "fr": "Waouh, ça a l'air super. Qu'est-ce qu'il fait ?"
+    },
+    {
+     "source": "N25-S01",
+     "cible": {
+      "en": "Simon doesn't work at the weekend",
+      "fr": "Simon ne travaille pas le week-end"
+     },
+     "commentaire": "Doesn’t, puis work sans s.",
+     "en": "Simon doesn't work at the weekend.",
+     "fr": "Simon ne travaille pas le week-end."
+    },
+    {
+     "source": "N24-T01",
+     "cible": {
+      "en": "She doesn't know",
+      "fr": "Elle ne sait pas"
+     },
+     "commentaire": "Know s’emploie au présent simple.",
+     "en": "She doesn't know where they are.",
+     "fr": "Elle ne sait pas où elles sont."
+    },
+    {
+     "source": "N33-S05",
+     "cible": {
+      "en": "people live in the London area",
+      "fr": "personnes vivent dans la région de Londres"
+     },
+     "commentaire": "People est pluriel : live, sans s.",
+     "en": "Correct! How many people live in the London area?",
+     "fr": "Exact ! Combien de personnes vivent dans la région de Londres ?"
+    },
+    {
+     "source": "N26-T03",
+     "cible": {
+      "en": "restaurants never close at the weekend",
+      "fr": "les restaurants ne ferment jamais le week-end"
+     },
+     "commentaire": "Vérité générale.",
+     "en": "In big cities, restaurants never close at the weekend.",
+     "fr": "Dans les grandes villes, les restaurants ne ferment jamais le week-end."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle travaille à Londres » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "She work in London.",
+       "fr": "forme incorrecte : il manque s"
+      },
+      {
+       "id": "choix-2",
+       "en": "She works in London.",
+       "fr": "Elle travaille à Londres."
+      },
+      {
+       "id": "choix-3",
+       "en": "She do work in London.",
+       "fr": "forme incorrecte : do ne va pas avec she"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Avec she, le verbe prend s.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Est-ce qu’il joue de la guitare ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Does he play the guitar?",
+       "fr": "Est-ce qu’il joue de la guitare ?"
+      },
+      {
+       "id": "choix-2",
+       "en": "Does he plays the guitar?",
+       "fr": "forme incorrecte : does porte déjà la marque"
+      },
+      {
+       "id": "choix-3",
+       "en": "Plays he the guitar?",
+       "fr": "forme incorrecte : il faut does"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Does vient devant le sujet, et le verbe reste à la forme de base.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme convient avec he ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "he watchs",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "en": "he watch",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "en": "he watches",
+       "fr": "il regarde"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Après ch, on ajoute es, et on entend une syllabe de plus.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1648",
+     "mot": "work",
+     "fr": "travailler ; fonctionner"
+    },
+    {
+     "id": "vocab-0825",
+     "mot": "live",
+     "fr": "vivre, habiter"
+    },
+    {
+     "id": "vocab-0816",
+     "mot": "like",
+     "fr": "comme"
+    },
+    {
+     "id": "vocab-0382",
+     "mot": "do",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-0594",
+     "mot": "get",
+     "fr": "obtenir, recevoir ; devenir ; arriver"
+    },
+    {
+     "id": "vocab-1094",
+     "mot": "play",
+     "fr": "jouer (à, de)"
+    },
+    {
+     "id": "vocab-1592",
+     "mot": "watch",
+     "fr": "regarder, surveiller"
+    },
+    {
+     "id": "vocab-0525",
+     "mot": "finish",
+     "fr": "finir, terminer"
+    },
+    {
+     "id": "vocab-1385",
+     "mot": "study",
+     "fr": "étudier"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present simple (I work)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present simple or present continuous?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G02",
+    "G03"
+   ],
+   "pour_aller_plus_loin": "Pour dire « toujours » ou « jamais », voir la fiche G13 ; pour l’action en cours, la fiche G15.",
+   "synthese": {
+    "reperes": [
+     "He, she, it : + s. Les autres personnes : rien.",
+     "Question : do, does + sujet + verbe. Négation : don’t, doesn’t + verbe."
+    ],
+    "lignes": [
+     {
+      "usage": "Habitude",
+      "exemple": {
+       "en": "I get up at seven o’clock.",
+       "fr": "Je me lève à sept heures."
+      }
+     },
+     {
+      "usage": "Fait durable",
+      "exemple": {
+       "en": "She lives in a flat.",
+       "fr": "Elle habite dans un appartement."
+      }
+     },
+     {
+      "usage": "Question",
+      "exemple": {
+       "en": "What does he do?",
+       "fr": "Qu’est-ce qu’il fait ?"
+      }
+     },
+     {
+      "usage": "Négation",
+      "exemple": {
+       "en": "He doesn’t work at the weekend.",
+       "fr": "Il ne travaille pas le week-end."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N8",
+    "N23",
+    "N92",
+    "N75",
+    "N38",
+    "N25",
+    "N24",
+    "N33",
+    "N26"
+   ]
+  },
+  {
+   "id": "G13",
+   "ordre": 13,
+   "titre": "Always, often, never : la place de l’adverbe",
+   "famille": "Le présent",
+   "niveau": "débutant",
+   "objectif": "Dire avec quelle fréquence on fait une chose, en plaçant l’adverbe au bon endroit.",
+   "explication": [
+    {
+     "titre": "Avant le verbe",
+     "points": [
+      "*always*, *usually*, *often*, *sometimes* et *never* se placent entre le sujet et le verbe : *He always wears a shirt*.",
+      "C’est l’inverse du français : « il porte toujours »."
+     ]
+    },
+    {
+     "titre": "Après be",
+     "points": [
+      "Avec *be*, l’adverbe passe après : *It’s always rainy here*."
+     ]
+    },
+    {
+     "titre": "Après le premier auxiliaire",
+     "points": [
+      "Avec *can*, *will* ou *have* : *You’ll never get rich*, *We can always train you*.",
+      "Dans une question, après le sujet : *What does she usually eat?*"
+     ]
+    },
+    {
+     "titre": "Les expressions plus longues",
+     "points": [
+      "*every day*, *on Sundays* ou *at the weekend* se mettent en général à la fin : *She plays tennis every day*.",
+      "Un adverbe ne sépare jamais le verbe de son complément : *He likes his job very much*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "You never know.",
+     "fr": "On ne sait jamais. Never précède le verbe."
+    },
+    {
+     "en": "Never again!",
+     "fr": "Plus jamais ! Never s’emploie aussi sans verbe."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Du plus fréquent au moins fréquent.",
+     "formes": [
+      {
+       "en": "always",
+       "fr": "toujours"
+      },
+      {
+       "en": "usually",
+       "fr": "d’habitude"
+      },
+      {
+       "en": "often",
+       "fr": "souvent"
+      },
+      {
+       "en": "sometimes",
+       "fr": "parfois"
+      },
+      {
+       "en": "never",
+       "fr": "jamais"
+      }
+     ]
+    },
+    {
+     "texte": "La place.",
+     "formes": [
+      {
+       "en": "I often go to the cinema.",
+       "fr": "avant un verbe ordinaire"
+      },
+      {
+       "en": "I’m often late.",
+       "fr": "après be"
+      },
+      {
+       "en": "I’ve never been to York.",
+       "fr": "après l’auxiliaire"
+      },
+      {
+       "en": "I go to the cinema every week.",
+       "fr": "à la fin pour une expression"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "*I often drink tea*, jamais *~I drink often tea*.",
+    "*Never* est déjà négatif : *she never buys anything*, jamais *~she doesn’t never buy anything*.",
+    "Après *he*, *she* et *it*, l’adverbe n’empêche pas le *~s* : *he always wears a tie*.",
+    "*Usually* et *sometimes* peuvent aussi commencer la phrase : *Sometimes I work at home*. Pas *always* ni *never*.",
+    "« Toujours » au sens de « encore » se dit *still* : *he’s still looking for a job*."
+   ],
+   "exemples": [
+    {
+     "source": "N41-S07",
+     "cible": {
+      "en": "He always wears a yellow and black shirt",
+      "fr": "Il porte toujours une chemise jaune et noire"
+     },
+     "commentaire": "Always avant le verbe, qui garde son s.",
+     "en": "He always wears a yellow and black shirt,",
+     "fr": "Il porte toujours une chemise jaune et noire,"
+    },
+    {
+     "source": "N38-S04",
+     "cible": {
+      "en": "He often travels abroad",
+      "fr": "Il voyage souvent à l'étranger"
+     },
+     "commentaire": "Often entre le sujet et le verbe.",
+     "en": "He often travels abroad and visits exciting countries.",
+     "fr": "Il voyage souvent à l'étranger et visite des pays passionnants."
+    },
+    {
+     "source": "N25-T03",
+     "cible": {
+      "en": "We usually go to the movies",
+      "fr": "D'habitude, nous allons au cinéma"
+     },
+     "commentaire": "Usually avant le verbe ; le français le met en tête.",
+     "en": "We usually go to the movies at the weekend.",
+     "fr": "D'habitude, nous allons au cinéma le week-end."
+    },
+    {
+     "source": "N24-S07",
+     "cible": {
+      "en": "sometimes put them there",
+      "fr": "je les mets parfois là"
+     },
+     "commentaire": "Sometimes avant le verbe.",
+     "en": "I, er, sometimes put them there!",
+     "fr": "Je, euh, je les mets parfois là !"
+    },
+    {
+     "source": "N55-T05",
+     "cible": {
+      "en": "She never buys anything",
+      "fr": "Elle n'achète jamais rien"
+     },
+     "commentaire": "Never nie à lui seul ; « rien » devient anything.",
+     "en": "Sandra loves to go window shopping. She never buys anything.",
+     "fr": "Sandra adore faire du lèche-vitrines. Elle n'achète jamais rien."
+    },
+    {
+     "source": "N10-S03",
+     "cible": {
+      "en": "It's always rainy here in March",
+      "fr": "Il pleut toujours ici en mars"
+     },
+     "commentaire": "Après be.",
+     "en": "It's always rainy here in March.",
+     "fr": "Il pleut toujours ici en mars."
+    },
+    {
+     "source": "N34-T01",
+     "cible": {
+      "en": "There's always a lot of traffic",
+      "fr": "Il y a toujours beaucoup de circulation"
+     },
+     "commentaire": "Après be aussi dans there is.",
+     "en": "There's always a lot of traffic during the rush hour.",
+     "fr": "Il y a toujours beaucoup de circulation à l'heure de pointe."
+    },
+    {
+     "source": "N66-S12",
+     "cible": {
+      "en": "you'll never get rich",
+      "fr": "tu ne deviendras jamais riche"
+     },
+     "commentaire": "Après l’auxiliaire will.",
+     "en": "\"It's OK to play the guitar, but you'll never get rich!\"",
+     "fr": "« C'est bien de jouer de la guitare, mais tu ne deviendras jamais riche ! »"
+    },
+    {
+     "source": "N31-T04",
+     "cible": {
+      "en": "What does she usually eat?",
+      "fr": "Qu'est-ce qu'elle mange d'habitude ?"
+     },
+     "commentaire": "Dans une question, après le sujet.",
+     "en": "What does she usually eat?",
+     "fr": "Qu'est-ce qu'elle mange d'habitude ?"
+    },
+    {
+     "source": "N75-T02",
+     "cible": {
+      "en": "she plays tennis every day",
+      "fr": "elle joue au tennis tous les jours"
+     },
+     "commentaire": "L’expression longue va à la fin.",
+     "en": "She's as fit as a fiddle: she plays tennis every day.",
+     "fr": "Elle est en pleine forme : elle joue au tennis tous les jours."
+    },
+    {
+     "source": "N37-T03",
+     "cible": {
+      "en": "Is he still looking for a job?",
+      "fr": "Il cherche toujours du travail ?"
+     },
+     "commentaire": "« Toujours » au sens de « encore » : still.",
+     "en": "Is he still looking for a job?",
+     "fr": "Il cherche toujours du travail ?"
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je bois souvent du thé » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I drink often tea.",
+       "fr": "forme incorrecte : l’adverbe sépare le verbe du complément"
+      },
+      {
+       "id": "choix-2",
+       "en": "Often drink I tea.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "en": "I often drink tea.",
+       "fr": "Je bois souvent du thé."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Often se place entre le sujet et le verbe.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle est toujours en retard » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "She’s always late.",
+       "fr": "Elle est toujours en retard."
+      },
+      {
+       "id": "choix-2",
+       "en": "She always is being late.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "en": "She does always late.",
+       "fr": "forme incorrecte : il faut be"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Après be : she is always late.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle phrase est correcte ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "He doesn’t never work.",
+       "fr": "forme incorrecte : double négation"
+      },
+      {
+       "id": "choix-2",
+       "en": "He never works.",
+       "fr": "Il ne travaille jamais."
+      },
+      {
+       "id": "choix-3",
+       "en": "He works never.",
+       "fr": "forme incorrecte : never se place avant le verbe"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Never est négatif et se place avant le verbe.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0050",
+     "mot": "always",
+     "fr": "toujours"
+    },
+    {
+     "id": "vocab-1558",
+     "mot": "usually",
+     "fr": "d'habitude"
+    },
+    {
+     "id": "vocab-0999",
+     "mot": "often",
+     "fr": "souvent"
+    },
+    {
+     "id": "vocab-1331",
+     "mot": "sometimes",
+     "fr": "parfois"
+    },
+    {
+     "id": "vocab-0949",
+     "mot": "never",
+     "fr": "jamais"
+    },
+    {
+     "id": "vocab-0462",
+     "mot": "every",
+     "fr": "chaque, tous les"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Adverbs and adverb phrases: position",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/adverbs-and-adverb-phrases-position",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Always",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/always",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G03",
+    "G12"
+   ],
+   "pour_aller_plus_loin": "Pour la négation avec never, voir la fiche G03 ; pour le présent simple, la fiche G12.",
+   "synthese": {
+    "reperes": [
+     "Avant le verbe, mais après be et après le premier auxiliaire.",
+     "Every day, on Sundays : en général à la fin."
+    ],
+    "lignes": [
+     {
+      "usage": "Verbe ordinaire",
+      "exemple": {
+       "en": "He often travels abroad.",
+       "fr": "Il voyage souvent à l’étranger."
+      }
+     },
+     {
+      "usage": "Avec be",
+      "exemple": {
+       "en": "It’s always rainy here.",
+       "fr": "Il pleut toujours ici."
+      }
+     },
+     {
+      "usage": "Avec un auxiliaire",
+      "exemple": {
+       "en": "You’ll never get rich.",
+       "fr": "Tu ne deviendras jamais riche."
+      }
+     },
+     {
+      "usage": "Question",
+      "exemple": {
+       "en": "What does she usually eat?",
+       "fr": "Qu’est-ce qu’elle mange d’habitude ?"
+      }
+     },
+     {
+      "usage": "Expression longue",
+      "exemple": {
+       "en": "She plays tennis every day.",
+       "fr": "Elle joue au tennis tous les jours."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N41",
+    "N38",
+    "N25",
+    "N24",
+    "N55",
+    "N10",
+    "N34",
+    "N66",
+    "N31",
+    "N75",
+    "N37"
+   ]
+  },
+  {
+   "id": "G14",
+   "ordre": 14,
+   "titre": "Have et have got : avoir, et les autres sens de have",
+   "famille": "Le présent",
+   "niveau": "débutant",
+   "objectif": "Dire ce qu’on possède, et employer have pour les repas et les activités.",
+   "explication": [
+    {
+     "titre": "Posséder : have got ou have",
+     "points": [
+      "Les deux se disent : *I’ve got a car* ou *I have a car*. *Have got* est très courant en anglais britannique parlé.",
+      "Avec *he*, *she* et *it* : *has got* ou *has*."
+     ]
+    },
+    {
+     "titre": "Deux façons d’interroger et de nier",
+     "points": [
+      "Avec *have got*, c’est *have* qui change de place : *Have you got any change?*, *I haven’t got a coat*.",
+      "Avec *have* seul, on emploie *do* : *Do you have any flights?*, *He doesn’t have a coat*."
+     ]
+    },
+    {
+     "titre": "Agir : have, sans got",
+     "points": [
+      "Pour les repas, les boissons et certaines activités, *have* signifie « prendre », « manger », « passer » : *have breakfast*, *have a drink*, *have fun*.",
+      "Dans ce sens, il se met aussi à la forme en *~-ing* : *I’m having a great time*."
+     ]
+    },
+    {
+     "titre": "Le corps",
+     "points": [
+      "On dit aussi *have* pour un mal : *He has a headache*, *I’ve got a sore throat*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "Have fun!",
+     "fr": "Amuse-toi bien ! Have exprime ici une activité : pas de got."
+    },
+    {
+     "en": "I’ve got to go.",
+     "fr": "Il faut que j’y aille. Have got to exprime une obligation."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Deux systèmes pour posséder.",
+     "formes": [
+      {
+       "en": "I’ve got, she’s got",
+       "fr": "j’ai, elle a"
+      },
+      {
+       "en": "I haven’t got, she hasn’t got",
+       "fr": "je n’ai pas, elle n’a pas"
+      },
+      {
+       "en": "Have you got? Has she got?",
+       "fr": "as-tu ? a-t-elle ?"
+      },
+      {
+       "en": "I have, she has",
+       "fr": "j’ai, elle a"
+      },
+      {
+       "en": "I don’t have, she doesn’t have",
+       "fr": "je n’ai pas, elle n’a pas"
+      },
+      {
+       "en": "Do you have? Does she have?",
+       "fr": "as-tu ? a-t-elle ?"
+      }
+     ]
+    },
+    {
+     "texte": "Have pour une activité.",
+     "formes": [
+      {
+       "en": "have breakfast, have lunch",
+       "fr": "prendre le petit déjeuner, déjeuner"
+      },
+      {
+       "en": "have a drink",
+       "fr": "boire un verre"
+      },
+      {
+       "en": "have a shower",
+       "fr": "prendre une douche"
+      },
+      {
+       "en": "have a party",
+       "fr": "faire une fête"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ne mélange pas les deux : *Have you got a car?* ou *Do you have a car?*, jamais *~Do you have got a car?*",
+    "*She’s got* vient de *she has got*, pas de *she is*.",
+    "La faim, la soif et l’âge se disent avec *be* : *I’m hungry*, *I’m twenty*. Voir la fiche G01.",
+    "Pour une activité, pas de *got* : *I have breakfast at eight*, jamais *~I’ve got breakfast at eight*.",
+    "Au passé, on dit surtout *had* : *I had a car*."
+   ],
+   "exemples": [
+    {
+     "source": "N16-S02",
+     "cible": {
+      "en": "I've got a big problem",
+      "fr": "J'ai un gros problème"
+     },
+     "commentaire": "Have got, contracté : I’ve got.",
+     "en": "I've got a big problem.",
+     "fr": "J'ai un gros problème."
+    },
+    {
+     "source": "N88-T02",
+     "cible": {
+      "en": "He's got a part-time job",
+      "fr": "Il a un emploi à temps partiel"
+     },
+     "commentaire": "He’s got : he has got.",
+     "en": "He's got a part-time job in a library.",
+     "fr": "Il a un emploi à temps partiel dans une bibliothèque."
+    },
+    {
+     "source": "N20-S01",
+     "cible": {
+      "en": "Have you got any change?",
+      "fr": "Avez-vous de la monnaie ?"
+     },
+     "commentaire": "Have passe devant le sujet ; pas de do.",
+     "en": "Have you got any change?",
+     "fr": "Avez-vous de la monnaie ?"
+    },
+    {
+     "source": "N28-S07",
+     "cible": {
+      "en": "I haven't got a coat",
+      "fr": "je n'ai pas de manteau"
+     },
+     "commentaire": "Négation de have got.",
+     "en": "And I haven't got a coat.",
+     "fr": "Et je n'ai pas de manteau."
+    },
+    {
+     "source": "N24-T02",
+     "cible": {
+      "en": "He doesn't have a coat",
+      "fr": "Il n'a pas de manteau"
+     },
+     "commentaire": "Même sens, avec have seul : doesn’t.",
+     "en": "He doesn't have a coat.",
+     "fr": "Il n'a pas de manteau."
+    },
+    {
+     "source": "N48-S07",
+     "cible": {
+      "en": "Do you have any flights to Edinburgh?",
+      "fr": "Avez-vous des vols pour Édimbourg ?"
+     },
+     "commentaire": "Have seul : question avec do.",
+     "en": "Do you have any flights to Edinburgh?",
+     "fr": "Avez-vous des vols pour Édimbourg ?"
+    },
+    {
+     "source": "N71-T03",
+     "cible": {
+      "en": "He has a headache",
+      "fr": "Il a mal à la tête"
+     },
+     "commentaire": "Un mal se dit avec have.",
+     "en": "He has a headache and a bad toothache.",
+     "fr": "Il a mal à la tête et une rage de dents."
+    },
+    {
+     "source": "N29-S07",
+     "cible": {
+      "en": "I have breakfast in bed",
+      "fr": "Je prends mon petit déjeuner au lit"
+     },
+     "commentaire": "Activité : have, sans got.",
+     "en": "Yes I do. I have breakfast in bed on Sundays.",
+     "fr": "Mais si. Je prends mon petit déjeuner au lit le dimanche."
+    },
+    {
+     "source": "N94-T01",
+     "cible": {
+      "en": "You can have a drink",
+      "fr": "Tu peux boire un verre"
+     },
+     "commentaire": "Have signifie ici « boire ».",
+     "en": "You can have a drink but lay the table first.",
+     "fr": "Tu peux boire un verre, mais mets la table d'abord."
+    },
+    {
+     "source": "N39-S01",
+     "cible": {
+      "en": "I'm having a great time",
+      "fr": "Je passe un super moment"
+     },
+     "commentaire": "Activité en cours : la forme en -ing est possible.",
+     "en": "Hi everyone. I'm having a great time in Bermuda.",
+     "fr": "Salut tout le monde. Je passe un super moment aux Bermudes."
+    },
+    {
+     "source": "N85-T02",
+     "cible": {
+      "en": "We've got to finish",
+      "fr": "Nous devons finir"
+     },
+     "commentaire": "Have got to : obligation.",
+     "en": "We've got to finish the job before this evening.",
+     "fr": "Nous devons finir le travail avant ce soir."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quelle question est correcte ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "Do you have got a car?",
+       "fr": "forme incorrecte : mélange des deux systèmes"
+      },
+      {
+       "id": "choix-2",
+       "en": "Have you got a car?",
+       "fr": "As-tu une voiture ?"
+      },
+      {
+       "id": "choix-3",
+       "en": "Are you got a car?",
+       "fr": "forme incorrecte : il faut have"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Have got forme sa question en plaçant have devant le sujet.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Nous déjeunons à une heure » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "We’ve got lunch at one.",
+       "fr": "forme inadaptée : have got exprime la possession"
+      },
+      {
+       "id": "choix-2",
+       "en": "We are lunch at one.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "en": "We have lunch at one.",
+       "fr": "Nous déjeunons à une heure."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Pour un repas, have sans got.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Que signifie ’s dans « She’s got a cat » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "has",
+       "fr": "elle a : she has got"
+      },
+      {
+       "id": "choix-2",
+       "en": "is",
+       "fr": "elle est : ne convient pas devant got a cat"
+      },
+      {
+       "id": "choix-3",
+       "en": "was",
+       "fr": "elle était : ne se contracte pas ainsi"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Devant got, ’s est la contraction de has.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0641",
+     "mot": "have",
+     "fr": "avoir ; prendre (un repas, une boisson)"
+    },
+    {
+     "id": "vocab-0594",
+     "mot": "get",
+     "fr": "obtenir, recevoir ; devenir ; arriver"
+    },
+    {
+     "id": "vocab-0179",
+     "mot": "breakfast",
+     "fr": "petit déjeuner"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Have got and have",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-got",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Have",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/have",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01",
+    "G02",
+    "G03",
+    "G10"
+   ],
+   "pour_aller_plus_loin": "Pour some et any après have got, voir la fiche G10 ; pour la forme en -ing, la fiche G15.",
+   "synthese": {
+    "reperes": [
+     "Posséder : have got, ou have avec do.",
+     "Repas et activités : have sans got, et avec do."
+    ],
+    "lignes": [
+     {
+      "usage": "Posséder",
+      "exemple": {
+       "en": "I’ve got a problem.",
+       "fr": "J’ai un problème."
+      }
+     },
+     {
+      "usage": "Interroger",
+      "exemple": {
+       "en": "Have you got any change?",
+       "fr": "As-tu de la monnaie ?"
+      }
+     },
+     {
+      "usage": "Nier",
+      "exemple": {
+       "en": "He doesn’t have a coat.",
+       "fr": "Il n’a pas de manteau."
+      }
+     },
+     {
+      "usage": "Repas",
+      "exemple": {
+       "en": "I have breakfast in bed.",
+       "fr": "Je prends mon petit déjeuner au lit."
+      }
+     },
+     {
+      "usage": "Moment vécu",
+      "exemple": {
+       "en": "I’m having a great time.",
+       "fr": "Je passe un super moment."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N16",
+    "N88",
+    "N20",
+    "N28",
+    "N24",
+    "N48",
+    "N71",
+    "N29",
+    "N94",
+    "N39",
+    "N85"
+   ]
+  },
+  {
+   "id": "G15",
+   "ordre": 15,
+   "titre": "Be + -ing : ce qui se passe en ce moment",
+   "famille": "Le présent",
+   "niveau": "débutant",
+   "objectif": "Décrire une action en cours ou une situation provisoire.",
+   "explication": [
+    {
+     "titre": "La forme",
+     "points": [
+      "*be* au présent, puis le verbe en *~-ing* : *I’m looking for a bank*, *they’re having a party*.",
+      "Il faut les deux : *~I looking* et *~I am look* sont incorrects."
+     ]
+    },
+    {
+     "titre": "Pour une action en cours",
+     "points": [
+      "Ce qu’on fait au moment où l’on parle : *I’m checking for you*.",
+      "Le français dit « je vérifie » ou « je suis en train de vérifier »."
+     ]
+    },
+    {
+     "titre": "Pour une situation provisoire",
+     "points": [
+      "Ce qui est vrai en ce moment, mais pas forcément à la seconde même : *I’m not working at the moment*."
+     ]
+    },
+    {
+     "titre": "Question et négation",
+     "points": [
+      "Comme toujours avec *be* : on l’inverse, ou on ajoute *not*. *What are you doing?*, *You’re not wearing your belt*."
+     ]
+    },
+    {
+     "titre": "Les verbes qui n’aiment pas cette forme",
+     "points": [
+      "*know*, *want*, *like*, *understand* ou *believe* décrivent un état : on dit *I know*, jamais *~I’m knowing*."
+     ]
+    }
+   ],
+   "constructions": [
+    {
+     "en": "What are you doing these days?",
+     "fr": "Qu’est-ce que tu fais ces temps-ci ? La question porte sur une période, pas sur la seconde."
+    },
+    {
+     "en": "You’re joking!",
+     "fr": "Tu plaisantes ! L’expression est toujours à cette forme."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les trois formes.",
+     "formes": [
+      {
+       "en": "I’m working, he’s working, we’re working",
+       "fr": "affirmation"
+      },
+      {
+       "en": "I’m not working, he isn’t working",
+       "fr": "négation"
+      },
+      {
+       "en": "Are you working? Is he working?",
+       "fr": "question"
+      }
+     ]
+    },
+    {
+     "texte": "L’orthographe de -ing.",
+     "formes": [
+      {
+       "en": "look, looking",
+       "fr": "cas général"
+      },
+      {
+       "en": "arrive, arriving",
+       "fr": "le e final tombe"
+      },
+      {
+       "en": "get, getting",
+       "fr": "une voyelle + une consonne : on double"
+      },
+      {
+       "en": "travel, travelling",
+       "fr": "l doublé, en anglais britannique"
+      },
+      {
+       "en": "lie, lying",
+       "fr": "-ie devient -y"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "N’oublie pas *be* : *she’s working*, jamais *~she working*.",
+    "Ne l’emploie pas pour une habitude : *I work every day*, jamais *~I’m working every day*.",
+    "*What are you doing?* porte sur le moment ; *What do you do?* demande le métier.",
+    "La même forme peut annoncer un projet déjà fixé : *he’s arriving this afternoon*, « il arrive cet après-midi ».",
+    "Un nom en *~-ing* n’est pas toujours cette forme : *I like skiing*, « j’aime le ski »."
+   ],
+   "exemples": [
+    {
+     "source": "N42-S02",
+     "cible": {
+      "en": "I'm looking for a bank",
+      "fr": "Je cherche une banque"
+     },
+     "commentaire": "Action en cours au moment où l’on parle.",
+     "en": "I'm looking for a bank.",
+     "fr": "Je cherche une banque."
+    },
+    {
+     "source": "N40-S01",
+     "cible": {
+      "en": "We're following the bank robber",
+      "fr": "Nous suivons le braqueur"
+     },
+     "commentaire": "We are + following.",
+     "en": "We're following the bank robber, sergeant.",
+     "fr": "Nous suivons le braqueur, chef."
+    },
+    {
+     "source": "N62-S07",
+     "cible": {
+      "en": "I'm checking for you",
+      "fr": "Je vérifie pour vous"
+     },
+     "commentaire": "En train de se faire.",
+     "en": "Bear with me. I'm checking for you.",
+     "fr": "Un instant, s'il vous plaît. Je vérifie pour vous."
+    },
+    {
+     "source": "N40-S07",
+     "cible": {
+      "en": "I'm wearing my uniform",
+      "fr": "je porte mon uniforme"
+     },
+     "commentaire": "Ce qu’on porte en ce moment.",
+     "en": "It must be because I'm wearing my uniform.",
+     "fr": "Ça doit être parce que je porte mon uniforme."
+    },
+    {
+     "source": "N37-S02",
+     "cible": {
+      "en": "What are you doing these days?",
+      "fr": "Qu'est-ce que tu fais ces temps-ci ?"
+     },
+     "commentaire": "Période actuelle : these days.",
+     "en": "What are you doing these days?",
+     "fr": "Qu'est-ce que tu fais ces temps-ci ?"
+    },
+    {
+     "source": "N37-S05",
+     "cible": {
+      "en": "I'm not working at the moment",
+      "fr": "Je ne travaille pas en ce moment"
+     },
+     "commentaire": "Situation provisoire, à la forme négative.",
+     "en": "I'm not working at the moment, as usual.",
+     "fr": "Je ne travaille pas en ce moment, comme d'habitude."
+    },
+    {
+     "source": "N97-S04",
+     "cible": {
+      "en": "you're not wearing your seat belt",
+      "fr": "vous ne portez pas votre ceinture de sécurité"
+     },
+     "commentaire": "Not vient après be.",
+     "en": "What's more, sir, you're not wearing your seat belt.",
+     "fr": "De plus, monsieur, vous ne portez pas votre ceinture de sécurité."
+    },
+    {
+     "source": "N57-T04",
+     "cible": {
+      "en": "Is he still working at ComSys?",
+      "fr": "Il travaille toujours chez ComSys ?"
+     },
+     "commentaire": "Is passe devant le sujet.",
+     "en": "Is he still working at ComSys? - Of course he is.",
+     "fr": "Il travaille toujours chez ComSys ? - Bien sûr que oui."
+    },
+    {
+     "source": "N39-S03",
+     "cible": {
+      "en": "I'm lying on a beach",
+      "fr": "Je suis allongé sur une plage"
+     },
+     "commentaire": "Lie devient lying.",
+     "en": "I'm lying on a beach drinking a gin and tonic",
+     "fr": "Je suis allongé sur une plage à boire un gin tonic"
+    },
+    {
+     "source": "N102-T04",
+     "cible": {
+      "en": "They're wandering around London",
+      "fr": "Ils se baladent dans Londres"
+     },
+     "commentaire": "Action en cours.",
+     "en": "I wonder where they are. - They're wandering around London.",
+     "fr": "Je me demande où ils sont. - Ils se baladent dans Londres."
+    },
+    {
+     "source": "N41-S01",
+     "cible": {
+      "en": "is arriving from Texas this afternoon",
+      "fr": "arrive du Texas cet après-midi"
+     },
+     "commentaire": "Projet fixé : sens futur.",
+     "en": "Cathy, Mike's brother is arriving from Texas this afternoon.",
+     "fr": "Cathy, le frère de Mike arrive du Texas cet après-midi."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "On te téléphone pendant que tu cuisines. Que dis-tu ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I cook.",
+       "fr": "Je cuisine (d’habitude)."
+      },
+      {
+       "id": "choix-2",
+       "en": "I’m cooking.",
+       "fr": "Je cuisine, je suis en train de cuisiner."
+      },
+      {
+       "id": "choix-3",
+       "en": "I cooking.",
+       "fr": "forme incorrecte : il manque am"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "L’action est en cours : be + -ing.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle phrase est correcte ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "I know the answer.",
+       "fr": "Je connais la réponse."
+      },
+      {
+       "id": "choix-2",
+       "en": "I’m knowing the answer.",
+       "fr": "forme incorrecte : know décrit un état"
+      },
+      {
+       "id": "choix-3",
+       "en": "I know am the answer.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Know ne se met pas à la forme en -ing.",
+     "origine": "exercice créé pour cette fiche"
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander « Qu’est-ce qu’elle porte (en ce moment) ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "en": "What does she wearing?",
+       "fr": "forme incorrecte : does ne va pas avec -ing"
+      },
+      {
+       "id": "choix-2",
+       "en": "What she is wearing?",
+       "fr": "forme incorrecte : il faut inverser"
+      },
+      {
+       "id": "choix-3",
+       "en": "What is she wearing?",
+       "fr": "Qu’est-ce qu’elle porte ?"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "On place is devant le sujet, puis le verbe en -ing.",
+     "origine": "exercice créé pour cette fiche"
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0111",
+     "mot": "be",
+     "fr": "être"
+    },
+    {
+     "id": "vocab-0835",
+     "mot": "look",
+     "fr": "regarder ; avoir l'air"
+    },
+    {
+     "id": "vocab-1597",
+     "mot": "wear",
+     "fr": "porter (un vêtement)"
+    },
+    {
+     "id": "vocab-1648",
+     "mot": "work",
+     "fr": "travailler ; fonctionner"
+    },
+    {
+     "id": "vocab-0908",
+     "mot": "moment",
+     "fr": "moment"
+    },
+    {
+     "id": "vocab-0980",
+     "mot": "now",
+     "fr": "maintenant"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present continuous (I am working)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working",
+     "consulte_le": "2026-12-19"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present simple or present continuous?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous",
+     "consulte_le": "2026-12-19"
+    }
+   ],
+   "prerequis": [
+    "G01",
+    "G02",
+    "G12"
+   ],
+   "pour_aller_plus_loin": "Pour l’habitude et les faits durables, voir la fiche G12.",
+   "synthese": {
+    "reperes": [
+     "Am, is ou are + verbe en -ing.",
+     "Action en cours ou situation provisoire ; pas d’habitude, pas de verbe d’état."
+    ],
+    "lignes": [
+     {
+      "usage": "En cours",
+      "exemple": {
+       "en": "I’m looking for a bank.",
+       "fr": "Je cherche une banque."
+      }
+     },
+     {
+      "usage": "Provisoire",
+      "exemple": {
+       "en": "I’m not working at the moment.",
+       "fr": "Je ne travaille pas en ce moment."
+      }
+     },
+     {
+      "usage": "Question",
+      "exemple": {
+       "en": "What are you doing?",
+       "fr": "Qu’est-ce que tu fais ?"
+      }
+     },
+     {
+      "usage": "Projet fixé",
+      "exemple": {
+       "en": "He’s arriving this afternoon.",
+       "fr": "Il arrive cet après-midi."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N42",
+    "N40",
+    "N62",
+    "N37",
+    "N97",
+    "N57",
+    "N39",
+    "N102",
+    "N41"
+   ]
+  }
+ ],
+ "comparaison_francais": {
+  "titre": "L’anglais quand on parle français",
+  "accroche": "Ce qui marche comme en français, les pièges, et ce qui est vraiment nouveau.",
+  "description": "Une vue d’ensemble pour s’appuyer sur le français là où il aide, et se méfier de lui là où il trompe.",
+  "en_bref": [
+   "L’anglais est une langue germanique, cousine de l’allemand et du néerlandais. Mais après la conquête normande de 1066, il a emprunté énormément de mots au français : un francophone en reconnaît donc beaucoup dès le premier jour.",
+   "Autre bonne nouvelle : les noms n’ont pas de genre, l’adjectif ne s’accorde pas, et la conjugaison est très légère (*I work, you work, he works*).",
+   "La difficulté est ailleurs : dans les petits mots qui construisent la phrase (*do*, *be*, *have*), dans le choix des temps, et dans une prononciation que l’orthographe ne permet pas toujours de deviner."
+  ],
+  "groupes": [
+   {
+    "symbole": "✅",
+    "titre": "Pareil",
+    "texte": "on peut s’appuyer sur le français."
+   },
+   {
+    "symbole": "⚠️",
+    "titre": "Proche, mais piégeux",
+    "texte": "ça ressemble, mais la règle diffère."
+   },
+   {
+    "symbole": "🆕",
+    "titre": "Nouveau",
+    "texte": "n’existe pas en français, ou pas sous cette forme."
+   }
+  ],
+  "pareil": [
+   {
+    "texte": "L’ordre de base : sujet, verbe, complément.",
+    "fiches": [
+     "G01",
+     "G12"
+    ]
+   },
+   {
+    "texte": "L’inversion avec « être » : « Êtes-vous prêt ? », *Are you ready?*",
+    "fiches": [
+     "G02"
+    ]
+   },
+   {
+    "texte": "Le pluriel écrit en *~s*, dans la grande majorité des cas. Mais en anglais, ce *~s* s’entend.",
+    "fiches": [
+     "G06"
+    ]
+   },
+   {
+    "texte": "Le possessif devant le nom, sans article : « ma voiture », *my car*.",
+    "fiches": [
+     "G08"
+    ]
+   },
+   {
+    "texte": "« Aller » + infinitif pour un futur déjà prévu : « il va pleuvoir », *it’s going to rain*.",
+    "fiches": [
+     "G31"
+    ]
+   },
+   {
+    "texte": "Le plus-que-parfait, avec l’auxiliaire « avoir » au passé : « j’avais fini », *I had finished*.",
+    "fiches": [
+     "G29"
+    ]
+   },
+   {
+    "texte": "Le passif avec « être » + participe : « elle a été fondée », *it was founded*.",
+    "fiches": [
+     "G40"
+    ]
+   },
+   {
+    "texte": "Les temps de l’hypothèse : « si j’avais un garage, j’achèterais… », *if I had a garage, I would buy…*",
+    "fiches": [
+     "G42"
+    ]
+   },
+   {
+    "texte": "« Plus… que » avec un adjectif long : *more ambitious than*. Les adjectifs courts prennent *~-er* : *bigger than*.",
+    "fiches": [
+     "G37"
+    ]
+   }
+  ],
+  "pieges_themes": [
+   {
+    "titre": "Le nom et la phrase",
+    "pieges": [
+     {
+      "fr": "« j’ai faim », « j’ai de la chance »",
+      "en": "*I’m hungry*, *I’m lucky*",
+      "regle": "La faim, la soif, la chance, l’âge se disent avec *be*, pas avec *have* : *I’m thirsty*, *How old are you?*",
+      "fiche": "G01",
+      "exemple": {
+       "en": "I'm really hungry",
+       "fr": "J'ai vraiment faim",
+       "source": "N15-S06"
+      }
+     },
+     {
+      "fr": "« une robe bleue »",
+      "en": "*a blue dress*",
+      "regle": "L’adjectif se place devant le nom et ne s’accorde jamais : *two blue dresses*.",
+      "fiche": "G06",
+      "exemple": {
+       "en": "the pretty girl in the blue dress",
+       "fr": "la jolie fille en robe bleue",
+       "source": "N8-T04"
+      }
+     },
+     {
+      "fr": "« l’argent n’achète pas tout »",
+      "en": "*money can’t buy everything*",
+      "regle": "Pour parler en général, pas d’article : ni devant un nom indénombrable, ni devant un pluriel.",
+      "fiche": "G05",
+      "exemple": {
+       "en": "Money can't buy everything",
+       "fr": "L'argent n'achète pas tout",
+       "source": "N65-S08"
+      }
+     },
+     {
+      "fr": "« des conseils », « des informations »",
+      "en": "*some advice*, *some information*",
+      "regle": "Certains noms ne se comptent pas en anglais : ni *a*, ni *~s* au pluriel.",
+      "fiche": "G06",
+      "exemple": {
+       "en": "we need some advice",
+       "fr": "nous avons besoin de conseils",
+       "source": "N96-S02"
+      }
+     },
+     {
+      "fr": "« son père »",
+      "en": "*his father* ou *her father*",
+      "regle": "Le possessif s’accorde avec le possesseur, pas avec la chose possédée : *his* pour un homme, *her* pour une femme.",
+      "fiche": "G08",
+      "exemple": {
+       "en": "her father",
+       "fr": "son père",
+       "source": "N92-T04"
+      }
+     },
+     {
+      "fr": "« il aime beaucoup son travail »",
+      "en": "*he likes his job very much*",
+      "regle": "On ne sépare pas le verbe de son complément : l’adverbe passe après.",
+      "fiche": "G13",
+      "exemple": {
+       "en": "He likes his job very much",
+       "fr": "Il aime beaucoup son travail",
+       "source": "N22-S06"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Les temps",
+    "pieges": [
+     {
+      "fr": "« j’ai perdu un pull la semaine dernière »",
+      "en": "*I lost a sweater last week*",
+      "regle": "Le passé composé français a deux traductions. Avec un moment passé précis (*yesterday*, *last week*), c’est le prétérit, jamais *I have lost*.",
+      "fiche": "G27",
+      "exemple": {
+       "en": "I lost a blue sweater last week",
+       "fr": "J'ai perdu un pull bleu la semaine dernière",
+       "source": "N100-T04"
+      }
+     },
+     {
+      "fr": "« je conduis depuis deux heures »",
+      "en": "*I’ve been driving for two hours*",
+      "regle": "Pour une action qui dure encore, l’anglais n’emploie pas le présent mais *have been* + *~-ing*. « Depuis » se dit *for* devant une durée, *since* devant un point de départ.",
+      "fiche": "G28",
+      "exemple": {
+       "en": "I've been driving for two hours",
+       "fr": "je conduis depuis deux heures",
+       "source": "N85-S05"
+      }
+     },
+     {
+      "fr": "« il y a un an »",
+      "en": "*a year ago*",
+      "regle": "« Il y a » suivi d’une durée se dit *ago*, placé après elle, avec le prétérit. *There is* ne convient pas.",
+      "fiche": "G27",
+      "exemple": {
+       "en": "She left London a year ago",
+       "fr": "Elle a quitté Londres il y a un an",
+       "source": "N88-S03"
+      }
+     },
+     {
+      "fr": "« je viens de me rendre compte »",
+      "en": "*I’ve just realised*",
+      "regle": "« Venir de » se dit avec *have just* et le participe passé.",
+      "fiche": "G26",
+      "exemple": {
+       "en": "I've just realised",
+       "fr": "Je viens de me rendre compte",
+       "source": "N89-S01"
+      }
+     },
+     {
+      "fr": "« dès qu’il descendra »",
+      "en": "*as soon as he gets off*",
+      "regle": "Après *when*, *as soon as*, *until*, l’anglais met le présent là où le français met le futur.",
+      "fiche": "G47",
+      "exemple": {
+       "en": "as soon as he gets off the plane",
+       "fr": "dès qu'il descendra de l'avion",
+       "source": "N41-S04"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Les verbes et leur construction",
+    "pieges": [
+     {
+      "fr": "« je veux que tu mettes la table »",
+      "en": "*I want you to lay the table*",
+      "regle": "Pas de « que » après *want* : on dit « je veux toi mettre », avec *to* + verbe.",
+      "fiche": "G45",
+      "exemple": {
+       "en": "I want you to lay the table first",
+       "fr": "Je veux que tu mettes la table d'abord",
+       "source": "N94-S08"
+      }
+     },
+     {
+      "fr": "« j’aime acquérir »",
+      "en": "*I enjoy learning*",
+      "regle": "Après certains verbes (*enjoy*, *stop*, *mind*), le second verbe prend *~-ing* ; après d’autres (*want*, *hope*), il prend *to*.",
+      "fiche": "G39",
+      "exemple": {
+       "en": "I enjoy learning new skills",
+       "fr": "J'aime acquérir de nouvelles compétences",
+       "source": "N81-S07"
+      }
+     },
+     {
+      "fr": "« elle savait jouer de la guitare »",
+      "en": "*she could play the guitar*",
+      "regle": "« Savoir faire » se dit avec *can*, au passé *could*. *Know* s’emploie pour une connaissance.",
+      "fiche": "G32",
+      "exemple": {
+       "en": "She could play the guitar",
+       "fr": "Elle savait jouer de la guitare",
+       "source": "N66-T03"
+      }
+     },
+     {
+      "fr": "« Londres ne me manque pas »",
+      "en": "*I don’t miss London*",
+      "regle": "La construction s’inverse : la personne qui ressent le manque est le sujet.",
+      "fiche": null,
+      "exemple": {
+       "en": "I don't miss London",
+       "fr": "Londres ne me manque pas",
+       "source": "N87-S06"
+      }
+     },
+     {
+      "fr": "« je cherche une banque »",
+      "en": "*I’m looking for a bank*",
+      "regle": "Certains verbes ont une préposition en anglais et pas en français : *look for* (chercher), *wait for* (attendre), *listen to* (écouter).",
+      "fiche": "prepositions",
+      "exemple": {
+       "en": "I'm looking for a bank",
+       "fr": "je cherche une banque",
+       "source": "N36-S01"
+      }
+     },
+     {
+      "fr": "« tu sais ce qu’on dit »",
+      "en": "*you know what they say*",
+      "regle": "« On » n’a pas d’équivalent unique : *they* ou *people* pour les gens, *you* pour tout le monde, *we* pour « nous », ou bien le passif.",
+      "fiche": "G40",
+      "exemple": {
+       "en": "you know what they say",
+       "fr": "tu sais ce qu'on dit",
+       "source": "N108-S13"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Les faux amis",
+    "pieges": [
+     {
+      "fr": "« actuellement »",
+      "en": "*at the moment*, *currently*",
+      "regle": "*Actually* signifie « en fait », « à vrai dire ».",
+      "fiche": null,
+      "exemple": {
+       "en": "Actually, we haven't got much time",
+       "fr": "En fait, nous n'avons pas beaucoup de temps",
+       "source": "N31-T02"
+      }
+     },
+     {
+      "fr": "« éventuellement »",
+      "en": "*possibly*",
+      "regle": "*Eventually* signifie « finalement », « en fin de compte ».",
+      "fiche": null,
+      "exemple": {
+       "en": "they eventually arrived",
+       "fr": "ils ont fini par arriver",
+       "source": "N101-S03"
+      }
+     },
+     {
+      "fr": "« passer un examen »",
+      "en": "*take an exam*",
+      "regle": "*Pass an exam* signifie le réussir.",
+      "fiche": null,
+      "exemple": {
+       "en": "My daughter took her driving test",
+       "fr": "Ma fille a passé son permis de conduire",
+       "source": "N68-T02"
+      }
+     },
+     {
+      "fr": "« une journée »",
+      "en": "*a day*",
+      "regle": "*A journey* est un trajet, un voyage.",
+      "fiche": null,
+      "exemple": {
+       "en": "The journey was very long",
+       "fr": "Le trajet était très long",
+       "source": "N61-T03"
+      }
+     }
+    ]
+   }
+  ],
+  "nouveau": [
+   {
+    "texte": "*Do* sert à poser une question et à nier, avec presque tous les verbes : *do you like?*, *I don’t know*. Il ne se traduit pas.",
+    "fiches": [
+     "G02",
+     "G03"
+    ],
+    "exemple": {
+     "en": "do you like skiing?",
+     "fr": "tu aimes le ski ?",
+     "source": "N30-T01"
+    }
+   },
+   {
+    "texte": "Deux présents : *I work* pour une habitude ou un fait, *I’m working* pour ce qui est en cours. Le français dit « je travaille » dans les deux cas.",
+    "fiches": [
+     "G15",
+     "G16"
+    ],
+    "exemple": {
+     "en": "I'm not working at the moment",
+     "fr": "Je ne travaille pas en ce moment",
+     "source": "N37-S05"
+    }
+   },
+   {
+    "texte": "Les modaux (*can*, *must*, *should*, *will*…) n’ont jamais de *~s* et sont suivis du verbe sans *to* : *he should leave*.",
+    "fiches": [
+     "G30",
+     "G32",
+     "G33",
+     "G34"
+    ],
+    "exemple": {
+     "en": "We really should leave",
+     "fr": "Nous devrions vraiment partir",
+     "source": "N72-T01"
+    }
+   },
+   {
+    "texte": "Le génitif *~’s* met le possesseur en premier, à l’inverse du français.",
+    "fiches": [
+     "G09"
+    ],
+    "exemple": {
+     "en": "Kate's car",
+     "fr": "la voiture de Kate",
+     "source": "N49-S09"
+    }
+   },
+   {
+    "texte": "Deux noms peuvent se suivre sans préposition. Le plus important vient en dernier : on lit à l’envers du français.",
+    "fiches": [
+     "G09"
+    ],
+    "exemple": {
+     "en": "the car keys",
+     "fr": "les clés de la voiture",
+     "source": "N24-S01"
+    }
+   },
+   {
+    "texte": "Une préposition peut se retrouver seule à la fin : *Where are you from?*, « d’où êtes-vous ? »",
+    "fiches": [
+     "G02",
+     "G20"
+    ],
+    "exemple": {
+     "en": "the girl that you went to university with",
+     "fr": "la fille avec qui tu es allée à l'université",
+     "source": "N90-S09"
+    }
+   },
+   {
+    "texte": "Un petit mot après le verbe peut en changer tout le sens : *give*, « donner », mais *give up*, « abandonner ».",
+    "fiches": [],
+    "exemple": {
+     "en": "She gave up her job",
+     "fr": "Elle a quitté son travail",
+     "source": "N95-T05"
+    }
+   },
+   {
+    "texte": "« N’est-ce pas ? » change à chaque phrase, car il reprend l’auxiliaire et le sujet : *isn’t it?*, *don’t you?*",
+    "fiches": [
+     "G41"
+    ],
+    "exemple": {
+     "en": "It's too small, isn't it?",
+     "fr": "C'est trop petit, n'est-ce pas ?",
+     "source": "N6-S05"
+    }
+   }
+  ],
+  "prononciation": {
+   "intro": "Ce n’est pas de la grammaire, mais c’est souvent ce qui gêne le plus un francophone. Touche ce qui est en vert pour l’entendre.",
+   "points": [
+    "L’orthographe ne suffit pas pour prononcer : *though*, *through*, *cough* et *enough* s’écrivent avec les mêmes lettres *~ough*, et se disent de quatre façons.",
+    "Dans un mot de plusieurs syllabes, l’une est nettement plus forte, et sa place s’apprend avec le mot : *TAble|table*, *hoTEL|hotel*. Les autres s’affaiblissent, souvent en un « e » très bref, comme le premier *~a* de *again*.",
+    "*~th* se prononce avec la langue entre les dents : sourd dans *think*, sonore dans *this*. Ce n’est ni « s » ni « z ».",
+    "Le *~h* s’entend, dans un souffle : *house*, *hungry*. Quelques mots font exception : *hour*, *honest*.",
+    "Le *~i* bref et le *~i* long distinguent des mots : *ship* (bateau) et *sheep* (mouton), *sit* (être assis) et *seat* (siège).",
+    "Dans la prononciation britannique standard, le *~r* ne s’entend que devant une voyelle : il est muet dans *car* et dans *work*.",
+    "Les terminaisons s’entendent. Le *~s* se dit « s » (*books*), « z » (*keys*) ou « iz » (*watches*) ; *~-ed* se dit « t » (*worked*), « d » (*lived*) ou « id » (*wanted*).",
+    "À l’écrit, les jours, les mois, les langues et les nationalités prennent une majuscule : *Monday*, *March*, *English*. *I*, « je », aussi.",
+    "L’orthographe de ce carnet est britannique : *colour*, *centre*, *travelling*, là où l’américain écrit *color*, *center*, *traveling*."
+   ]
+  },
+  "commencer": {
+   "intro": "Les fiches sont rangées par thème. Cet ordre de lecture est une suggestion : il place d’abord ce qui sert le plus, et ce qui trompe le plus un francophone.",
+   "etapes": [
+    {
+     "titre": "1. Se débrouiller",
+     "texte": "Se présenter, poser une question, nier ; le nom, l’article et le possessif ; les deux présents et l’impératif.",
+     "fiches": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G08",
+      "G12",
+      "G15",
+      "G16",
+      "G17"
+     ]
+    },
+    {
+     "titre": "2. Raconter et demander",
+     "texte": "Le prétérit et le present perfect ; le futur ; *can*, *must*, *should* et *would like* ; comparer.",
+     "fiches": [
+      "G21",
+      "G22",
+      "G23",
+      "G26",
+      "G27",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G36",
+      "G37"
+     ]
+    },
+    {
+     "titre": "3. Nuancer",
+     "texte": "Les relatives, la durée (*I’ve been working*), le choix entre *to do* et *doing*, le passif ; l’hypothèse, le discours rapporté et *want someone to*.",
+     "fiches": [
+      "G20",
+      "G28",
+      "G29",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G44",
+      "G45",
+      "G47"
+     ]
+    }
+   ]
+  },
+  "avertissement": "Les exemples viennent des leçons. Ces explications n’ont pas été relues par un linguiste.",
+  "sources": [
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Past simple or present perfect?",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — For or since?",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/for-since",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Ago",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/ago",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — As soon as",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-soon-as",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Want",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/want",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Enjoy",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/enjoy",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Adverbs and adverb phrases: position",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/adverbs-and-adverb-phrases-position",
+    "consulte_le": "2026-12-19"
+   },
+   {
+    "organisme": "Cambridge Dictionary",
+    "titre": "English Grammar Today — Actual and actually",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/actual-actually",
+    "consulte_le": "2026-12-19"
+   }
+  ]
+ }
+}

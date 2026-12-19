@@ -1,0 +1,295 @@
+/* Atelier — lot 1 : choix de l’activité, réglages communs, activité Traduire. */
+.atelier{max-width:1050px;margin:auto}
+.atelier .panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:0 0 18px}
+.atelier h2{font:24px/1.3 Georgia,serif;margin:0 0 16px}
+.atelier .panel.atelier-setup{padding:24px 26px 26px}
+/* Couleurs pastel propres à chaque activité. */
+.atelier-traduire{--act:#e4ede0;--act-strong:#52664d;--act-soft:#f3f7f1}
+.atelier-mots{--act:#deebf2;--act-strong:#3f6577;--act-soft:#f1f7fa}
+.atelier-ecouter{--act:#ebe4f3;--act-strong:#665683;--act-soft:#f7f3fa}
+.atelier-grammaire{--act:#f3e8d3;--act-strong:#80632f;--act-soft:#fbf6ec}
+.atelier-setup.is-traduire{--act:#e4ede0;--act-strong:#52664d;--act-soft:#f3f7f1}
+.atelier-setup.is-mots{--act:#deebf2;--act-strong:#3f6577;--act-soft:#f1f7fa}
+.atelier-setup.is-ecouter{--act:#ebe4f3;--act-strong:#665683;--act-soft:#f7f3fa}
+.atelier-setup.is-grammaire{--act:#f3e8d3;--act-strong:#80632f;--act-soft:#fbf6ec}
+/* Charte des Réglages (3 décembre 2026, demande de CilMac) : cartes d’activité légères, bande de couleur
+   à gauche pour celle choisie ; puis trois accordéons à ligne de titre teintée, sans panneau englobant. */
+.atelier-setup{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.atelier-tab{position:relative;display:block;padding:12px 16px 14px;border-radius:14px;background:var(--act-soft);border:1px solid var(--act-line,var(--line));cursor:pointer;min-width:0;transition:background .15s,box-shadow .15s}
+.atelier-tab input{position:absolute;opacity:0;pointer-events:none}
+.atelier-tab-title{display:block;font:21px/1.25 Georgia,serif;color:var(--act-strong)}
+.atelier-tab-text{display:block;font-size:14px;color:var(--muted);margin-top:3px}
+.atelier-tab:hover{background:var(--act)}
+.atelier-tab{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier-tab:has(input:checked){background:var(--act);box-shadow:inset 6px 0 0 var(--act-strong);padding-left:22px}
+.atelier-tab:has(input:checked) .atelier-tab-title{font-weight:600}
+.atelier-tab:has(input:focus-visible){outline:3px solid #698794;outline-offset:2px}
+.atelier-config{margin:0}
+.atelier-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.atelier-acc{border:1px solid var(--act-line);border-radius:14px;background:var(--surface);overflow:hidden;min-width:0}
+.atelier-acc.is-wide{grid-column:1/-1}
+.atelier-acc>summary{display:flex;align-items:center;gap:10px;min-height:50px;padding:8px 16px;background:var(--act);cursor:pointer;list-style:none}
+.atelier-acc>summary::-webkit-details-marker{display:none}
+.atelier-acc>summary::after{content:'';flex:none;width:9px;height:9px;margin-left:4px;border-right:2px solid var(--act-strong);border-bottom:2px solid var(--act-strong);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.atelier-acc[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.atelier-acc>summary:hover{filter:brightness(.98)}
+.atelier-acc>summary:focus-visible{outline:3px solid var(--act-strong);outline-offset:-3px}
+.atelier-acc h3{flex:none;margin:0;font:600 17px Georgia,serif;color:var(--act-strong)}
+.atelier-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--act-strong);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.atelier-acc[open] .atelier-acc-sum{visibility:hidden}
+.atelier-acc[open]>summary{border-bottom:1px solid var(--act-line)}
+.atelier-acc-body{padding:14px 16px 16px}
+.atelier-field{border:0;padding:0;margin:0 0 14px;min-width:0}
+.atelier-field:last-child{margin-bottom:0}
+.atelier-field legend{font-size:14px;color:var(--muted);padding:0;margin-bottom:7px}
+.atelier-pills{display:flex;flex-wrap:wrap;gap:8px}
+.atelier-pill{position:relative;cursor:pointer}
+.atelier-pill input{position:absolute;opacity:0;pointer-events:none}
+.atelier-pill span{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 15px;border:1px solid #d3d6cc;border-radius:999px;background:#fff;font-size:15px;line-height:1.3;transition:background .12s,border-color .12s}
+.atelier-pill small{font-size:12px;color:var(--muted);background:var(--act-soft);border-radius:999px;padding:1px 7px}
+.atelier-pill:hover span{border-color:var(--act-strong)}
+.atelier-pill input:checked+span{background:var(--act-strong);border-color:var(--act-strong);color:#fff}
+.atelier-pill input:checked+span small{background:#ffffff33;color:#fff}
+.atelier-pill input:focus-visible+span{outline:3px solid #698794;outline-offset:2px}
+.atelier-session-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 32px}
+.atelier-session-row .atelier-field{margin:0}
+.atelier-lead{margin:0 0 12px;font-size:15px}
+.atelier-lesson-selects{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:12px}
+.atelier-lesson-selects label,.atelier-select{display:flex;flex-direction:column;gap:5px;font-size:14px;color:var(--muted);min-width:0;max-width:100%;margin:0 0 14px}
+.atelier-lesson-selects label{margin:0;flex:1 1 220px}
+.atelier-config select{color:var(--ink);font-size:16px;max-width:100%;background:#fff}
+.atelier-check{display:flex;align-items:center;gap:9px;font-size:15px;min-height:44px;cursor:pointer}
+.atelier-check input{width:20px;height:20px;margin:0;accent-color:var(--act-strong)}
+.atelier-launch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:18px;padding-top:16px;border-top:1px solid var(--act-line,var(--line))}
+.atelier-recap{margin:0;display:flex;flex-direction:column;gap:2px;font:19px/1.4 Georgia,serif;color:var(--ink);min-width:0}
+.atelier-recap .eyebrow{margin:0;font-family:system-ui,-apple-system,sans-serif}
+.atelier-recap .atelier-available{margin:0;font:14px system-ui,-apple-system,sans-serif}
+.atelier-setup .atelier-actions{margin-top:0}
+.atelier .atelier-setup button.atelier-primary{background:var(--act-strong);border-color:var(--act-strong);font-size:17px;padding:11px 24px}
+.atelier .atelier-setup button.atelier-primary:hover{filter:brightness(.92);background:var(--act-strong)}
+.atelier-available{margin:16px 0 0;color:var(--muted)}
+.atelier-available.is-error{color:#8a3b2e}
+.atelier-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.atelier button.atelier-primary{background:#52664d;border-color:#52664d;color:#fff}
+.atelier button.atelier-primary:hover{background:#435640}
+.atelier-progress{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted);margin-bottom:18px}
+.atelier-progress>span:first-child{white-space:nowrap}
+.atelier-context{margin:-8px 0 16px;font-size:14px;color:#3f5a3a;background:#f1f3ed;border-radius:8px;padding:6px 12px;display:inline-block}
+.atelier-bar{flex:1;height:6px;background:#e7e9e0;border-radius:6px;overflow:hidden}
+.atelier-bar>span{display:block;height:100%;background:#7d9573;transition:width .2s}
+.atelier-prompt{font:22px/1.5 Georgia,serif;margin:4px 0 20px}
+.atelier-prompt-en .english-audio{font-size:var(--english-size,24px)}
+.atelier-typed-label{display:block;font-size:15px;margin-bottom:6px}
+.atelier-typed-label .muted{font-size:14px}
+.atelier textarea{width:100%;font:inherit;font-size:19px;line-height:1.5;padding:12px 14px;border:1px solid #cbd0c4;border-radius:12px;background:#fff;resize:vertical}
+.atelier textarea[readonly]{background:#f6f5ef;color:var(--muted)}
+.atelier-answer{margin-top:20px;padding:18px 20px;border-radius:14px;background:#f1f3ed;border-left:3px solid #a2af9b}
+.atelier-answer .eyebrow{margin-bottom:4px}
+.atelier-solution{margin:0 0 12px}
+.atelier-solution .english-audio{font-size:var(--english-size,24px)}
+.atelier-solution[lang=fr]{font:21px/1.5 Georgia,serif}
+.atelier-compare p{margin:6px 0;line-height:1.7}
+.atelier-compare-label{display:inline-block;min-width:92px;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.atelier-compare mark{border-radius:4px;padding:0 3px}
+mark.atelier-extra{background:#f3d9d2}
+mark.atelier-missing{background:#f5e8bb}
+.atelier-hint{font-size:14px;color:var(--muted)}
+.atelier-same{color:#3f5a3a;font-weight:500}
+.atelier-note{font-size:15px;border-left:3px solid #b5a6c3;background:#f0edf5;padding:8px 14px;border-radius:0 10px 10px 0}
+.atelier-verdict{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.atelier-verdict button[aria-pressed=true]{background:#52664d;border-color:#52664d;color:#fff}
+.atelier-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.atelier-nav button{font-size:15px;padding:7px 14px}
+.atelier-tally{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0 0 10px}
+.atelier-tally li{background:var(--sage);border-radius:12px;padding:10px 16px}
+.atelier-tally strong{font-size:22px;margin-right:4px}
+.atelier-review-list{list-style:none;padding:0}
+.atelier-review-list li{border-bottom:1px solid var(--line);padding:12px 0}
+.atelier-review-list p{margin:4px 0}
+.atelier-review-list .english-audio{font-size:var(--english-size,24px)}
+/* Lot 2 : activité Mots (cartes à retourner). */
+.atelier-card{background:var(--sage);border-radius:16px;padding:22px 24px;margin:0 0 18px;text-align:center}
+.atelier-card .atelier-prompt{margin:4px 0 0}
+.atelier-card-hint{margin:8px 0 0;font-size:14px;color:var(--muted);font-style:italic}
+.atelier-word .atelier-actions{justify-content:center}
+.atelier-example{margin:14px 0;padding-top:10px;border-top:1px solid var(--line)}
+.atelier-example .eyebrow{margin-bottom:4px}
+.atelier-example p{margin:4px 0}
+.atelier-example .fr{font:18px/1.5 Georgia,serif}
+.atelier-register{margin:6px 0}
+.atelier-register .pill{display:inline-block;background:var(--lavender);border-radius:6px;padding:3px 9px;font-size:12px;color:var(--ink)}
+.atelier-caution{background:#fff4df;border-left:3px solid #a97930;padding:8px 12px;font-size:14px;border-radius:0 8px 8px 0}
+.atelier-usage{font-size:15px}
+.atelier-review-list .fr{font:18px/1.5 Georgia,serif;margin:2px 0 4px}
+/* Lot 3 : activité Écouter (réplique entendue sans le texte). */
+.atelier-listen-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px}
+.atelier-listen-buttons button{font-size:17px;padding:10px 20px;min-height:44px}
+.atelier-listen .atelier-card{margin-bottom:20px}
+.atelier-listen .atelier-solution[lang=fr]{color:#63695f}
+/* Lot 4 : activité Grammaire (QCM, phrases à trous, remise en ordre). */
+.atelier-grammar .atelier-card{margin-bottom:20px}
+.atelier-gap-sentence{line-height:1.9}
+.atelier-gap{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:90px;justify-content:center;border-bottom:2px dashed #7d9573;padding:0 6px;margin:0 4px;color:var(--muted)}
+.atelier-gap-fr{font:18px/1.5 Georgia,serif;color:#63695f;margin:6px 0 0}
+.atelier-choices{display:grid;gap:10px;margin:0 0 18px}
+.atelier button.atelier-choice{display:block;width:100%;text-align:left;font-size:var(--english-size,24px);font-family:Georgia,serif;color:#304831;background:var(--surface);padding:12px 18px;min-height:44px}
+.atelier button.atelier-choice:disabled{opacity:1;cursor:default}
+.atelier button.atelier-choice.is-good{background:#e3efdc;border-color:#52664d;box-shadow:0 0 0 2px #52664d inset}
+.atelier button.atelier-choice.is-bad{background:#f7e4de;border-color:#a2523f;box-shadow:0 0 0 2px #a2523f inset}
+.atelier-choice-fr{display:block;font-size:16px;color:#63695f;margin-top:4px}
+.atelier-tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 6px}
+.atelier button.atelier-tile{font:19px Georgia,serif;color:#304831;background:#fff;padding:7px 14px;min-height:44px}
+.atelier button.atelier-tile.is-placed{font-size:inherit;padding:2px 10px;min-height:36px;background:#eef3ea;color:#304831}
+.atelier button.atelier-tile.is-placed:disabled{opacity:1}
+.atelier-grammar .atelier-actions{justify-content:center}
+.atelier-grammar .atelier-answer .atelier-verdict{justify-content:flex-start}
+.atelier-result{font-weight:600;margin:0 0 10px}
+.atelier-result.is-good{color:#3f5a3a}
+.atelier-result.is-bad{color:#8a3b2e}
+.atelier-target{margin:0 0 10px}
+.atelier-links{display:flex;flex-wrap:wrap;gap:6px 22px}
+/* Écrans d’exercice : accent de l’activité et carte colorée selon le sens. */
+.atelier-question .atelier-bar>span{background:var(--act-strong)}
+.atelier-question .atelier-context,.atelier-summary .atelier-context{background:var(--act);color:var(--act-strong)}
+.atelier .atelier-question button.atelier-primary,.atelier .atelier-summary button.atelier-primary{background:var(--act-strong);border-color:var(--act-strong)}
+.atelier .atelier-question button.atelier-primary:hover,.atelier .atelier-summary button.atelier-primary:hover{filter:brightness(.92)}
+.atelier-question .atelier-card{background:var(--act);position:relative}
+.atelier-question .atelier-answer{background:var(--act-soft);border-left-color:var(--act-strong)}
+.atelier-tally li{background:var(--act,var(--sage))}
+.atelier-question .atelier-card.dir-fr-en{background:#fbe9da;box-shadow:inset 0 0 0 1px #ecc9ab}
+.atelier-question .atelier-card.dir-en-fr{background:#dcefe9;box-shadow:inset 0 0 0 1px #a9d3c6}
+.atelier-dir{display:inline-block;margin:0 0 10px;padding:3px 11px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.5px;background:#fff9}
+.dir-fr-en .atelier-dir{color:#8a5326}
+.dir-en-fr .atelier-dir{color:#2f6658}
+/* Lot 5 : liste « À revoir » conservée d’une visite à l’autre. */
+.atelier-review-option{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:0 0 14px;padding:6px 14px;border-radius:12px;background:#fff4df;border:1px solid #ecd3a4}
+.atelier-review-count{display:inline-block;min-width:24px;text-align:center;font-size:13px;font-weight:600;color:#fff;background:#a97930;border-radius:999px;padding:1px 8px}
+.atelier button.atelier-link-button{background:none;border:0;padding:4px 0;min-height:36px;font-size:14px;color:#415f66;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media(max-width:700px){
+  .atelier-card{padding:16px}
+  .atelier .panel{padding:16px}
+  .atelier-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .atelier-tabs{gap:8px;margin-bottom:14px}
+  .atelier-tab{padding:10px 12px}
+  .atelier-tab:has(input:checked){padding-left:18px}
+  .atelier-tab-text{font-size:13px}
+  .atelier-acc-body{padding:12px 14px 14px}
+  .atelier-groups{grid-template-columns:1fr}
+  .atelier .panel.atelier-setup{padding:16px}
+  .atelier-config select{width:100%}
+  .atelier-launch .atelier-actions,.atelier-launch .atelier-actions button{width:100%}
+  .atelier-prompt{font-size:20px}
+  .atelier-nav button{flex:1 1 auto}
+}
+/* Boutons adoucis (2 décembre 2026, demande de CilMac : les aplats foncés agressaient dans le contexte pastel).
+   Choix et boutons principaux : teinte claire de l'activité, contour et texte dans sa couleur foncée. */
+.atelier-pill input:checked+span{background:color-mix(in srgb,var(--act-strong) 16%,#fff);border-color:var(--act-strong);color:var(--act-strong);box-shadow:inset 0 0 0 1px var(--act-strong);font-weight:600}
+.atelier-pill input:checked+span small{background:#fffefb;color:var(--act-strong)}
+.atelier button.atelier-primary,.atelier .atelier-setup button.atelier-primary,.atelier .atelier-question button.atelier-primary,.atelier .atelier-summary button.atelier-primary{background:color-mix(in srgb,var(--act-strong,#52664d) 20%,#fff);border:2px solid var(--act-strong,#52664d);color:var(--act-strong,#52664d);font-weight:600}
+.atelier button.atelier-primary:hover,.atelier .atelier-setup button.atelier-primary:hover,.atelier .atelier-question button.atelier-primary:hover,.atelier .atelier-summary button.atelier-primary:hover{filter:none;background:color-mix(in srgb,var(--act-strong,#52664d) 30%,#fff);border-color:var(--act-strong,#52664d)}
+.atelier-verdict button[aria-pressed=true]{background:color-mix(in srgb,var(--act-strong,#52664d) 16%,#fff);border-color:var(--act-strong,#52664d);color:var(--act-strong,#52664d);box-shadow:inset 0 0 0 1px var(--act-strong,#52664d);font-weight:600}
+.atelier-review-count{background:#f3e8d3;color:#80632f}
+/* Répondre à voix haute (reconnaissance vocale, lot 1). */
+.voice-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:8px 0 4px}
+.atelier .voice-button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:color-mix(in srgb,var(--act-strong,#52664d) 12%,#fff);border:1px solid var(--act-strong,#52664d);color:var(--act-strong,#52664d);font-size:15px;font-weight:600}
+.atelier .voice-button:hover{background:color-mix(in srgb,var(--act-strong,#52664d) 22%,#fff)}
+.atelier .voice-button.is-listening{background:#fbe9da;border-color:#a2523f;color:#8a3b2e;box-shadow:0 0 0 3px #f3d9d2}
+.voice-button.is-listening svg{animation:voice-pulse 1.2s ease-in-out infinite}
+@keyframes voice-pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.voice-button.is-listening svg{animation:none}}
+.voice-status{font-size:14px;color:var(--muted);line-height:1.45}
+.voice-status:empty{display:none}
+
+/* Micros IT / FR à côté des champs de recherche (voix-en.js). */
+.voice-search{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0;vertical-align:middle}
+.voice-search .voice-button{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:6px 11px;border-radius:999px;background:#f1f5ee;border:1px solid #b9c7b3;color:#52664d;font-size:13px;font-weight:700;letter-spacing:.5px}
+.voice-search .voice-button:hover{background:#e4ece0}
+.voice-search .voice-button.is-listening{background:#fbe9da;border-color:#a2523f;color:#8a3b2e;box-shadow:0 0 0 3px #f3d9d2}
+.voice-search{position:relative}
+.voice-search .voice-status{position:absolute;top:calc(100% + 6px);right:0;z-index:5;width:max-content;max-width:min(320px,80vw);padding:6px 10px;background:#fffefb;border:1px solid #d9d4c7;border-radius:9px;box-shadow:0 4px 14px #343c381c;font-size:13px;color:#4c514a}
+#corpus-search .voice-search{margin-top:8px}
+#corpus-search .voice-search .voice-status{top:50%;transform:translateY(-50%);right:auto;left:calc(100% + 10px)}
+#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr) auto auto}
+@media(max-width:600px){#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr)}#guide-active-tools>.toolbar:has(>.voice-search)>input{grid-column:1/-1}#guide-active-tools>.toolbar:has(>.voice-search)>#guide-clear{justify-self:end}}
+
+/* Verdict proposé par le site (Dictée, phrases à trous), modifiable avec les boutons */
+.atelier-auto{margin:14px 0 8px;font-size:15px}.atelier-auto span{display:block;font-weight:400;color:var(--muted);font-size:14px}
+
+/* Lot 2 de la charte des Réglages (3 décembre 2026, demande de CilMac) : écrans d'exercice.
+   En-tête teinté pleine largeur (progression + contexte), carte blanche à bande de couleur à gauche
+   (couleur du sens de traduction, sinon de l'activité), réponse en bloc à ligne de titre teintée,
+   « Je savais / À revoir » en commande segmentée comme dans les Réglages. */
+.atelier-question,.atelier-summary{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier .panel.atelier-question{border-color:var(--act-line);overflow:hidden;padding-top:0}
+.atelier-question .atelier-progress{margin:0 -26px;padding:12px 26px 4px;background:var(--act);color:var(--act-strong);font-weight:600}
+.atelier-question .atelier-progress>span:first-child{font:600 17px Georgia,serif}
+.atelier-question .atelier-bar{background:#fff9;height:5px}
+.atelier-question .atelier-context{display:block;margin:0 -26px 20px;padding:2px 26px 11px;border-radius:0;background:var(--act);color:var(--act-strong);font-size:13px;opacity:1;border-bottom:1px solid var(--act-line)}
+.atelier-question .atelier-card,.atelier-question .atelier-card.dir-fr-en,.atelier-question .atelier-card.dir-en-fr{background:var(--surface);border:1px solid var(--act-line);box-shadow:inset 6px 0 0 var(--band,var(--act-strong));padding-left:30px;padding-right:24px}
+.atelier-question .atelier-card.dir-fr-en{--band:#d9a273}
+.atelier-question .atelier-card.dir-en-fr{--band:#6fae9c}
+.dir-fr-en .atelier-dir{background:#fbe9da}
+.dir-en-fr .atelier-dir{background:#dcefe9}
+.atelier-question .atelier-answer{padding:0 18px 16px;background:var(--surface);border:1px solid var(--act-line);border-left:1px solid var(--act-line);border-radius:14px;overflow:hidden}
+.atelier-question .atelier-answer>.eyebrow:first-child{margin:0 -18px 12px;padding:10px 18px;background:var(--act);color:var(--act-strong);border-bottom:1px solid var(--act-line)}
+.atelier-question .atelier-verdict{display:inline-flex;gap:0;padding:3px;border-radius:12px;background:#eceee6;border:1px solid var(--line)}
+.atelier .atelier-question .atelier-verdict button{min-width:110px;min-height:42px;padding:7px 16px;border:0;border-radius:9px;background:transparent;box-shadow:none;color:#4c5a4a;font-size:16px;font-weight:400}
+.atelier .atelier-question .atelier-verdict button:hover{color:#2f3c2e;background:#ffffff80}
+.atelier .atelier-question .atelier-verdict button[aria-pressed=true]{background:var(--surface);color:var(--act-strong);font-weight:600;box-shadow:0 1px 3px #343c3826}
+.atelier .atelier-question .atelier-verdict button[data-atelier=review][aria-pressed=true]{color:#8a4a35}
+.atelier-question .atelier-auto{padding:8px 12px;border-radius:10px;background:var(--act-soft)}
+.atelier-question .atelier-nav{border-top-color:var(--act-line)}
+@media(max-width:700px){
+  .atelier-question .atelier-progress{margin:0 -16px;padding:10px 16px 4px}
+  .atelier-question .atelier-context{margin:0 -16px 16px;padding:2px 16px 10px}
+  .atelier-question .atelier-card,.atelier-question .atelier-card.dir-fr-en,.atelier-question .atelier-card.dir-en-fr{padding-left:22px;padding-right:16px}
+  .atelier-question .atelier-verdict{display:flex}
+  .atelier .atelier-question .atelier-verdict button{flex:1;min-width:0}
+}
+
+/* Lot 3 de la charte des Réglages (3 décembre 2026) : bilan de séance et « À revoir ».
+   En-tête teinté comme les écrans d'exercice, compteurs en pavés colorés, liste « À revoir » en bloc à ligne
+   de titre lavande (même couleur que « À revoir » dans Réglages → Mes données), option « À revoir » du choix dans ce ton. */
+.atelier-summary{--rv-bg:#efe8f6;--rv-line:#d9cce8;--rv-ink:#5e4c7a}
+.atelier .panel.atelier-summary{border-color:var(--act-line);overflow:hidden;padding-top:0}
+.atelier-summary>h2{margin:0 -26px;padding:16px 26px 2px;background:var(--act);color:var(--act-strong)}
+.atelier-summary>.atelier-context{display:block;margin:0 -26px 18px;padding:2px 26px 12px;border-radius:0;background:var(--act);color:var(--act-strong);font-size:13px;border-bottom:1px solid var(--act-line)}
+.atelier-summary .atelier-tally{gap:10px}
+.atelier-summary .atelier-tally li{flex:1 1 140px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#f3f4ef;color:#4c5a4a}
+.atelier-summary .atelier-tally li.is-known{background:#e4ede0;border-color:#cfdcc8;color:#3f5a3a}
+.atelier-summary .atelier-tally li.is-review{background:var(--rv-bg);border-color:var(--rv-line);color:var(--rv-ink)}
+.atelier-summary .atelier-tally strong{font:600 26px Georgia,serif}
+.atelier-review-block{margin:18px 0 4px;border:1px solid var(--rv-line,#d9cce8);border-radius:14px;overflow:hidden;background:var(--surface)}
+.atelier-review-block h3{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;min-height:46px;padding:8px 16px;background:var(--rv-bg,#efe8f6);color:var(--rv-ink,#5e4c7a);font:600 17px Georgia,serif;border-bottom:1px solid var(--rv-line,#d9cce8)}
+.atelier-review-block .atelier-review-count{background:#fffc;color:var(--rv-ink,#5e4c7a);font:500 14px system-ui,-apple-system,sans-serif}
+.atelier-review-block .atelier-review-list{margin:0;padding:0 16px}
+.atelier-review-block .atelier-review-list li{padding:10px 0;border-bottom:0}
+.atelier-review-block .atelier-review-list li+li{border-top:1px solid #eceee6}
+.atelier-review-block .atelier-review-list p{margin:2px 0}
+.atelier-summary .atelier-actions{margin-top:20px;padding-top:16px;border-top:1px solid var(--act-line)}
+.atelier-review-option{background:#efe8f6;border-color:#d9cce8;color:#5e4c7a}
+.atelier-review-option .atelier-review-count{background:#fffc;color:#5e4c7a}
+.atelier-review-option .atelier-check input{accent-color:#5e4c7a}
+.atelier .atelier-review-option button.atelier-link-button{color:#5e4c7a}
+@media(max-width:700px){
+  .atelier-summary>h2{margin:0 -16px;padding:14px 16px 2px}
+  .atelier-summary>.atelier-context{margin:0 -16px 16px;padding:2px 16px 10px}
+  .atelier-review-block .atelier-review-list{padding:0 12px}
+}
+
+/* Bandeau Leçons commun aux quatre activités (6 décembre 2026, demande de CilMac). */
+.atelier-lessons-band{margin:16px 0 4px;padding:14px 18px;border:1px solid var(--act-line);border-radius:14px;background:var(--act-soft,#f4f7f2)}
+.atelier-lessons-band .atelier-field{margin:0;display:block}
+.atelier-lessons-band .atelier-field legend,.atelier-band-off>strong{float:left;margin:0 16px 0 0;padding-top:9px;font:600 17px/1.2 Georgia,serif;color:var(--act-strong)}
+.atelier-lessons-band .atelier-pills{display:inline-flex;flex-wrap:wrap;gap:8px}
+.atelier-lessons-band .atelier-lesson-selects{display:inline-flex;margin:0 0 0 14px;vertical-align:top;flex-wrap:nowrap;gap:10px}
+.atelier-lessons-band .atelier-lesson-selects label{flex-direction:row;align-items:center;gap:8px;flex:0 1 auto}
+.atelier-lessons-band .atelier-lesson-selects select{max-width:340px}
+.atelier-lessons-band .atelier-available.is-error{clear:both;margin:10px 0 0}
+.atelier-band-off{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.atelier-band-off>strong{float:none;padding:0}
+.atelier-band-off .atelier-hint{margin:0;flex:1 1 260px}
+.atelier-lessons-band .atelier-all-lessons{margin:0}
+.atelier-lessons-band>.atelier-all-lessons,.atelier-lessons-band>.atelier-hint{display:flex;clear:both;margin:12px 0 0}
+@media(max-width:900px){.atelier-lessons-band .atelier-field legend{float:none;display:block;padding:0;margin:0 0 8px}.atelier-lessons-band .atelier-lesson-selects{display:flex;margin:10px 0 0;flex-wrap:wrap}.atelier-lessons-band .atelier-lesson-selects label{flex:1 1 100%}.atelier-lessons-band .atelier-lesson-selects select{max-width:none;flex:1;min-width:0}}

@@ -1,0 +1,92 @@
+/* Rubrique Grammaire — styles transposés de modele_japonais/style.css (grammar-*, demo-*).
+   Les règles kana/romaji n’ont pas d’équivalent : l’italien garde sa taille et son vert. */
+.grammar-families .panel,.grammar-sheet .panel{background:#fffefb;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 10px #39433104;padding:24px}
+.grammar-family{margin:16px 0}
+.grammar-family>summary{padding:4px 0;cursor:pointer}
+.grammar-family>summary h2{display:inline;font-size:20px;margin:0}
+.grammar-family-count{font-size:14px;color:var(--muted);margin-left:8px;white-space:nowrap}
+.grammar-family-description{display:block;margin-top:6px;font-size:14px;font-weight:400;color:var(--muted);line-height:1.6}
+.grammar-family .grammar-index{margin-top:18px}
+.grammar-card{position:relative;display:flex;flex-direction:column;gap:5px;padding:18px 20px;margin:0}
+.grammar-card .card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.grammar-card h3{font-size:18px;line-height:1.4;margin:4px 0}
+.grammar-card p{font-size:14px;color:var(--muted);margin:0}
+.grammar-card>a{margin-top:auto;font-size:14px;padding-top:5px}
+
+.grammar-table-detail{max-width:1050px;margin:auto}.grammar-table-detail .panel{margin:18px 0}
+.grammar-breadcrumb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:20px}
+nav.grammar-breadcrumb{max-width:none;margin-left:0;margin-right:0;padding:0;border-bottom:0;overflow:visible;gap:16px}
+.demo-actions{display:flex;justify-content:flex-end;margin-top:-12px}
+.grammar-introduction{font-size:17px;line-height:1.7;margin:12px 0 22px;padding:14px 18px;background:#f0edf5;border-left:3px solid #b5a6c3;border-radius:0 10px 10px 0;overflow-wrap:anywhere}
+.grammar-sheet .grammar-synthesis{padding:16px 20px}.grammar-summary-scroll{overflow-x:auto}
+.grammar-summary-table{border-collapse:collapse;width:100%;table-layout:fixed;min-width:540px}
+.grammar-summary-table th,.grammar-summary-table td{padding:10px 12px;text-align:left;border-bottom:1px solid #c7cdbf;vertical-align:middle;overflow-wrap:anywhere}
+.grammar-summary-table thead th{font-size:14px;color:#845044}.grammar-summary-table th:first-child{width:27%}.grammar-summary-table th:nth-child(2){width:42%}.grammar-summary-table tbody th{font-size:14px;font-weight:500}
+.grammar-summary-table tbody tr:nth-child(even){background:#edf1e7}.grammar-summary-table td.fr{font-size:15px}
+.grammar-reading{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-weight:400}
+.grammar-reading .english-audio{text-align:left;max-width:100%;white-space:normal}
+.grammar-sheet .demo-rules{font-size:14px}.grammar-sheet .demo-rules p{margin:10px 0}
+.grammar-sheet details.panel{padding:12px 20px}.grammar-sheet details.panel>summary{min-height:28px;font-size:15px;font-weight:500;cursor:pointer}
+.grammar-sheet .grammar-more{font-size:15px}
+.grammar-form-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grammar-form-list>div{padding:10px;border-left:2px solid #d4dfcf}.grammar-form-list .fr{font-size:15px;margin:4px 0 0}
+.grammar-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grammar-options .choice{min-width:0;margin:0;padding:10px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;gap:8px;background:#faf8fc}
+.grammar-options .choice:has(.choose-answer[aria-pressed=true]){border:2px solid #917baa;background:#f5f0fa}
+.grammar-options .grammar-reading{flex:1}.grammar-options .choose-answer{font-size:14px;min-height:40px;flex:0;padding:6px 10px;background:var(--lavender)}
+.grammar-options [aria-pressed="true"]{outline:2px solid #73866c}
+.grammar-practice #feedback{margin-top:12px}
+.grammar-sheet .feedback{border-left:4px solid #91a583;padding:12px 16px;background:#edf2e7;border-radius:10px}
+.grammar-sheet .feedback.error{background:#fff1f0;border-left-color:#b42318}
+.demo-solutions{font-size:14px}
+.grammar-sheet .example-block{border-left:3px solid #d4dfcf;padding:15px 18px;margin:15px 0;background:#fffefb;border-radius:0 12px 12px 0}
+.grammar-sheet .example-block>a{font-size:14px}.grammar-sheet .example-block>details p{font-size:14px}
+.grammar-sheet .links{display:flex;flex-wrap:wrap;gap:10px}.grammar-sheet .links a{background:#f0f2ea;border-radius:8px;padding:7px 12px;font-size:14px;text-decoration:none}
+.grammar-sheet .pager{display:flex;justify-content:center;align-items:center;gap:16px;margin:25px 0}
+.lesson-grammar-link{margin:14px 0}.lesson-aside .lesson-grammar-link a{display:block;margin:4px 0}.lesson-aside .grammar-evidence{font-size:12px;color:var(--muted)}
+.grammar-result h3{margin:4px 0}
+.grammar-particles-access{display:flex;flex-direction:column;gap:3px;margin-top:18px;padding:14px 16px;background:var(--lavender);border-radius:10px;text-decoration:none}
+.grammar-particles-access span{font-size:14px}.grammar-particles-access p{margin:0 0 10px;font-size:15px;line-height:1.65;color:var(--ink)}.grammar-particles-access>a{align-self:flex-start}
+.demo-cell{display:flex;flex-direction:column;gap:3px}.demo-cell .fr{font-size:14px;margin:0}.demo-cell .english-audio{font-size:22px;text-align:left}
+.particles-summary td{vertical-align:top}.particle-sheet-link{display:block;font-size:13px;margin-top:6px}.particles-summary .grammar-source{font-size:12px}
+@media(max-width:760px){.grammar-sheet .grammar-synthesis{padding:12px}.grammar-summary-table th,.grammar-summary-table td{padding:8px}.grammar-options{grid-template-columns:1fr}.grammar-options .choice{flex-direction:row;align-items:center}.grammar-options .choose-answer{flex:0 0 auto}.grammar-form-list{grid-template-columns:1fr}}
+@media(max-width:600px){.grammar-family{padding:16px 12px}.grammar-family .grammar-card{padding:16px}}
+/* Explication repliée par défaut, en rubriques courtes (1er décembre 2026) */
+.grammar-sheet details.grammar-explanation{margin:12px 0 22px;background:#f0edf5;border-left:3px solid #b5a6c3;border-radius:0 16px 16px 0}
+.grammar-explanation-body h3{margin:16px 0 4px;font:600 17px/1.4 Georgia,serif}
+.grammar-explanation-body h3:first-child{margin-top:6px}
+.grammar-explanation-body ul{margin:4px 0 8px;padding-left:22px}
+.grammar-explanation-body li{margin:5px 0;font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+.grammar-explanation-body p{font-size:17px;line-height:1.7;overflow-wrap:anywhere}
+
+/* Page « L’italien quand on parle français ». */
+.grammar-overview-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;margin:20px 0;background:var(--lavender);text-decoration:none;font-size:15px}.grammar-overview-link strong{font-size:18px}
+.comparison-section{margin:18px 0}.comparison-section h2{font:22px/1.3 Georgia,serif;margin:0 0 12px}.comparison-section p{margin:8px 0}
+.comparison-groups,.comparison-same{margin:10px 0;padding-left:20px}.comparison-groups li,.comparison-same li{margin:8px 0}.comparison-groups{list-style:none;padding-left:0}
+.comparison-sheets{font-size:14px;white-space:nowrap}.comparison-sheets a,.comparison-sheet a{color:#415f66;text-decoration:underline}
+.comparison-table .comparison-theme th{background:var(--lavender);font:600 15px/1.4 system-ui,-apple-system,sans-serif;letter-spacing:.5px;text-align:left}
+.comparison-table .comparison-fr{font:17px/1.5 Georgia,serif;font-weight:400;width:26%;text-align:left}.comparison-en{font-size:18px;margin:0 0 6px}.comparison-rule{font-size:15px;margin:0 0 10px;color:var(--ink)}
+.comparison-example{border-left:3px solid #d4dfcf;padding:2px 0 2px 12px}.comparison-example .english-audio{font-size:19px}.comparison-example .fr{font-size:16px;margin:2px 0}.comparison-example .grammar-evidence{font-size:13px}
+.comparison-sheet{white-space:nowrap;width:1%}
+@media(max-width:760px){.grammar-overview-link{flex-direction:column;align-items:flex-start;gap:5px}.comparison-table thead{display:none}.comparison-table,.comparison-table tbody,.comparison-table tr,.comparison-table th,.comparison-table td{display:block;width:auto}.comparison-table tr{border-bottom:1px solid var(--line);padding:8px 0}.comparison-table .comparison-fr{width:auto;border:0}.comparison-table td{border:0}.comparison-sheet::before{content:"Fiche : ";color:var(--muted)}}
+.comparison-table td,.comparison-table th{vertical-align:top}.comparison-groups li>span{display:inline-block;margin-right:6px}
+@media(max-width:760px){.comparison-page table.comparison-table{min-width:0;width:100%}.comparison-page table.comparison-table th,.comparison-page table.comparison-table td{width:auto;min-width:0;max-width:none}}
+/* Colonnes des pièges : traits verticaux, colonne Fiche étroite, la place va à l’italien. */
+@media(min-width:761px){.comparison-page table.comparison-table th,.comparison-page table.comparison-table td{border-left:1px solid #c7cdbf}.comparison-page table.comparison-table th:first-child,.comparison-page table.comparison-table td:first-child{border-left:0}.comparison-page table.comparison-table thead th:nth-child(1){width:24%}.comparison-page table.comparison-table thead th:nth-child(2){width:auto}.comparison-page table.comparison-table thead th:nth-child(3){width:84px}.comparison-page .comparison-sheet{text-align:center}.comparison-page thead th:nth-child(3){text-align:center}}
+.comparison-section h2>span{display:inline-block;margin-right:8px}
+/* Sources externes : visiblement cliquables. */
+a.grammar-external{color:#415f66;text-decoration:underline;text-underline-offset:3px}a.grammar-external::after{content:" ↗";text-decoration:none;display:inline-block;margin-left:2px}a.grammar-external:hover{color:#2f4a50}
+
+/* Lot 2 : nouveau, prononciation, par où commencer. */
+.comparison-new{list-style:none;padding:0;margin:0}.comparison-new li{padding:12px 0;border-bottom:1px solid var(--line)}.comparison-new li:last-child{border-bottom:0}.comparison-new li>p{margin:0 0 8px}
+.comparison-guide-link{color:#415f66;text-decoration:underline;text-underline-offset:3px}
+.comparison-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.comparison-step{background:var(--paper);border-radius:12px;padding:14px 16px}.comparison-step h3{margin:0 0 6px;font-size:17px}.comparison-step p{font-size:15px}.comparison-step .comparison-sheets{white-space:normal;line-height:1.9}
+@media(max-width:760px){.comparison-steps{grid-template-columns:1fr}}
+
+/* Sections de la page français-italien en accordéons. */
+.grammar-sheet details.comparison-section>summary,details.comparison-section>summary{cursor:pointer;padding:4px 0;font-size:17px;font-weight:400}details.comparison-section>summary h2{display:inline;margin:0}details.comparison-section .comparison-body{margin-top:12px}
+.sheet-soon{color:#6b6f66;font-size:14px}
+.comparison-page td.comparison-sheet:empty::before{content:none}
+@media(max-width:760px){.comparison-page table.comparison-table td.comparison-sheet:empty{display:none}}
+.word-audio{font-style:italic;color:#185f31;border-radius:5px;cursor:pointer}.word-mute{font-style:italic;color:inherit}
+.word-audio:hover{background:#edf4eb}
+.word-audio:active{background:#e0ecdc}

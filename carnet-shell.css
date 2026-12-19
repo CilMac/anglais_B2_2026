@@ -1,0 +1,344 @@
+/* Shared navigation and panels, adapted from the Nihongo reference. */
+.navigation-dock{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding-bottom:6px}.navigation-dock .header{padding-top:16px;padding-bottom:12px}.navigation-dock #nav{border:0;padding-bottom:6px}.navigation-dock #context-return{position:static;border:0;padding-top:0;padding-bottom:6px}.navigation-dock.is-scrolled .signature,.navigation-dock.is-scrolled .brand small{display:none}.navigation-dock.is-scrolled .seal{width:44px;height:44px;font-size:25px;border-radius:12px}.navigation-dock.is-scrolled .brand strong{font-size:27px}.navigation-dock.is-scrolled .header{padding-top:6px;padding-bottom:6px}.navigation-dock.is-scrolled .navlinks a{padding-top:7px;padding-bottom:7px}
+html{scroll-padding-top:calc(var(--navigation-height,200px) + 16px)}[id^=guide-],article[id]{scroll-margin-top:calc(var(--navigation-height,200px) + 16px)}
+
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}.panel-heading h2{margin:0}.panel-heading button{flex-shrink:0}#saved{position:fixed;z-index:60;right:16px;top:16px;bottom:16px;width:min(480px,calc(100vw - 32px));overflow:auto;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 50px #343c3833}#saved[hidden]{display:none}.saved-row{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:18px 0}.saved-row a{flex:1;overflow-wrap:anywhere}.saved-row small{display:block;color:var(--muted);font-size:13px}
+mark{background:#f5e8bb;color:inherit}
+.guide-theme-results{display:grid;gap:10px;margin-top:14px}.guide-theme-entry{padding:14px;background:var(--paper);border-radius:9px;display:flex;gap:14px;align-items:start}.guide-theme-entry a{flex:1}.guide-theme-entry small{display:block;color:var(--muted);margin-top:6px}.guide-theme-entry .fav{flex-shrink:0}
+/* Header typography belongs to the shared shell, never to a rubric. */
+.navigation-dock{font-size:16px}
+.navigation-dock .brand strong{font-size:29px;font-weight:550;letter-spacing:1px}
+.navigation-dock .brand small{font-size:10px;letter-spacing:2px}
+.navigation-dock .seal{width:59px;height:56px;border-radius:13px;font-size:31px}
+.navigation-dock .signature{font-size:16px}
+.navigation-dock .tools button,.navigation-dock .tools .icon{font-size:23px;padding:7px 11px}
+.navigation-dock .navlinks a{font-size:16px;padding:14px 15px}
+.navigation-dock .caption{font-size:12px}
+@media(max-width:760px){.navigation-dock .header{padding-top:8px;padding-bottom:8px;gap:8px}.navigation-dock .brand small{display:none}.navigation-dock .seal{width:40px;height:40px;font-size:24px;border-radius:12px}.navigation-dock .brand strong{font-size:25px}.navigation-dock .tools{gap:4px}.navigation-dock .tools button{padding:5px 9px;font-size:22px}.navigation-dock .caption{display:none}.navigation-dock #nav{padding-bottom:3px}.navigation-dock .navlinks a{font-size:15px;padding:8px 10px}.navigation-dock #context-return a{min-height:40px}.panel-heading{gap:8px}.panel-heading button{font-size:14px}#saved{padding:16px}}
+@media(max-width:420px){.navigation-dock .tools{margin-left:0}.navigation-dock .header{justify-content:space-between}.navigation-dock .brand{gap:7px}.navigation-dock .brand strong{font-size:21px}.navigation-dock .tools button{padding:5px 7px;font-size:20px}}
+
+.mobile-navigation{display:none}#sections-toggle{margin:4px 18px;font-size:14px;padding:5px 12px}#sections-toggle[hidden]{display:none}#sections-panel{width:min(600px,94vw)}#sections-panel #nav{display:grid;gap:16px;padding:20px 0 0;border:0;overflow:visible}#sections-panel .navlinks{display:grid;gap:4px}#sections-panel .navlinks a{border-radius:10px}#sections-panel .caption{text-align:left}@media(max-width:1100px){.navigation-dock:after{content:'';display:block;clear:both}}
+
+#display-panel{max-width:1400px;margin:auto;padding:10px 36px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}#display-panel[hidden]{display:none}#display-panel label{display:flex;gap:8px;align-items:center}.tools svg{display:block}
+
+/* Center each single rubric above its own category line. */
+.navigation-dock .navgroup.guide .navlinks,.navigation-dock .navgroup.expressions .navlinks{justify-content:center}
+
+/* One shared page width: switching rubrics must not resize the shell. */
+:root{--carnet-width:1160px;--carnet-gutter:32px}
+html{scrollbar-gutter:stable}
+:root body .header,:root body .navigation-dock #nav,:root body #main,:root body footer,:root body #context-return,:root body #display-panel{max-width:var(--carnet-width);padding-left:var(--carnet-gutter);padding-right:var(--carnet-gutter)}
+@media(max-width:760px){:root{--carnet-gutter:18px}}
+/* Œil général : anglais masqué, révélé texte par texte. */
+body.hide-english .english-audio:not(.en-shown){font-size:0!important;line-height:0;color:transparent}body.hide-english .english-audio:not(.en-shown)::after{content:none}body.hide-english .english-audio:not(.en-shown)::before{content:"Voir l’anglais";display:inline-block;font:15px/1.6 system-ui,-apple-system,sans-serif;color:#52664d;background:#eef3ea;border:1px dashed #a2af9b;border-radius:8px;padding:2px 10px;margin:4px 0}
+/* Œil général : menu déroulant sous le bouton, sans ligne d’affichage dédiée. */
+.eye-menu{position:relative;display:inline-flex}:root body .eye-menu #display-panel{position:absolute;top:calc(100% + 8px);left:0;z-index:30;max-width:none;width:max-content;margin:0;padding:12px 16px;display:flex;flex-direction:column;align-items:stretch;gap:6px;background:var(--surface,#fffefb);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #343c3826;font-size:16px;line-height:1.4}:root body .eye-menu #display-panel[hidden]{display:none}.eye-menu #display-panel>span{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}.eye-menu #display-panel label{display:flex;gap:10px;align-items:center;min-height:36px;margin:0;cursor:pointer}
+
+/* Clin d’œil (clic sur l’icône) : illustration en plein écran sur téléphone, centrée sur ordinateur. */
+.brand .seal{cursor:zoom-in}
+dialog.clin-doeil{padding:0;border:0;border-radius:18px;background:#fbf6ee;height:94dvh;width:auto;aspect-ratio:480/840;max-width:94vw;max-height:none;overflow:hidden}
+dialog.clin-doeil::backdrop{background:#343c38cc;cursor:zoom-out}
+dialog.clin-doeil video{display:block;width:100%;height:100%;object-fit:contain;background:#fbf6ee;cursor:pointer}
+.clin-doeil-close{position:absolute;top:10px;right:10px;width:44px;height:44px;padding:0;border-radius:50%;background:#fffc;font-size:20px;line-height:1}
+@media(max-width:760px){
+  dialog.clin-doeil{width:100vw;height:100dvh;aspect-ratio:auto;max-width:none;max-height:none;margin:0;border-radius:0}
+}
+/* Recherche globale, conçue de zéro le 2 décembre 2026 : onglets par rubrique, listes compactes. */
+#corpus-search{width:min(980px,96vw);padding:0;max-height:92dvh}
+.corpus-top{position:sticky;top:0;background:var(--surface);padding:18px 24px 0;z-index:1;border-bottom:1px solid var(--line)}
+.corpus-top .panel-heading{align-items:center}
+#corpus-search .corpus-label{margin:4px 0 6px;font-size:14px;color:var(--muted)}
+#corpus-query{font-size:19px}
+#corpus-tabs{display:flex;gap:4px;overflow-x:auto;margin-top:14px;scrollbar-width:thin}
+#corpus-tabs button{border:0;border-bottom:3px solid transparent;border-radius:10px 10px 0 0;background:none;padding:10px 14px;white-space:nowrap;font-size:16px;min-height:44px}
+#corpus-tabs button:hover{background:#f1f3ed}
+#corpus-tabs button[aria-selected=true]{background:var(--sage);border-bottom-color:#687f5e;font-weight:600}
+#corpus-tabs button.is-empty{color:#9aa096}
+#corpus-tabs .count.is-near,.sr-group h3 .count.is-near{background:#fff;border:1px dashed #a9b3a3;color:var(--muted)}
+#corpus-tabs .count{font-size:13px;font-weight:400;padding:1px 8px;margin-left:6px;background:#fff;border:1px solid var(--line)}
+.corpus-body{padding:12px 24px 24px}
+#corpus-filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;margin:4px 0}
+#corpus-filters:empty{display:none}
+#corpus-search #corpus-filters label{display:flex;align-items:center;gap:8px;margin:0}
+#corpus-search #corpus-filters select{display:inline-block;width:auto;margin:0;padding:6px 8px}
+#corpus-search .corpus-chapter select{max-width:min(420px,62vw)}
+#corpus-filters [data-search-clear]{font-size:13px;padding:4px 10px;background:var(--lavender)}
+#corpus-status{margin:10px 0 4px;color:var(--muted);font-size:14px}
+#corpus-status:empty{display:none}
+.sr-group{margin:10px 0 24px}
+.sr-group h3{font:20px/1.3 Georgia,serif;margin:0;padding-bottom:6px;border-bottom:2px solid #a2af9b}
+.sr-group h3 .count{font:13px system-ui,-apple-system,sans-serif;padding:1px 8px;background:var(--sage)}
+.sr-group h3 small{font:13px system-ui,-apple-system,sans-serif;color:var(--muted)}
+.sr-row{display:flex;gap:12px;align-items:flex-start;padding:10px 2px;border-bottom:1px solid var(--line)}
+.sr-text{flex:1;min-width:0;overflow-wrap:anywhere}
+.sr-link{font:19px/1.45 Georgia,serif;color:#304831;text-decoration:underline;text-decoration-color:#c9d2c2;text-underline-offset:4px}
+.sr-link:hover{text-decoration-color:#687f5e}
+.sr-link:not([lang]){font:17px/1.45 system-ui,-apple-system,sans-serif;color:var(--ink)}
+.sr-fr{margin:2px 0 0;color:#5a6157;font-size:16px;line-height:1.45}
+.sr-extract{margin:4px 0 0;font-size:15px;color:#4d554a;line-height:1.45}
+.sr-extract [lang|=en]{color:#304831}
+.sr-meta{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.sr-actions{display:flex;gap:6px;flex-shrink:0}
+.sr-actions button{min-width:44px;min-height:44px;padding:4px 8px}
+.sr-say{background:var(--blue)}
+.sr-near .sr-link[lang]{font-size:17px}
+.sr-more{display:block;margin:10px 0 0;font-size:15px;padding:8px 14px}
+.sr-near-list{margin-top:18px;border:1px dashed #c5cdbf;border-radius:12px;padding:0 14px 8px}
+.sr-near-list>summary{min-height:44px;display:list-item;padding-top:10px;font-size:15px}
+.corpus-none{padding:24px;text-align:center;background:#fff9;border:1px dashed #c5cdbf;border-radius:14px}
+#corpus-search mark{background:#f5e8bb;color:inherit;border-radius:3px;padding:0 1px}
+@media(max-width:600px){#corpus-search{width:100vw;max-width:100vw;max-height:100dvh;border-radius:0;margin:0}.corpus-top{position:static;padding:10px 14px 0}.corpus-body{padding:8px 14px 18px}.corpus-top h2{font-size:17px;margin:0}#corpus-close{padding:6px 12px;font-size:15px}#corpus-search .corpus-label{display:none}#corpus-tabs{margin:10px 0 8px;flex-wrap:wrap;gap:6px;overflow:visible}#corpus-tabs button{padding:5px 8px;font-size:14px;border:1px solid var(--line);border-radius:10px;min-height:40px}#corpus-tabs button[aria-selected=true]{border-color:#687f5e}.sr-link{font-size:18px}.sr-actions{flex-direction:column}}
+/* Accueil des onglets, listes à parcourir, affinage (2 décembre 2026, second lot). */
+.sr-home{margin:6px 0 26px}
+.sr-home>h3{display:flex;align-items:center;gap:10px;font:20px/1.3 Georgia,serif;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #a2af9b}
+.sr-home>h3 .count,.sr-browse-head .count{font:13px system-ui,-apple-system,sans-serif;padding:1px 8px;background:var(--sage)}
+.sr-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sr-chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;font-size:15px;border-radius:20px;background:var(--surface)}
+.sr-chip .count{font-size:12px;padding:1px 7px;margin:0;background:var(--sage)}
+.sr-chip[aria-pressed=true]{background:var(--sage);border-color:#687f5e;font-weight:600}
+.sr-chip-strong{background:#eef3ea;font-weight:600}
+.sr-refine{margin:4px 0 10px}
+.sr-link-button{margin-left:auto;font:14px system-ui,-apple-system,sans-serif;background:none;border:0;padding:4px 8px;color:#415f66;text-decoration:underline;min-height:36px}
+.sr-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.sr-card{display:grid;gap:2px;text-align:left;padding:14px 16px;border-radius:14px;background:var(--surface);align-content:start}
+.sr-card strong{font:20px/1.3 Georgia,serif}
+.sr-card-count{font-size:14px;color:#52664d;font-weight:600}
+.sr-card-text{font-size:14px;color:var(--muted);line-height:1.45}
+.sr-letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}
+.sr-letters button{display:grid;place-items:center;gap:0;padding:6px 4px;min-height:56px;border-radius:12px;background:var(--surface)}
+.sr-letters strong{font:22px/1.1 Georgia,serif}
+.sr-letters small{font-size:12px;color:var(--muted)}
+.sr-lessons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:6px 14px}
+.sr-lessons a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:10px;border-bottom:1px solid var(--line)}
+.sr-lessons a:hover,.sr-index a:hover{background:#f1f3ed}
+.sr-num{flex:0 0 auto;min-width:34px;font-size:13px;font-weight:600;color:#52664d}
+.sr-lesson-title{display:grid;min-width:0}
+.sr-lesson-title [lang|=en]{font:17px/1.35 Georgia,serif;color:#304831}
+.sr-lesson-title small{font-size:13px;color:var(--muted);line-height:1.35}
+.sr-index{list-style:none;margin:0;padding:0}
+.sr-index a{display:flex;gap:10px;align-items:baseline;padding:8px;border-radius:10px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.sr-index-columns{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 14px}
+.sr-browse-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 6px;padding-bottom:8px;border-bottom:2px solid #a2af9b}
+.sr-browse-head h3{font:20px/1.3 Georgia,serif;margin:0;display:flex;align-items:center;gap:10px}
+.sr-browse-head button{font-size:15px;padding:6px 12px;min-height:40px}
+#corpus-tabs .count.is-size{background:transparent;border-color:transparent;color:var(--muted)}
+.corpus-help{background:var(--paper);border-radius:12px;padding:4px 18px 12px;font-size:15px;margin-top:6px}
+.corpus-help>summary{min-height:44px;display:list-item;padding-top:10px}
+.corpus-help ul{margin:6px 0 0;padding-left:20px}.corpus-help li{margin:4px 0}
+@media(max-width:600px){.sr-cards{grid-template-columns:1fr}.sr-letters{grid-template-columns:repeat(6,1fr)}.sr-lessons,.sr-index-columns{grid-template-columns:1fr}.sr-home>h3{font-size:18px}}
+/* Couleurs pastel par rubrique, sur le modèle de l'Atelier (--act, --act-strong, --act-soft). */
+#corpus-search,.sr-src-tout{--act:#e8ece2;--act-strong:#52664d;--act-soft:#f5f7f1}
+#corpus-search[data-tab=dictionnaire],.sr-src-dictionnaire{--act:#deebf2;--act-strong:#3f6577;--act-soft:#f1f7fa}
+#corpus-search[data-tab=lecons],.sr-src-lecons{--act:#e4ede0;--act-strong:#3f5a3a;--act-soft:#f3f7f1}
+#corpus-search[data-tab=expressions],.sr-src-expressions{--act:#ebe4f3;--act-strong:#665683;--act-soft:#f7f3fa}
+#corpus-search[data-tab=grammaire],.sr-src-grammaire{--act:#f3e8d3;--act-strong:#80632f;--act-soft:#fbf6ec}
+#corpus-search[data-tab=guide],.sr-src-guide{--act:#f7e4de;--act-strong:#8a3b2e;--act-soft:#fcf3f0}
+.corpus-top{border-bottom:5px solid var(--act)}
+#corpus-tabs{gap:6px;margin-bottom:0}
+#corpus-tabs button{background:var(--act-soft);border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;color:var(--act-strong);padding:10px 14px}
+#corpus-tabs button:hover{background:var(--act)}
+#corpus-tabs button[aria-selected=true]{background:var(--act);border-color:var(--act);font-weight:600}
+#corpus-tabs button.is-empty{color:#9aa096;background:#f6f6f3}
+#corpus-tabs .count{background:#fffefb;border-color:transparent;color:var(--act-strong)}
+#corpus-tabs .count.is-size{background:transparent;color:var(--act-strong);opacity:.75}
+.corpus-body{background:var(--act-soft)}
+#corpus-search .corpus-check input{accent-color:var(--act-strong)}
+.sr-row{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:6px 0;padding:10px 12px}
+.sr-near .sr-text{opacity:.9}
+.sr-group,.sr-home{background:var(--act-soft);border-radius:14px;padding:12px 14px;margin:10px 0 16px;border:1px solid color-mix(in srgb,var(--act) 70%,var(--line))}
+.sr-group h3,.sr-home>h3,.sr-browse-head{color:var(--act-strong);border-bottom:3px solid var(--act)}
+.sr-group h3 .count,.sr-home>h3 .count,.sr-browse-head .count,.sr-chip .count{background:var(--act);color:var(--act-strong)}
+.sr-more{background:var(--act);border-color:var(--act);color:var(--act-strong);font-weight:600}
+.sr-more:hover{background:var(--act);filter:brightness(.96);border-color:var(--act-strong)}
+.sr-chip{background:var(--surface)}
+.sr-chip:hover{border-color:var(--act-strong);background:var(--surface)}
+.sr-chip-strong{background:var(--act);color:var(--act-strong)}
+.sr-chip[aria-pressed=true]{background:color-mix(in srgb,var(--act-strong) 16%,#fff);border-color:var(--act-strong);color:var(--act-strong);box-shadow:inset 0 0 0 1px var(--act-strong);font-weight:600}
+.sr-chip[aria-pressed=true] .count{background:#fffefb;color:var(--act-strong)}
+.sr-card{background:var(--act);border-color:var(--act)}
+.sr-card:hover{background:var(--act);border-color:var(--act-strong)}
+.sr-card strong,.sr-card-count{color:var(--act-strong)}
+.sr-card-text{color:#555d52}
+.sr-letters button{background:var(--surface)}
+.sr-letters button:hover{background:var(--act);border-color:var(--act-strong)}
+.sr-letters strong,.sr-num{color:var(--act-strong)}
+.sr-lessons a,.sr-index a{background:var(--surface);border:1px solid var(--line);margin:0 0 6px}
+.sr-lessons a:hover,.sr-index a:hover{background:var(--act)}
+.sr-index{display:grid;gap:0}
+.sr-browse-head button{background:var(--act);border-color:var(--act);color:var(--act-strong)}
+.sr-near-list{background:var(--surface)}
+.corpus-help{background:var(--surface);border:1px solid var(--line)}
+#corpus-filters [data-search-clear]{background:var(--act);color:var(--act-strong)}
+@media(max-width:600px){#corpus-tabs button{border-bottom:1px solid var(--line);border-radius:10px;padding:5px 8px}#corpus-tabs button[aria-selected=true]{box-shadow:0 0 0 2px var(--act-strong) inset}.corpus-top{border-bottom-width:3px}.sr-group,.sr-home{padding:10px}}
+/* Toutes les formes : de quelle entrée du Dictionnaire viennent les formes ajoutées. */
+.sr-forms-note{display:block;margin-top:3px;font-size:13px;color:#52664d}
+.sr-forms-note strong{font-weight:600}
+/* Réglages, refaits de zéro le 3 décembre 2026 (demande de CilMac, sans le modèle japonais) :
+   taille du texte avec aperçu anglais + français, puis voix, vitesse, pause et un essai qui fait entendre les trois. */
+dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;background:#fbfaf6}
+#settings .settings-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+#settings .settings-head h2{margin:0;font-size:26px}
+#settings .settings-head .close{float:none;margin:0;width:42px;height:42px;padding:0;border-radius:50%}
+#settings label{margin:0}
+/* Accordéons des Réglages (3 décembre 2026, demande de CilMac) : une couleur par rubrique, Taille et Voix repliées par défaut. */
+.set-acc{margin:0 0 10px;border-radius:14px;border:1px solid var(--acc-line);background:var(--surface);overflow:hidden}
+.set-acc>summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 16px;background:var(--acc-bg);cursor:pointer;list-style:none}
+.set-acc>summary::-webkit-details-marker{display:none}
+.set-acc>summary::after{content:'';flex:none;width:9px;height:9px;margin-left:4px;border-right:2px solid var(--acc-ink);border-bottom:2px solid var(--acc-ink);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.set-acc[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.set-acc>summary:hover{filter:brightness(.98)}
+.set-acc>summary:focus-visible{outline:3px solid var(--acc-ink);outline-offset:-3px}
+.set-acc h3{flex:none;margin:0;font-size:17px;color:var(--acc-ink)}
+.set-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--acc-ink);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.set-acc[open] .set-acc-sum{visibility:hidden}
+.set-acc[open]>summary{border-bottom:1px solid var(--acc-line)}
+.set-acc-body{padding:14px 16px 16px}
+.set-acc-body>.set-sizes:first-child,.set-acc-body>select:first-child{margin-top:0}
+.set-acc-size{--acc-bg:#e4ede0;--acc-line:#cfdcc8;--acc-ink:#3f5a3a}
+.set-acc-voice{--acc-bg:#deebf2;--acc-line:#c7d8e3;--acc-ink:#3f6577}
+.set-acc-data{--acc-bg:#f3e8d3;--acc-line:#e4d5b5;--acc-ink:#6f5626}
+.set-acc-clean{--acc-bg:#f6e1d8;--acc-line:#e8c9bb;--acc-ink:#8a4a35}
+/* Lignes de « Mes données » : une teinte par type */
+.set-data-sec[data-sec="favoris"]{--sec-bg:#fbf3d6;--sec-line:#ecdca3;--sec-ink:#7a6220}
+.set-data-sec[data-sec="revoir"]{--sec-bg:#efe8f6;--sec-line:#d9cce8;--sec-ink:#5e4c7a}
+.set-data-sec[data-sec="recherches"]{--sec-bg:#e5eef4;--sec-line:#cbdbe6;--sec-ink:#3f6577}
+.set-note{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+/* Taille : quatre « A » de taille croissante ; la vraie case radio reste là, masquée. */
+.set-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.set-size{cursor:pointer}
+#settings .set-size input,#settings .set-seg input{position:absolute;opacity:0;pointer-events:none}
+.set-size span{display:flex;align-items:flex-end;justify-content:center;height:52px;padding-bottom:8px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-family:Georgia,serif;line-height:1;color:#4c5a4a;transition:background .15s,border-color .15s}
+.set-size:hover span{border-color:#91a583}
+.set-size input:checked+span{background:#e2ebdf;border-color:#5d8a57;color:#2f4a2c;box-shadow:inset 0 0 0 1px #5d8a57}
+.set-size input:focus-visible+span,.set-seg input:focus-visible+span{outline:3px solid #698794;outline-offset:2px}
+.set-sample{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+.set-sample p{margin:0;font-family:Georgia,serif;overflow-wrap:anywhere}
+.set-sample-en{font-size:var(--english-size,24px);line-height:1.45;color:#304831}
+.set-sample-fr{font-size:calc(var(--english-size,24px) * .875);line-height:1.5;color:#63695f}
+/* Voix */
+#settings #voice{display:block;width:100%;max-width:none;margin:0;min-height:44px;border-radius:10px;border-color:#cbd0c4}
+.set-line{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:14px}
+.set-line>span{font-weight:600}
+.set-seg{display:inline-flex;padding:3px;border-radius:12px;background:#eceee6;border:1px solid var(--line)}
+.set-seg label{cursor:pointer}
+.set-seg span{display:block;min-width:58px;padding:7px 13px;border-radius:9px;text-align:center;font-size:15px;color:#4c5a4a;white-space:nowrap}
+.set-seg label:hover span{color:#2f3c2e}
+.set-seg input:checked+span{background:var(--surface);color:#2f3c2e;font-weight:600;box-shadow:0 1px 3px #343c3826}
+#set-try{display:block;width:100%;margin-top:18px;min-height:46px;border-radius:12px;background:var(--blue);border-color:#c7d8e3;font-weight:600;color:#33505e}
+#set-try:hover{background:#d4e4ee;border-color:#9fbccd}
+#set-try .set-try-stop,#set-try[aria-pressed=true] .set-try-play{display:none}
+#set-try[aria-pressed=true] .set-try-stop{display:inline}
+#set-try[aria-pressed=true]{background:#f3e6df;border-color:#e2c6b8;color:#6a4535}
+@media(max-width:520px){dialog#settings{padding:14px 16px 18px}.set-line{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}.set-seg{display:flex}.set-seg label{flex:1}.set-seg span{min-width:0;padding:8px 6px}}
+/* Réglages · Mes données et Nettoyage */
+.set-data-lists{display:grid;gap:6px}
+.set-data-sec{margin:0;border:1px solid var(--sec-line,var(--line));border-radius:12px;background:var(--surface);overflow:hidden}
+.set-data-sec summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 14px;font-weight:600;color:var(--sec-ink,#3e4a3c);background:var(--sec-bg,transparent);cursor:pointer}
+.set-data-sec[open] summary{border-bottom:1px solid var(--sec-line,var(--line))}
+.set-data-count{min-width:28px;padding:1px 9px;border-radius:999px;background:#fffc;text-align:center;font-size:14px}
+.set-data-body{max-height:300px;overflow:auto;padding:8px 14px 12px;overscroll-behavior:contain}
+.set-data-group{margin:8px 0 4px;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}.set-data-group span{font-weight:400}
+.set-data-items{margin:0;padding:0;list-style:none}
+.set-data-items li+li{border-top:1px solid #eceee6}
+.set-data-items a{display:flex;flex-direction:column;padding:7px 4px;border-radius:8px}
+.set-data-items a:hover{background:#f3f5ee}
+.set-data-items small{font-size:12px;color:var(--muted)}
+.set-data-items span{font-family:Georgia,serif;font-size:17px;color:#304831}
+.set-data-items em{font-style:normal;font-size:14px;color:#63695f}
+.set-data-chips{display:flex;flex-wrap:wrap;gap:6px}
+.set-data-chip{min-height:34px;padding:4px 12px;border-radius:999px;background:#fff;font-size:14px}
+.set-data-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.set-data-actions button{min-height:42px;padding:8px 14px;border-radius:12px;background:var(--surface)}
+.set-data-actions button:disabled{opacity:.45}
+#settings .set-danger{color:#8a3b2b;border-color:#e2c6b8}
+#settings .set-danger:hover{background:#f6e7e0;border-color:#c99a87}
+.set-confirm{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fbefe9;border:1px solid #e2c6b8}
+.set-confirm p{margin:0;font-size:15px;line-height:1.5}
+#settings #set-confirm-yes{background:#8a3b2b;border-color:#8a3b2b;color:#fff;font-weight:600}
+#settings #set-confirm-yes:hover{background:#73301f}
+.set-data-status:not(:empty){margin:12px 0 0;font-size:14px;color:#3f5a3a}
+@media(max-width:520px){.set-data-actions button{flex:1 1 100%}}
+/* Bouton « ↑ Haut de page » (remplace Commandes, 3 décembre 2026) ; il se place au-dessus du bouton d’écoute quand celui-ci est visible. */
+.floating-top{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:999;width:48px;height:48px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--surface);border:1px solid #b9c2b2;box-shadow:0 3px 14px #343c3826;color:#3e4a3c}
+.floating-top:hover{background:#eef3ea;border-color:#91a583}
+.floating-top[hidden]{display:none}
+.floating-audio:not([hidden])~.floating-top{bottom:calc(max(20px,env(safe-area-inset-bottom)) + 66px);right:calc(max(20px,env(safe-area-inset-right)) + 3px)}
+
+/* Bouton et panneau Rubriques du petit écran (3 décembre 2026, accord de CilMac) : le bouton montre la rubrique en cours
+   dans la couleur de son groupe ; le panneau range les rubriques sous le titre de leur groupe, en grandes lignes expliquées. */
+.nav-desc{display:none}
+#sections-toggle,#sections-panel .navgroup{--g-bg:#e2ebdf;--g-soft:#f3f7f1;--g-line:#c9d6c3;--g-ink:#3f5a3a}
+#sections-toggle[data-group=guide],#sections-panel .navgroup.guide{--g-bg:#f4e9d2;--g-soft:#fbf6ea;--g-line:#e0cfa6;--g-ink:#6a6131}
+#sections-toggle[data-group=expressions],#sections-panel .navgroup.expressions{--g-bg:#ece6f3;--g-soft:#f7f3fa;--g-line:#d6cae3;--g-ink:#665683}
+#sections-toggle[data-group=""]{--g-bg:#eef3ea}
+.navigation-dock #sections-toggle{display:flex;align-items:center;gap:10px;width:calc(100% - 4px);margin:2px 2px 12px;min-height:46px;padding:8px 14px;border-radius:14px;background:var(--g-bg);border:1px solid var(--g-line);color:var(--g-ink);font-size:17px;font-weight:600;text-align:left}
+.navigation-dock #sections-toggle[hidden]{display:none}
+#sections-toggle .st-icon{font-size:18px;font-weight:400;line-height:1}
+#sections-toggle .st-count{font-size:13px;font-weight:500;background:#fff9;border-radius:20px;padding:1px 9px}
+/* Chevron dessiné (comme ceux des accordeons des Réglages) : le caractère ▾ était trop petit. */
+#sections-toggle .st-caret{flex:none;margin:0 6px 4px auto;width:11px;height:11px;font-size:0;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+#sections-toggle[aria-expanded=true] .st-caret{transform:rotate(-135deg);margin-bottom:-4px}
+#sections-panel{padding:18px 18px 20px}
+#sections-panel .panel-heading h2{font:400 24px/1.25 Georgia,serif}
+#sections-panel #sections-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;font-size:18px}
+#sections-panel #nav{display:grid;gap:16px;padding:14px 0 0;border:0}
+#sections-panel #nav .navgroup{display:flex;flex-direction:column;gap:6px;min-width:0}
+#sections-panel #nav .caption{order:-1;text-align:left;padding:0 2px;font-size:12px;font-weight:650;letter-spacing:1.5px;text-transform:uppercase;color:var(--g-ink)}
+#sections-panel #nav .navlinks{display:grid;gap:6px;border:0}
+#sections-panel #nav .navlinks a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:1px;padding:10px 14px;border:1px solid var(--g-line);border-radius:12px;background:var(--g-soft);color:var(--ink);font-size:17px;font-weight:500;white-space:normal}
+#sections-panel #nav .navlinks a .count{display:inline-block;grid-column:2;grid-row:1;margin:0;font-size:13px;background:#fffc}
+#sections-panel #nav .nav-desc{display:block;grid-column:1/-1;font-size:13px;font-weight:400;color:var(--muted);line-height:1.35}
+#sections-panel #nav .navlinks a[aria-current]{background:var(--g-bg);border-color:var(--g-line);box-shadow:inset 5px 0 0 var(--g-ink);padding-left:18px;font-weight:650;color:var(--g-ink)}
+
+/* Barre du haut sur petit écran : en descendant, seule la ligne du logo s'efface (hauteur --tuck posée par carnet-shell.js) ;
+   retour et Rubriques restent visibles. */
+.navigation-dock{transition:transform .25s ease}
+.navigation-dock.is-tucked{transform:translateY(calc(var(--tuck,100%) * -1))}
+@media(prefers-reduced-motion:reduce){.navigation-dock{transition:none}}
+
+/* Panneau des favoris (modèle japonais), retouché le 3 décembre 2026 avec l'accord de CilMac :
+   hauteur selon le contenu (plus de grand cadre vide), ✕ de 44 px comme les autres fenêtres. */
+#saved{bottom:auto;max-height:calc(100dvh - 32px)}
+#saved #saved-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;font-size:18px}
+#saved .saved-empty{margin:14px 0 2px;color:var(--muted)}
+
+/* Filtres repliables du Dictionnaire et des Expressions, sous 700 px (filterFold dans app.js). */
+.filters-fold{flex:1 1 100%;margin:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+.filters-fold>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;list-style:none;cursor:pointer;color:#3f5a3a;font-weight:600}
+.filters-fold>summary::-webkit-details-marker{display:none}
+.filters-fold>summary::after{content:'';margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.filters-fold[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.filters-fold[open]>summary{border-bottom:1px solid var(--line)}
+.filters-count{min-width:24px;padding:0 8px;border-radius:999px;background:#e2ebdf;text-align:center;font-size:13px}
+.filters-count[hidden]{display:none}
+.filters-body{display:grid;gap:10px;padding:12px}
+.filters-body select{width:100%;max-width:100%}
+.filters-body>label,.filters-body>button{justify-self:start}
+
+/* Chapitre du Guide (3 décembre 2026, idée de CilMac) : la partie en pastille dorée, couleur du Guide ;
+   le surtitre « Guide · partie » au-dessus du titre est supprimé (une ligne de gagnée). */
+/* Retouche (Mac, « que de place perdue ») : la pastille passe sur la ligne du titre ; la ligne « Retour au sommaire »
+   disparaît entièrement quand le lien fait doublon avec le retour du haut. */
+.guide-breadcrumb[hidden]{display:none}
+.guide-breadcrumb{margin:14px 0 4px}
+.intro.guide-chapter-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin:14px 0 16px}
+.guide-chapter-head h1{margin:0;min-width:0}
+.guide-part-pill{flex:none;padding:4px 14px;border-radius:999px;background:#f4e9d2;border:1px solid #e0cfa6;color:#6a6131;font-size:14px;font-weight:600;letter-spacing:.3px}
+@media(max-width:600px){.intro.guide-chapter-head{display:flex;margin:10px 0 14px}.guide-part-pill{padding:3px 10px;font-size:13px;letter-spacing:0}}
+
+/* Boutons retour (3 décembre 2026, demande de CilMac) : un seul style, une pastille pleine dans la couleur foncée
+   du groupe où l'on retourne (Méthode, Guide, Expressions ; outils pour la recherche et les favoris). */
+.return-pill{--rp:#3f5a3a}
+.return-pill.rp-guide{--rp:#6a6131}
+.return-pill.rp-expressions{--rp:#665683}
+.return-pill.rp-outils{--rp:#3f6577}
+a.return-pill,button.return-pill,#context-return a.return-pill,.sr-browse-head button.return-pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:5px 18px 5px 6px;border:0;border-radius:999px;background:var(--rp);color:#fff;font:600 15px/1.2 system-ui,-apple-system,sans-serif;text-decoration:none;box-shadow:0 1px 3px rgba(40,40,30,.18);cursor:pointer;transition:filter .15s,transform .15s}
+.return-pill .rp-arrow,.guide-breadcrumb .return-pill span{color:inherit}
+.return-pill .rp-arrow{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.22);font-size:18px;line-height:1}
+.return-pill:hover{filter:brightness(1.15);color:#fff}
+.return-pill:active{transform:translateY(1px)}
+.return-pill:focus-visible{outline:3px solid var(--rp);outline-offset:3px}
+.grammar-breadcrumb{align-items:center}
+.expressions-tools>.return-pill{align-self:center}
+@media(max-width:760px){a.return-pill,button.return-pill,#context-return a.return-pill,.navigation-dock #context-return a.return-pill,.sr-browse-head button.return-pill{min-height:40px;font-size:14px;padding:4px 14px 4px 5px;gap:8px}.return-pill .rp-arrow{width:30px;height:30px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.return-pill{transition:none}}

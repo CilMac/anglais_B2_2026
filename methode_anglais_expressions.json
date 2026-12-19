@@ -1,0 +1,3796 @@
+[
+  {
+    "id": "expr-001",
+    "expression": "a bit / a bit of",
+    "fr": "un peu / un peu de",
+    "source": "Leçons N45-S08",
+    "exemple": {
+      "en": "That's a much better idea. A bit of culture.",
+      "fr": "Ça, c'est une bien meilleure idée. Un peu de culture."
+    }
+  },
+  {
+    "id": "expr-002",
+    "expression": "a bite to eat",
+    "fr": "un morceau (à manger)",
+    "source": "Leçons N89-S12",
+    "exemple": {
+      "en": "Can't we get a bite to eat first? I'm peckish.",
+      "fr": "On ne peut pas manger un morceau d'abord ? J'ai un petit creux."
+    },
+    "note": "S'emploie souvent avec get, have ou grab."
+  },
+  {
+    "id": "expr-003",
+    "expression": "a couple of",
+    "fr": "deux ou trois, quelques",
+    "source": "Leçons N74-S07",
+    "exemple": {
+      "en": "I know a couple of great places on the way to Liverpool.",
+      "fr": "Je connais deux ou trois endroits super sur la route de Liverpool."
+    },
+    "note": "Peut aussi signifier « deux » au sens strict."
+  },
+  {
+    "id": "expr-004",
+    "expression": "a few",
+    "fr": "quelques",
+    "source": "Leçons N53-S07",
+    "exemple": {
+      "en": "I'm afraid I did. But I only had a few beers, honestly.",
+      "fr": "J'ai bien peur que si. Mais je n'ai bu que quelques bières, franchement."
+    },
+    "note": "Devant un nom pluriel. Few sans a signifie « peu de »."
+  },
+  {
+    "id": "expr-005",
+    "expression": "a fortnight",
+    "fr": "quinze jours",
+    "source": "Leçons N103-S01",
+    "exemple": {
+      "en": "Just think, I start my new job in a fortnight!",
+      "fr": "Dire que je commence mon nouveau travail dans quinze jours !"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-006",
+    "expression": "a friend of mine",
+    "fr": "un ami à moi, un de mes amis",
+    "source": "Leçons N103-S02",
+    "exemple": {
+      "en": "Let me tell you a story I heard from a friend of mine.",
+      "fr": "Laisse-moi te raconter une histoire que m'a racontée un ami."
+    },
+    "note": "Mine et non me : pronom possessif."
+  },
+  {
+    "id": "expr-007",
+    "expression": "a glass of / a cup of / a bottle of",
+    "fr": "un verre de / une tasse de / une bouteille de",
+    "source": "Leçons N65-S04",
+    "exemple": {
+      "en": "I'll just have a latte and a glass of water. Nothing else.",
+      "fr": "Je prendrai juste un café au lait et un verre d'eau. Rien d'autre."
+    }
+  },
+  {
+    "id": "expr-008",
+    "expression": "a good ... miles or so",
+    "fr": "une bonne ... de miles à peu près",
+    "source": "Leçons N109-S09",
+    "exemple": {
+      "en": "You can do it on foot if you want, but it's a good twenty miles or so.",
+      "fr": "Vous pouvez le faire à pied si vous voulez, mais il y a bien une vingtaine de miles."
+    },
+    "note": "A good devant un nombre = au moins."
+  },
+  {
+    "id": "expr-009",
+    "expression": "a kind of / that kind of thing",
+    "fr": "une sorte de / ce genre de choses",
+    "source": "Leçons N50-S05",
+    "exemple": {
+      "en": "You know, the Victory, the D-Day Museum, the beach - that kind of thing.",
+      "fr": "Tu sais, le Victory, le musée du Débarquement, la plage - ce genre de choses."
+    }
+  },
+  {
+    "id": "expr-010",
+    "expression": "a little",
+    "fr": "un peu",
+    "source": "Leçons N53-S08",
+    "exemple": {
+      "en": "And I had a little whisky, too. In fact, four whiskies.",
+      "fr": "Et j'ai bu un petit whisky, aussi. En fait, quatre whiskys."
+    },
+    "note": "Devant un indénombrable. Little sans a signifie « peu de »."
+  },
+  {
+    "id": "expr-011",
+    "expression": "a little while",
+    "fr": "un petit moment",
+    "source": "Leçons N87-S04",
+    "exemple": {
+      "en": "As you can imagine, it took a little while to settle in.",
+      "fr": "Comme tu peux l'imaginer, il m'a fallu un petit moment pour m'installer."
+    }
+  },
+  {
+    "id": "expr-012",
+    "expression": "a lot of / lots of",
+    "fr": "beaucoup de",
+    "source": "Leçons N34-S02",
+    "exemple": {
+      "en": "There are lots of theatres, cinemas and restaurants.",
+      "fr": "Il y a beaucoup de théâtres, de cinémas et de restaurants."
+    },
+    "note": "S'emploie avec un pluriel comme avec un indénombrable."
+  },
+  {
+    "id": "expr-013",
+    "expression": "a memory like a sieve",
+    "fr": "une mémoire comme une passoire",
+    "source": "Leçons N90-S08",
+    "exemple": {
+      "en": "Honestly, you're terrible. You've got a memory like a sieve.",
+      "fr": "Franchement, tu es incroyable. Ta mémoire est une vraie passoire."
+    }
+  },
+  {
+    "id": "expr-014",
+    "expression": "a pair of",
+    "fr": "une paire de",
+    "source": "Leçons N59-S05",
+    "exemple": {
+      "en": "Then why not wear a pair of jeans and a sweater?",
+      "fr": "Alors pourquoi pas un jean et un pull ?"
+    },
+    "note": "A pair of jeans = un jean."
+  },
+  {
+    "id": "expr-015",
+    "expression": "above all",
+    "fr": "surtout, avant tout",
+    "source": "Leçons N110-S14",
+    "exemple": {
+      "en": "- and above all, by not worrying about making mistakes -",
+      "fr": "- et surtout, en ne vous inquiétant pas de faire des fautes -"
+    }
+  },
+  {
+    "id": "expr-016",
+    "expression": "after all",
+    "fr": "après tout, finalement",
+    "source": "Leçons N67-S10",
+    "exemple": {
+      "en": "Hold on! After all, it's only an interview!",
+      "fr": "Attends un peu ! Après tout, ce n'est qu'un entretien !"
+    }
+  },
+  {
+    "id": "expr-017",
+    "expression": "all day",
+    "fr": "toute la journée",
+    "source": "Leçons N107-S13",
+    "exemple": {
+      "en": "Are you two going to sit there gossiping all day? It's nearly dark!",
+      "fr": "Vous allez rester là toutes les deux à papoter toute la journée ? Il fait presque nuit !"
+    },
+    "note": "Sans article devant day."
+  },
+  {
+    "id": "expr-018",
+    "expression": "all right / alright",
+    "fr": "d'accord, très bien",
+    "source": "Leçons N31-S06",
+    "exemple": {
+      "en": "All right, let's just have a curry.",
+      "fr": "D'accord, prenons juste un curry."
+    },
+    "note": "Alright est considéré comme une forme non standard."
+  },
+  {
+    "id": "expr-019",
+    "expression": "all sorts of",
+    "fr": "toutes sortes de",
+    "source": "Leçons N81-S04",
+    "exemple": {
+      "en": "Well, I've had experience with all sorts of computers,",
+      "fr": "Eh bien, j'ai l'expérience de toutes sortes d'ordinateurs,"
+    }
+  },
+  {
+    "id": "expr-020",
+    "expression": "all the same",
+    "fr": "quand même, tout de même",
+    "source": "Leçons N78-S08",
+    "exemple": {
+      "en": "No, I'm fine. Thanks all the same.",
+      "fr": "Non, ça va. Merci quand même."
+    }
+  },
+  {
+    "id": "expr-021",
+    "expression": "all the way",
+    "fr": "jusqu'au bout, tout du long",
+    "source": "Leçons N110-S02",
+    "exemple": {
+      "en": "From now on, it should be plain sailing all the way.",
+      "fr": "À partir de maintenant, tout devrait aller comme sur des roulettes."
+    }
+  },
+  {
+    "id": "expr-022",
+    "expression": "Anyone for ...?",
+    "fr": "Quelqu'un veut ... ?",
+    "source": "Leçons N95-S14",
+    "exemple": {
+      "en": "Anyone for coffee? Or a glass of brandy?",
+      "fr": "Quelqu'un veut du café ? Ou un verre de cognac ?"
+    },
+    "note": "Pour proposer quelque chose à plusieurs personnes."
+  },
+  {
+    "id": "expr-023",
+    "expression": "application form",
+    "fr": "formulaire de candidature, de demande",
+    "source": "Leçons N89-S08",
+    "exemple": {
+      "en": "Don't bother. I'll download an application form.",
+      "fr": "Pas la peine. Je vais télécharger un formulaire de demande."
+    }
+  },
+  {
+    "id": "expr-024",
+    "expression": "as ... as",
+    "fr": "aussi ... que",
+    "source": "Leçons N101-S07",
+    "exemple": {
+      "en": "David and Tina were as tired as I was and wanted something to eat.",
+      "fr": "David et Tina étaient aussi fatigués que moi et voulaient manger quelque chose."
+    }
+  },
+  {
+    "id": "expr-025",
+    "expression": "as ... as ever",
+    "fr": "toujours aussi ...",
+    "source": "Leçons N106-S02",
+    "exemple": {
+      "en": "So do you. You're as pretty as ever. Hi Simon.",
+      "fr": "Toi aussi. Tu es toujours aussi jolie. Salut Simon."
+    }
+  },
+  {
+    "id": "expr-026",
+    "expression": "as fit as a fiddle",
+    "fr": "en pleine forme",
+    "source": "Leçons N75-S06",
+    "exemple": {
+      "en": "Nonsense. I'm as fit as a fiddle.",
+      "fr": "C'est absurde. Je suis en pleine forme."
+    },
+    "note": "Mot à mot : en aussi bonne forme qu'un violon."
+  },
+  {
+    "id": "expr-027",
+    "expression": "as long as",
+    "fr": "à condition que, tant que",
+    "source": "Leçons N88-S12",
+    "exemple": {
+      "en": "And as long as we can go by train. I don't fancy driving.",
+      "fr": "Et à condition que nous puissions y aller en train. Je n'ai pas envie de conduire."
+    }
+  },
+  {
+    "id": "expr-028",
+    "expression": "as soon as",
+    "fr": "dès que",
+    "source": "Leçons N41-S04",
+    "exemple": {
+      "en": "You'll recognise him as soon as he gets off the plane.",
+      "fr": "Tu le reconnaîtras dès qu'il descendra de l'avion."
+    },
+    "note": "Suivi du présent en anglais, même pour parler du futur."
+  },
+  {
+    "id": "expr-029",
+    "expression": "as soon as possible",
+    "fr": "dès que possible",
+    "source": "Leçons N57-S10",
+    "exemple": {
+      "en": "As soon as possible. How about next Thursday?",
+      "fr": "Dès que possible. Que diriez-vous de jeudi prochain ?"
+    },
+    "note": "Abrégé en ASAP."
+  },
+  {
+    "id": "expr-030",
+    "expression": "as usual",
+    "fr": "comme d'habitude",
+    "source": "Leçons N37-S05",
+    "exemple": {
+      "en": "I'm not working at the moment, as usual.",
+      "fr": "Je ne travaille pas en ce moment, comme d'habitude."
+    }
+  },
+  {
+    "id": "expr-031",
+    "expression": "as well as",
+    "fr": "ainsi que, en plus de",
+    "source": "Leçons N109-S04",
+    "exemple": {
+      "en": "as well as vibrant culture: we have everything you can possibly think of.",
+      "fr": "sans oublier une culture vibrante : nous avons tout ce que vous pouvez imaginer."
+    }
+  },
+  {
+    "id": "expr-032",
+    "expression": "at ease",
+    "fr": "à l'aise",
+    "source": "Leçons N110-S15",
+    "exemple": {
+      "en": "you'll very quickly feel totally at ease in this rich, wonderful and very useful language",
+      "fr": "vous vous sentirez très vite tout à fait à l'aise dans cette langue riche, merveilleuse et très utile"
+    }
+  },
+  {
+    "id": "expr-033",
+    "expression": "at home",
+    "fr": "à la maison",
+    "source": "Leçons N2-S04",
+    "exemple": {
+      "en": "My son is at home because he's sick.",
+      "fr": "Mon fils est à la maison parce qu'il est malade."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-034",
+    "expression": "at last",
+    "fr": "enfin",
+    "source": "Leçons N82-S01",
+    "exemple": {
+      "en": "Here you are at last! How did the interview go?",
+      "fr": "Te voilà enfin ! Comment s'est passé l'entretien ?"
+    }
+  },
+  {
+    "id": "expr-035",
+    "expression": "at least",
+    "fr": "au moins ; du moins",
+    "source": "Leçons N13-S04",
+    "exemple": {
+      "en": "Yes, there are. At least ten.",
+      "fr": "Oui, il y en a. Au moins dix."
+    }
+  },
+  {
+    "id": "expr-036",
+    "expression": "at school / at work",
+    "fr": "à l'école / au travail",
+    "source": "Leçons N2-S05",
+    "exemple": {
+      "en": "My daughter's at school.",
+      "fr": "Ma fille est à l'école."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-037",
+    "expression": "at the bottom of",
+    "fr": "au fond de, en bas de",
+    "source": "Leçons N106-S09",
+    "exemple": {
+      "en": "We'll put the table and chairs under the tree at the bottom of the garden.",
+      "fr": "Nous mettrons la table et les chaises sous l'arbre au fond du jardin."
+    }
+  },
+  {
+    "id": "expr-038",
+    "expression": "at the moment",
+    "fr": "en ce moment",
+    "source": "Leçons N23-S06",
+    "exemple": {
+      "en": "But at the moment she does not have a job.",
+      "fr": "Mais en ce moment, elle n'a pas de travail."
+    }
+  },
+  {
+    "id": "expr-039",
+    "expression": "at the weekend",
+    "fr": "le week-end",
+    "source": "Leçons N25-S01",
+    "exemple": {
+      "en": "Simon doesn't work at the weekend.",
+      "fr": "Simon ne travaille pas le week-end."
+    },
+    "note": "Britannique ; on the weekend en anglais américain."
+  },
+  {
+    "id": "expr-040",
+    "expression": "bank holiday",
+    "fr": "jour férié",
+    "source": "Leçons N38-S02",
+    "exemple": {
+      "en": "He works only at weekends and bank holidays.",
+      "fr": "Il ne travaille que les week-ends et les jours fériés."
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-041",
+    "expression": "be ... years old",
+    "fr": "avoir ... ans (âge)",
+    "source": "Leçons N9-S01",
+    "exemple": {
+      "en": "Tell me, how old are you?",
+      "fr": "Dites-moi, quel âge avez-vous ?"
+    },
+    "note": "L'âge s'exprime avec be : I'm thirty-two."
+  },
+  {
+    "id": "expr-042",
+    "expression": "be able to",
+    "fr": "pouvoir, être capable de",
+    "source": "Leçons N73-S07",
+    "exemple": {
+      "en": "She won't be able to get in touch with Sue regularly for at least a month.",
+      "fr": "Elle ne pourra pas joindre Sue régulièrement pendant au moins un mois."
+    },
+    "note": "Remplace can là où can n'existe pas (futur, infinitif)."
+  },
+  {
+    "id": "expr-043",
+    "expression": "be born",
+    "fr": "naître",
+    "source": "Leçons N51-S01",
+    "exemple": {
+      "en": "Charles Dickens, the great writer, was born in Portsmouth in 1812 (eighteen twelve).",
+      "fr": "Charles Dickens, le grand écrivain, est né à Portsmouth en 1812."
+    },
+    "note": "S'emploie au passé : I was born = je suis né."
+  },
+  {
+    "id": "expr-044",
+    "expression": "be bound to",
+    "fr": "être forcément, à coup sûr",
+    "source": "Leçons N96-S10",
+    "exemple": {
+      "en": "It's the high season, so they're bound to be open.",
+      "fr": "C'est la haute saison, ils sont donc forcément ouverts."
+    },
+    "note": "Suivi de l'infinitif."
+  },
+  {
+    "id": "expr-045",
+    "expression": "be careful",
+    "fr": "faire attention",
+    "source": "Leçons N67-T03",
+    "exemple": {
+      "en": "Be careful! The water's very hot!",
+      "fr": "Attention ! L'eau est très chaude !"
+    }
+  },
+  {
+    "id": "expr-046",
+    "expression": "be dying to",
+    "fr": "mourir d'envie de",
+    "source": "Leçons N75-S02",
+    "exemple": {
+      "en": "Much better. I'm dying to get out of the house.",
+      "fr": "Beaucoup mieux. Je meurs d'envie de sortir de la maison."
+    }
+  },
+  {
+    "id": "expr-047",
+    "expression": "be going to",
+    "fr": "aller (futur proche, intention)",
+    "source": "Leçons N43-S01",
+    "exemple": {
+      "en": "Vote Conservative! We're going to change Britain.",
+      "fr": "Votez conservateur ! Nous allons changer la Grande-Bretagne."
+    }
+  },
+  {
+    "id": "expr-048",
+    "expression": "be good at / be no good at",
+    "fr": "être bon en / être nul en",
+    "source": "Leçons N93-S10",
+    "exemple": {
+      "en": "You know I'm no good at making decisions. What about Sam?",
+      "fr": "Tu sais que je ne suis pas douée pour prendre des décisions. Et Sam ?"
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing."
+  },
+  {
+    "id": "expr-049",
+    "expression": "be hungry / be thirsty",
+    "fr": "avoir faim / avoir soif",
+    "source": "Leçons N15-S06",
+    "exemple": {
+      "en": "I'm really hungry.",
+      "fr": "J'ai vraiment faim."
+    },
+    "note": "Avec be, contrairement au français."
+  },
+  {
+    "id": "expr-050",
+    "expression": "be in a hurry",
+    "fr": "être pressé",
+    "source": "Leçons N91-S01",
+    "exemple": {
+      "en": "I wish you would drive less quickly. We're not in a hurry.",
+      "fr": "J'aimerais que tu conduises moins vite. Nous ne sommes pas pressés."
+    }
+  },
+  {
+    "id": "expr-051",
+    "expression": "be interested in",
+    "fr": "être intéressé par, s'intéresser à",
+    "source": "Leçons N79-S11",
+    "exemple": {
+      "en": "Have you always been interested in digital marketing?",
+      "fr": "Avez-vous toujours été intéressée par le marketing numérique ?"
+    }
+  },
+  {
+    "id": "expr-052",
+    "expression": "be keen on",
+    "fr": "aimer beaucoup, être amateur de",
+    "source": "Leçons N69-S01",
+    "exemple": {
+      "en": "On the whole, the British are very keen on betting.",
+      "fr": "Dans l'ensemble, les Britanniques aiment beaucoup les paris."
+    }
+  },
+  {
+    "id": "expr-053",
+    "expression": "be late for",
+    "fr": "être en retard à, pour",
+    "source": "Leçons N28-S03",
+    "exemple": {
+      "en": "This morning, he's late for work.",
+      "fr": "Ce matin, il est en retard au travail."
+    }
+  },
+  {
+    "id": "expr-054",
+    "expression": "be lucky",
+    "fr": "avoir de la chance",
+    "source": "Leçons N3-S04",
+    "exemple": {
+      "en": "You are very lucky. Have fun!",
+      "fr": "Vous avez beaucoup de chance. Amusez-vous bien !"
+    },
+    "note": "Avec be, contrairement au français."
+  },
+  {
+    "id": "expr-055",
+    "expression": "be off",
+    "fr": "être en congé, absent",
+    "source": "Leçons N71-S08",
+    "exemple": {
+      "en": "No, I'm afraid she's off today. What's the problem?",
+      "fr": "Non, malheureusement, elle est en congé aujourd'hui. Quel est le problème ?"
+    }
+  },
+  {
+    "id": "expr-056",
+    "expression": "be on a diet",
+    "fr": "être au régime",
+    "source": "Leçons N31-S04",
+    "exemple": {
+      "en": "Actually, I'm on a diet,",
+      "fr": "En fait, je suis au régime,"
+    }
+  },
+  {
+    "id": "expr-057",
+    "expression": "be right",
+    "fr": "avoir raison",
+    "source": "Leçons N33-S03",
+    "exemple": {
+      "en": "You're right! How much tea do the British drink each year?",
+      "fr": "C'est juste ! Quelle quantité de thé les Britanniques boivent-ils chaque année ?"
+    },
+    "note": "Avec be, contrairement au français."
+  },
+  {
+    "id": "expr-058",
+    "expression": "be sick / be ill",
+    "fr": "être malade",
+    "source": "Leçons N2-S04",
+    "exemple": {
+      "en": "My son is at home because he's sick.",
+      "fr": "Mon fils est à la maison parce qu'il est malade."
+    }
+  },
+  {
+    "id": "expr-059",
+    "expression": "be spoilt for choice",
+    "fr": "n'avoir que l'embarras du choix",
+    "source": "Leçons N96-S12",
+    "exemple": {
+      "en": "There are masses of visitor attractions. You'll be spoilt for choice.",
+      "fr": "Il y a des tas de sites à visiter. Vous n'aurez que l'embarras du choix."
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-060",
+    "expression": "be starving",
+    "fr": "mourir de faim",
+    "source": "Leçons N31-S01",
+    "exemple": {
+      "en": "I'm starving. Let's have something to eat.",
+      "fr": "Je meurs de faim. Mangeons quelque chose."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-061",
+    "expression": "be supposed to",
+    "fr": "être censé",
+    "source": "Leçons N74-S11",
+    "exemple": {
+      "en": "Whoa there! I thought we were supposed to be on holiday.",
+      "fr": "Holà, doucement ! Je croyais que nous étions censés être en vacances."
+    }
+  },
+  {
+    "id": "expr-062",
+    "expression": "be tired of",
+    "fr": "être las de",
+    "source": "Leçons N100-S16",
+    "exemple": {
+      "en": "\"When a man is tired of London, he is tired of life\".",
+      "fr": "« Quand un homme est las de Londres, il est las de la vie »."
+    }
+  },
+  {
+    "id": "expr-063",
+    "expression": "be used to",
+    "fr": "être habitué à",
+    "source": "Leçons N106-S05",
+    "exemple": {
+      "en": "I'll take the spare room. I'm used to sleeping on the couch.",
+      "fr": "Je prendrai la chambre d'amis. J'ai l'habitude de dormir sur le canapé."
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing. Ne pas confondre avec used to."
+  },
+  {
+    "id": "expr-064",
+    "expression": "be well",
+    "fr": "aller bien, être en bonne santé",
+    "source": "Leçons N87-S13",
+    "exemple": {
+      "en": "Anyway, I hope you're both well and happy.",
+      "fr": "En tout cas, j'espère que vous êtes tous les deux heureux et en bonne santé."
+    }
+  },
+  {
+    "id": "expr-065",
+    "expression": "bear with me",
+    "fr": "un instant, s'il vous plaît",
+    "source": "Leçons N62-S07",
+    "exemple": {
+      "en": "Bear with me. I'm checking for you.",
+      "fr": "Un instant, s'il vous plaît. Je vérifie pour vous."
+    },
+    "note": "Formule polie, fréquente au téléphone."
+  },
+  {
+    "id": "expr-066",
+    "expression": "bed and breakfast (B&B)",
+    "fr": "chambre d'hôtes",
+    "source": "Leçons N50-S03",
+    "exemple": {
+      "en": "We stayed in a nice bed and breakfast above a pub near her flat",
+      "fr": "Nous avons logé dans une jolie chambre d'hôtes au-dessus d'un pub, près de son appartement,"
+    }
+  },
+  {
+    "id": "expr-067",
+    "expression": "birth certificate",
+    "fr": "acte de naissance",
+    "source": "Leçons N89-S09",
+    "exemple": {
+      "en": "You're going to need your birth certificate.",
+      "fr": "Tu vas avoir besoin de ton acte de naissance."
+    }
+  },
+  {
+    "id": "expr-068",
+    "expression": "break the speed limit",
+    "fr": "dépasser la limite de vitesse",
+    "source": "Leçons N97-S01",
+    "exemple": {
+      "en": "Sir, I stopped you because you were breaking the speed limit.",
+      "fr": "Monsieur, je vous ai arrêté parce que vous dépassiez la limite de vitesse."
+    }
+  },
+  {
+    "id": "expr-069",
+    "expression": "built-up area",
+    "fr": "agglomération",
+    "source": "Leçons N99-S07",
+    "exemple": {
+      "en": "You shouldn't have been doing fifty in a built-up area.",
+      "fr": "Vous n'auriez pas dû rouler à cinquante miles à l'heure en agglomération."
+    }
+  },
+  {
+    "id": "expr-070",
+    "expression": "by the way",
+    "fr": "au fait, à propos",
+    "source": "Leçons N30-S06",
+    "exemple": {
+      "en": "And by the way, I hate musicals.",
+      "fr": "Et au fait, je déteste les comédies musicales."
+    }
+  },
+  {
+    "id": "expr-071",
+    "expression": "by train / by car / by bus",
+    "fr": "en train / en voiture / en bus",
+    "source": "Leçons N88-S12",
+    "exemple": {
+      "en": "And as long as we can go by train. I don't fancy driving.",
+      "fr": "Et à condition que nous puissions y aller en train. Je n'ai pas envie de conduire."
+    },
+    "note": "Sans article. Mais on foot."
+  },
+  {
+    "id": "expr-072",
+    "expression": "Can I help you? / How can I help you?",
+    "fr": "Puis-je vous aider ?",
+    "source": "Leçons N17-S01",
+    "exemple": {
+      "en": "Can I help you?",
+      "fr": "Je peux vous aider ?"
+    },
+    "note": "How may I help you? est plus formel."
+  },
+  {
+    "id": "expr-073",
+    "expression": "can't stand",
+    "fr": "ne pas supporter",
+    "source": "Leçons N45-S06",
+    "exemple": {
+      "en": "Oh Simon, you know I can't stand sports.",
+      "fr": "Oh Simon, tu sais que je ne supporte pas le sport."
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing."
+  },
+  {
+    "id": "expr-074",
+    "expression": "can't wait to",
+    "fr": "avoir hâte de",
+    "source": "Leçons N94-S11",
+    "exemple": {
+      "en": "I can't wait to meet him. Apparently he's gorgeous.",
+      "fr": "J'ai hâte de le rencontrer. Apparemment, il est superbe."
+    }
+  },
+  {
+    "id": "expr-075",
+    "expression": "car park",
+    "fr": "parking",
+    "source": "Leçons N76-S10",
+    "exemple": {
+      "en": "There's a car park under the multiplex on the corner.",
+      "fr": "Il y a un parking sous le multiplexe, au coin de la rue."
+    },
+    "note": "Britannique ; parking lot en anglais américain."
+  },
+  {
+    "id": "expr-076",
+    "expression": "cash desk",
+    "fr": "caisse",
+    "source": "Leçons N65-S11",
+    "exemple": {
+      "en": "Here you are. Pay at the cash desk by the entrance.",
+      "fr": "Voici. Payez à la caisse près de l'entrée."
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-077",
+    "expression": "central heating",
+    "fr": "chauffage central",
+    "source": "Leçons N55-S03",
+    "exemple": {
+      "en": "Did you turn off all the lights and the central heating?",
+      "fr": "Tu as éteint toutes les lumières et le chauffage central ?"
+    }
+  },
+  {
+    "id": "expr-078",
+    "expression": "charity shop",
+    "fr": "boutique caritative",
+    "source": "Leçons N86-S03",
+    "exemple": {
+      "en": "Burger bars, charity shops, takeaways. It's the same as anywhere else.",
+      "fr": "Des fast-foods, des boutiques caritatives, des plats à emporter. C'est comme partout ailleurs."
+    },
+    "note": "Britannique : on y vend des articles donnés, au profit d'une association."
+  },
+  {
+    "id": "expr-079",
+    "expression": "Cheers!",
+    "fr": "Santé !",
+    "source": "Leçons N106-S16",
+    "exemple": {
+      "en": "Neither am I, but this is a special occasion. Cheers!",
+      "fr": "Moi non plus, mais c'est une occasion spéciale. Santé !"
+    },
+    "note": "Signifie aussi « merci » en anglais britannique familier."
+  },
+  {
+    "id": "expr-080",
+    "expression": "come on",
+    "fr": "allez, allons !",
+    "source": "Leçons N64-S04",
+    "exemple": {
+      "en": "Come on. I'll buy you lunch at Boomer's.",
+      "fr": "Allez. Je t'offre le déjeuner chez Boomer's."
+    },
+    "note": "Pour encourager ou pour protester."
+  },
+  {
+    "id": "expr-081",
+    "expression": "come this way",
+    "fr": "venir par ici",
+    "source": "Leçons N65-S02",
+    "exemple": {
+      "en": "Certainly. Would you come this way?",
+      "fr": "Certainement. Voulez-vous venir par ici ?"
+    }
+  },
+  {
+    "id": "expr-082",
+    "expression": "common sense",
+    "fr": "bon sens",
+    "source": "Leçons N85-S13",
+    "exemple": {
+      "en": "I wish people would have more common sense.",
+      "fr": "J'aimerais que les gens aient plus de bon sens."
+    }
+  },
+  {
+    "id": "expr-083",
+    "expression": "Congratulations!",
+    "fr": "Félicitations !",
+    "source": "Leçons N33-S07",
+    "exemple": {
+      "en": "Congratulations. You win our star prize!",
+      "fr": "Félicitations. Vous gagnez notre premier prix !"
+    },
+    "note": "Toujours au pluriel."
+  },
+  {
+    "id": "expr-084",
+    "expression": "could do with",
+    "fr": "avoir bien besoin de",
+    "source": "Leçons N99-S11",
+    "exemple": {
+      "en": "Thanks very much. I could do with a drink.",
+      "fr": "Merci beaucoup. Un verre ne me ferait pas de mal."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-085",
+    "expression": "Could I speak to ...?",
+    "fr": "Pourrais-je parler à ... ?",
+    "source": "Leçons N57-S02",
+    "exemple": {
+      "en": "Could I speak to Catherine Barnes, please?",
+      "fr": "Pourrais-je parler à Catherine Barnes, s'il vous plaît ?"
+    },
+    "note": "Formule au téléphone."
+  },
+  {
+    "id": "expr-086",
+    "expression": "Could you tell me ...?",
+    "fr": "Pourriez-vous me dire ... ?",
+    "source": "Leçons N96-S03",
+    "exemple": {
+      "en": "Could you tell me if there are any decent B&Bs in Bowness?",
+      "fr": "Pourriez-vous me dire s'il y a des chambres d'hôtes correctes à Bowness ?"
+    },
+    "note": "L'ordre sujet-verbe est ensuite celui d'une affirmation."
+  },
+  {
+    "id": "expr-087",
+    "expression": "credit card",
+    "fr": "carte de crédit, carte bancaire",
+    "source": "Leçons N65-S09",
+    "exemple": {
+      "en": "I know. That's why they invented the credit card.",
+      "fr": "Je sais. C'est pour ça qu'on a inventé la carte de crédit."
+    }
+  },
+  {
+    "id": "expr-088",
+    "expression": "do one's hair",
+    "fr": "se coiffer",
+    "source": "Leçons N93-S09",
+    "exemple": {
+      "en": "Then you can do your hair, get changed and come with me.",
+      "fr": "Ensuite, tu pourras te coiffer, te changer et venir avec moi."
+    }
+  },
+  {
+    "id": "expr-089",
+    "expression": "do someone the world of good",
+    "fr": "faire le plus grand bien à quelqu'un",
+    "source": "Leçons N88-S14",
+    "exemple": {
+      "en": "It'll do us the world of good to get away for a bit.",
+      "fr": "Ça nous fera le plus grand bien de partir un peu."
+    },
+    "note": "Britannique ; do someone a world of good se dit aussi."
+  },
+  {
+    "id": "expr-090",
+    "expression": "do the housework",
+    "fr": "faire le ménage",
+    "source": "Leçons N58-S08",
+    "exemple": {
+      "en": "Well, this morning I was doing the housework when my mobile rang.",
+      "fr": "Eh bien, ce matin, je faisais le ménage quand mon portable a sonné."
+    }
+  },
+  {
+    "id": "expr-091",
+    "expression": "do the shopping",
+    "fr": "faire les courses",
+    "source": "Leçons N25-S03",
+    "exemple": {
+      "en": "then Simon does the shopping",
+      "fr": "puis Simon fait les courses"
+    },
+    "note": "Go shopping = faire du shopping, aller faire des courses."
+  },
+  {
+    "id": "expr-092",
+    "expression": "do the sights",
+    "fr": "visiter les lieux touristiques",
+    "source": "Leçons N74-S08",
+    "exemple": {
+      "en": "We can stop there for a bit and do the sights.",
+      "fr": "Nous pourrons nous y arrêter un peu et visiter les lieux."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-093",
+    "expression": "do the washing-up",
+    "fr": "faire la vaisselle",
+    "source": "Leçons N25-T05",
+    "exemple": {
+      "en": "He doesn't do the washing-up on Saturday.",
+      "fr": "Il ne fait pas la vaisselle le samedi."
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-094",
+    "expression": "Do you happen to know ...?",
+    "fr": "Savez-vous par hasard ... ?",
+    "source": "Leçons N96-S07",
+    "exemple": {
+      "en": "Do you happen to know if they have a website?",
+      "fr": "Savez-vous par hasard s'ils ont un site web ?"
+    }
+  },
+  {
+    "id": "expr-095",
+    "expression": "Do you mind if ...?",
+    "fr": "Ça vous ennuie si ... ?",
+    "source": "Leçons N83-S01",
+    "exemple": {
+      "en": "Do you mind if I turn on the radio while you drive?",
+      "fr": "Ça t'ennuie si j'allume la radio pendant que tu conduis ?"
+    },
+    "note": "Pour donner son accord, on répond No, not at all."
+  },
+  {
+    "id": "expr-096",
+    "expression": "Don't bother",
+    "fr": "Pas la peine",
+    "source": "Leçons N89-S08",
+    "exemple": {
+      "en": "Don't bother. I'll download an application form.",
+      "fr": "Pas la peine. Je vais télécharger un formulaire de demande."
+    }
+  },
+  {
+    "id": "expr-097",
+    "expression": "Don't mention it",
+    "fr": "Je vous en prie, il n'y a pas de quoi",
+    "source": "Leçons N76-S14",
+    "exemple": {
+      "en": "Don't mention it.",
+      "fr": "Je vous en prie."
+    }
+  },
+  {
+    "id": "expr-098",
+    "expression": "Don't worry",
+    "fr": "Ne t'inquiète pas, ne vous inquiétez pas",
+    "source": "Leçons N27-S06",
+    "exemple": {
+      "en": "Oh don't worry, sir. It's not very hot.",
+      "fr": "Oh, ne vous inquiétez pas, monsieur. Il n'est pas très chaud."
+    }
+  },
+  {
+    "id": "expr-099",
+    "expression": "driver's licence",
+    "fr": "permis de conduire",
+    "source": "Leçons N97-S11",
+    "exemple": {
+      "en": "And your driver's licence is out of date.",
+      "fr": "Et votre permis de conduire est périmé."
+    },
+    "note": "Driving licence est la forme britannique habituelle ; driver's license en anglais américain."
+  },
+  {
+    "id": "expr-100",
+    "expression": "driving test",
+    "fr": "examen du permis de conduire",
+    "source": "Leçons N70-S07",
+    "exemple": {
+      "en": "But if we bought a car, I would have to take my driving test!",
+      "fr": "Mais si nous achetions une voiture, je devrais passer mon permis !"
+    }
+  },
+  {
+    "id": "expr-101",
+    "expression": "each other",
+    "fr": "l'un l'autre, se",
+    "source": "Leçons N90-S03",
+    "exemple": {
+      "en": "Of course you have. We've known each other for years.",
+      "fr": "Bien sûr que oui. Nous nous connaissons depuis des années."
+    }
+  },
+  {
+    "id": "expr-102",
+    "expression": "earn a living",
+    "fr": "gagner sa vie",
+    "source": "Leçons N66-S04",
+    "exemple": {
+      "en": "where they would play night after night in clubs to earn a living.",
+      "fr": "où ils jouaient soir après soir dans des clubs pour gagner leur vie."
+    }
+  },
+  {
+    "id": "expr-103",
+    "expression": "either ... or",
+    "fr": "soit ... soit",
+    "source": "Leçons N69-S06",
+    "exemple": {
+      "en": "at least half the country places a bet, either large or small.",
+      "fr": "au moins la moitié du pays fait un pari, gros ou petit."
+    }
+  },
+  {
+    "id": "expr-104",
+    "expression": "enjoy oneself",
+    "fr": "bien s'amuser",
+    "source": "Leçons N90-S14",
+    "exemple": {
+      "en": "It's a little touristy but that doesn't matter. We'll enjoy ourselves.",
+      "fr": "C'est un peu touristique, mais ça n'a pas d'importance. Nous allons bien nous amuser."
+    },
+    "note": "Verbe réfléchi : we'll enjoy ourselves."
+  },
+  {
+    "id": "expr-105",
+    "expression": "ever since",
+    "fr": "depuis que",
+    "source": "Leçons N87-S03",
+    "exemple": {
+      "en": "but I've been really busy ever since I moved.",
+      "fr": "mais je suis très occupée depuis que j'ai déménagé."
+    }
+  },
+  {
+    "id": "expr-106",
+    "expression": "every single",
+    "fr": "chaque ... sans exception",
+    "source": "Leçons N92-S02",
+    "exemple": {
+      "en": "I get up at seven o'clock every single morning.",
+      "fr": "Je me lève à sept heures tous les matins sans exception."
+    },
+    "note": "Single renforce every."
+  },
+  {
+    "id": "expr-107",
+    "expression": "Excuse me",
+    "fr": "Excusez-moi",
+    "source": "Leçons N36-S01",
+    "exemple": {
+      "en": "Excuse me, I'm looking for a bank.",
+      "fr": "Excusez-moi, je cherche une banque."
+    },
+    "note": "Pour attirer l'attention ; pour s'excuser, on dit Sorry."
+  },
+  {
+    "id": "expr-108",
+    "expression": "fall in love with",
+    "fr": "tomber amoureux de",
+    "source": "Leçons N92-S08",
+    "exemple": {
+      "en": "We fell in love with each other immediately.",
+      "fr": "Nous sommes tout de suite tombés amoureux l'un de l'autre."
+    }
+  },
+  {
+    "id": "expr-109",
+    "expression": "far from",
+    "fr": "loin de",
+    "source": "Leçons N108-S10",
+    "exemple": {
+      "en": "It was far from user-friendly! The place was jam-packed,",
+      "fr": "C'était loin d'être convivial ! L'endroit était plein à craquer,"
+    }
+  },
+  {
+    "id": "expr-110",
+    "expression": "feel like",
+    "fr": "avoir envie de",
+    "source": "Leçons N94-S05",
+    "exemple": {
+      "en": "What are we eating? I feel like a steak or some roast pork.",
+      "fr": "Qu'est-ce qu'on mange ? J'ai envie d'un steak ou d'un rôti de porc."
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing."
+  },
+  {
+    "id": "expr-111",
+    "expression": "fish and chips",
+    "fr": "poisson frit et frites",
+    "source": "Leçons N32-S01",
+    "exemple": {
+      "en": "Do you want some tasty fish and chips?",
+      "fr": "Tu veux un bon fish and chips ?"
+    }
+  },
+  {
+    "id": "expr-112",
+    "expression": "for ages",
+    "fr": "depuis une éternité",
+    "source": "Leçons N94-S10",
+    "exemple": {
+      "en": "They've known each other for ages. They were at school together.",
+      "fr": "Ils se connaissent depuis une éternité. Ils étaient à l'école ensemble."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-113",
+    "expression": "for donkey's years",
+    "fr": "depuis une éternité",
+    "source": "Leçons N94-T02",
+    "exemple": {
+      "en": "I've known Karen for donkey's years.",
+      "fr": "Je connais Karen depuis une éternité."
+    },
+    "note": "Familier et britannique."
+  },
+  {
+    "id": "expr-114",
+    "expression": "for example",
+    "fr": "par exemple",
+    "source": "Leçons N38-S05",
+    "exemple": {
+      "en": "For example, he sometimes sends me postcards from Tahiti!",
+      "fr": "Par exemple, il m'envoie parfois des cartes postales de Tahiti !"
+    }
+  },
+  {
+    "id": "expr-115",
+    "expression": "for weeks / for years",
+    "fr": "depuis des semaines / depuis des années",
+    "source": "Leçons N90-S03",
+    "exemple": {
+      "en": "Of course you have. We've known each other for years.",
+      "fr": "Bien sûr que oui. Nous nous connaissons depuis des années."
+    },
+    "note": "Avec le present perfect : we've known each other for years."
+  },
+  {
+    "id": "expr-116",
+    "expression": "from now on",
+    "fr": "désormais, à partir de maintenant",
+    "source": "Leçons N110-S02",
+    "exemple": {
+      "en": "From now on, it should be plain sailing all the way.",
+      "fr": "À partir de maintenant, tout devrait aller comme sur des roulettes."
+    }
+  },
+  {
+    "id": "expr-117",
+    "expression": "from time to time",
+    "fr": "de temps en temps",
+    "source": "Leçons N107-S09",
+    "exemple": {
+      "en": "I used to run into her from time to time in the \"Trip to Jerusalem\".",
+      "fr": "Je tombais sur elle de temps en temps au « Trip to Jerusalem »."
+    }
+  },
+  {
+    "id": "expr-118",
+    "expression": "fully booked",
+    "fr": "complet",
+    "source": "Leçons N26-S06",
+    "exemple": {
+      "en": "I'm sorry, sir, but we're fully booked this evening.",
+      "fr": "Je suis désolé, monsieur, mais nous sommes complets ce soir."
+    },
+    "note": "Pour un hôtel, un restaurant ou un vol."
+  },
+  {
+    "id": "expr-119",
+    "expression": "general election",
+    "fr": "élections législatives",
+    "source": "Leçons N43-S00",
+    "exemple": {
+      "en": "The general election (Part 1)",
+      "fr": "Les élections législatives (1re partie)"
+    },
+    "note": "Au singulier en anglais."
+  },
+  {
+    "id": "expr-120",
+    "expression": "get better / get worse",
+    "fr": "aller mieux / s'aggraver",
+    "source": "Leçons N72-S07",
+    "exemple": {
+      "en": "If not, you may get worse.",
+      "fr": "Sinon, ton état risque d'empirer."
+    },
+    "note": "Get + adjectif = devenir."
+  },
+  {
+    "id": "expr-121",
+    "expression": "get changed",
+    "fr": "se changer",
+    "source": "Leçons N93-S09",
+    "exemple": {
+      "en": "Then you can do your hair, get changed and come with me.",
+      "fr": "Ensuite, tu pourras te coiffer, te changer et venir avec moi."
+    }
+  },
+  {
+    "id": "expr-122",
+    "expression": "get dark",
+    "fr": "commencer à faire nuit",
+    "source": "Leçons N85-S10",
+    "exemple": {
+      "en": "The road's still blocked and we've got to finish before it gets dark.",
+      "fr": "La route est toujours bloquée et nous devons finir avant la nuit."
+    }
+  },
+  {
+    "id": "expr-123",
+    "expression": "get in touch with",
+    "fr": "contacter, joindre",
+    "source": "Leçons N96-S06",
+    "exemple": {
+      "en": "No. You'll have to get in touch with the owners directly.",
+      "fr": "Non. Vous devrez contacter directement les propriétaires."
+    }
+  },
+  {
+    "id": "expr-124",
+    "expression": "get lost",
+    "fr": "se perdre",
+    "source": "Leçons N75-S11",
+    "exemple": {
+      "en": "It's a deal. But are you sure you won't get lost?",
+      "fr": "Marché conclu. Mais tu es sûr que tu ne vas pas te perdre ?"
+    },
+    "note": "À l'impératif, Get lost! est impoli : « Fiche le camp ! »"
+  },
+  {
+    "id": "expr-125",
+    "expression": "get married",
+    "fr": "se marier",
+    "source": "Leçons N92-S09",
+    "exemple": {
+      "en": "We got married and lived together very happily.",
+      "fr": "Nous nous sommes mariés et avons vécu ensemble très heureux."
+    }
+  },
+  {
+    "id": "expr-126",
+    "expression": "get off to an awful start",
+    "fr": "très mal commencer",
+    "source": "Leçons N108-S01",
+    "exemple": {
+      "en": "Yesterday got off to an awful start. It was a real nightmare.",
+      "fr": "La journée d'hier a très mal commencé. C'était un vrai cauchemar."
+    },
+    "note": "On dit aussi get off to a good start."
+  },
+  {
+    "id": "expr-127",
+    "expression": "get out of bed",
+    "fr": "sortir du lit",
+    "source": "Leçons N75-S08",
+    "exemple": {
+      "en": "And I was able to get out of bed and watch TV.",
+      "fr": "Et j'ai pu sortir du lit et regarder la télé."
+    }
+  },
+  {
+    "id": "expr-128",
+    "expression": "gin and tonic",
+    "fr": "gin tonic",
+    "source": "Leçons N39-S03",
+    "exemple": {
+      "en": "I'm lying on a beach drinking a gin and tonic",
+      "fr": "Je suis allongé sur une plage à boire un gin tonic"
+    }
+  },
+  {
+    "id": "expr-129",
+    "expression": "Give my love to ...",
+    "fr": "Embrasse ... pour moi",
+    "source": "Leçons N87-S12",
+    "exemple": {
+      "en": "Give my love to Simon. I wonder if he remembers me.",
+      "fr": "Embrasse Simon pour moi. Je me demande s'il se souvient de moi."
+    }
+  },
+  {
+    "id": "expr-130",
+    "expression": "give someone a bell",
+    "fr": "passer un coup de fil à quelqu'un",
+    "source": "Leçons N94-T04",
+    "exemple": {
+      "en": "I'll give you a bell this evening.",
+      "fr": "Je te passerai un coup de fil ce soir."
+    },
+    "note": "Familier et britannique."
+  },
+  {
+    "id": "expr-131",
+    "expression": "give someone a lift",
+    "fr": "emmener quelqu'un en voiture",
+    "source": "Leçons N60-S08",
+    "exemple": {
+      "en": "I'm sure he would give you a lift.",
+      "fr": "Je suis sûr qu'il t'emmènerait."
+    },
+    "note": "Britannique ; give someone a ride en anglais américain."
+  },
+  {
+    "id": "expr-132",
+    "expression": "give someone a ring",
+    "fr": "passer un coup de fil à quelqu'un",
+    "source": "Leçons N94-S03",
+    "exemple": {
+      "en": "Couldn't you give them a ring and tell them we're busy?",
+      "fr": "Tu ne pourrais pas leur passer un coup de fil et leur dire que nous sommes occupés ?"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-133",
+    "expression": "give way",
+    "fr": "céder le passage",
+    "source": "Leçons N99-S06",
+    "exemple": {
+      "en": "You must be kidding. You ought to have given way.",
+      "fr": "Vous plaisantez, j'espère. C'est vous qui auriez dû céder le passage."
+    },
+    "note": "Britannique ; yield en anglais américain."
+  },
+  {
+    "id": "expr-134",
+    "expression": "go abroad / be abroad",
+    "fr": "aller à l'étranger / être à l'étranger",
+    "source": "Leçons N89-S04",
+    "exemple": {
+      "en": "because I've never been abroad.",
+      "fr": "parce que je ne suis jamais allé à l'étranger."
+    },
+    "note": "Sans préposition ni article."
+  },
+  {
+    "id": "expr-135",
+    "expression": "go ahead",
+    "fr": "vas-y, allez-y",
+    "source": "Leçons N83-S02",
+    "exemple": {
+      "en": "Go ahead. Let's listen to the weather forecast.",
+      "fr": "Vas-y. Écoutons les prévisions météo."
+    }
+  },
+  {
+    "id": "expr-136",
+    "expression": "go down the drain",
+    "fr": "partir en fumée, être perdu",
+    "source": "Leçons N108-S06",
+    "exemple": {
+      "en": "A whole week's work went down the drain.",
+      "fr": "Toute une semaine de travail est partie en fumée."
+    },
+    "note": "Mot à mot : partir dans la canalisation. Familier."
+  },
+  {
+    "id": "expr-137",
+    "expression": "go for a drink / go for a coffee",
+    "fr": "aller boire un verre / aller prendre un café",
+    "source": "Leçons N53-S05",
+    "exemple": {
+      "en": "Then I went for a drink with some of the guys from the office.",
+      "fr": "Ensuite, je suis allé boire un verre avec des gars du bureau."
+    }
+  },
+  {
+    "id": "expr-138",
+    "expression": "go shopping",
+    "fr": "faire des courses, faire les magasins",
+    "source": "Leçons N53-S02",
+    "exemple": {
+      "en": "Sorry, love. I didn't go shopping yesterday.",
+      "fr": "Désolé, mon amour. Je ne suis pas allé faire les courses hier."
+    },
+    "note": "Go + verbe en -ing pour les activités : go swimming."
+  },
+  {
+    "id": "expr-139",
+    "expression": "go swimming",
+    "fr": "aller nager",
+    "source": "Leçons N39-S06",
+    "exemple": {
+      "en": "I go swimming four times a day.",
+      "fr": "Je vais nager quatre fois par jour."
+    }
+  },
+  {
+    "id": "expr-140",
+    "expression": "go to bed",
+    "fr": "aller se coucher",
+    "source": "Leçons N92-S05",
+    "exemple": {
+      "en": "When I get home from work, I have dinner and go to bed.",
+      "fr": "Quand je rentre du travail, je dîne et je vais me coucher."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-141",
+    "expression": "go to hospital",
+    "fr": "être hospitalisé, aller à l'hôpital",
+    "source": "Leçons N72-S08",
+    "exemple": {
+      "en": "You may even have to go to hospital.",
+      "fr": "Tu devras peut-être même aller à l'hôpital."
+    },
+    "note": "Sans article en anglais britannique ; go to the hospital en anglais américain."
+  },
+  {
+    "id": "expr-142",
+    "expression": "Good evening",
+    "fr": "Bonsoir",
+    "source": "Leçons N85-S01",
+    "exemple": {
+      "en": "Good evening, officer. What's going on?",
+      "fr": "Bonsoir, monsieur l'agent. Que se passe-t-il ?"
+    }
+  },
+  {
+    "id": "expr-143",
+    "expression": "Good heavens!",
+    "fr": "Grands dieux !",
+    "source": "Leçons N97-S08",
+    "exemple": {
+      "en": "Good heavens. I had no idea it was out of order.",
+      "fr": "Grands dieux. Je n'avais aucune idée qu'il était en panne."
+    }
+  },
+  {
+    "id": "expr-144",
+    "expression": "Good idea!",
+    "fr": "Bonne idée !",
+    "source": "Leçons N19-S05",
+    "exemple": {
+      "en": "Good idea!",
+      "fr": "Bonne idée !"
+    }
+  },
+  {
+    "id": "expr-145",
+    "expression": "Good morning / Good afternoon",
+    "fr": "Bonjour (le matin / l'après-midi)",
+    "source": "Leçons N15-S01",
+    "exemple": {
+      "en": "Good morning. Is there any tea?",
+      "fr": "Bonjour. Y a-t-il du thé ?"
+    }
+  },
+  {
+    "id": "expr-146",
+    "expression": "Guess what?",
+    "fr": "Tu sais quoi ?",
+    "source": "Leçons N58-S05",
+    "exemple": {
+      "en": "Guess what? I've got an interview with ComSys.",
+      "fr": "Tu sais quoi ? J'ai un entretien chez ComSys."
+    }
+  },
+  {
+    "id": "expr-147",
+    "expression": "had better",
+    "fr": "ferait mieux de",
+    "source": "Leçons N71-S06",
+    "exemple": {
+      "en": "We'd better call the doctor.",
+      "fr": "Nous ferions mieux d'appeler le médecin."
+    },
+    "note": "Suivi du verbe sans to : We'd better call."
+  },
+  {
+    "id": "expr-148",
+    "expression": "half an hour",
+    "fr": "une demi-heure",
+    "source": "Leçons N85-S03",
+    "exemple": {
+      "en": "You'll have to wait for half an hour while we clear the road.",
+      "fr": "Vous allez devoir attendre une demi-heure pendant que nous dégageons la route."
+    }
+  },
+  {
+    "id": "expr-149",
+    "expression": "hall of residence",
+    "fr": "résidence universitaire",
+    "source": "Leçons N80-S06",
+    "exemple": {
+      "en": "where all the buildings - lecture theatres, halls of residence, shops -",
+      "fr": "où tous les bâtiments - amphithéâtres, résidences universitaires, magasins -"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-150",
+    "expression": "hard drive",
+    "fr": "disque dur",
+    "source": "Leçons N108-S04",
+    "exemple": {
+      "en": "The hard drive of my new computer crashed",
+      "fr": "Le disque dur de mon nouvel ordinateur a planté"
+    }
+  },
+  {
+    "id": "expr-151",
+    "expression": "hard work",
+    "fr": "beaucoup de travail, un dur travail",
+    "source": "Leçons N80-S10",
+    "exemple": {
+      "en": "A university course - undergraduate or postgraduate - is hard work,",
+      "fr": "Les études universitaires - de premier cycle ou de cycle supérieur - demandent beaucoup de travail,"
+    }
+  },
+  {
+    "id": "expr-152",
+    "expression": "have a great time",
+    "fr": "passer un super moment",
+    "source": "Leçons N39-S01",
+    "exemple": {
+      "en": "Hi everyone. I'm having a great time in Bermuda.",
+      "fr": "Salut tout le monde. Je passe un super moment aux Bermudes."
+    }
+  },
+  {
+    "id": "expr-153",
+    "expression": "have a seat",
+    "fr": "asseyez-vous",
+    "source": "Leçons N78-S06",
+    "exemple": {
+      "en": "Have a seat over there, please.",
+      "fr": "Asseyez-vous là-bas, s'il vous plaît."
+    }
+  },
+  {
+    "id": "expr-154",
+    "expression": "have a sore throat",
+    "fr": "avoir mal à la gorge",
+    "source": "Leçons N71-S05",
+    "exemple": {
+      "en": "And I've got a sore throat and a high temperature.",
+      "fr": "Et j'ai mal à la gorge et beaucoup de fièvre."
+    }
+  },
+  {
+    "id": "expr-155",
+    "expression": "have breakfast / have lunch / have dinner",
+    "fr": "prendre le petit déjeuner / déjeuner / dîner",
+    "source": "Leçons N29-S07",
+    "exemple": {
+      "en": "Yes I do. I have breakfast in bed on Sundays.",
+      "fr": "Mais si. Je prends mon petit déjeuner au lit le dimanche."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-156",
+    "expression": "have fun",
+    "fr": "s'amuser",
+    "source": "Leçons N3-S04",
+    "exemple": {
+      "en": "You are very lucky. Have fun!",
+      "fr": "Vous avez beaucoup de chance. Amusez-vous bien !"
+    }
+  },
+  {
+    "id": "expr-157",
+    "expression": "have got",
+    "fr": "avoir, posséder",
+    "source": "Leçons N16-S02",
+    "exemple": {
+      "en": "I've got a big problem.",
+      "fr": "J'ai un gros problème."
+    },
+    "note": "Courant en anglais britannique parlé."
+  },
+  {
+    "id": "expr-158",
+    "expression": "have just",
+    "fr": "venir de",
+    "source": "Leçons N99-S02",
+    "exemple": {
+      "en": "You've just run into that blue car.",
+      "fr": "Tu viens de rentrer dans cette voiture bleue."
+    },
+    "note": "Have just + participe passé."
+  },
+  {
+    "id": "expr-159",
+    "expression": "Have you any idea ...?",
+    "fr": "Avez-vous une idée de ... ?",
+    "source": "Leçons N96-S05",
+    "exemple": {
+      "en": "Have you any idea how much they charge?",
+      "fr": "Avez-vous une idée de leurs tarifs ?"
+    }
+  },
+  {
+    "id": "expr-160",
+    "expression": "health care",
+    "fr": "soins de santé",
+    "source": "Leçons N43-S03",
+    "exemple": {
+      "en": "We're going to spend more on health care",
+      "fr": "Nous allons dépenser plus pour la santé"
+    }
+  },
+  {
+    "id": "expr-161",
+    "expression": "health centre",
+    "fr": "centre médical, maison de santé",
+    "source": "Leçons N71-S07",
+    "exemple": {
+      "en": "Hello, is this the health centre? Is Doctor Patel in?",
+      "fr": "Allô, c'est bien le centre médical ? Le docteur Patel est-elle là ?"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-162",
+    "expression": "Help yourself / Help yourselves",
+    "fr": "Sers-toi / Servez-vous",
+    "source": "Leçons N106-S13",
+    "exemple": {
+      "en": "There's cold lamb and pasta salad. Help yourselves.",
+      "fr": "Il y a de l'agneau froid et une salade de pâtes. Servez-vous."
+    }
+  },
+  {
+    "id": "expr-163",
+    "expression": "Here you are",
+    "fr": "Voici, tenez",
+    "source": "Leçons N18-S05",
+    "exemple": {
+      "en": "Here you are.",
+      "fr": "Tiens, voilà."
+    },
+    "note": "En tendant quelque chose."
+  },
+  {
+    "id": "expr-164",
+    "expression": "high season",
+    "fr": "haute saison",
+    "source": "Leçons N96-S10",
+    "exemple": {
+      "en": "It's the high season, so they're bound to be open.",
+      "fr": "C'est la haute saison, ils sont donc forcément ouverts."
+    }
+  },
+  {
+    "id": "expr-165",
+    "expression": "higher education",
+    "fr": "enseignement supérieur",
+    "source": "Leçons N80-S12",
+    "exemple": {
+      "en": "Higher education can provide a much higher income,",
+      "fr": "L'enseignement supérieur peut procurer un revenu beaucoup plus élevé,"
+    }
+  },
+  {
+    "id": "expr-166",
+    "expression": "hold on / hang on",
+    "fr": "attends, un instant",
+    "source": "Leçons N67-S10",
+    "exemple": {
+      "en": "Hold on! After all, it's only an interview!",
+      "fr": "Attends un peu ! Après tout, ce n'est qu'un entretien !"
+    },
+    "note": "Familier. Au téléphone : ne quittez pas."
+  },
+  {
+    "id": "expr-167",
+    "expression": "how about / what about",
+    "fr": "et si, que dirais-tu de",
+    "source": "Leçons N18-S01",
+    "exemple": {
+      "en": "How about a cup of coffee?",
+      "fr": "Que dirais-tu d'une tasse de café ?"
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing."
+  },
+  {
+    "id": "expr-168",
+    "expression": "How are you?",
+    "fr": "Comment vas-tu ?, comment allez-vous ?",
+    "source": "Leçons N1-S02",
+    "exemple": {
+      "en": "How are you?",
+      "fr": "Comment vas-tu ?"
+    }
+  },
+  {
+    "id": "expr-169",
+    "expression": "How are you doing?",
+    "fr": "Comment ça va ?",
+    "source": "Leçons N75-S01",
+    "exemple": {
+      "en": "How are you doing today? You look a bit better.",
+      "fr": "Comment vas-tu aujourd'hui ? Tu as l'air d'aller un peu mieux."
+    },
+    "note": "Plus familier que How are you?"
+  },
+  {
+    "id": "expr-170",
+    "expression": "how come",
+    "fr": "comment se fait-il que",
+    "source": "Leçons N52-S01",
+    "exemple": {
+      "en": "Maggie, how come you like Adrian more than me?",
+      "fr": "Maggie, comment se fait-il que tu aimes Adrian plus que moi ?"
+    },
+    "note": "Familier. Pas d'inversion ensuite : how come you like...?"
+  },
+  {
+    "id": "expr-171",
+    "expression": "How did ... go?",
+    "fr": "Comment s'est passé ... ?",
+    "source": "Leçons N82-S01",
+    "exemple": {
+      "en": "Here you are at last! How did the interview go?",
+      "fr": "Te voilà enfin ! Comment s'est passé l'entretien ?"
+    }
+  },
+  {
+    "id": "expr-172",
+    "expression": "how far",
+    "fr": "à quelle distance",
+    "source": "Leçons N60-S02",
+    "exemple": {
+      "en": "How far is it from here? About a hundred and fifty miles?",
+      "fr": "C'est à quelle distance d'ici ? Environ cent cinquante miles ?"
+    }
+  },
+  {
+    "id": "expr-173",
+    "expression": "How kind of you",
+    "fr": "Comme c'est gentil",
+    "source": "Leçons N95-S07",
+    "exemple": {
+      "en": "How kind of you. You really shouldn't have bothered.",
+      "fr": "Comme c'est gentil. Vous n'auriez vraiment pas dû."
+    }
+  },
+  {
+    "id": "expr-174",
+    "expression": "how long",
+    "fr": "combien de temps",
+    "source": "Leçons N60-S04",
+    "exemple": {
+      "en": "I suppose so. How long does it take, do you think?",
+      "fr": "Je suppose que oui. Combien de temps ça prend, à ton avis ?"
+    }
+  },
+  {
+    "id": "expr-175",
+    "expression": "how much / how many",
+    "fr": "combien",
+    "source": "Leçons N33-S01",
+    "exemple": {
+      "en": "How many counties are there in Great Britain?",
+      "fr": "Combien de comtés y a-t-il en Grande-Bretagne ?"
+    },
+    "note": "Much devant un indénombrable, many devant un pluriel."
+  },
+  {
+    "id": "expr-176",
+    "expression": "human resources",
+    "fr": "ressources humaines",
+    "source": "Leçons N57-S04",
+    "exemple": {
+      "en": "My name's Anita Gupta. I'm human resources manager at ComSys.",
+      "fr": "Je m'appelle Anita Gupta. Je suis responsable des ressources humaines chez ComSys."
+    }
+  },
+  {
+    "id": "expr-177",
+    "expression": "I don't care",
+    "fr": "ça m'est égal, je m'en fiche",
+    "source": "Leçons N49-S06",
+    "exemple": {
+      "en": "I don't care: I want the best car money can buy.",
+      "fr": "Ça m'est égal : je veux la meilleure voiture qu'on puisse acheter."
+    },
+    "note": "Peut paraître brusque ; I don't mind est plus neutre."
+  },
+  {
+    "id": "expr-178",
+    "expression": "I don't mind",
+    "fr": "ça m'est égal, ça ne me dérange pas",
+    "source": "Leçons N48-S04",
+    "exemple": {
+      "en": "I don't mind. Any time next week.",
+      "fr": "Ça m'est égal. N'importe quand la semaine prochaine."
+    }
+  },
+  {
+    "id": "expr-179",
+    "expression": "I don't see why not",
+    "fr": "je n'y vois pas d'inconvénient, pourquoi pas",
+    "source": "Leçons N81-S12",
+    "exemple": {
+      "en": "I don't see why not. I'll talk to my boss and let you know.",
+      "fr": "Je n'y vois pas d'inconvénient. Je vais en parler à mon patron et je vous tiendrai au courant."
+    }
+  },
+  {
+    "id": "expr-180",
+    "expression": "I have no idea",
+    "fr": "je n'en ai aucune idée",
+    "source": "Leçons N78-S10",
+    "exemple": {
+      "en": "I've no idea. You can never tell with a management meeting.",
+      "fr": "Je n'en ai aucune idée. On ne peut jamais savoir avec une réunion de direction."
+    }
+  },
+  {
+    "id": "expr-181",
+    "expression": "I'd like / I'd love to",
+    "fr": "je voudrais / j'adorerais",
+    "source": "Leçons N62-S04",
+    "exemple": {
+      "en": "I'd like some information on trains to York, please.",
+      "fr": "Je voudrais des renseignements sur les trains pour York, s'il vous plaît."
+    },
+    "note": "Contraction de I would."
+  },
+  {
+    "id": "expr-182",
+    "expression": "I'd rather",
+    "fr": "je préférerais",
+    "source": "Leçons N104-S06",
+    "exemple": {
+      "en": "The least expensive. And I'd rather have an automatic.",
+      "fr": "La moins chère. Et je préférerais une automatique."
+    },
+    "note": "Contraction de I would rather ; suivi du verbe sans to."
+  },
+  {
+    "id": "expr-183",
+    "expression": "if not",
+    "fr": "sinon",
+    "source": "Leçons N72-S07",
+    "exemple": {
+      "en": "If not, you may get worse.",
+      "fr": "Sinon, ton état risque d'empirer."
+    }
+  },
+  {
+    "id": "expr-184",
+    "expression": "I'm afraid / I'm afraid not",
+    "fr": "je regrette, malheureusement / malheureusement non",
+    "source": "Leçons N62-S11",
+    "exemple": {
+      "en": "I'm afraid not. Unless you leave after the rush hour.",
+      "fr": "Malheureusement non. Sauf si vous partez après l'heure de pointe."
+    },
+    "note": "Sert à annoncer une mauvaise nouvelle, sans idée de peur."
+  },
+  {
+    "id": "expr-185",
+    "expression": "in bed",
+    "fr": "au lit",
+    "source": "Leçons N29-S07",
+    "exemple": {
+      "en": "Yes I do. I have breakfast in bed on Sundays.",
+      "fr": "Mais si. Je prends mon petit déjeuner au lit le dimanche."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-186",
+    "expression": "in fact",
+    "fr": "en fait",
+    "source": "Leçons N37-S06",
+    "exemple": {
+      "en": "In fact, I'm looking for a job.",
+      "fr": "En fait, je cherche du travail."
+    }
+  },
+  {
+    "id": "expr-187",
+    "expression": "in short",
+    "fr": "en bref",
+    "source": "Leçons N110-S11",
+    "exemple": {
+      "en": "In short: keep in touch.",
+      "fr": "En bref : gardez le contact."
+    }
+  },
+  {
+    "id": "expr-188",
+    "expression": "in that case",
+    "fr": "dans ce cas",
+    "source": "Leçons N24-S05",
+    "exemple": {
+      "en": "In that case, what are these?",
+      "fr": "Dans ce cas, qu'est-ce que c'est que ça ?"
+    }
+  },
+  {
+    "id": "expr-189",
+    "expression": "in the beginning",
+    "fr": "au début",
+    "source": "Leçons N66-S10",
+    "exemple": {
+      "en": "But in the beginning, not everyone believed in their success.",
+      "fr": "Mais au début, tout le monde ne croyait pas à leur succès."
+    }
+  },
+  {
+    "id": "expr-190",
+    "expression": "in the end",
+    "fr": "finalement, au bout du compte",
+    "source": "Leçons N108-S09",
+    "exemple": {
+      "en": "In the end, I went back to the store where I'd bought it.",
+      "fr": "Finalement, je suis retourné au magasin où je l'avais acheté."
+    },
+    "note": "À ne pas confondre avec at the end = à la fin."
+  },
+  {
+    "id": "expr-191",
+    "expression": "in time",
+    "fr": "à temps",
+    "source": "Leçons N99-S03",
+    "exemple": {
+      "en": "But it was his fault, not mine. He didn't brake in time.",
+      "fr": "Mais c'était sa faute, pas la mienne. Il n'a pas freiné à temps."
+    },
+    "note": "À ne pas confondre avec on time = à l'heure."
+  },
+  {
+    "id": "expr-192",
+    "expression": "it takes",
+    "fr": "il faut (du temps)",
+    "source": "Leçons N60-S04",
+    "exemple": {
+      "en": "I suppose so. How long does it take, do you think?",
+      "fr": "Je suppose que oui. Combien de temps ça prend, à ton avis ?"
+    },
+    "note": "How long does it take? = combien de temps faut-il ?"
+  },
+  {
+    "id": "expr-193",
+    "expression": "It's a deal",
+    "fr": "Marché conclu",
+    "source": "Leçons N75-S11",
+    "exemple": {
+      "en": "It's a deal. But are you sure you won't get lost?",
+      "fr": "Marché conclu. Mais tu es sûr que tu ne vas pas te perdre ?"
+    }
+  },
+  {
+    "id": "expr-194",
+    "expression": "job interview",
+    "fr": "entretien d'embauche",
+    "source": "Leçons N57-S00",
+    "exemple": {
+      "en": "A job interview",
+      "fr": "Un entretien d'embauche"
+    }
+  },
+  {
+    "id": "expr-195",
+    "expression": "just now",
+    "fr": "en ce moment ; à l'instant",
+    "source": "Leçons N79-S03",
+    "exemple": {
+      "en": "Well actually, I'm between jobs just now.",
+      "fr": "Eh bien en fait, je suis entre deux emplois pour l'instant."
+    }
+  },
+  {
+    "id": "expr-196",
+    "expression": "keep in touch",
+    "fr": "garder le contact, rester en contact",
+    "source": "Leçons N110-S11",
+    "exemple": {
+      "en": "In short: keep in touch.",
+      "fr": "En bref : gardez le contact."
+    }
+  },
+  {
+    "id": "expr-197",
+    "expression": "keep looking",
+    "fr": "continuer à chercher",
+    "source": "Leçons N86-S06",
+    "exemple": {
+      "en": "but I'm sure we can find a less expensive one if we keep looking.",
+      "fr": "mais je suis sûr que nous pouvons en trouver un moins cher si nous continuons à chercher."
+    },
+    "note": "Keep + verbe en -ing = continuer à."
+  },
+  {
+    "id": "expr-198",
+    "expression": "keep someone on hold",
+    "fr": "faire patienter quelqu'un (au téléphone)",
+    "source": "Leçons N108-S08",
+    "exemple": {
+      "en": "I tried phoning the hotline but they kept me on hold for hours.",
+      "fr": "J'ai essayé de téléphoner à l'assistance, mais ils m'ont fait patienter pendant des heures."
+    }
+  },
+  {
+    "id": "expr-199",
+    "expression": "last night",
+    "fr": "hier soir ; la nuit dernière",
+    "source": "Leçons N71-S02",
+    "exemple": {
+      "en": "I feel awful. I didn't sleep a wink last night.",
+      "fr": "Je me sens affreusement mal. Je n'ai pas fermé l'œil de la nuit."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-200",
+    "expression": "last week / last month",
+    "fr": "la semaine dernière / le mois dernier",
+    "source": "Leçons N56-S01",
+    "exemple": {
+      "en": "Last month, we went to Portsmouth to see my aunt.",
+      "fr": "Le mois dernier, nous sommes allés à Portsmouth voir ma tante."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-201",
+    "expression": "lay the table",
+    "fr": "mettre la table",
+    "source": "Leçons N94-S08",
+    "exemple": {
+      "en": "Not yet! I want you to lay the table first.",
+      "fr": "Pas encore ! Je veux que tu mettes la table d'abord."
+    },
+    "note": "Britannique ; set the table se dit partout."
+  },
+  {
+    "id": "expr-202",
+    "expression": "lecture theatre",
+    "fr": "amphithéâtre",
+    "source": "Leçons N80-S06",
+    "exemple": {
+      "en": "where all the buildings - lecture theatres, halls of residence, shops -",
+      "fr": "où tous les bâtiments - amphithéâtres, résidences universitaires, magasins -"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-203",
+    "expression": "Let me see / Let's see",
+    "fr": "Voyons",
+    "source": "Leçons N78-S04",
+    "exemple": {
+      "en": "Let me see. That's right. Ms Gupta's still in a meeting.",
+      "fr": "Voyons voir. C'est exact. Mme Gupta est encore en réunion."
+    }
+  },
+  {
+    "id": "expr-204",
+    "expression": "let someone know",
+    "fr": "tenir au courant, prévenir",
+    "source": "Leçons N82-S08",
+    "exemple": {
+      "en": "Not exactly. She said she would let me know next week.",
+      "fr": "Pas exactement. Elle a dit qu'elle me tiendrait au courant la semaine prochaine."
+    }
+  },
+  {
+    "id": "expr-205",
+    "expression": "Let's ...",
+    "fr": "faisons ..., et si on ... ?",
+    "source": "Leçons N19-S02",
+    "exemple": {
+      "en": "Let's buy her something nice.",
+      "fr": "Achetons-lui quelque chose de joli."
+    },
+    "note": "Pour proposer ; suivi du verbe sans to. Négation : let's not."
+  },
+  {
+    "id": "expr-206",
+    "expression": "look + adj.",
+    "fr": "avoir l'air",
+    "source": "Leçons N75-S01",
+    "exemple": {
+      "en": "How are you doing today? You look a bit better.",
+      "fr": "Comment vas-tu aujourd'hui ? Tu as l'air d'aller un peu mieux."
+    },
+    "note": "Look awful = avoir une mine affreuse."
+  },
+  {
+    "id": "expr-207",
+    "expression": "look someone straight in the eye",
+    "fr": "regarder quelqu'un droit dans les yeux",
+    "source": "Leçons N103-S13",
+    "exemple": {
+      "en": "He looked the chairman straight in the eye, opened his mouth and said:",
+      "fr": "Il a regardé le président droit dans les yeux, a ouvert la bouche et a dit :"
+    }
+  },
+  {
+    "id": "expr-208",
+    "expression": "lose one's job",
+    "fr": "perdre son emploi",
+    "source": "Leçons N68-S11",
+    "exemple": {
+      "en": "I'd become an alcoholic and I'd lose my job.",
+      "fr": "Je deviendrais alcoolique et je perdrais mon travail."
+    }
+  },
+  {
+    "id": "expr-209",
+    "expression": "lose weight",
+    "fr": "perdre du poids, maigrir",
+    "source": "Leçons N93-S06",
+    "exemple": {
+      "en": "At least I don't need to do any exercise to lose weight!",
+      "fr": "Au moins, je n'ai pas besoin de faire d'exercice pour perdre du poids !"
+    }
+  },
+  {
+    "id": "expr-210",
+    "expression": "Lots of love",
+    "fr": "Je t'embrasse, grosses bises",
+    "source": "Leçons N87-S14",
+    "exemple": {
+      "en": "Lots of love. Brenda.",
+      "fr": "Je t'embrasse bien fort. Brenda."
+    },
+    "note": "À la fin d'une lettre, entre proches."
+  },
+  {
+    "id": "expr-211",
+    "expression": "make a decision",
+    "fr": "prendre une décision",
+    "source": "Leçons N93-S10",
+    "exemple": {
+      "en": "You know I'm no good at making decisions. What about Sam?",
+      "fr": "Tu sais que je ne suis pas douée pour prendre des décisions. Et Sam ?"
+    }
+  },
+  {
+    "id": "expr-212",
+    "expression": "make a fuss about nothing",
+    "fr": "faire des histoires pour rien",
+    "source": "Leçons N93-S13",
+    "exemple": {
+      "en": "Betty, you're making a lot of fuss about nothing.",
+      "fr": "Betty, tu fais beaucoup d'histoires pour rien."
+    }
+  },
+  {
+    "id": "expr-213",
+    "expression": "make a mistake",
+    "fr": "faire une erreur, une faute",
+    "source": "Leçons N110-S14",
+    "exemple": {
+      "en": "- and above all, by not worrying about making mistakes -",
+      "fr": "- et surtout, en ne vous inquiétant pas de faire des fautes -"
+    }
+  },
+  {
+    "id": "expr-214",
+    "expression": "make a phone call",
+    "fr": "passer un coup de fil",
+    "source": "Leçons N93-S12",
+    "exemple": {
+      "en": "Alright, but I'd better make a quick phone call first.",
+      "fr": "D'accord, mais je ferais mieux de passer un petit coup de fil d'abord."
+    }
+  },
+  {
+    "id": "expr-215",
+    "expression": "make an effort",
+    "fr": "faire un effort",
+    "source": "Leçons N103-S12",
+    "exemple": {
+      "en": "Once he'd recovered from the shock, he made a great effort.",
+      "fr": "Une fois remis du choc, il a fait un gros effort."
+    }
+  },
+  {
+    "id": "expr-216",
+    "expression": "make do with",
+    "fr": "se contenter de",
+    "source": "Leçons N93-S11",
+    "exemple": {
+      "en": "He can make do with ham salad and a beer for dinner, can't he?",
+      "fr": "Il peut se contenter d'une salade au jambon et d'une bière pour dîner, non ?"
+    }
+  },
+  {
+    "id": "expr-217",
+    "expression": "make plans",
+    "fr": "faire des projets, prévoir quelque chose",
+    "source": "Leçons N93-S02",
+    "exemple": {
+      "en": "I haven't made any plans yet, but I've got a lot to do.",
+      "fr": "Je n'ai encore rien prévu, mais j'ai beaucoup à faire."
+    }
+  },
+  {
+    "id": "expr-218",
+    "expression": "make sure",
+    "fr": "s'assurer, vérifier",
+    "source": "Leçons N65-S07",
+    "exemple": {
+      "en": "Actually, I want to make sure you don't spend too much money.",
+      "fr": "En fait, je veux m'assurer que tu ne dépenses pas trop d'argent."
+    }
+  },
+  {
+    "id": "expr-219",
+    "expression": "make the bed",
+    "fr": "faire le lit",
+    "source": "Leçons N98-S02",
+    "exemple": {
+      "en": "I get up, clean my teeth, shower and make the bed.",
+      "fr": "Je me lève, je me brosse les dents, je prends une douche et je fais le lit."
+    }
+  },
+  {
+    "id": "expr-220",
+    "expression": "make the most of",
+    "fr": "profiter au maximum de",
+    "source": "Leçons N106-S08",
+    "exemple": {
+      "en": "It's such a fine day. Let's eat outside and make the most of the sunshine.",
+      "fr": "Il fait si beau. Mangeons dehors et profitons au maximum du soleil."
+    }
+  },
+  {
+    "id": "expr-221",
+    "expression": "make yourself at home",
+    "fr": "fais comme chez toi",
+    "source": "Leçons N106-S03",
+    "exemple": {
+      "en": "Make yourselves at home. You're sleeping upstairs in my room.",
+      "fr": "Faites comme chez vous. Vous dormez en haut, dans ma chambre."
+    },
+    "note": "Au pluriel : make yourselves at home."
+  },
+  {
+    "id": "expr-222",
+    "expression": "Me too",
+    "fr": "Moi aussi",
+    "source": "Leçons N74-S02",
+    "exemple": {
+      "en": "Me too. Which city shall we visit first?",
+      "fr": "Moi aussi. Quelle ville allons-nous visiter en premier ?"
+    }
+  },
+  {
+    "id": "expr-223",
+    "expression": "move house",
+    "fr": "déménager",
+    "source": "Leçons N68-S04",
+    "exemple": {
+      "en": "If we won the jackpot, we would need to move house.",
+      "fr": "Si nous gagnions le gros lot, il nous faudrait déménager."
+    },
+    "note": "Britannique ; move seul suffit souvent."
+  },
+  {
+    "id": "expr-224",
+    "expression": "neither ... nor",
+    "fr": "ni ... ni",
+    "source": "Leçons N109-S13",
+    "exemple": {
+      "en": "We're coming to England in June and neither my wife nor my son has been before.",
+      "fr": "Nous venons en Angleterre en juin et ni ma femme ni mon fils n'y sont jamais allés."
+    },
+    "note": "Le verbe reste à la forme affirmative."
+  },
+  {
+    "id": "expr-225",
+    "expression": "Neither am I / So am I",
+    "fr": "Moi non plus / Moi aussi",
+    "source": "Leçons N106-S16",
+    "exemple": {
+      "en": "Neither am I, but this is a special occasion. Cheers!",
+      "fr": "Moi non plus, mais c'est une occasion spéciale. Santé !"
+    },
+    "note": "L'auxiliaire reprend celui de la phrase précédente."
+  },
+  {
+    "id": "expr-226",
+    "expression": "Never mind",
+    "fr": "Ça ne fait rien, tant pis",
+    "source": "Leçons N86-S04",
+    "exemple": {
+      "en": "Never mind. The pubs are brilliant and so's the food, apparently.",
+      "fr": "Ça ne fait rien. Les pubs sont géniaux et la nourriture aussi, apparemment."
+    }
+  },
+  {
+    "id": "expr-227",
+    "expression": "next to",
+    "fr": "à côté de",
+    "source": "Leçons N8-S05",
+    "exemple": {
+      "en": "And who's the guy next to her?",
+      "fr": "Et qui est le type à côté d'elle ?"
+    }
+  },
+  {
+    "id": "expr-228",
+    "expression": "next week / next month",
+    "fr": "la semaine prochaine / le mois prochain",
+    "source": "Leçons N48-S04",
+    "exemple": {
+      "en": "I don't mind. Any time next week.",
+      "fr": "Ça m'est égal. N'importe quand la semaine prochaine."
+    },
+    "note": "Sans article."
+  },
+  {
+    "id": "expr-229",
+    "expression": "Nice to see you",
+    "fr": "Content de te voir",
+    "source": "Leçons N37-S01",
+    "exemple": {
+      "en": "Hi David, nice to see you again.",
+      "fr": "Salut David, ça fait plaisir de te revoir."
+    }
+  },
+  {
+    "id": "expr-230",
+    "expression": "night after night",
+    "fr": "soir après soir",
+    "source": "Leçons N66-S04",
+    "exemple": {
+      "en": "where they would play night after night in clubs to earn a living.",
+      "fr": "où ils jouaient soir après soir dans des clubs pour gagner leur vie."
+    }
+  },
+  {
+    "id": "expr-231",
+    "expression": "night club",
+    "fr": "boîte de nuit",
+    "source": "Leçons N11-S07",
+    "exemple": {
+      "en": "They're right opposite a night club!",
+      "fr": "Ils sont juste en face d'une boîte de nuit !"
+    }
+  },
+  {
+    "id": "expr-232",
+    "expression": "no harm in that",
+    "fr": "il n'y a pas de mal à ça",
+    "source": "Leçons N99-S12",
+    "exemple": {
+      "en": "No harm in that, is there?",
+      "fr": "Il n'y a pas de mal à ça, n'est-ce pas ?"
+    }
+  },
+  {
+    "id": "expr-233",
+    "expression": "No problem",
+    "fr": "Pas de problème",
+    "source": "Leçons N18-S04",
+    "exemple": {
+      "en": "No problem. Black coffee's fine.",
+      "fr": "Pas de problème. Un café noir, c'est parfait."
+    }
+  },
+  {
+    "id": "expr-234",
+    "expression": "No sweat",
+    "fr": "Pas de souci",
+    "source": "Leçons N89-S02",
+    "exemple": {
+      "en": "No sweat. It's really easy to renew it on line.",
+      "fr": "Pas de souci. C'est vraiment facile de le renouveler en ligne."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-235",
+    "expression": "No way!",
+    "fr": "Pas question !",
+    "source": "Leçons N59-S04",
+    "exemple": {
+      "en": "What, the brown suit? No way! It makes me look too old.",
+      "fr": "Quoi, le tailleur marron ? Pas question ! Il me vieillit trop."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-236",
+    "expression": "not ... at all",
+    "fr": "pas du tout",
+    "source": "Leçons N87-S06",
+    "exemple": {
+      "en": "But one thing's sure: I don't miss London at all.",
+      "fr": "Mais une chose est sûre : Londres ne me manque pas du tout."
+    }
+  },
+  {
+    "id": "expr-237",
+    "expression": "Not for me",
+    "fr": "Pas pour moi",
+    "source": "Leçons N32-S04",
+    "exemple": {
+      "en": "Not for me. There's too much fat.",
+      "fr": "Pas pour moi. Il y a trop de matières grasses."
+    }
+  },
+  {
+    "id": "expr-238",
+    "expression": "not sleep a wink",
+    "fr": "ne pas fermer l'œil",
+    "source": "Leçons N71-S02",
+    "exemple": {
+      "en": "I feel awful. I didn't sleep a wink last night.",
+      "fr": "Je me sens affreusement mal. Je n'ai pas fermé l'œil de la nuit."
+    },
+    "note": "Toujours à la forme négative."
+  },
+  {
+    "id": "expr-239",
+    "expression": "not yet",
+    "fr": "pas encore",
+    "source": "Leçons N94-S08",
+    "exemple": {
+      "en": "Not yet! I want you to lay the table first.",
+      "fr": "Pas encore ! Je veux que tu mettes la table d'abord."
+    }
+  },
+  {
+    "id": "expr-240",
+    "expression": "nowhere near",
+    "fr": "très loin de",
+    "source": "Leçons N76-S05",
+    "exemple": {
+      "en": "You're nowhere near it, I'm afraid.",
+      "fr": "Vous en êtes très loin, malheureusement."
+    }
+  },
+  {
+    "id": "expr-241",
+    "expression": "of course",
+    "fr": "bien sûr",
+    "source": "Leçons N2-S03",
+    "exemple": {
+      "en": "Of course. Where are your kids?",
+      "fr": "Bien sûr. Où sont tes enfants ?"
+    },
+    "note": "Négation : of course not."
+  },
+  {
+    "id": "expr-242",
+    "expression": "Oh dear!",
+    "fr": "Oh là là !, mon Dieu !",
+    "source": "Leçons N9-S07",
+    "exemple": {
+      "en": "Oh dear, I'm too young for you!",
+      "fr": "Oh là là, je suis trop jeune pour vous !"
+    }
+  },
+  {
+    "id": "expr-243",
+    "expression": "on an empty stomach",
+    "fr": "le ventre vide, à jeun",
+    "source": "Leçons N89-S14",
+    "exemple": {
+      "en": "I know, but I hate eating on an empty stomach.",
+      "fr": "Je sais, mais je déteste manger l'estomac vide."
+    }
+  },
+  {
+    "id": "expr-244",
+    "expression": "on business",
+    "fr": "pour affaires",
+    "source": "Leçons N5-S03",
+    "exemple": {
+      "en": "No, we're not. We're on business.",
+      "fr": "Non. Nous sommes en voyage d'affaires."
+    }
+  },
+  {
+    "id": "expr-245",
+    "expression": "on foot",
+    "fr": "à pied",
+    "source": "Leçons N109-S09",
+    "exemple": {
+      "en": "You can do it on foot if you want, but it's a good twenty miles or so.",
+      "fr": "Vous pouvez le faire à pied si vous voulez, mais il y a bien une vingtaine de miles."
+    }
+  },
+  {
+    "id": "expr-246",
+    "expression": "on holiday",
+    "fr": "en vacances",
+    "source": "Leçons N5-S02",
+    "exemple": {
+      "en": "Are you on holiday?",
+      "fr": "Êtes-vous en vacances ?"
+    },
+    "note": "Britannique ; on vacation en anglais américain."
+  },
+  {
+    "id": "expr-247",
+    "expression": "on line / online",
+    "fr": "en ligne",
+    "source": "Leçons N104-S13",
+    "exemple": {
+      "en": "What about payment? Can I pay on line?",
+      "fr": "Et pour le paiement ? Puis-je payer en ligne ?"
+    },
+    "note": "S'écrit le plus souvent online, en un mot."
+  },
+  {
+    "id": "expr-248",
+    "expression": "on one condition",
+    "fr": "à une condition",
+    "source": "Leçons N75-S10",
+    "exemple": {
+      "en": "But on one condition: you must let me drive.",
+      "fr": "Mais à une condition : tu dois me laisser conduire."
+    }
+  },
+  {
+    "id": "expr-249",
+    "expression": "on one's own",
+    "fr": "tout seul",
+    "source": "Leçons N88-S07",
+    "exemple": {
+      "en": "Poor thing, she's on her own and I think she's bored.",
+      "fr": "La pauvre, elle est toute seule et je crois qu'elle s'ennuie."
+    }
+  },
+  {
+    "id": "expr-250",
+    "expression": "on one's way to",
+    "fr": "en route vers",
+    "source": "Leçons N3-S03",
+    "exemple": {
+      "en": "We're on our way to a party at our hotel.",
+      "fr": "Nous allons à une fête à notre hôtel."
+    }
+  },
+  {
+    "id": "expr-251",
+    "expression": "on television / on TV",
+    "fr": "à la télévision",
+    "source": "Leçons N45-S01",
+    "exemple": {
+      "en": "What's on television this evening?",
+      "fr": "Qu'est-ce qu'il y a à la télévision ce soir ?"
+    }
+  },
+  {
+    "id": "expr-252",
+    "expression": "on the corner",
+    "fr": "au coin de la rue",
+    "source": "Leçons N76-S10",
+    "exemple": {
+      "en": "There's a car park under the multiplex on the corner.",
+      "fr": "Il y a un parking sous le multiplexe, au coin de la rue."
+    }
+  },
+  {
+    "id": "expr-253",
+    "expression": "on the phone",
+    "fr": "au téléphone",
+    "source": "Leçons N73-S01",
+    "exemple": {
+      "en": "Who was that on the phone?",
+      "fr": "Qui était-ce au téléphone ?"
+    }
+  },
+  {
+    "id": "expr-254",
+    "expression": "on the right / on your right",
+    "fr": "à droite / à ta droite, à votre droite",
+    "source": "Leçons N76-S12",
+    "exemple": {
+      "en": "Just go into the precinct and it's the second street on your right.",
+      "fr": "Entrez simplement dans la zone piétonne et c'est la deuxième rue à droite."
+    }
+  },
+  {
+    "id": "expr-255",
+    "expression": "on the whole",
+    "fr": "dans l'ensemble",
+    "source": "Leçons N69-S01",
+    "exemple": {
+      "en": "On the whole, the British are very keen on betting.",
+      "fr": "Dans l'ensemble, les Britanniques aiment beaucoup les paris."
+    }
+  },
+  {
+    "id": "expr-256",
+    "expression": "once a week / four times a day",
+    "fr": "une fois par semaine / quatre fois par jour",
+    "source": "Leçons N39-S06",
+    "exemple": {
+      "en": "I go swimming four times a day.",
+      "fr": "Je vais nager quatre fois par jour."
+    },
+    "note": "A = par."
+  },
+  {
+    "id": "expr-257",
+    "expression": "or so",
+    "fr": "environ, à peu près",
+    "source": "Leçons N60-S05",
+    "exemple": {
+      "en": "Normally two hours or so, but there are often delays on the Manchester-York line.",
+      "fr": "Normalement deux heures environ, mais il y a souvent des retards sur la ligne Manchester-York."
+    },
+    "note": "Se place après la quantité."
+  },
+  {
+    "id": "expr-258",
+    "expression": "or something",
+    "fr": "ou quelque chose comme ça",
+    "source": "Leçons N78-S07",
+    "exemple": {
+      "en": "Can I get you a coffee or something? A cup of tea, perhaps?",
+      "fr": "Puis-je vous apporter un café ou autre chose ? Une tasse de thé, peut-être ?"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-259",
+    "expression": "out loud",
+    "fr": "à voix haute",
+    "source": "Leçons N110-S10",
+    "exemple": {
+      "en": "Read an exercise out loud, do the Second Wave, and revise your irregular verbs.",
+      "fr": "Lisez un exercice à voix haute, faites la deuxième vague et révisez vos verbes irréguliers."
+    }
+  },
+  {
+    "id": "expr-260",
+    "expression": "out of date",
+    "fr": "périmé",
+    "source": "Leçons N97-S11",
+    "exemple": {
+      "en": "And your driver's licence is out of date.",
+      "fr": "Et votre permis de conduire est périmé."
+    }
+  },
+  {
+    "id": "expr-261",
+    "expression": "out of order",
+    "fr": "en panne, hors service",
+    "source": "Leçons N97-S08",
+    "exemple": {
+      "en": "Good heavens. I had no idea it was out of order.",
+      "fr": "Grands dieux. Je n'avais aucune idée qu'il était en panne."
+    }
+  },
+  {
+    "id": "expr-262",
+    "expression": "Out of the question",
+    "fr": "Hors de question",
+    "source": "Leçons N94-S04",
+    "exemple": {
+      "en": "Out of the question. Come and help me peel the potatoes.",
+      "fr": "Hors de question. Viens m'aider à éplucher les pommes de terre."
+    }
+  },
+  {
+    "id": "expr-263",
+    "expression": "over there",
+    "fr": "là-bas",
+    "source": "Leçons N78-S06",
+    "exemple": {
+      "en": "Have a seat over there, please.",
+      "fr": "Asseyez-vous là-bas, s'il vous plaît."
+    }
+  },
+  {
+    "id": "expr-264",
+    "expression": "part-time",
+    "fr": "à temps partiel",
+    "source": "Leçons N88-S04",
+    "exemple": {
+      "en": "She found a part-time job in a local book shop",
+      "fr": "Elle a trouvé un emploi à temps partiel dans une librairie locale"
+    }
+  },
+  {
+    "id": "expr-265",
+    "expression": "pay for",
+    "fr": "payer (ce que l'on achète)",
+    "source": "Leçons N39-S07",
+    "exemple": {
+      "en": "And I don't pay for anything!",
+      "fr": "Et je ne paie rien !"
+    }
+  },
+  {
+    "id": "expr-266",
+    "expression": "pay rise",
+    "fr": "augmentation de salaire",
+    "source": "Leçons N83-S06",
+    "exemple": {
+      "en": "And steel workers have asked their employers for a ten percent pay rise.",
+      "fr": "Et les ouvriers de la sidérurgie ont demandé à leurs employeurs une augmentation de salaire de dix pour cent."
+    },
+    "note": "Britannique ; raise en anglais américain."
+  },
+  {
+    "id": "expr-267",
+    "expression": "peace and quiet",
+    "fr": "la tranquillité, le calme",
+    "source": "Leçons N101-S13",
+    "exemple": {
+      "en": "but there were too many people so we decided to find some peace and quiet.",
+      "fr": "mais il y avait trop de monde, alors nous avons décidé de chercher un peu de calme et de tranquillité."
+    }
+  },
+  {
+    "id": "expr-268",
+    "expression": "place a bet",
+    "fr": "faire un pari, parier",
+    "source": "Leçons N69-S06",
+    "exemple": {
+      "en": "at least half the country places a bet, either large or small.",
+      "fr": "au moins la moitié du pays fait un pari, gros ou petit."
+    }
+  },
+  {
+    "id": "expr-269",
+    "expression": "plain sailing",
+    "fr": "simple, sans obstacle",
+    "source": "Leçons N110-S02",
+    "exemple": {
+      "en": "From now on, it should be plain sailing all the way.",
+      "fr": "À partir de maintenant, tout devrait aller comme sur des roulettes."
+    },
+    "note": "It's plain sailing = ça va tout seul ; smooth sailing en anglais américain."
+  },
+  {
+    "id": "expr-270",
+    "expression": "Pleased to meet you",
+    "fr": "Enchanté",
+    "source": "Leçons N95-S04",
+    "exemple": {
+      "en": "Pleased to meet you. We've heard so much about you.",
+      "fr": "Enchanté. Nous avons tellement entendu parler de toi."
+    }
+  },
+  {
+    "id": "expr-271",
+    "expression": "plenty of",
+    "fr": "beaucoup de, largement assez de",
+    "source": "Leçons N72-S03",
+    "exemple": {
+      "en": "He told me to take some medicine and drink plenty of water.",
+      "fr": "Il m'a dit de prendre des médicaments et de boire beaucoup d'eau."
+    }
+  },
+  {
+    "id": "expr-272",
+    "expression": "Poor thing!",
+    "fr": "La pauvre !, le pauvre !",
+    "source": "Leçons N88-S07",
+    "exemple": {
+      "en": "Poor thing, she's on her own and I think she's bored.",
+      "fr": "La pauvre, elle est toute seule et je crois qu'elle s'ennuie."
+    }
+  },
+  {
+    "id": "expr-273",
+    "expression": "post office",
+    "fr": "bureau de poste",
+    "source": "Leçons N36-S04",
+    "exemple": {
+      "en": "I think the bank's next to the post office.",
+      "fr": "Je crois que la banque est à côté de la poste."
+    }
+  },
+  {
+    "id": "expr-274",
+    "expression": "practice makes perfect",
+    "fr": "c'est en forgeant qu'on devient forgeron",
+    "source": "Leçons N110-S07",
+    "exemple": {
+      "en": "Remember the Assimil motto: daily practice makes perfect.",
+      "fr": "Souvenez-vous de la devise d'Assimil : c'est en pratiquant tous les jours qu'on progresse."
+    },
+    "note": "Proverbe ; la leçon dit daily practice."
+  },
+  {
+    "id": "expr-275",
+    "expression": "Prime Minister",
+    "fr": "Premier ministre",
+    "source": "Leçons N83-S08",
+    "exemple": {
+      "en": "the Prime Minister said that fighting crime was his top priority.",
+      "fr": "le Premier ministre a déclaré que la lutte contre la criminalité était sa priorité absolue."
+    }
+  },
+  {
+    "id": "expr-276",
+    "expression": "provided that",
+    "fr": "à condition que",
+    "source": "Leçons N88-S11",
+    "exemple": {
+      "en": "I suppose we could, provided that we're back by Tuesday morning.",
+      "fr": "Je suppose que c'est possible, à condition que nous soyons rentrés mardi matin."
+    }
+  },
+  {
+    "id": "expr-277",
+    "expression": "public holiday",
+    "fr": "jour férié",
+    "source": "Leçons N104-S08",
+    "exemple": {
+      "en": "However, we have a special promotional offer for public holidays.",
+      "fr": "Cependant, nous avons une offre promotionnelle spéciale pour les jours fériés."
+    }
+  },
+  {
+    "id": "expr-278",
+    "expression": "quarter past / half past / quarter to",
+    "fr": "et quart / et demie / moins le quart",
+    "source": "Leçons N45-S07",
+    "exemple": {
+      "en": "Well, there's a cooking show at quarter past ten on the Food Channel.",
+      "fr": "Eh bien, il y a une émission de cuisine à dix heures et quart sur la chaîne gastronomique."
+    },
+    "note": "Quarter past ten = dix heures et quart ; quarter to ten = dix heures moins le quart."
+  },
+  {
+    "id": "expr-279",
+    "expression": "quite a long way",
+    "fr": "assez loin",
+    "source": "Leçons N60-S01",
+    "exemple": {
+      "en": "You could drive, but it's quite a long way.",
+      "fr": "Tu pourrais y aller en voiture, mais c'est assez loin."
+    }
+  },
+  {
+    "id": "expr-280",
+    "expression": "railway station",
+    "fr": "gare",
+    "source": "Leçons N13-S07",
+    "exemple": {
+      "en": "But there is a railway station.",
+      "fr": "Mais il y a une gare."
+    },
+    "note": "Britannique ; train station se dit aussi."
+  },
+  {
+    "id": "expr-281",
+    "expression": "right now",
+    "fr": "tout de suite ; en ce moment",
+    "source": "Leçons N60-S10",
+    "exemple": {
+      "en": "Of course not. I'll call him right now.",
+      "fr": "Bien sûr que non. Je vais l'appeler tout de suite."
+    }
+  },
+  {
+    "id": "expr-282",
+    "expression": "rush hour",
+    "fr": "heure de pointe",
+    "source": "Leçons N34-S05",
+    "exemple": {
+      "en": "especially during the rush hour.",
+      "fr": "surtout à l'heure de pointe."
+    }
+  },
+  {
+    "id": "expr-283",
+    "expression": "sales assistant",
+    "fr": "vendeur, vendeuse",
+    "source": "Leçons N108-S11",
+    "exemple": {
+      "en": "and none of the sales assistants had a minute to spare.",
+      "fr": "et aucun des vendeurs n'avait une minute à m'accorder."
+    },
+    "note": "On dit aussi shop assistant ; sales clerk en anglais américain."
+  },
+  {
+    "id": "expr-284",
+    "expression": "seat belt",
+    "fr": "ceinture de sécurité",
+    "source": "Leçons N97-S04",
+    "exemple": {
+      "en": "What's more, sir, you're not wearing your seat belt.",
+      "fr": "De plus, monsieur, vous ne portez pas votre ceinture de sécurité."
+    }
+  },
+  {
+    "id": "expr-285",
+    "expression": "secondary school",
+    "fr": "école secondaire (collège et lycée)",
+    "source": "Leçons N22-S03",
+    "exemple": {
+      "en": "He's a secondary school teacher.",
+      "fr": "Il est professeur dans le secondaire."
+    }
+  },
+  {
+    "id": "expr-286",
+    "expression": "See you later",
+    "fr": "À plus tard, à tout à l'heure",
+    "source": "Leçons N71-S12",
+    "exemple": {
+      "en": "Very good, Mr Barnes. See you later.",
+      "fr": "Très bien, monsieur Barnes. À tout à l'heure."
+    }
+  },
+  {
+    "id": "expr-287",
+    "expression": "slip one's mind",
+    "fr": "sortir de la tête",
+    "source": "Leçons N82-S10",
+    "exemple": {
+      "en": "I didn't ask: it completely slipped my mind.",
+      "fr": "Je n'ai pas demandé : ça m'est complètement sorti de la tête."
+    }
+  },
+  {
+    "id": "expr-288",
+    "expression": "smart-aleck",
+    "fr": "gros malin, monsieur Je-sais-tout",
+    "source": "Leçons N102-S11",
+    "exemple": {
+      "en": "Well in that case, smart-aleck, where's the grass?",
+      "fr": "Eh bien dans ce cas, gros malin, où est l'herbe ?"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-289",
+    "expression": "so much / so many",
+    "fr": "tellement",
+    "source": "Leçons N95-S04",
+    "exemple": {
+      "en": "Pleased to meet you. We've heard so much about you.",
+      "fr": "Enchanté. Nous avons tellement entendu parler de toi."
+    },
+    "note": "Much pour une quantité, many pour un nombre."
+  },
+  {
+    "id": "expr-290",
+    "expression": "So what?",
+    "fr": "Et alors ?",
+    "source": "Leçons N44-S05",
+    "exemple": {
+      "en": "So what? I really don't care",
+      "fr": "Et alors ? Ça m'est vraiment égal"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-291",
+    "expression": "social worker",
+    "fr": "assistant social, assistante sociale",
+    "source": "Leçons N88-S02",
+    "exemple": {
+      "en": "You know, the social worker who used to live in Notting Hill.",
+      "fr": "Tu sais, l'assistante sociale qui habitait à Notting Hill."
+    }
+  },
+  {
+    "id": "expr-292",
+    "expression": "soft drink",
+    "fr": "boisson sans alcool",
+    "source": "Leçons N95-S09",
+    "exemple": {
+      "en": "A soft drink for me please, Jack. I'm driving.",
+      "fr": "Une boisson sans alcool pour moi, s'il te plaît, Jack. Je conduis."
+    }
+  },
+  {
+    "id": "expr-293",
+    "expression": "spare room",
+    "fr": "chambre d'amis",
+    "source": "Leçons N87-S10",
+    "exemple": {
+      "en": "I can put you up in the spare room and you're welcome to use my car.",
+      "fr": "Je peux te loger dans la chambre d'amis et tu peux utiliser ma voiture si tu veux."
+    }
+  },
+  {
+    "id": "expr-294",
+    "expression": "spare time",
+    "fr": "temps libre",
+    "source": "Leçons N88-S05",
+    "exemple": {
+      "en": "and she's been trying to write in her spare time.",
+      "fr": "et elle essaie d'écrire pendant son temps libre."
+    }
+  },
+  {
+    "id": "expr-295",
+    "expression": "spend money / spend time",
+    "fr": "dépenser de l'argent / passer du temps",
+    "source": "Leçons N65-S07",
+    "exemple": {
+      "en": "Actually, I want to make sure you don't spend too much money.",
+      "fr": "En fait, je veux m'assurer que tu ne dépenses pas trop d'argent."
+    },
+    "note": "Un seul verbe en anglais."
+  },
+  {
+    "id": "expr-296",
+    "expression": "stately home",
+    "fr": "demeure seigneuriale, château",
+    "source": "Leçons N109-S03",
+    "exemple": {
+      "en": "From stately homes to cool clubs, from gentle countryside to buzzing cities,",
+      "fr": "Des demeures seigneuriales aux clubs branchés, de la campagne paisible aux villes animées,"
+    },
+    "note": "Britannique."
+  },
+  {
+    "id": "expr-297",
+    "expression": "stock market",
+    "fr": "bourse (marché financier)",
+    "source": "Leçons N52-S06",
+    "exemple": {
+      "en": "I'm much richer than him: I invested my money in the stock market.",
+      "fr": "Je suis beaucoup plus riche que lui : j'ai investi mon argent en bourse."
+    }
+  },
+  {
+    "id": "expr-298",
+    "expression": "stop + -ing",
+    "fr": "arrêter de",
+    "source": "Leçons N55-S04",
+    "exemple": {
+      "en": "Of course I did, love. Stop worrying.",
+      "fr": "Bien sûr, mon amour. Arrête de t'inquiéter."
+    },
+    "note": "Stop to + verbe = s'arrêter pour."
+  },
+  {
+    "id": "expr-299",
+    "expression": "straight away",
+    "fr": "tout de suite",
+    "source": "Leçons N67-S11",
+    "exemple": {
+      "en": "But if I don't ask for things straight away, I always forget them.",
+      "fr": "Mais si je ne demande pas les choses tout de suite, je les oublie toujours."
+    },
+    "note": "Surtout britannique."
+  },
+  {
+    "id": "expr-300",
+    "expression": "take a gamble",
+    "fr": "prendre un risque",
+    "source": "Leçons N103-S09",
+    "exemple": {
+      "en": "He said he had decided to take a gamble.",
+      "fr": "Il a dit qu'il avait décidé de prendre un risque."
+    }
+  },
+  {
+    "id": "expr-301",
+    "expression": "take a message",
+    "fr": "prendre un message",
+    "source": "Leçons N58-S02",
+    "exemple": {
+      "en": "I'm afraid he's busy at the moment. Can I take a message?",
+      "fr": "Malheureusement, il est occupé en ce moment. Puis-je prendre un message ?"
+    }
+  },
+  {
+    "id": "expr-302",
+    "expression": "take a sabbatical",
+    "fr": "prendre une année sabbatique",
+    "source": "Leçons N67-S08",
+    "exemple": {
+      "en": "Can't you take a sabbatical year?",
+      "fr": "Tu ne peux pas prendre une année sabbatique ?"
+    }
+  },
+  {
+    "id": "expr-303",
+    "expression": "take a shower / have a shower",
+    "fr": "prendre une douche",
+    "source": "Leçons N92-S03",
+    "exemple": {
+      "en": "I clean my teeth, shave and take a shower.",
+      "fr": "Je me brosse les dents, je me rase et je prends une douche."
+    },
+    "note": "Have a shower est plus courant en anglais britannique."
+  },
+  {
+    "id": "expr-304",
+    "expression": "take care",
+    "fr": "prends soin de toi ; au revoir",
+    "source": "Leçons N1-S05",
+    "exemple": {
+      "en": "Good. Take care.",
+      "fr": "Bien. Prends soin de toi."
+    }
+  },
+  {
+    "id": "expr-305",
+    "expression": "take the train / take the bus",
+    "fr": "prendre le train / prendre le bus",
+    "source": "Leçons N60-S03",
+    "exemple": {
+      "en": "No, it's more like eighty. You could take the train.",
+      "fr": "Non, plutôt quatre-vingts. Tu pourrais prendre le train."
+    }
+  },
+  {
+    "id": "expr-306",
+    "expression": "Tell me",
+    "fr": "Dis-moi, dites-moi",
+    "source": "Leçons N9-S01",
+    "exemple": {
+      "en": "Tell me, how old are you?",
+      "fr": "Dites-moi, quel âge avez-vous ?"
+    }
+  },
+  {
+    "id": "expr-307",
+    "expression": "Thank heavens!",
+    "fr": "Dieu merci !",
+    "source": "Leçons N97-T03",
+    "exemple": {
+      "en": "I've found your passport. - Thank heavens! I thought I'd lost it.",
+      "fr": "J'ai trouvé ton passeport. - Dieu merci ! Je croyais l'avoir perdu."
+    }
+  },
+  {
+    "id": "expr-308",
+    "expression": "Thank you for ...",
+    "fr": "Merci de ..., merci pour ...",
+    "source": "Leçons N62-S01",
+    "exemple": {
+      "en": "Thank you for calling Eastern Rail. Press \"1\" to speak to an adviser.",
+      "fr": "Merci d'avoir appelé Eastern Rail. Appuyez sur « 1 » pour parler à un conseiller."
+    },
+    "note": "Suivi d'un nom ou d'un verbe en -ing."
+  },
+  {
+    "id": "expr-309",
+    "expression": "Thanks all the same",
+    "fr": "Merci quand même",
+    "source": "Leçons N78-S08",
+    "exemple": {
+      "en": "No, I'm fine. Thanks all the same.",
+      "fr": "Non, ça va. Merci quand même."
+    }
+  },
+  {
+    "id": "expr-310",
+    "expression": "thanks to",
+    "fr": "grâce à",
+    "source": "Leçons N100-S11",
+    "exemple": {
+      "en": "Thanks to him, many famous churches were built during that period.",
+      "fr": "Grâce à lui, de nombreuses églises célèbres ont été construites pendant cette période."
+    }
+  },
+  {
+    "id": "expr-311",
+    "expression": "Thanks very much",
+    "fr": "Merci beaucoup",
+    "source": "Leçons N18-S06",
+    "exemple": {
+      "en": "Thanks very much.",
+      "fr": "Merci beaucoup."
+    }
+  },
+  {
+    "id": "expr-312",
+    "expression": "that sounds great",
+    "fr": "ça a l'air super",
+    "source": "Leçons N38-S06",
+    "exemple": {
+      "en": "Wow, that sounds great. What does he do?",
+      "fr": "Waouh, ça a l'air super. Qu'est-ce qu'il fait ?"
+    }
+  },
+  {
+    "id": "expr-313",
+    "expression": "that's right",
+    "fr": "c'est ça, c'est exact",
+    "source": "Leçons N78-S04",
+    "exemple": {
+      "en": "Let me see. That's right. Ms Gupta's still in a meeting.",
+      "fr": "Voyons voir. C'est exact. Mme Gupta est encore en réunion."
+    }
+  },
+  {
+    "id": "expr-314",
+    "expression": "that's why",
+    "fr": "c'est pour ça que",
+    "source": "Leçons N34-S08",
+    "exemple": {
+      "en": "That's why they take the Tube.",
+      "fr": "C'est pour ça que les gens prennent le métro."
+    }
+  },
+  {
+    "id": "expr-315",
+    "expression": "the best ... money can buy",
+    "fr": "le meilleur ... qu'on puisse acheter",
+    "source": "Leçons N49-S06",
+    "exemple": {
+      "en": "I don't care: I want the best car money can buy.",
+      "fr": "Ça m'est égal : je veux la meilleure voiture qu'on puisse acheter."
+    }
+  },
+  {
+    "id": "expr-316",
+    "expression": "the big day",
+    "fr": "le grand jour",
+    "source": "Leçons N75-S03",
+    "exemple": {
+      "en": "And tomorrow's the big day!",
+      "fr": "Et demain, c'est le grand jour !"
+    }
+  },
+  {
+    "id": "expr-317",
+    "expression": "the day before yesterday",
+    "fr": "avant-hier",
+    "source": "Leçons N107-S01",
+    "exemple": {
+      "en": "Stella called me from Nottingham the day before yesterday.",
+      "fr": "Stella m'a appelée de Nottingham avant-hier."
+    }
+  },
+  {
+    "id": "expr-318",
+    "expression": "the last I knew",
+    "fr": "aux dernières nouvelles",
+    "source": "Leçons N107-S08",
+    "exemple": {
+      "en": "The last I knew, she was working as an estate agent in Nottingham.",
+      "fr": "Aux dernières nouvelles, elle travaillait comme agente immobilière à Nottingham."
+    }
+  },
+  {
+    "id": "expr-319",
+    "expression": "the opposite",
+    "fr": "le contraire",
+    "source": "Leçons N47-S07",
+    "exemple": {
+      "en": "But socialism's exactly the opposite!",
+      "fr": "Mais le socialisme, c'est exactement le contraire !"
+    }
+  },
+  {
+    "id": "expr-320",
+    "expression": "the other night",
+    "fr": "l'autre soir",
+    "source": "Leçons N98-S05",
+    "exemple": {
+      "en": "I was invited to a dinner party at Sam's house the other night",
+      "fr": "J'étais invité à un dîner chez Sam l'autre soir,"
+    }
+  },
+  {
+    "id": "expr-321",
+    "expression": "the same as",
+    "fr": "le même que, comme",
+    "source": "Leçons N86-S03",
+    "exemple": {
+      "en": "Burger bars, charity shops, takeaways. It's the same as anywhere else.",
+      "fr": "Des fast-foods, des boutiques caritatives, des plats à emporter. C'est comme partout ailleurs."
+    }
+  },
+  {
+    "id": "expr-322",
+    "expression": "there is / there are",
+    "fr": "il y a",
+    "source": "Leçons N12-S02",
+    "exemple": {
+      "en": "There is an eleventh century Norman cathedral",
+      "fr": "Il y a une cathédrale normande du onzième siècle"
+    },
+    "note": "There is + singulier, there are + pluriel."
+  },
+  {
+    "id": "expr-323",
+    "expression": "these days",
+    "fr": "ces temps-ci, de nos jours",
+    "source": "Leçons N37-S02",
+    "exemple": {
+      "en": "What are you doing these days?",
+      "fr": "Qu'est-ce que tu fais ces temps-ci ?"
+    }
+  },
+  {
+    "id": "expr-324",
+    "expression": "think of",
+    "fr": "penser de ; songer à",
+    "source": "Leçons N64-S09",
+    "exemple": {
+      "en": "What do you think of this? It's wool and silk.",
+      "fr": "Que pensez-vous de ceci ? C'est de la laine et de la soie."
+    }
+  },
+  {
+    "id": "expr-325",
+    "expression": "This is ... speaking",
+    "fr": "C'est ... à l'appareil",
+    "source": "Leçons N57-S03",
+    "exemple": {
+      "en": "This is Cathy Barnes speaking. Who is this?",
+      "fr": "C'est Cathy Barnes à l'appareil. Qui est-ce ?"
+    },
+    "note": "Formule au téléphone."
+  },
+  {
+    "id": "expr-326",
+    "expression": "time flies",
+    "fr": "le temps passe vite",
+    "source": "Leçons N50-S08",
+    "exemple": {
+      "en": "We only had a week, and time flies when you're having fun.",
+      "fr": "Nous n'avions qu'une semaine, et le temps passe vite quand on s'amuse."
+    },
+    "note": "Proverbe."
+  },
+  {
+    "id": "expr-327",
+    "expression": "tons of / loads of / masses of",
+    "fr": "des tonnes de, des tas de",
+    "source": "Leçons N86-S09",
+    "exemple": {
+      "en": "I'm sure there are tons of interesting things to do in the village.",
+      "fr": "Je suis sûr qu'il y a des tonnes de choses intéressantes à faire dans le village."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-328",
+    "expression": "Too late",
+    "fr": "Trop tard",
+    "source": "Leçons N68-S13",
+    "exemple": {
+      "en": "Too late. I've already bought one!",
+      "fr": "Trop tard. J'en ai déjà acheté un !"
+    }
+  },
+  {
+    "id": "expr-329",
+    "expression": "too much / too many",
+    "fr": "trop de",
+    "source": "Leçons N32-S04",
+    "exemple": {
+      "en": "Not for me. There's too much fat.",
+      "fr": "Pas pour moi. Il y a trop de matières grasses."
+    },
+    "note": "Much devant un indénombrable, many devant un pluriel."
+  },
+  {
+    "id": "expr-330",
+    "expression": "tourist trap",
+    "fr": "piège à touristes",
+    "source": "Leçons N86-S00",
+    "exemple": {
+      "en": "A tourist trap",
+      "fr": "Un piège à touristes"
+    }
+  },
+  {
+    "id": "expr-331",
+    "expression": "traffic jam",
+    "fr": "embouteillage",
+    "source": "Leçons N61-S08",
+    "exemple": {
+      "en": "there are always huge traffic jams.",
+      "fr": "il y a toujours d'énormes embouteillages."
+    }
+  },
+  {
+    "id": "expr-332",
+    "expression": "traffic lights",
+    "fr": "feux (de circulation)",
+    "source": "Leçons N76-S08",
+    "exemple": {
+      "en": "Go on until you come to the traffic lights at Museum Street.",
+      "fr": "Continuez jusqu'à ce que vous arriviez aux feux de Museum Street."
+    }
+  },
+  {
+    "id": "expr-333",
+    "expression": "under the weather",
+    "fr": "mal fichu, patraque",
+    "source": "Leçons N75-S05",
+    "exemple": {
+      "en": "You're still a little under the weather.",
+      "fr": "Tu n'es pas encore tout à fait dans ton assiette."
+    },
+    "note": "Mot à mot : sous le temps. Familier."
+  },
+  {
+    "id": "expr-334",
+    "expression": "used to",
+    "fr": "avoir l'habitude autrefois (état ou habitude révolus)",
+    "source": "Leçons N61-S03",
+    "exemple": {
+      "en": "It used to be nationalised but now it is under private management.",
+      "fr": "Il était autrefois nationalisé, mais il est maintenant géré par le privé."
+    },
+    "note": "Se traduit souvent par un imparfait. Suivi de l'infinitif."
+  },
+  {
+    "id": "expr-335",
+    "expression": "Wait a minute!",
+    "fr": "Attends une minute !",
+    "source": "Leçons N68-S02",
+    "exemple": {
+      "en": "Wait a minute! Are you sure you really want to?",
+      "fr": "Attends une minute ! Tu es sûr de vraiment le vouloir ?"
+    }
+  },
+  {
+    "id": "expr-336",
+    "expression": "want someone to",
+    "fr": "vouloir que quelqu'un ...",
+    "source": "Leçons N58-S10",
+    "exemple": {
+      "en": "She said she wants me to go to York next week.",
+      "fr": "Elle a dit qu'elle voulait que j'aille à York la semaine prochaine."
+    },
+    "note": "Infinitif en anglais, subjonctif en français : she wants me to go."
+  },
+  {
+    "id": "expr-337",
+    "expression": "waste time",
+    "fr": "perdre son temps",
+    "source": "Leçons N89-S11",
+    "exemple": {
+      "en": "Let's hurry. We don't want to waste any time.",
+      "fr": "Dépêchons-nous. Il ne faut pas perdre de temps."
+    }
+  },
+  {
+    "id": "expr-338",
+    "expression": "weather forecast",
+    "fr": "prévisions météo",
+    "source": "Leçons N83-S02",
+    "exemple": {
+      "en": "Go ahead. Let's listen to the weather forecast.",
+      "fr": "Vas-y. Écoutons les prévisions météo."
+    }
+  },
+  {
+    "id": "expr-339",
+    "expression": "welcome to",
+    "fr": "bienvenue à",
+    "source": "Leçons N26-S01",
+    "exemple": {
+      "en": "Hi there. Welcome to \"Berries\".",
+      "fr": "Bonjour. Bienvenue au « Berries »."
+    }
+  },
+  {
+    "id": "expr-340",
+    "expression": "what a ...!",
+    "fr": "quel ..., quelle ... !",
+    "source": "Leçons N67-S09",
+    "exemple": {
+      "en": "What a marvellous idea! I'll ask tomorrow.",
+      "fr": "Quelle merveilleuse idée ! Je demanderai demain."
+    },
+    "note": "Avec a devant un nom dénombrable singulier."
+  },
+  {
+    "id": "expr-341",
+    "expression": "What about you?",
+    "fr": "Et toi ?, et vous ?",
+    "source": "Leçons N37-S04",
+    "exemple": {
+      "en": "What about you? What are you up to?",
+      "fr": "Et toi ? Qu'est-ce que tu deviens ?"
+    }
+  },
+  {
+    "id": "expr-342",
+    "expression": "What are you up to?",
+    "fr": "Qu'est-ce que tu deviens ?, qu'est-ce que tu fais ?",
+    "source": "Leçons N37-S04",
+    "exemple": {
+      "en": "What about you? What are you up to?",
+      "fr": "Et toi ? Qu'est-ce que tu deviens ?"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-343",
+    "expression": "What can I do for you?",
+    "fr": "Que puis-je faire pour vous ?",
+    "source": "Leçons N62-S03",
+    "exemple": {
+      "en": "Thanks for being patient. What can I do for you?",
+      "fr": "Merci de votre patience. Que puis-je faire pour vous ?"
+    }
+  },
+  {
+    "id": "expr-344",
+    "expression": "What do you mean?",
+    "fr": "Que veux-tu dire ?",
+    "source": "Leçons N68-S03",
+    "exemple": {
+      "en": "I don't understand. What do you mean?",
+      "fr": "Je ne comprends pas. Que veux-tu dire ?"
+    }
+  },
+  {
+    "id": "expr-345",
+    "expression": "What does he do?",
+    "fr": "Que fait-il dans la vie ?",
+    "source": "Leçons N38-S06",
+    "exemple": {
+      "en": "Wow, that sounds great. What does he do?",
+      "fr": "Waouh, ça a l'air super. Qu'est-ce qu'il fait ?"
+    },
+    "note": "Pour demander la profession."
+  },
+  {
+    "id": "expr-346",
+    "expression": "what sort of / what kind of",
+    "fr": "quel genre de",
+    "source": "Leçons N31-S03",
+    "exemple": {
+      "en": "I mean, what sort of food do you like? Lamb? Beef?",
+      "fr": "Je veux dire, quel genre de nourriture aimes-tu ? L'agneau ? Le bœuf ?"
+    }
+  },
+  {
+    "id": "expr-347",
+    "expression": "What's going on?",
+    "fr": "Que se passe-t-il ?",
+    "source": "Leçons N85-S01",
+    "exemple": {
+      "en": "Good evening, officer. What's going on?",
+      "fr": "Bonsoir, monsieur l'agent. Que se passe-t-il ?"
+    }
+  },
+  {
+    "id": "expr-348",
+    "expression": "What's it like?",
+    "fr": "C'est comment ?",
+    "source": "Leçons N10-S04",
+    "exemple": {
+      "en": "What's it like down in Cornwall?",
+      "fr": "Et comment est-ce, là-bas, en Cornouailles ?"
+    },
+    "note": "À ne pas confondre avec How is he? = comment va-t-il ?"
+  },
+  {
+    "id": "expr-349",
+    "expression": "what's more",
+    "fr": "de plus, qui plus est",
+    "source": "Leçons N85-S05",
+    "exemple": {
+      "en": "What's more, I've been driving for two hours and I'm tired.",
+      "fr": "De plus, je conduis depuis deux heures et je suis fatigué."
+    }
+  },
+  {
+    "id": "expr-350",
+    "expression": "What's the matter?",
+    "fr": "Qu'est-ce qui ne va pas ?",
+    "source": "Leçons N71-S01",
+    "exemple": {
+      "en": "What's the matter? You look awful!",
+      "fr": "Qu'est-ce qui ne va pas ? Tu as une mine affreuse !"
+    }
+  },
+  {
+    "id": "expr-351",
+    "expression": "What's wrong?",
+    "fr": "Qu'est-ce qui ne va pas ?",
+    "source": "Leçons N16-S01",
+    "exemple": {
+      "en": "Hi, Fred. What's wrong?",
+      "fr": "Salut, Fred. Qu'est-ce qui ne va pas ?"
+    }
+  },
+  {
+    "id": "expr-352",
+    "expression": "What's your name?",
+    "fr": "Comment vous appelez-vous ?, comment t'appelles-tu ?",
+    "source": "Leçons N3-S01",
+    "exemple": {
+      "en": "Hello, I'm Matthew. What's your name?",
+      "fr": "Bonjour, je suis Matthew. Comment vous appelez-vous ?"
+    }
+  },
+  {
+    "id": "expr-353",
+    "expression": "Where are you from?",
+    "fr": "D'où êtes-vous ?, d'où viens-tu ?",
+    "source": "Leçons N4-S01",
+    "exemple": {
+      "en": "Where are you from?",
+      "fr": "D'où êtes-vous ?"
+    }
+  },
+  {
+    "id": "expr-354",
+    "expression": "Why don't you ...? / Why not ...?",
+    "fr": "Pourquoi ne pas ... ?",
+    "source": "Leçons N59-S03",
+    "exemple": {
+      "en": "Why don't you wear what you were wearing yesterday?",
+      "fr": "Pourquoi ne mets-tu pas ce que tu portais hier ?"
+    },
+    "note": "Why not est suivi du verbe sans to."
+  },
+  {
+    "id": "expr-355",
+    "expression": "work from home",
+    "fr": "télétravailler, travailler chez soi",
+    "source": "Leçons N81-S11",
+    "exemple": {
+      "en": "And could I work from home from time to time?",
+      "fr": "Et pourrais-je travailler chez moi de temps en temps ?"
+    }
+  },
+  {
+    "id": "expr-356",
+    "expression": "worst of all",
+    "fr": "pire que tout, le pire",
+    "source": "Leçons N108-S12",
+    "exemple": {
+      "en": "Worst of all, I hadn't made a backup copy of my work.",
+      "fr": "Pire que tout, je n'avais pas fait de copie de sauvegarde de mon travail."
+    }
+  },
+  {
+    "id": "expr-357",
+    "expression": "Would you like ...?",
+    "fr": "Voulez-vous ... ?, voudriez-vous ... ?",
+    "source": "Leçons N57-S09",
+    "exemple": {
+      "en": "Of course I am. When would you like me to come?",
+      "fr": "Bien sûr que oui. Quand voudriez-vous que je vienne ?"
+    }
+  },
+  {
+    "id": "expr-358",
+    "expression": "Would you mind ...?",
+    "fr": "Cela vous ennuierait-il de ... ?",
+    "source": "Leçons N60-S09",
+    "exemple": {
+      "en": "Brilliant. Would you mind asking him for me?",
+      "fr": "Génial. Ça t'ennuierait de le lui demander pour moi ?"
+    },
+    "note": "Suivi d'un verbe en -ing."
+  },
+  {
+    "id": "expr-359",
+    "expression": "wrong number",
+    "fr": "faux numéro",
+    "source": "Leçons N96-S00",
+    "exemple": {
+      "en": "Wrong number",
+      "fr": "Faux numéro"
+    }
+  },
+  {
+    "id": "expr-360",
+    "expression": "You can never tell",
+    "fr": "On ne peut jamais savoir",
+    "source": "Leçons N78-S10",
+    "exemple": {
+      "en": "I've no idea. You can never tell with a management meeting.",
+      "fr": "Je n'en ai aucune idée. On ne peut jamais savoir avec une réunion de direction."
+    }
+  },
+  {
+    "id": "expr-361",
+    "expression": "You know",
+    "fr": "Tu sais, vous savez",
+    "source": "Leçons N88-S02",
+    "exemple": {
+      "en": "You know, the social worker who used to live in Notting Hill.",
+      "fr": "Tu sais, l'assistante sociale qui habitait à Notting Hill."
+    }
+  },
+  {
+    "id": "expr-362",
+    "expression": "You must be joking / You must be kidding",
+    "fr": "Tu plaisantes !, vous plaisantez !",
+    "source": "Leçons N99-S06",
+    "exemple": {
+      "en": "You must be kidding. You ought to have given way.",
+      "fr": "Vous plaisantez, j'espère. C'est vous qui auriez dû céder le passage."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-363",
+    "expression": "You shouldn't have",
+    "fr": "Il ne fallait pas, vous n'auriez pas dû",
+    "source": "Leçons N95-S07",
+    "exemple": {
+      "en": "How kind of you. You really shouldn't have bothered.",
+      "fr": "Comme c'est gentil. Vous n'auriez vraiment pas dû."
+    },
+    "note": "En recevant un cadeau."
+  },
+  {
+    "id": "expr-364",
+    "expression": "you win",
+    "fr": "tu as gagné, je m'incline",
+    "source": "Leçons N75-S09",
+    "exemple": {
+      "en": "All right, you win. We'll go to York tomorrow.",
+      "fr": "D'accord, tu as gagné. Nous irons à York demain."
+    }
+  },
+  {
+    "id": "expr-365",
+    "expression": "you're welcome to",
+    "fr": "n'hésite pas à, tu peux ... si tu veux",
+    "source": "Leçons N87-S10",
+    "exemple": {
+      "en": "I can put you up in the spare room and you're welcome to use my car.",
+      "fr": "Je peux te loger dans la chambre d'amis et tu peux utiliser ma voiture si tu veux."
+    },
+    "note": "You're welcome seul = je t'en prie (réponse à un merci)."
+  }
+]
