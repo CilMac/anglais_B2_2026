@@ -133,6 +133,9 @@ mark.atelier-missing{background:#f5e8bb}
 .atelier-gap{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:90px;justify-content:center;border-bottom:2px dashed #7d9573;padding:0 6px;margin:0 4px;color:var(--muted)}
 .atelier-gap-fr{font:18px/1.5 Georgia,serif;color:#63695f;margin:6px 0 0}
 .atelier-choices{display:grid;gap:10px;margin:0 0 18px}
+/* Sons proches : les deux mots côte à côte ; verbes irréguliers : les trois formes sur une ligne. */
+.atelier-sounds{grid-template-columns:1fr 1fr}.atelier-sounds .atelier-choice{text-align:center}
+.atelier-forms{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.atelier-forms>span{color:#9aa291}
 .atelier button.atelier-choice{display:block;width:100%;text-align:left;font-size:var(--english-size,24px);font-family:Georgia,serif;color:#304831;background:var(--surface);padding:12px 18px;min-height:44px}
 .atelier button.atelier-choice:disabled{opacity:1;cursor:default}
 .atelier button.atelier-choice.is-good{background:#e3efdc;border-color:#52664d;box-shadow:0 0 0 2px #52664d inset}

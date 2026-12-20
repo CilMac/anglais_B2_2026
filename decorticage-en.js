@@ -58,10 +58,19 @@
   // Le mot est aussi, tel quel, une autre entrée du dictionnaire (interesting, tired, building…) : lecture incertaine.
   const otherEntry = seg => seg.candidates.some(c => !isVerb(c) && c.origin === 'dictionary');
 
+  // Fiche de grammaire de chaque repère ; quelques repères en changent selon le temps (précisé à l’appel).
+  const SHEETS = {
+    neg: 'G03', 'neg-imperatif': 'G17', 'question-do': 'G02', 'question-aux': 'G02', lets: 'G17', 'going-to': 'G31', 'perfect-ing': 'G28', 'be-ing': 'G15', passif: 'G40',
+    'have-got-to': 'G33', 'have-got': 'G14', 'have-to': 'G33', 'had-better': 'G34', 'modal-perfect': 'G43', 'past-perfect': 'G29', 'present-perfect': 'G26',
+    'modal-can': 'G32', 'modal-could': 'G32', 'modal-may': 'G35', 'modal-might': 'G35', 'modal-must': 'G33', 'modal-shall': 'G35', 'modal-should': 'G34', 'modal-would': 'G36', 'modal-will': 'G30',
+    ought: 'G34', 'used-to': 'G25', there: 'G04', genitif: 'G09', comparatif: 'G37', superlatif: 'G37', 'as-as': 'G37',
+    'verbe-ing': 'G39', forward: 'G46', 'make-let': 'G45', preterit: 'G22', tag: 'G41', 'if-would': 'G42',
+  };
+
   // ——— Repères de construction ——— Règles simples ; en cas de doute, aucun repère.
   function reperes(segs, text) {
     const out = [], seen = new Set();
-    const add = (key, label) => { if (!seen.has(key)) { seen.add(key); out.push({ label, fiche: null }); } };
+    const add = (key, label, fiche = SHEETS[key]) => { if (!seen.has(key)) { seen.add(key); out.push({ key, label, fiche }); } };
     const cut = (i, j) => /[.,;:!?…«»“”"()–—]/.test(text.slice(segs[i].end, segs[j].at));
     const question = end => /^[^.!]*\?/.test(text.slice(end));
     const aux = seg => seg?.aux || (AUX.has(low(seg)) ? [low(seg)] : []);
@@ -80,17 +89,22 @@
       }
       return -1;
     };
+    // Reprise interrogative : …, isn’t it?
+    const tag = text.match(/,\s*((?:is|are|was|were|do|does|did|have|has|had|can|could|will|would|should|must|won|shall|ain)(?:n't|'t)?\s+(?:i|you|he|she|it|we|they|there))\?/i);
+    const inTag = s => !!tag && s.at >= tag.index && s.at < tag.index + tag[0].length;
     segs.forEach((s, i) => {
       const w = low(s), A = aux(s), j = A.length ? next(i) : -1, n = segs[j], nw = low(n);
       const is = set => A.some(x => set.has(x));
       const all = set => A.length > 0 && A.every(x => set.has(x));
 
       // Négation.
-      if (s.neg) add('neg', `${quote(i)} : négation, ${s.full} + not. C’est l’auxiliaire qui porte la négation.`);
-      else if (A.length && low(segs[i + 1]) === 'not' && !cut(i, i + 1)) add('neg', `${quote(i, i + 1)} : négation, not se place après l’auxiliaire.`);
+      const order = s.full === 'do' && (i === 0 || cut(i - 1, i)) && base(segs[i + 1]) && !SUBJECT.has(low(segs[i + 1]));
+      if (s.neg && order) add('neg-imperatif', `${quote(i, i + 1)} : don’t + base verbale, l’impératif négatif (« ne… pas »).`);
+      else if (s.neg) add('neg', `${quote(i)} : négation, ${s.full} + not. C’est l’auxiliaire qui porte la négation.`, s.full === 'did' ? 'G23' : undefined);
+      else if (A.length && low(segs[i + 1]) === 'not' && !cut(i, i + 1)) add('neg', `${quote(i, i + 1)} : négation, not se place après l’auxiliaire.`, w === 'did' ? 'G23' : undefined);
       // Questions : do / does / did ou auxiliaire devant le sujet.
-      if (!s.clitic && segs[i + 1] && !cut(i, i + 1) && question(s.end) && (SUBJECT.has(low(segs[i + 1])) || DETERMINER.has(low(segs[i + 1])))) {
-        if (['do', 'does', 'did'].includes(s.full || w) && base(n)) add('question-do', `Question avec ${s.full || w} : auxiliaire + sujet + verbe à la base verbale (${quote(j)}).`);
+      if (!s.clitic && !inTag(s) && segs[i + 1] && !cut(i, i + 1) && question(s.end) && (SUBJECT.has(low(segs[i + 1])) || DETERMINER.has(low(segs[i + 1])))) {
+        if (['do', 'does', 'did'].includes(s.full || w) && base(n)) add('question-do', `Question avec ${s.full || w} : auxiliaire + sujet + verbe à la base verbale (${quote(j)}).`, (s.full || w) === 'did' ? 'G23' : undefined);
         else if (A.length && !['do', 'does', 'did'].includes(s.full || w) && (i === 0 || cut(i - 1, i) || /^(what|where|when|why|how|who|which|whose|and|but|so|much|many|long|old|far)$/.test(low(segs[i - 1])))) add('question-aux', `Question : l’auxiliaire ${quote(i)} passe devant le sujet.`);
       }
       if (j < 0) {
@@ -100,9 +114,9 @@
         if (is(BE)) {
           const past = all(PAST_BE), afterHave = w === 'been';
           if (nw === 'going' && low(segs[j + 1]) === 'to' && base(segs[j + 2])) add('going-to', `${quote(i, j + 2)} : be going to + base verbale, ${past ? 'ce qu’on allait faire' : 'intention ou futur proche'}.`);
-          else if (ingForm(n) && !otherEntry(n)) {
+          else if (ingForm(n) && !otherEntry(n) && !(i > 0 && /^(sport|hobby|job|dream|problem)$/.test(low(segs[i - 1])))) {
             if (afterHave) add('perfect-ing', `${quote(i, j)} : been + -ing, une action commencée plus tôt et qui dure (ou vient de finir).`);
-            else if (!is(new Set(['has'])) || s.resolved) add('be-ing', `${quote(i, j)} : be + -ing, ${past ? 'action en cours dans le passé' : PRESENT_BE.has(A[0]) ? 'action en cours, ou projet déjà fixé' : 'action en cours'}.`);
+            else if (!is(new Set(['has'])) || s.resolved) add('be-ing', `${quote(i, j)} : be + -ing, ${past ? 'action en cours dans le passé' : PRESENT_BE.has(A[0]) ? 'action en cours, ou projet déjà fixé' : 'action en cours'}.`, past ? 'G24' : undefined);
           } else if (participle(n) && !otherEntry(n) && (!s.clitic || s.resolved) && !['gone', 'got', 'been'].includes(nw)) {
             add('passif', `${quote(i, j)} : be + participe passé, forme passive (« être » + participe).`);
           }
@@ -116,28 +130,32 @@
           else if (nw === 'better' && past) { if (base(segs[j + 1])) add('had-better', `${quote(i, j + 1)} : had better + base verbale, « ferait mieux de ».`); }
           else if (participle(n)) {
             const modal = i > 0 && !cut(i - 1, i) && (MODAL[segs[i - 1].full || low(segs[i - 1])] || low(segs[i - 1]) === 'not');
-            if (modal) add('modal-perfect', `${quote(i - 1, j)} : modal + have + participe passé, regard sur le passé (« aurait dû », « a pu »…).`);
+            const host = s.clitic && MODAL[w.split("'")[0]], ought = i > 1 && low(segs[i - 1]) === 'to' && low(segs[i - 2]) === 'ought';
+            if (modal || host || ought) add('modal-perfect', `${quote(host ? i : ought ? i - 2 : i - 1, j)} : modal + have + participe passé, regard sur le passé (« aurait dû », « a pu »…).`);
+            else if (i > 0 && low(segs[i - 1]) === 'to') { /* to have + participe : infinitif passé, pas un present perfect */ }
             else if (past) add('past-perfect', `${quote(i, j)} : past perfect, had + participe passé, une action antérieure à une autre action passée.`);
             else add('present-perfect', `${quote(i, j)} : present perfect, have + participe passé, un passé relié au présent.`);
           }
         }
         // Modal + base verbale.
-        for (const m of A) if (MODAL[m] && (A.length === 1) && base(n) && nw !== 'have') add('modal-' + m, `${quote(i, j)} : ${m} + base verbale sans to (${MODAL[m]}).`);
-        if (w === 'ought' && nw === 'to' && base(segs[j + 1])) add('ought', `${quote(i, j + 1)} : ought to + base verbale, « devrait ».`);
+        for (const m of A) if (MODAL[m] && (A.length === 1) && base(n) && nw !== 'have') add('modal-' + m, `${quote(i, j)} : ${m} + base verbale sans to (${MODAL[m]}).`, m !== 'would' ? undefined : segs.slice(0, i).some(x => low(x) === 'wish') ? 'G42' : seen.has('used-to') ? 'G25' : undefined);
+        if (w === 'ought' && nw === 'to' && base(segs[j + 1]) && !(low(segs[j + 1]) === 'have' && participle(segs[j + 2]))) add('ought', `${quote(i, j + 1)} : ought to + base verbale, « devrait ».`);
       }
       // have to sans auxiliaire reconnu plus haut (don’t have to, has to).
       if (w === 'used to' && base(segs[i + 1])) add('used-to', `${quote(i, i + 1)} : used to + base verbale, une habitude ou un état passés qui ont cessé.`);
       // there is / there are.
       if (w === 'there' && segs[i + 1] && BE.has(low(segs[i + 1])) && !cut(i, i + 1) || /^there's$/.test(w) || BE.has(w) && low(segs[i + 1]) === 'there' && question(s.end)) {
         const k = w === "there's" ? i : i + 1;
-        add('there', `${quote(i, k)} : there + be, « il y a » ; be s’accorde avec ce qui suit.`);
+        // « there’s the door », « there’s my son » montrent (voilà) plus qu’ils ne disent « il y a » : pas de repère.
+        if (!/^(the|my|your|his|her|our|their)$/.test(low(segs[k + 1]))) add('there', `${quote(i, k)} : there + be, « il y a » ; be s’accorde avec ce qui suit.`);
       }
       // Génitif.
       if (s.genitive === 'sure' || s.genitive === 'plural') add('genitif', `${quote(i, segs[i + 1] && !cut(i, i + 1) ? i + 1 : i)} : génitif, le possesseur vient d’abord, puis ce qu’il possède.`);
       // Comparaisons.
       if (s.candidates.some(c => c.labels?.includes('comparatif')) || /^(better|worse|more|less|fewer)$/.test(w)) {
         const k = segs.findIndex((x, m) => m > i && low(x) === 'than');
-        if (k > 0 && k - i <= 5) add('comparatif', `${quote(i, k)} : comparatif, « plus (moins)… que ».`);
+        if (k === i + 1 && (segs[k + 1]?.kind === 'number' || /^(an?|two|three|four|five|six|seven|eight|nine|ten|twenty|fifty|half)$/.test(low(segs[k + 1])))) add('comparatif', `${quote(i, k + 1)} : devant une quantité, ${w} than veut dire « ${w === 'more' ? 'plus' : 'moins'} de ».`);
+        else if (k > 0 && k - i <= 5) add('comparatif', `${quote(i, k)} : comparatif, « plus (moins)… que ».`);
       }
       if (w === 'the' && segs[i + 1] && !cut(i, i + 1)) {
         const x = segs[i + 1], xw = low(x);
@@ -146,7 +164,7 @@
       }
       if (w === 'as') {
         const k = segs.findIndex((x, m) => m > i + 1 && m <= i + 4 && low(x) === 'as');
-        if (k > 0 && !cut(i, k) && segs.slice(i + 1, k).some(x => x.candidates.some(c => /adjectif|adverbe|indéfini/.test(c.entry.categorie_grammaticale)))) add('as-as', `${quote(i, k)} : as… as, « aussi… que ».`);
+        if (k > 0 && !cut(i, k) && !(k === i + 2 && /^(soon|long|well|far)$/.test(low(segs[i + 1]))) && segs.slice(i + 1, k).some(x => x.candidates.some(c => /adjectif|adverbe|indéfini/.test(c.entry.categorie_grammaticale)))) add('as-as', `${quote(i, k)} : as… as, « aussi… que ».`);
       }
       // Verbe + -ing ; look forward to + -ing.
       const v = s.candidates.find(c => isVerb(c) && ING_VERBS.has(c.entry.mot));
@@ -158,8 +176,6 @@
       // Prétérit sans ambiguïté (went, saw) : forme qui n’a pas d’autre lecture.
       if (!s.clitic && s.candidates.length && s.candidates.every(x => isVerb(x) && x.labels?.length && x.labels.every(l => /^prétérit/.test(l))) && !AUX.has(w)) add('preterit', `${quote(i)} : prétérit de ${s.candidates[0].entry.mot}, une action passée et terminée.`);
     });
-    // Reprise interrogative : …, isn’t it?
-    const tag = text.match(/,\s*((?:is|are|was|were|do|does|did|have|has|had|can|could|will|would|should|must|won|shall|ain)(?:n't|'t)?\s+(?:i|you|he|she|it|we|they))\?/i);
     if (tag) add('tag', `« ${tag[1]}? » : reprise interrogative, « n’est-ce pas ? ». Elle reprend l’auxiliaire et le sujet, à la forme inverse.`);
     // Hypothèse : if + prétérit… would.
     const k = segs.findIndex(x => low(x) === 'if');

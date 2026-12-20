@@ -90,3 +90,10 @@ a.grammar-external{color:#415f66;text-decoration:underline;text-underline-offset
 .word-audio{font-style:italic;color:#185f31;border-radius:5px;cursor:pointer}.word-mute{font-style:italic;color:inherit}
 .word-audio:hover{background:#edf4eb}
 .word-audio:active{background:#e0ecdc}
+.table-theme th{background:var(--lavender);font:600 15px/1.4 system-ui,-apple-system,sans-serif!important;text-align:left}.table-theme th span{display:block;font-weight:400;font-size:14px;margin-top:2px}
+.verbs-table th:first-child,.verbs-table td{width:auto}.verb-note{font-size:13px;margin:4px 0 0;color:var(--muted)}
+.prepositions-table td{font-size:15px;line-height:1.6}
+.prepositions-table tbody th{vertical-align:top}.prepositions-table td .fr{font-size:15px;line-height:1.5;margin:2px 0 4px}
+/* Sur téléphone, chaque préposition devient un bloc : rien à faire glisser. */
+@media(max-width:760px){.prepositions-table{min-width:0}.prepositions-table,.prepositions-table tbody,.prepositions-table tr,.prepositions-table th,.prepositions-table td{display:block;width:auto!important}.prepositions-table thead{display:none}.prepositions-table tbody tr{border-bottom:1px solid #c7cdbf;padding:6px 0}.prepositions-table tbody th,.prepositions-table tbody td{border-bottom:0;padding:4px 10px}.prepositions-table .table-theme{padding:0}.prepositions-table .table-theme th{padding:10px}}
+@media(max-width:760px){.verbs-table{min-width:0}.verbs-table .demo-cell .english-audio,.verbs-table td .english-audio{font-size:18px}}

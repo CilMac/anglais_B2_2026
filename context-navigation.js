@@ -13,7 +13,7 @@ const ContextNavigation=(()=>{
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();
     if(tab==='guide'&&/^\d+$/.test(id||''))return 'Retour au chapitre';
-    if(tab==='grammaire'&&id)return id==='prepositions'?'Retour au tableau':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
+    if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier'].includes(id)))return 'Retour à l’expression';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){
