@@ -94,12 +94,12 @@ const LessonAudio = (() => {
 
   function synthesis(token) {
     const voices = englishVoices();
-    const voice = voices.find(v => v.voiceURI === settings.voice) || preferredVoice(voices);
-    if (!voice) { stop(); notify('Aucune voix britannique disponible. Choisis une voix dans les réglages.'); return; }
+    const voice = voices.find(v => v.voiceURI === settings.voice) || (deviceVoice ? null : preferredVoice(voices)); // iPhone, iPad : voir deviceVoice dans app.js
+    if (!voice && !deviceVoice) { stop(); notify('Aucune voix britannique disponible. Choisis une voix dans les réglages.'); return; }
     const utterance = new SpeechSynthesisUtterance(queue[index].text);
     currentUtterance = utterance;
-    utterance.voice = voice;
-    utterance.lang = voice.lang;
+    if (voice) utterance.voice = voice;
+    utterance.lang = voice ? voice.lang : 'en-GB';
     utterance.rate = Number(queue[index].rate || settings.rate);
     utterance.onend = () => {
       if (token !== generation) return;

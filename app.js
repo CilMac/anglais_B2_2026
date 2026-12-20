@@ -37,14 +37,17 @@ function voiceLabel(voice) {
 function preferredVoice(list) {
   return [...list].sort(byVoice)[0];
 }
+// iPhone et iPad (20 décembre 2026, essai validé par CilMac) : Safari ne montre aux sites que les voix de base. En « automatique »,
+// on n'en impose donc aucune : le système prend alors la voix britannique choisie dans ses réglages, même téléchargée.
+const deviceVoice = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
 function speak(text, ref) { LessonAudio.play([{text, ref}]); }
 function voices() {
   const list = englishVoices().sort(byVoice);
   const preferred = preferredVoice(list);
-  $('#voice').innerHTML = `<option value="">Voix du navigateur · automatique${preferred ? ' · ' + esc(voiceLabel(preferred)) : ' · aucune voix britannique'}</option>` + list.map(v => `<option value="${esc(v.voiceURI)}">${esc(voiceLabel(v))}</option>`).join('');
+  $('#voice').innerHTML = `<option value="">${deviceVoice ? 'Voix de l’appareil' : 'Voix du navigateur · automatique' + (preferred ? ' · ' + esc(voiceLabel(preferred)) : ' · aucune voix britannique')}</option>` + list.map(v => `<option value="${esc(v.voiceURI)}">${esc(voiceLabel(v))}</option>`).join('');
   $('#voice').value = settings.voice;
   if (settings.voice && !list.some(v => v.voiceURI === settings.voice)) $('#voice').value = '';
-  const count = $('#set-voice-count'); if (count) count.textContent = list.length ? `${list.length} voix britannique${list.length > 1 ? 's' : ''} sur cet appareil. « Automatique » choisit la meilleure.` : 'Aucune voix britannique sur cet appareil : ajoutes-en une dans les réglages du système.';
+  const count = $('#set-voice-count'); if (count) count.textContent = deviceVoice ? '« Voix de l’appareil » : c’est la voix « Anglais (Royaume-Uni) » sélectionnée dans ses réglages.' : list.length ? `${list.length} voix britannique${list.length > 1 ? 's' : ''} sur cet appareil. « Automatique » choisit la meilleure.` : 'Aucune voix britannique sur cet appareil : ajoutes-en une dans les réglages du système.';
 }
 function english(text, spoken = text) {
   return `<button type="button" class="english-audio" lang="en-GB" data-say="${esc(spoken)}" aria-label="Écouter : ${esc(text)}" title="Écouter en anglais">${esc(text)}</button>`;
