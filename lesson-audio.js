@@ -11,7 +11,8 @@ const LessonAudio = (() => {
       const label = paused ? 'Reprendre l’écoute' : 'Mettre l’écoute en pause';
       // Visible seulement pendant l'écoute d'une leçon, pause comprise (3 décembre 2026, accord de CilMac) :
       // auparavant (modèle japonais) il restait affiché, grisé, sur toute la page des leçons.
-      pause.hidden = !active || (typeof route === 'function' && route().tab !== 'lecons');
+      const tab = typeof route === 'function' ? route().tab : 'lecons';
+      pause.hidden = !active || !(tab === 'lecons' || (tab === 'guide' && queue.length > 1)); // Guide : seulement pour une suite de phrases
       pause.disabled = !active;
       pause.setAttribute('aria-pressed', String(paused));
       pause.setAttribute('aria-label', label);
@@ -20,7 +21,7 @@ const LessonAudio = (() => {
     document.querySelector('#set-try')?.setAttribute('aria-pressed', String(active));
     const status = document.querySelector('#lesson-audio-status');
     if (status) status.textContent = active ? `${paused ? 'En pause' : 'Écoute'} · ${index + 1} / ${queue.length}` : '';
-    document.querySelectorAll('.lesson-card.is-playing').forEach(el => el.classList.remove('is-playing'));
+    document.querySelectorAll('.is-playing').forEach(el => el.classList.remove('is-playing'));
     const card = active && queue[index]?.ref ? document.getElementById(queue[index].ref) : null;
     card?.classList.add('is-playing');
     follow(card);

@@ -12,7 +12,6 @@ const ContextNavigation=(()=>{
   // Libellé : l'endroit exact où l'on revient (fiche, expression, chapitre), sinon la rubrique ; couleur : celle du groupe.
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();
-    if(tab==='guide'&&/^\d+$/.test(id||''))return 'Retour au chapitre';
     if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier'].includes(id)))return 'Retour à l’expression';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
@@ -21,7 +20,7 @@ const ContextNavigation=(()=>{
     // Réglages · Mes données (6 décembre 2026, demande de CilMac) : le retour rouvre les Réglages à la même position.
     const box=link.closest('#settings');
     return {hash:hash(),label:panel||where(),group:panel?'outils':GROUP[route().tab]||'methode',scroll:scrollY,focus:link.getAttribute('href'),lesson:settings.lesson,
-      panels:window.CarnetShell?.capture(),settingsPanel:box?{scroll:box.scrollTop}:null,globals:{search,page,category,favoritesOnly},dictionary:DictionaryView.captureState(),expressions:ExpressionView.captureState(),guide:GuideView.captureState(),
+      panels:window.CarnetShell?.capture(),settingsPanel:box?{scroll:box.scrollTop}:null,globals:{search,page,category,favoritesOnly},dictionary:DictionaryView.captureState(),expressions:ExpressionView.captureState(),guide:GuideParler.captureState(),
       details:[...document.querySelectorAll('#main details')].map((el,index)=>({index,open:el.open})),
       scrolls:[...document.querySelectorAll('#main .table-wrap')].map((el,index)=>({index,left:el.scrollLeft,top:el.scrollTop}))};
   }
@@ -43,7 +42,7 @@ const ContextNavigation=(()=>{
     if(restore<0)return false;
     const saved=trail[restore];trail.splice(restore);
     ({search,page,category,favoritesOnly}=saved.globals);settings.lesson=saved.lesson;
-    DictionaryView.restoreState(saved.dictionary);ExpressionView.restoreState(saved.expressions);GuideView.restoreState(saved.guide);
+    DictionaryView.restoreState(saved.dictionary);ExpressionView.restoreState(saved.expressions);GuideParler.restoreState(saved.guide);
     render();update();
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
       if(hash()!==saved.hash)return;

@@ -1,0 +1,209 @@
+/* Guide de conversation écrit pour le carnet (20 décembre 2026, demande de CilMac) : guide_anglais.json.
+   Adresses : #guide/pub-restaurant, puis #guide/pub-restaurant/<repère> pour une phrase. */
+const GuideParler = (() => {
+  let situations = [], points = [], themes = [], tables = [], tableSources = [], rows = new Map();
+  const lexicon = { direction: 'fr-en', letter: 'A', query: '' }, search = { query: '', shown: 40 };
+  const GRAMMAR = { id: 'grammaire', titre: 'Grammaire pour parler' }, WORDS = { id: 'vocabulaire', titre: 'Vocabulaire par thème' }, TABLES = { id: 'tableaux', titre: 'Tableaux' }, LEXICON = { id: 'lexique', titre: 'Lexique A–Z' };
+  const KINDS = { e: 'L’essentiel', p: 'Les phrases à transformer', r: 'Ce qu’on peut te répondre', x: 'En cas de problème', d: 'Dialogue', m: 'Les mots utiles' };
+
+  // Chaque texte anglais reçoit un repère stable : gp-pub-restaurant-e1, -p2-3, -r4, -r4-1, -x2, -d1-5, -m3-2.
+  function load(json) {
+    situations = json?.situations || [];
+    points = json?.grammaire || []; themes = json?.themes || []; tables = json?.tableaux || []; tableSources = json?.sources_tableaux || [];
+    rows = new Map();
+    // Grammaire pour parler : gp-grammaire-questions pour un point, gp-grammaire-questions-2 pour une phrase.
+    for (const p of points) p.phrases.forEach((r, i) => { r.id = `gp-grammaire-${p.id}-${i + 1}`; rows.set(r.id, { ...r, situation: GRAMMAR, kind: p.titre, type: 'phrase' }); });
+    // Vocabulaire : gp-mots-table-3-2 ; tableaux : gp-tableaux-heure-4.
+    for (const x of themes) x.groupes.forEach((g, i) => g.lignes.forEach((r, j) => { r.id = `gp-mots-${x.id}-${i + 1}-${j + 1}`; rows.set(r.id, { ...r, situation: WORDS, kind: x.titre, type: 'mot' }); }));
+    for (const x of tables) x.lignes.forEach((r, i) => { r.id = `gp-tableaux-${x.id}-${i + 1}`; rows.set(r.id, { ...r, situation: TABLES, kind: x.titre, type: 'tableau' }); });
+    for (const s of situations) {
+      const add = (code, row) => { row.id = `gp-${s.id}-${code}`; rows.set(row.id, { ...row, situation: s, kind: KINDS[code[0]], type: code[0] === 'm' ? 'mot' : 'phrase' }); };
+      s.essentiel.forEach((r, i) => add(`e${i + 1}`, r));
+      s.patrons.forEach((p, i) => p.exemples.forEach((r, j) => add(`p${i + 1}-${j + 1}`, r)));
+      s.reponses.forEach((r, i) => { add(`r${i + 1}`, r); r.reponses.forEach((x, j) => add(`r${i + 1}-${j + 1}`, x)); });
+      s.problemes.forEach((r, i) => add(`x${i + 1}`, r));
+      s.dialogues.forEach((d, i) => d.repliques.forEach((r, j) => add(`d${i + 1}-${j + 1}`, r)));
+      s.mots.forEach((g, i) => g.lignes.forEach((r, j) => add(`m${i + 1}-${j + 1}`, r)));
+    }
+  }
+  const find = id => situations.find(s => s.id === id);
+  const has = id => Boolean(find(id)) || (id === GRAMMAR.id && points.length > 0) || (id === TABLES.id && tables.length > 0) || ([WORDS.id, LEXICON.id].includes(id) && themes.length > 0);
+  const inline = t => GrammarView.inline(t);
+  const note = r => r.note ? `<p class="gp-note">${inline(r.note)}</p>` : '';
+  const line = (r, extra = '') => `<li class="gp-line" id="${esc(r.id)}"><div class="gp-text">${extra}<p class="english">${english(r.en)}</p>${french(r.fr)}${note(r)}</div>${favoriteButton(r.id)}</li>`;
+  const section = (title, sub, body, id = '') => `<details class="gp-section"${id ? ` id="${id}"` : ''}><summary><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ''}</summary>${body}</details>`;
+  const listen = (key, label) => `<button type="button" class="speak gp-listen" data-gp-play="${key}">▶ ${label}</button>`;
+
+  // Recherche dans tout le guide, depuis son accueil : chaque mot tapé doit commencer un mot de la phrase.
+  const tokens = t => flat(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  function matching(query) {
+    const words = tokens(query);
+    if (!words.length) return [];
+    return [...rows.values()].map(r => { const all = tokens(`${r.en} ${r.fr}`); return { r, ok: words.every(w => all.some(x => x.startsWith(w))), exact: words.every(w => all.includes(w)), size: all.length }; })
+      .filter(x => x.ok).sort((a, b) => Number(b.exact) - Number(a.exact) || Number(b.r.type === 'mot') - Number(a.r.type === 'mot') || a.size - b.size).map(x => x.r);
+  }
+  const result = r => `<article class="guide-search-result gp">${favoriteButton(r.id)}<p class="english">${english(r.en)}</p>${french(r.fr)}<a href="#guide/${r.situation.id}/${r.id}">${esc(r.situation.titre)} → ${esc(r.kind)}</a></article>`;
+  function homeBody() {
+    if (tokens(search.query).length) {
+      const list = matching(search.query);
+      return `<p class="muted" role="status">${list.length.toLocaleString('fr-FR')} ${list.length > 1 ? 'résultats' : 'résultat'}</p>${list.length ? `<div class="guide-search-list">${list.slice(0, search.shown).map(result).join('')}</div>${list.length > search.shown ? `<p><button type="button" data-gp-more>Afficher la suite (${list.length - search.shown})</button></p>` : ''}` : '<p class="empty">Aucun résultat. Essaie un autre mot, ou la loupe pour chercher dans tout le carnet.</p>'}`;
+    }
+    const card = (href, titre, text) => `<a class="gp-card" href="#guide/${href}"><strong>${esc(titre)} →</strong><span>${esc(text)}</span></a>`;
+    return `<section class="gp-home"><h2>Situations</h2><div class="gp-cards">${situations.map(s => card(s.id, s.titre, s.description)).join('')}</div></section>
+      <section class="gp-home"><h2>Grammaire, mots et repères</h2><div class="gp-cards">
+      ${card(GRAMMAR.id, GRAMMAR.titre, `${points.length} points pour construire tes propres phrases, avec le piège à éviter pour chacun.`)}
+      ${card(WORDS.id, WORDS.titre, `${allWords().length.toLocaleString('fr-FR')} mots et expressions, rangés en ${themes.length} thèmes.`)}
+      ${card(TABLES.id, TABLES.titre, 'Nombres, heure, dates, prix, mesures, panneaux, épeler…')}
+      ${card(LEXICON.id, LEXICON.titre, 'Tous les mots du guide, du français à l’anglais ou l’inverse.')}</div></section>`;
+  }
+  const home = () => `<div class="gp">${intro('Guide de conversation', '', '', false, 'guide')}
+      <div class="toolbar"><label for="gp-search">Chercher dans le Guide</label><input id="gp-search" type="search" value="${esc(search.query)}" placeholder="Addition, booking, en retard…"></div>
+      <div id="gp-home-results">${homeBody()}</div>
+      <details class="guide-about"><summary>À propos du guide</summary><p>Phrases, dialogues, explications et tableaux ont été écrits pour ce carnet, en anglais britannique, sans relecture par un enseignant. Chaque situation cite les sources de ses informations pratiques.</p></details></div>`;
+
+  const wordLine = r => `<li id="${esc(r.id)}"><span>${english(r.en)}</span><span class="gp-fr" lang="fr">${esc(r.fr)}</span>${favoriteButton(r.id)}</li>`;
+  const allWords = () => [...rows.values()].filter(r => r.type === 'mot');
+  const frame = (titre, pill, lead, body, about, hide = !settings.translation) => `<div class="gp${hide ? ' gp-hide-fr' : ''}">
+      <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
+      <div class="intro guide-chapter-head"><h1>${titre}</h1><span class="guide-part-pill">${pill}</span></div>
+      <p class="gp-lead">${lead}</p>${body}<details class="guide-about"><summary>À propos de cette page</summary>${about}</details></div>`;
+  const ABOUT_WORDS = '<p>Mots choisis et traduits pour ce carnet, en anglais britannique, sans relecture par un enseignant.</p>';
+
+  function renderWords() {
+    const body = themes.map(x => {
+      const groups = [...x.situations.flatMap(id => find(id).mots), ...x.groupes], n = groups.reduce((a, g) => a + g.lignes.length, 0);
+      return section(esc(x.titre), `${n} mots`, `<div class="gp-words">${groups.map(g => `<section><h3>${esc(g.titre)}</h3><ul>${g.lignes.map(wordLine).join('')}</ul></section>`).join('')}</div>`, `gp-mots-${x.id}`);
+    }).join('');
+    return frame(WORDS.titre, 'Mots et repères', 'Clique sur un mot anglais pour l’écouter. Pour chercher un mot précis, ouvre le <a href="#guide/lexique">lexique A–Z</a>.', body, ABOUT_WORDS);
+  }
+
+  function renderTables() {
+    const body = tables.map(x => `<details class="gp-section" id="gp-tableaux-${x.id}"><summary><h2>${esc(x.titre)}</h2></summary>${x.intro ? `<p class="gp-rule">${inline(x.intro)}</p>` : ''}${listen(`t:${x.id}`, 'Tout écouter')}
+      <table class="gp-table"><thead><tr>${x.colonnes.map(c => `<th scope="col">${esc(c)}</th>`).join('')}<th><span class="visually-hidden">Favori</span></th></tr></thead><tbody>${x.lignes.map(r => `<tr id="${esc(r.id)}"><td>${esc(r.signe)}</td><td>${english(r.en)}</td><td lang="fr">${esc(r.fr)}</td><td>${favoriteButton(r.id)}</td></tr>`).join('')}</tbody></table>
+      ${x.note ? `<p class="gp-note">${inline(x.note)}</p>` : ''}</details>`).join('');
+    return frame(TABLES.titre, 'Mots et repères', 'Les repères à avoir sous la main. Clique sur l’anglais pour l’écouter.', body, `<p>Tableaux écrits pour ce carnet. Les jours fériés et les tailles ont été vérifiés ici :</p><ul>${tableSources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul>`);
+  }
+
+  // Lexique : classé sans tenir compte de l'article (« the », « to », « le », « un »…).
+  const flat = t => norm(t).replace(/œ/g, 'oe').replace(/æ/g, 'ae');
+  const bare = (text, lang) => flat(text).replace(lang === 'en' ? /^(a|an|the|to)\s+/ : /^(le|la|les|un|une|des|du|de la|de l'|l')\s*(?=\p{L})/u, (m, a) => a === "l'" || a === "de l'" || /\s$/.test(m) ? '' : m);
+  function lexiconRows() {
+    const lang = lexicon.direction === 'en-fr' ? 'en' : 'fr', seen = new Set();
+    return allWords().map(r => ({ r, key: bare(r[lang], lang) })).filter(x => { const k = `${norm(x.r.en)}|${norm(x.r.fr)}`; return !seen.has(k) && seen.add(k); }).sort((a, b) => a.key.localeCompare(b.key, lang));
+  }
+  const initial = key => { const c = key.replace(/^[^a-z0-9]+/, '')[0]?.toUpperCase(); return /^[A-Z]$/.test(c || '') ? c : '#'; };
+  function lexiconResults() {
+    const q = flat(lexicon.query.trim()), words = q.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const list = lexiconRows().filter(({ r, key }) => q ? words.every(w => flat(`${r.en} ${r.fr}`).split(/[^\p{L}\p{N}]+/u).some(x => x.startsWith(w))) : lexicon.letter === 'all' || initial(key) === lexicon.letter);
+    if (q) list.sort((a, b) => Number(b.key.startsWith(q)) - Number(a.key.startsWith(q)));
+    const enFirst = lexicon.direction === 'en-fr';
+    return `<p class="muted" role="status">${list.length} ${list.length > 1 ? 'mots' : 'mot'}</p>${list.length ? `<ul class="gp-lexicon${enFirst ? ' is-en' : ''}">${list.map(({ r }) => { const en = `<span>${english(r.en)}</span>`, fr = `<span class="gp-fr" lang="fr">${esc(r.fr)}</span>`; return `<li>${enFirst ? en + fr : fr + en}<a href="#guide/${r.situation.id}/${r.id}" aria-label="Voir « ${esc(r.en)} » dans le guide">${esc(r.situation === WORDS ? r.kind : r.situation.titre)} →</a>${favoriteButton(r.id)}</li>`; }).join('')}</ul>` : '<p class="empty">Aucun mot trouvé. Essaie un autre mot, ou la loupe pour chercher dans tout le carnet.</p>'}`;
+  }
+  function renderLexicon() {
+    const letters = new Set(lexiconRows().map(x => initial(x.key)));
+    const body = `<section class="gp-section gp-lexicon-tools">
+      <div class="guide-view-buttons" role="group" aria-label="Sens du lexique">${[['fr-en', 'Français → Anglais'], ['en-fr', 'Anglais → Français']].map(([k, l]) => `<button type="button" data-gp-direction="${k}" aria-pressed="${lexicon.direction === k}">${l}</button>`).join('')}</div>
+      <div class="toolbar"><label for="gp-lexicon-search">Chercher un mot</label><input id="gp-lexicon-search" type="search" value="${esc(lexicon.query)}" placeholder="Bouilloire, kettle, réserver…"></div>
+      <div class="guide-alphabet" role="group" aria-label="Filtrer par initiale">${['all', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '#'].filter(l => l !== '#' || letters.has('#')).map(l => `<button type="button" data-gp-letter="${l}" aria-pressed="${!lexicon.query.trim() && l === lexicon.letter}"${l !== 'all' && !letters.has(l) ? ' disabled' : ''}>${l === 'all' ? 'Toutes' : l}</button>`).join('')}</div></section>
+      <div id="gp-lexicon-results">${lexiconResults()}</div>`;
+    return frame(LEXICON.titre, 'Mots et repères', 'Tous les mots du guide, classés sans compter l’article. La recherche fonctionne dans les deux langues.', body, ABOUT_WORDS, false);
+  }
+
+  function renderGrammar() {
+    return `<div class="gp">
+      <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
+      <div class="intro guide-chapter-head"><h1>${GRAMMAR.titre}</h1><span class="guide-part-pill">Construire ses phrases</span></div>
+      <p class="gp-lead">La règle en quelques mots, des phrases à réutiliser et le piège à éviter. Pour aller plus loin, chaque point renvoie aux fiches de la rubrique Grammaire.</p>
+      ${points.map(p => `<details class="gp-section" id="gp-grammaire-${p.id}"><summary><h2>${esc(p.titre)}</h2></summary>
+        <p class="gp-rule">${inline(p.regle)}</p>${listen(`g:${p.id}`, 'Tout écouter')}
+        <ul class="gp-list">${p.phrases.map(r => line(r)).join('')}</ul>
+        <div class="gp-trap"><h3>Le piège</h3><p><span class="gp-wrong" lang="en-GB"><span class="visually-hidden">À éviter : </span>✗ ${esc(p.piege.faux)}</span><span class="gp-right">✓ ${english(p.piege.juste)}</span></p><p class="gp-note">${inline(p.piege.note)}</p></div>
+        <p class="gp-sheets">Fiches : ${p.fiches.map(f => `<a href="#grammaire/${f}">${f} →</a>`).join(' ')}</p></details>`).join('')}
+      <details class="guide-about"><summary>À propos de cette page</summary><p>Les règles et les phrases ont été écrites pour ce carnet, sans relecture par un enseignant. Les fiches de la rubrique Grammaire détaillent les nuances et citent leurs sources.</p></details></div>`;
+  }
+
+  function render(id) {
+    if (!has(id)) return home();   // accueil, et adresses de l’ancien guide (#guide/12)
+    if (id === GRAMMAR.id) return renderGrammar();
+    if (id === WORDS.id) return renderWords();
+    if (id === TABLES.id) return renderTables();
+    if (id === LEXICON.id) return renderLexicon();
+    const s = find(id);
+    return `<div class="gp${settings.translation ? '' : ' gp-hide-fr'}">
+      <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
+      <div class="intro guide-chapter-head"><h1>${esc(s.titre)}</h1><span class="guide-part-pill">${esc(s.famille)}</span></div>
+      <p class="gp-lead">${esc(s.description)}</p>
+      ${section('L’essentiel', `${s.essentiel.length} phrases à savoir par cœur`, listen('e', 'Tout écouter') + `<ul class="gp-list">${s.essentiel.map(r => line(r)).join('')}</ul>`)}
+      ${section('Les phrases à transformer', 'Garde le début, change la fin', `<div class="gp-patterns">${s.patrons.map(p => `<article class="gp-pattern"><h3><span lang="en-GB">${esc(p.modele)}</span> <small>${esc(p.fr)}</small></h3><p class="gp-note">${inline(p.usage)} <a href="#grammaire/${p.fiche}">Fiche ${p.fiche} →</a></p><ul class="gp-list">${p.exemples.map(r => line(r)).join('')}</ul></article>`).join('')}</div>`)}
+      ${section('Ce qu’on peut te répondre', 'Écoute d’abord, puis cherche ta réponse', `<ul class="gp-list">${s.reponses.map(r => `<li class="gp-exchange"><ul>${line(r, '<span class="gp-who">On te dit</span>')}${r.reponses.map(x => line(x, '<span class="gp-who gp-you">Tu réponds</span>')).join('')}</ul></li>`).join('')}</ul>`)}
+      ${section('En cas de problème', 'Rester poli et se faire comprendre', `<ul class="gp-list">${s.problemes.map(r => line(r)).join('')}</ul>`)}
+      ${section(s.dialogues.length > 1 ? 'Les dialogues' : 'Le dialogue', 'À écouter d’un bout à l’autre', s.dialogues.map((d, i) => `<article class="gp-dialogue"><h3>${esc(d.titre)}</h3>${listen(`d${i + 1}`, 'Écouter le dialogue')}<ul class="gp-list">${d.repliques.map(r => line(r, `<span class="gp-who${r.qui === 'Toi' ? ' gp-you' : ''}">${esc(r.qui)}</span>`)).join('')}</ul></article>`).join(''))}
+      ${section('Le bon ton et les usages', '', `<div class="gp-tone">${s.ton.map((t, i) => `<h3 id="gp-${s.id}-ton-${i + 1}">${esc(t.titre)}</h3><ul>${t.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>`).join('')}</div>`)}
+      ${section('Les mots utiles', `${s.mots.reduce((n, g) => n + g.lignes.length, 0)} mots et expressions`, `<div class="gp-words">${s.mots.map(g => `<section><h3>${esc(g.titre)}</h3><ul>${g.lignes.map(wordLine).join('')}</ul></section>`).join('')}</div>`)}
+      <details class="guide-about"><summary>Sources des informations pratiques</summary><p>Les phrases, dialogues et explications ont été écrits pour ce carnet, sans relecture par un enseignant. Les usages et les règles viennent de :</p><ul>${s.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul></details></div>`;
+  }
+
+  function afterRender() {
+    const { tab, id, detail } = route();
+    if (tab !== 'guide' || !has(id) || !detail) return;
+    const el = document.getElementById(detail);
+    if (!el) return;
+    el.closest('details')?.setAttribute('open', '');
+    if (el.matches('details')) { el.open = true; el.scrollIntoView({ block: 'start' }); return; }
+    el.classList.add('gp-found');
+    el.scrollIntoView({ block: 'center' });
+  }
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-gp-play]'), key = b?.dataset.gpPlay, point = key?.startsWith('g:') ? points.find(p => p.id === key.slice(2)) : key?.startsWith('t:') ? { phrases: tables.find(x => x.id === key.slice(2)).lignes } : null, s = b && find(route().id);
+    if (!s && !point) return;
+    const list = point ? point.phrases : b.dataset.gpPlay === 'e' ? s.essentiel : s.dialogues[Number(b.dataset.gpPlay.slice(1)) - 1].repliques;
+    LessonAudio.play(list.map(r => ({ text: r.en, ref: r.id })));
+  });
+
+  const refreshLexicon = focus => { document.querySelector('#main').innerHTML = renderLexicon(); if (focus) document.querySelector(focus)?.focus(); };
+  document.addEventListener('click', e => {
+    const letter = e.target.closest('[data-gp-letter]')?.dataset.gpLetter, direction = e.target.closest('[data-gp-direction]')?.dataset.gpDirection;
+    if (letter) { lexicon.letter = letter; lexicon.query = ''; refreshLexicon(`[data-gp-letter="${letter}"]`); }
+    if (direction) { lexicon.direction = direction; if (lexicon.letter !== 'all') lexicon.letter = 'A'; refreshLexicon(`[data-gp-direction="${direction}"]`); }
+  });
+  document.addEventListener('input', e => {
+    if (e.target.id !== 'gp-lexicon-search') return;
+    lexicon.query = e.target.value;
+    document.querySelector('#gp-lexicon-results').innerHTML = lexiconResults();
+    document.querySelectorAll('[data-gp-letter]').forEach(b => b.setAttribute('aria-pressed', String(!lexicon.query.trim() && b.dataset.gpLetter === lexicon.letter)));
+  });
+
+  document.addEventListener('click', e => {
+    if (!e.target.closest('[data-gp-more]')) return;
+    search.shown += 40; document.querySelector('#gp-home-results').innerHTML = homeBody();
+  });
+  document.addEventListener('input', e => {
+    if (e.target.id !== 'gp-search') return;
+    search.query = e.target.value; search.shown = 40;
+    document.querySelector('#gp-home-results').innerHTML = homeBody();
+  });
+
+  // Loupe : toutes les phrases, les mots et les lignes de tableau, puis les explications (règles, usages, bon ton).
+  const plain = t => String(t || '').replace(/\*~?(.+?)\*/g, '$1');
+  function searchDocs() {
+    const doc = (o, parts) => ({ source: 'guide', category: '', lesson: null, lessons: [], parts, ...o });
+    const explain = (id, page, title, texts, where = title) => doc({ id, kind: 'explication', title, location: `${page.titre} → ${where}`, chapter: page.id, href: `#guide/${page.id}/${id}` }, [title, ...texts].map(t => ({ lang: 'fr', text: plain(t) })));
+    return [...rows.values()].map(r => doc({ id: r.id, kind: r.type, title: r.en, location: `${r.situation.titre} → ${r.kind}`, chapter: r.situation.id, href: `#guide/${r.situation.id}/${r.id}` }, [{ lang: 'en', text: r.en }, { lang: 'fr', text: r.fr }, ...(r.note ? [{ lang: 'fr', text: plain(r.note) }] : [])]))
+      .concat(points.map(p => explain(`gp-grammaire-${p.id}`, GRAMMAR, p.titre, [p.regle, p.piege.note])),
+        tables.map(x => explain(`gp-tableaux-${x.id}`, TABLES, x.titre, [x.intro, x.note].filter(Boolean))),
+        situations.flatMap(s => s.ton.map((t, i) => explain(`gp-${s.id}-ton-${i + 1}`, s, t.titre, t.points, 'Le bon ton et les usages'))));
+  }
+  // Table des matières pour la loupe.
+  const catalog = () => !situations.length ? [] : [
+    { label: 'Situations', pages: situations.map(s => ({ title: s.titre, href: `#guide/${s.id}` })) },
+    { label: GRAMMAR.titre, pages: points.map(p => ({ title: p.titre, href: `#guide/grammaire/gp-grammaire-${p.id}` })) },
+    { label: WORDS.titre, pages: themes.map(x => ({ title: x.titre, href: `#guide/vocabulaire/gp-mots-${x.id}` })) },
+    { label: TABLES.titre, pages: tables.map(x => ({ title: x.titre, href: `#guide/tableaux/gp-tableaux-${x.id}` })) }];
+  // Page Favoris : les phrases et mots du guide marqués d'une étoile, avec le lien vers leur place ; page Recherche : les lignes trouvées.
+  const favoriteResults = query => [...rows.values()].filter(r => favorites.has(r.id) && (!query.trim() || norm(`${r.en} ${r.fr}`).includes(norm(query.trim())))).map(result).join('');
+  const results = query => matching(query).slice(0, 40).map(result).join('');
+  return { load, has, favoriteResults, results, render, afterRender, searchDocs, catalog,
+    get ready() { return situations.length > 0; }, get parts() { return [...situations, GRAMMAR, WORDS, TABLES]; },
+    captureState: () => ({ lexicon: { ...lexicon }, search: { ...search } }), restoreState: s => { Object.assign(lexicon, s?.lexicon); Object.assign(search, s?.search); } };
+})();

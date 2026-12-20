@@ -50,8 +50,8 @@ const CarnetShell=(()=>{
   else if(d.source==='lecons'){main=h(d.parts[0].text);fr=h(d.parts[1].text);say=d.parts[0].text;meta=d.location;}
   else if(d.source==='expressions'){main=h(d.parts[0].text);fr=h(d.parts[1].text);say=d.parts[0].text;meta=d.extra?d.location:['Expressions de la méthode',d.location].filter(Boolean).join(' · ');}
   else if(d.source==='grammaire'){main=h(d.title);lang='';meta=d.location;if(field.i>0){const p=d.parts[field.i];extract=p.lang==='en'?`<span lang="en-GB">${ex(p.text)}</span>`:ex(p.text);}}
-  else{const p=CarnetSearch.pair(d,field);if(p.en){main=ex(p.en);say=guideSay({anglais:p.en});fr=p.fr?ex(p.fr):'';}else{main=ex(p.fr);lang='';}meta=(d.kind==='tableau'?'Tableau · ':'')+d.location;}
-  return `<article class="sr-row${near?' sr-near':''}"><div class="sr-text"><a class="sr-link" data-panel-source href="${esc(d.href)}"${lang?' lang="en-GB"':''}>${main}</a>${fr?`<p class="sr-fr">${fr}</p>`:''}${extract?`<p class="sr-extract">${extract}</p>`:''}<p class="sr-meta">${esc(meta)}</p></div><div class="sr-actions">${say?`<button type="button" class="sr-say" data-say="${esc(say)}" aria-label="Écouter : ${esc(say)}" title="Écouter en anglais">♪</button>`:''}${favoriteButton(d.id)}</div></article>`;
+  else{const p=CarnetSearch.pair(d,field);if(p.en){main=ex(p.en);say=p.en;fr=p.fr?ex(p.fr):'';}else{main=ex(p.fr);lang='';}meta=d.location;}
+  return `<article class="sr-row${near?' sr-near':''}"><div class="sr-text"><a class="sr-link" data-panel-source href="${esc(d.href)}"${lang?' lang="en-GB"':''}>${main}</a>${fr?`<p class="sr-fr">${fr}</p>`:''}${extract?`<p class="sr-extract">${extract}</p>`:''}<p class="sr-meta">${esc(meta)}</p></div><div class="sr-actions">${say?`<button type="button" class="sr-say" data-say="${esc(say)}" aria-label="Écouter : ${esc(say)}" title="Écouter en anglais">♪</button>`:''}${d.kind==='explication'?'':favoriteButton(d.id)}</div></article>`;
  }
  // ——— Accueil de chaque onglet (sans recherche) et listes à parcourir. ———
  const RECENT='english-gb-search-recent';
@@ -64,7 +64,7 @@ const CarnetShell=(()=>{
  function home(C){
   if(tab==='tout'){
    const r=recent(),n=x=>x.toLocaleString('fr-FR');
-   const cards=[['dictionnaire',`${n(C.dictionary.total)} mots`,'Par lettre ou par nature : noms, verbes, adjectifs…'],['lecons',`${C.lessons.length} leçons`,'Les titres des leçons ; recherche dans leurs phrases, sur une plage de leçons.'],['expressions',`${n(C.expressions.reduce((t,e)=>t+e.total,0))} expressions`,ExpressionView.hasExtras()?'De la méthode, du quotidien, familières, rangées par thème.':'Les expressions de la méthode, de A à Z.'],['grammaire',`${C.grammar.reduce((t,g)=>t+g.sheets.length,0)} fiches`,`${C.grammar.length} familles, de la phrase simple au niveau avancé.`],['guide',`${C.guide.reduce((t,p)=>t+p.chapters.length,0)} chapitres`,'Le Guide de conversation, partie par partie.']].filter(([s])=>CarnetSearch.sources[s]);
+   const cards=[['dictionnaire',`${n(C.dictionary.total)} mots`,'Par lettre ou par nature : noms, verbes, adjectifs…'],['lecons',`${C.lessons.length} leçons`,'Les titres des leçons ; recherche dans leurs phrases, sur une plage de leçons.'],['expressions',`${n(C.expressions.reduce((t,e)=>t+e.total,0))} expressions`,ExpressionView.hasExtras()?'De la méthode, du quotidien, familières, rangées par thème.':'Les expressions de la méthode, de A à Z.'],['grammaire',`${C.grammar.reduce((t,g)=>t+g.sheets.length,0)} fiches`,`${C.grammar.length} familles, de la phrase simple au niveau avancé.`],['guide',`${C.guide[0]?.pages.length||0} situations`,'Le Guide de conversation : situations, grammaire pour parler, vocabulaire et tableaux.']].filter(([s])=>CarnetSearch.sources[s]);
    return (r.length?`<section class="sr-home"><h3>Recherches récentes <button type="button" class="sr-link-button" data-search-forget>Effacer</button></h3>${chipList(r.map(tryChip))}</section>`:'')
     +`<section class="sr-home"><h3>Pour essayer</h3>${chipList(['house','maison','went','il y a','as soon as','cheers','trav'].map(tryChip))}</section>`
     +`<section class="sr-home"><h3>Parcourir une rubrique</h3><div class="sr-cards">${cards.map(([s,count,text])=>`<button type="button" class="sr-card sr-src-${s}" data-search-tab="${s}"><strong>${CarnetSearch.sources[s]}</strong><span class="sr-card-count">${count}</span><span class="sr-card-text">${text}</span></button>`).join('')}</div></section>`+HELP;
@@ -73,7 +73,7 @@ const CarnetShell=(()=>{
   if(tab==='lecons')return `<section class="sr-home"><h3>Les ${C.lessons.length} leçons</h3><p class="muted">Tape un mot pour chercher dans leurs phrases ; tu pourras alors limiter la recherche à une plage de leçons.</p><ol class="sr-lessons">${C.lessons.map(l=>`<li><a data-panel-source href="#lecons/${l.id}"><span class="sr-num">${l.number}</span><span class="sr-lesson-title"><span lang="en-GB">${esc(l.title)}</span><small>${esc(l.fr)}</small></span></a></li>`).join('')}</ol></section>`;
   if(tab==='expressions')return C.expressions.map(e=>`<section class="sr-home"><h3>${esc(e.label)} <span class="count">${e.total}</span></h3>${chipList([`<button type="button" class="sr-chip sr-chip-strong" data-search-browse="expressions|collection|${e.id}">Toutes, de A à Z</button>`,...e.categories.map(([c,count])=>`<button type="button" class="sr-chip" data-search-browse="expressions|collection|${e.id}|${esc(c)}">${esc(c)}<span class="count">${count}</span></button>`)])}</section>`).join('');
   if(tab==='grammaire')return C.grammar.map(g=>`<section class="sr-home"><h3>${esc(g.label)} <span class="count">${g.sheets.length}</span></h3><ul class="sr-index">${g.sheets.map(d=>`<li><a data-panel-source href="${esc(d.href)}"><span class="sr-num">${/^G\d/.test(d.id)?esc(d.id):'▦'}</span>${esc(d.title)}</a></li>`).join('')}</ul></section>`).join('');
-  if(tab==='guide')return C.guide.map(p=>`<section class="sr-home"><h3>${esc(p.label)} <span class="count">${p.chapters.length}</span></h3><ul class="sr-index sr-index-columns">${p.chapters.map(c=>`<li><a data-panel-source href="#guide/${c.index}">${esc(c.title)}</a></li>`).join('')}</ul></section>`).join('');
+  if(tab==='guide')return C.guide.map(p=>`<section class="sr-home"><h3>${esc(p.label)} <span class="count">${p.pages.length}</span></h3><ul class="sr-index sr-index-columns">${p.pages.map(c=>`<li><a data-panel-source href="${esc(c.href)}">${esc(c.title)}</a></li>`).join('')}</ul></section>`).join('');
   return '';
  }
  function browseView(){
@@ -97,10 +97,10 @@ const CarnetShell=(()=>{
   if(!has&&!browseSpec)return '';
   const chips=[];
   if(has&&tab!=='lecons'&&ranged())chips.push(`<button data-search-clear="range">Leçons ${Math.min(from,to)} à ${Math.max(from,to)} ×</button>`);
-  if(has&&tab!=='guide'&&chapter)chips.push(`<button data-search-clear="chapter">Guide : ${esc(data.guide.chapitres[+chapter]?.titre||'')} ×</button>`);
+  if(has&&tab!=='guide'&&chapter)chips.push(`<button data-search-clear="chapter">Guide : ${esc(GuideParler.parts.find(p=>p.id===chapter)?.titre||'')} ×</button>`);
   const fav=`<label class="corpus-check"><input id="corpus-fav" type="checkbox"${onlyFav?' checked':''}> Seulement mes favoris</label>`;
   const forms=has?`<label class="corpus-check" title="Une forme ramène aussi les autres formes du même mot : go, goes, went, gone, going… → go"><input id="corpus-forms" type="checkbox"${allForms?' checked':''}> Toutes les formes <small class="muted">(went → go)</small></label>`:'';
-  const own=!has?'':tab==='lecons'?`<label class="corpus-range">Leçons de <select id="corpus-from" aria-label="Première leçon">${lessonOptions(from)}</select> à <select id="corpus-to" aria-label="Dernière leçon">${lessonOptions(to)}</select></label>`:tab==='guide'?`<label class="corpus-chapter">Chapitre <select id="corpus-chapter"><option value="">Tous les chapitres</option>${data.guide.chapitres.flatMap((c,i)=>c.masque?[]:[`<option value="${i}"${String(i)===chapter?' selected':''}>${esc(c.titre)}</option>`]).join('')}</select></label>`:'';
+  const own=!has?'':tab==='lecons'?`<label class="corpus-range">Leçons de <select id="corpus-from" aria-label="Première leçon">${lessonOptions(from)}</select> à <select id="corpus-to" aria-label="Dernière leçon">${lessonOptions(to)}</select></label>`:tab==='guide'?`<label class="corpus-chapter">Partie <select id="corpus-chapter"><option value="">Tout le Guide</option>${GuideParler.parts.map(p=>`<option value="${p.id}"${p.id===chapter?' selected':''}>${esc(p.titre)}</option>`).join('')}</select></label>`:'';
   return own+forms+fav+chips.join('');
  }
  function run(){
@@ -109,7 +109,7 @@ const CarnetShell=(()=>{
   const Q=result.query,G=result.groups,has=Q.tokens.length>0,word=esc(Q.raw),C=CarnetSearch.catalog();
   if(browseSpec&&browseSpec.source!==tab)browseSpec=null;
   // Compteur d'un onglet : sans recherche, ce que contient la rubrique ; avec, les résultats exacts ou, à défaut, les mots proches (« ~ »).
-  const sizes={tout:'',dictionnaire:C.dictionary.total,lecons:C.lessons.length,expressions:C.expressions.reduce((t,e)=>t+e.total,0),grammaire:C.grammar.reduce((t,g)=>t+g.sheets.length,0),guide:C.guide.reduce((t,p)=>t+p.chapters.length,0)};
+  const sizes={tout:'',dictionnaire:C.dictionary.total,lecons:C.lessons.length,expressions:C.expressions.reduce((t,e)=>t+e.total,0),grammaire:C.grammar.reduce((t,g)=>t+g.sheets.length,0),guide:C.guide.reduce((t,p)=>t+p.pages.length,0)};
   const nearTotal=Object.values(G).reduce((n,g)=>n+g.near.length,0),badge=(k,n,near)=>!has?(sizes[k]?`<span class="count is-size">${sizes[k].toLocaleString('fr-FR')}</span>`:''):n?`<span class="count">${n.toLocaleString('fr-FR')}</span>`:near?`<span class="count is-near" title="mots proches">~${near.toLocaleString('fr-FR')}</span>`:'<span class="count">0</span>';
   q('tabs').innerHTML=[['tout','Tout',result.total,nearTotal],...Object.entries(CarnetSearch.sources).map(([s,l])=>[s,l,G[s].main.length,G[s].near.length])].map(([k,l,n,near])=>`<button type="button" role="tab" id="corpus-tab-${k}" data-search-tab="${k}" aria-selected="${tab===k}" tabindex="${tab===k?0:-1}" class="sr-src-${k}${has&&!n&&!near?' is-empty':''}">${l}${badge(k,n,near)}</button>`).join('');
   q('filters').innerHTML=filtersHTML(has);
@@ -138,11 +138,11 @@ const CarnetShell=(()=>{
  // Favoris résolus en {id,title,source,href} (aussi utilisés par Réglages → Mes données).
  function favoriteDocs(){
   const docs=new Map(CarnetSearch.all().map(d=>[d.id,d]));
-  return [...favorites].map(id=>{let d=docs.get(id);if(!d&&id.startsWith('guide-word-')){const e=GuideView.entries.find(e=>e.id===id);if(e)d={title:e.en,source:'guide',href:`#guide/${e.ci}/guide-${e.ci}-b${e.bi}`};}if(!d&&/^guide-\d+$/.test(id)){const ci=+id.slice(6);if(data.guide.chapitres[ci]&&!data.guide.chapitres[ci].masque)d={title:data.guide.chapitres[ci].titre,source:'guide',href:'#guide/'+ci};}return d?{id,title:d.title,source:CarnetSearch.sources[d.source],href:d.href}:null;}).filter(Boolean);
+  return [...favorites].map(id=>{const d=docs.get(id);return d?{id,title:d.title,source:CarnetSearch.sources[d.source],href:d.href}:null;}).filter(Boolean);
  }
  function savedHTML(){
   const docs=new Map(CarnetSearch.all().map(d=>[d.id,d]));
-  return [...favorites].map(id=>{let d=docs.get(id);if(!d&&id.startsWith('guide-word-')){const e=GuideView.entries.find(e=>e.id===id);if(e)d={title:e.en,source:'guide',href:`#guide/${e.ci}/guide-${e.ci}-b${e.bi}`};}if(!d&&/^guide-\d+$/.test(id)){const ci=+id.slice(6);if(data.guide.chapitres[ci]&&!data.guide.chapitres[ci].masque)d={title:data.guide.chapitres[ci].titre,source:'guide',href:'#guide/'+ci};}return d?`<div class="saved-row"><a data-panel-source href="${esc(d.href)}"><small>${CarnetSearch.sources[d.source]}</small>${esc(d.title)}</a>${favoriteButton(id)}</div>`:'';}).join('')||'<p class="saved-empty">Aucun favori pour l’instant. Touche l’étoile ☆ d’un mot, d’une phrase, d’une expression ou d’un chapitre : il viendra se ranger ici.</p>';
+  return [...favorites].map(id=>{const d=docs.get(id);return d?`<div class="saved-row"><a data-panel-source href="${esc(d.href)}"><small>${CarnetSearch.sources[d.source]}</small>${esc(d.title)}</a>${favoriteButton(id)}</div>`:'';}).join('')||'<p class="saved-empty">Aucun favori pour l’instant. Touche l’étoile ☆ d’un mot, d’une phrase, d’une expression ou d’une phrase du Guide : il viendra se ranger ici.</p>';
  }
  function openSaved(){if(!ready)return;dialog.close();document.querySelector('#saved-list').innerHTML=savedHTML();saved.hidden=false;document.querySelector('[data-action="saved"]').setAttribute('aria-expanded','true');}
  function closeSaved(){saved.hidden=true;document.querySelector('[data-action="saved"]').setAttribute('aria-expanded','false');}

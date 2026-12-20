@@ -1,5 +1,5 @@
-/* Rubrique sans contenu : le Guide de conversation, quand son fichier de données est absent (version publiée).
-   Ce fichier tient sa place dans la navigation. Le Guide lui-même est dans app.js (GuideView) et guide-themes-en.js. */
+/* Rubrique sans contenu : le Guide de conversation, quand son fichier de données est absent.
+   Ce fichier tient sa place dans la navigation. Le Guide lui-même est dans guide-parler.js, ses textes dans guide_anglais.json. */
 const ATTENTES = {
   guide: ['Cette rubrique attend son contenu.', 'Le contenu du guide de conversation n’est pas disponible dans cette version du carnet.'],
 };

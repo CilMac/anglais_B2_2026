@@ -5,20 +5,13 @@ const CarnetSearch=(()=>{
  // Ordre des onglets : le dictionnaire d'abord, c'est la réponse la plus directe à « que veut dire ce mot ? ».
  // Grammaire et Guide ne s’affichent qu’une fois leur contenu chargé.
  const labels={dictionnaire:'Dictionnaire',lecons:'Leçons',expressions:'Expressions',grammaire:'Grammaire',guide:'Guide'};
- const sources=()=>Object.fromEntries(Object.entries(labels).filter(([s])=>s==='grammaire'?GrammarView.count:s==='guide'?data.guide.chapitres.length:true));
+ const sources=()=>Object.fromEntries(Object.entries(labels).filter(([s])=>s==='grammaire'?GrammarView.count:s==='guide'?GuideParler.ready:true));
  const kinds={phrase:'Phrases',mot:'Mots',tableau:'Tableaux',explication:'Explications',exercice:'Exercices'};
  // don’t, won’t, isn’t : un seul mot (« dont », « wont »…), sinon « won’t » passerait pour won (win).
  const joinNot=s=>s.replace(/(\p{L})n['’]t(?!\p{L})/gu,'$1nt');
  const words=s=>joinNot(norm(s)).split(/[^a-z0-9œæ]+/).filter(Boolean);
  const flat=s=>words(s).join(' ');
  let indexed=null,cache=[];
- function guideParts(b){
-  if(b.type==='expression')return [{lang:'en',text:b.anglais},{lang:'fr',text:b.francais||''}];
-  if(b.type==='dialogue')return b.repliques.flatMap(r=>[{lang:'en',text:r.anglais},{lang:'fr',text:r.francais}]);
-  if(b.format==='bilingue'||b.type==='glossaire')return b.lignes.flatMap(r=>[{lang:'en',text:r.anglais},{lang:'fr',text:r.francais}]);
-  if(b.type==='exercice')return b.elements.map(r=>({lang:r.anglais?'en':'fr',text:r.anglais||r.francais}));
-  return [{lang:'fr',text:b.texte||b.francais||b.elements?.join(' · ')||b.lignes?.map(r=>r.join(' · ')).join(' · ')||''}];
- }
  // Prépare les champs interrogés : chaque champ est cherché seul (un résultat = une phrase, un mot, une ligne).
  function prepare(d,heads){
   d.fields=d.parts.map((p,i)=>({i,lang:p.lang,text:p.text,tokens:words(p.text)})).filter(f=>f.tokens.length);
@@ -31,10 +24,7 @@ const CarnetSearch=(()=>{
   indexed=data.guide;
   cache=records.filter(r=>r.type!=='grammaire').map(r=>prepare({id:r.id,source:r.type,kind:r.type==='dictionnaire'?'mot':'phrase',title:r.en,location:r.source||'',category:r.cat||'',gender:r.gender||'',lesson:r.lesson,lessons:[...new Set((r.source?.match(/N\d+/g)||[r.lesson]).filter(Boolean))],chapter:'',extra:r.extra||'',href:r.href?r.href:r.type==='lecons'?`#lecons/${r.lesson}/${r.id.split('-').at(-1)}`:`#${r.type}/${r.id}`,parts:[{lang:'en',text:r.en||''},{lang:'fr',text:r.fr||''}],record:r},r.type==='lecons'?[]:[r.en,r.fr]));
   for(const g of GrammarView.searchDocs())cache.push(prepare({...g,parts:[{lang:'fr',text:g.title},...g.parts]},[g.title]));
-  for(const row of GuideView.blocks){
-   const b=row.block;
-   cache.push(prepare({id:GuideView.passageId(row),source:'guide',kind:b.type==='tableau'?'tableau':b.type==='exercice'?'exercice':['expression','dialogue'].includes(b.type)?'phrase':'explication',title:b.type==='tableau'?row.title:row.text.slice(0,100),location:row.path.join(' → '),category:row.section,chapter:String(row.ci),lessons:[],href:`#guide/${row.ci}/guide-${row.ci}-b${row.bi}`,parts:[...(b.type==='tableau'&&row.title?[{lang:'fr',text:row.title}]:[]),...guideParts(b)],row},b.type==='tableau'?[row.title]:[]));
-  }
+  for(const g of GuideParler.searchDocs())cache.push(prepare(g,g.kind==='explication'?[g.title]:[g.title,g.parts[1].text]));
   return cache;
  }
  // ——— Toutes les formes (3 décembre 2026, demande de CilMac) : went, gone, goes… → go. ———
@@ -100,7 +90,7 @@ const CarnetSearch=(()=>{
   }
   return best;
  }
- // state : {query, from, to, chapter, favorites}. Plage de leçons pour les Leçons, chapitre pour le Guide.
+ // state : {query, from, to, chapter, favorites}. Plage de leçons pour les Leçons, partie pour le Guide.
  function select(state){
   const q=parse(state.query,state.forms),groups=Object.fromEntries(Object.keys(labels).map(s=>[s,{main:[],near:[]}]));
   if(!q.tokens.length)return {query:q,groups,total:0};
@@ -130,10 +120,9 @@ const CarnetSearch=(()=>{
   let end=Math.min(text.length,start+max);if(end<text.length){const sp=text.lastIndexOf(' ',end);if(sp>at)end=sp;}
   return (start>0?'… ':'')+text.slice(start,end)+(end<text.length?' …':'');
  }
- // Ligne anglaise et ligne française à montrer pour un résultat du Guide : la ligne trouvée et sa paire.
+ // Ligne anglaise et ligne française à montrer pour un résultat du Guide ; une note trouvée remplace la traduction.
  function pair(d,field){
-  const p=d.parts,i=field.i,other=p[i].lang==='en'?p[i+1]:p[i-1];
-  const en=p[i].lang==='en'?p[i]:other?.lang==='en'?other:null,fr=p[i].lang==='fr'?p[i]:other?.lang==='fr'?other:null;
+  const en=d.parts.find(p=>p.lang==='en'),fr=d.parts[field.i].lang==='fr'?d.parts[field.i]:d.parts.find(p=>p.lang==='fr');
   return {en:en?.text||'',fr:fr?.text||''};
  }
  // ——— Parcourir sans rien taper : ce que chaque rubrique contient réellement. ———
@@ -150,7 +139,7 @@ const CarnetSearch=(()=>{
   const letters=count(dict,initial),fam=count(dict,familiesOf);
   const expressions=Object.entries(collections).filter(([id])=>id==='methode'||expr.some(d=>collectionOf(d)===id)).map(([id,label])=>{const list=expr.filter(d=>collectionOf(d)===id);return {id,label,total:list.length,categories:[...count(list.filter(d=>d.category),d=>d.category)].sort((a,b)=>a[0].localeCompare(b[0],'fr'))};});
   const grammar=[];for(const d of gram){const family=d.location.split(' · ').slice(1).join(' · ');let g=grammar.find(x=>x.label===family);if(!g)grammar.push(g={label:family,sheets:[]});g.sheets.push(d);}
-  const guide=[];data.guide.chapitres.forEach((c,i)=>{if(c.masque)return;let p=guide.find(x=>x.label===c.partie);if(!p)guide.push(p={label:c.partie||'Avant-propos',chapters:[]});p.chapters.push({index:i,title:c.titre});});
+  const guide=GuideParler.catalog();
   return {
    dictionary:{total:dict.length,letters:[...letters].sort((a,b)=>a[0].localeCompare(b[0])),families:families.filter(([id])=>fam.get(id)).map(([id,label])=>({id,label,total:fam.get(id)}))},
    lessons:lessons.map(l=>({id:l.id,number:Number(l.id.slice(1)),title:l.title,fr:l.fr,sentences:l.rows.length})),
