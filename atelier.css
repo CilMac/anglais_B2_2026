@@ -213,6 +213,8 @@ mark.atelier-missing{background:#f5e8bb}
 .voice-search .voice-status{position:absolute;top:calc(100% + 6px);right:0;z-index:5;width:max-content;max-width:min(320px,80vw);padding:6px 10px;background:#fffefb;border:1px solid #d9d4c7;border-radius:9px;box-shadow:0 4px 14px #343c381c;font-size:13px;color:#4c514a}
 #corpus-search .voice-search{margin-top:8px}
 #corpus-search .voice-search .voice-status{top:50%;transform:translateY(-50%);right:auto;left:calc(100% + 10px)}
+/* Téléphone : le message se place sous les micros, sur toute la largeur, au lieu de flotter (il sortait de l’écran). */
+@media(max-width:700px){.voice-search .voice-status,#corpus-search .voice-search .voice-status{position:static;transform:none;flex:1 0 100%;width:auto;max-width:none}.voice-search:has(.voice-status:not(:empty)){display:flex;width:100%;grid-column:1/-1}}
 #guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr) auto auto}
 @media(max-width:600px){#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr)}#guide-active-tools>.toolbar:has(>.voice-search)>input{grid-column:1/-1}#guide-active-tools>.toolbar:has(>.voice-search)>#guide-clear{justify-self:end}}
 
