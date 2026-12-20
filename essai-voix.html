@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Essai des voix</title>
+<style>
+body{font:18px/1.5 -apple-system,system-ui,sans-serif;background:#f6f3ec;color:#2c332c;max-width:680px;margin:auto;padding:24px 18px 60px}
+h1{font:400 30px Georgia,serif;margin:0 0 6px}h2{font-size:18px;margin:30px 0 8px}
+button{display:block;width:100%;text-align:left;font:inherit;padding:14px 18px;margin:8px 0;border:1px solid #cfd6ca;border-radius:12px;background:#fffefb;color:#1f5a2c}
+button.on{background:#e1ecf3}small{display:block;color:#62675f;font-size:14px}
+</style></head><body>
+<h1>Essai des voix</h1>
+<p>Touche A, puis B, et compare.</p>
+<button data-mode="actuelle">A. La voix actuelle du site<small id="nom"></small></button>
+<button data-mode="appareil">B. La voix choisie par l’appareil<small>Le site demande seulement de l’anglais britannique, sans imposer de voix.</small></button>
+<h2>Toutes les voix anglaises données par Safari</h2>
+<div id="liste"></div>
+<script>
+const phrase="I've been to London hundreds of times and I still love it. Would you like some tea?";
+// Même classement que dans app.js, pour que A soit bien la voix actuelle du site.
+const NAMES=[/serena/i,/kate/i,/stephanie/i,/jamie/i,/oliver/i,/google uk english female/i,/sonia|libby/i,/google uk english/i,/martha/i,/daniel/i,/arthur/i,/ryan|thomas/i,/hazel|susan|george/i];
+const ROBOTIC=/^(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+const quality=v=>/premium/i.test(v.name+' '+v.voiceURI)?2:/enhanced|améliorée|amelioree/i.test(v.name+' '+v.voiceURI)?1:0;
+const rank=v=>{const i=NAMES.findIndex(re=>re.test(v.name));return ROBOTIC.test(v.name)?99:i<0?50:i;};
+const order=(a,b)=>(ROBOTIC.test(a.name)-ROBOTIC.test(b.name))||quality(b)-quality(a)||rank(a)-rank(b)||a.name.localeCompare(b.name);
+let list=[],spoken;
+function show(){
+  list=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang)).sort((a,b)=>(/GB/.test(b.lang)-/GB/.test(a.lang))||order(a,b));
+  const gb=list.filter(v=>/GB/.test(v.lang));
+  document.getElementById('nom').textContent=gb[0]?gb[0].name:'aucune voix britannique';
+  const box=document.getElementById('liste');box.textContent='';
+  list.forEach((v,i)=>{const b=document.createElement('button');b.dataset.voice=i;b.textContent=v.name;const s=document.createElement('small');s.textContent=v.lang+' · '+v.voiceURI;b.append(s);box.append(b);});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  speechSynthesis.cancel();document.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
+  spoken=new SpeechSynthesisUtterance(phrase);spoken.lang='en-GB';
+  const v=b.dataset.voice?list[b.dataset.voice]:b.dataset.mode==='actuelle'?list.filter(v=>/GB/.test(v.lang))[0]:null;
+  if(v){spoken.voice=v;spoken.lang=v.lang;}
+  b.classList.add('on');spoken.onend=spoken.onerror=()=>b.classList.remove('on');
+  speechSynthesis.speak(spoken);
+});
+speechSynthesis.addEventListener?.('voiceschanged',show);show();
+</script></body></html>
