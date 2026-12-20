@@ -68,7 +68,7 @@
     const size = box.querySelector('input[name="englishSize"]:checked')?.nextElementSibling?.getAttribute('aria-label') || '';
     $s('#set-size-sum').textContent = size ? `Taille ${size.toLowerCase()}` : '';
     const v = $s('#voice'), voice = v?.value ? v.selectedOptions[0]?.textContent : 'Automatique';
-    $s('#set-voice-sum').textContent = [voice, label('input[name="rate"]:checked'), label('input[name="gap"]:checked')].filter(Boolean).join(' · ');
+    $s('#set-voice-sum').textContent = [voice, label('input[name="rate"]:checked'), label('input[name="gap"]:checked'), $s('#set-sound')?.hidden === false ? label('input[name="lessonSound"]:checked') : ''].filter(Boolean).join(' · ');
     $s('#set-data-sum').textContent = summaryText(d);
     $s('#set-clean-sum').textContent = 'Effacer, remettre à zéro';
   }

@@ -1,8 +1,9 @@
-/* Shared synthesis player: one utterance at a time, cancellable repetition gaps. */
+/* Lecteur commun : une phrase à la fois, par son enregistrement s’il existe (audio-methode.js), sinon par la voix ; pauses annulables. */
 const LessonAudio = (() => {
   let queue = [], index = 0, generation = 0, timer = null;
   let active = false, paused = false, waiting = false, remaining = 0, deadline = 0;
   let currentUtterance = null;
+  let player = null, playing = false; // enregistrement : un seul lecteur, réutilisé
 
   function refresh() {
     const pause = document.querySelector('#pause-audio');
@@ -44,6 +45,7 @@ const LessonAudio = (() => {
     active = paused = waiting = false;
     queue = [];
     currentUtterance = null;
+    if (playing) { playing = false; player.pause(); }
     window.speechSynthesis?.cancel();
     refresh();
   }
@@ -63,6 +65,33 @@ const LessonAudio = (() => {
   function next(token) {
     if (token !== generation || !active) return;
     if (index >= queue.length) { stop(); return; }
+    const url = typeof AudioMethode !== 'undefined' ? AudioMethode.url(queue[index]) : '';
+    if (url) recording(token, url); else synthesis(token);
+  }
+
+  function finished(token) {
+    if (index === queue.length - 1) stop();
+    else schedule(token, Number(settings.gap ?? 2000));
+  }
+
+  function recording(token, url) {
+    player ||= new Audio();
+    const failed = error => {
+      if (token !== generation || !playing) return;
+      playing = false;
+      if (error?.name === 'NotAllowedError') { stop(); return; } // lecture automatique refusée par le navigateur
+      synthesis(token); // fichier illisible : la voix prend le relais
+    };
+    player.onended = () => { if (token !== generation) return; playing = false; finished(token); };
+    player.onerror = failed;
+    playing = true;
+    player.src = url;
+    player.defaultPlaybackRate = player.playbackRate = Number(queue[index].rate || settings.rate) || 1;
+    refresh();
+    player.play().catch(error => { if (error?.name !== 'AbortError') failed(error); });
+  }
+
+  function synthesis(token) {
     const voices = englishVoices();
     const voice = voices.find(v => v.voiceURI === settings.voice) || preferredVoice(voices);
     if (!voice) { stop(); notify('Aucune voix britannique disponible. Choisis une voix dans les réglages.'); return; }
@@ -74,8 +103,7 @@ const LessonAudio = (() => {
     utterance.onend = () => {
       if (token !== generation) return;
       currentUtterance = null;
-      if (index === queue.length - 1) stop();
-      else schedule(token, Number(settings.gap ?? 2000));
+      finished(token);
     };
     utterance.onerror = event => {
       if (token !== generation) return;
@@ -88,8 +116,8 @@ const LessonAudio = (() => {
 
   function play(items) {
     stop();
-    if (!window.speechSynthesis) { notify('Synthèse vocale indisponible dans ce navigateur.'); return; }
     queue = items.filter(item => item.text?.trim());
+    if (!window.speechSynthesis) { queue = []; notify('Synthèse vocale indisponible dans ce navigateur.'); return; }
     if (!queue.length) return;
     index = 0;
     active = true;
@@ -103,6 +131,7 @@ const LessonAudio = (() => {
       if (paused) { remaining = Math.max(0, deadline - Date.now()); clearTimeout(timer); }
       else schedule(generation, remaining);
     }
+    else if (playing) { if (paused) player.pause(); else player.play().catch(() => {}); }
     else if (paused) window.speechSynthesis.pause();
     else window.speechSynthesis.resume();
     refresh();
