@@ -5703,23 +5703,3263 @@
   },
   {
    "n": 13,
-   "titre": "Le passé : *was*, verbes en *~‑ed*, verbes irréguliers"
+   "titre": "Le passé : *was*, verbes en *~‑ed*, verbes irréguliers",
+   "intro": "Pour raconter, l’anglais emploie surtout un seul temps, le **passé simple**. Il traduit aussi bien « j’ai travaillé » que « je travaillai », et parfois « je travaillais ».",
+   "sections": [
+    {
+     "id": "was-were",
+     "titre": "*Be* au passé : *was* et *were*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Be* est le seul verbe qui a deux formes au passé. *Was* va avec *I*, *he*, *she* et *it*. *Were* va avec *you*, *we* et *they*."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Be* au passé",
+       "colonnes": [
+        "Affirmation",
+        "Négation",
+        "Question",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I was*",
+         "*I wasn’t*",
+         "*Was I?*",
+         "j’étais"
+        ],
+        [
+         "*you were*",
+         "*you weren’t*",
+         "*Were you?*",
+         "tu étais, vous étiez"
+        ],
+        [
+         "*he was*",
+         "*he wasn’t*",
+         "*Was he?*",
+         "il était"
+        ],
+        [
+         "*she was*",
+         "*she wasn’t*",
+         "*Was she?*",
+         "elle était"
+        ],
+        [
+         "*it was*",
+         "*it wasn’t*",
+         "*Was it?*",
+         "c’était"
+        ],
+        [
+         "*we were*",
+         "*we weren’t*",
+         "*Were we?*",
+         "nous étions"
+        ],
+        [
+         "*they were*",
+         "*they weren’t*",
+         "*Were they?*",
+         "ils étaient, elles étaient"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Tout fonctionne comme au présent : *be* passe devant le sujet pour demander et prend *not* pour nier.",
+        "*There is* devient *there was*, et *there are* devient *there were* : « il y avait ».",
+        "L’âge se dit toujours avec *be* : *I was twenty*, « j’avais vingt ans »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "The weather was warm and it rained only once.",
+         "fr": "Il faisait bon et il n'a plu qu'une fois.",
+         "source": "N50-S06",
+         "fiche": "G21"
+        },
+        {
+         "en": "They were really lucky with the weather.",
+         "fr": "Ils ont vraiment eu de la chance avec le temps.",
+         "source": "N50-T01",
+         "fiche": "G21"
+        },
+        {
+         "en": "Was it a serious accident? - I'm afraid so.",
+         "fr": "C'était un accident grave ? - Malheureusement, oui.",
+         "source": "N85-T05",
+         "fiche": "G21"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*I was*, *you were*, *he was*, *they were*."
+      }
+     ]
+    },
+    {
+     "id": "reguliers",
+     "titre": "Les verbes réguliers : *~‑ed*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Pour tous les verbes réguliers, on ajoute *~‑ed*. La forme est la même à toutes les personnes. Le *~s* de *he*, *she* et *it* disparaît."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Work* au passé",
+       "colonnes": [
+        "Sujet",
+        "Verbe",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I*",
+         "*worked*",
+         "j’ai travaillé"
+        ],
+        [
+         "*you*",
+         "*worked*",
+         "tu as travaillé, vous avez travaillé"
+        ],
+        [
+         "*he*, *she*, *it*",
+         "*worked*",
+         "il a travaillé, elle a travaillé"
+        ],
+        [
+         "*we*",
+         "*worked*",
+         "nous avons travaillé"
+        ],
+        [
+         "*they*",
+         "*worked*",
+         "ils ont travaillé, elles ont travaillé"
+        ]
+       ],
+       "roles": [
+        "sujet",
+        "verbe",
+        ""
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "L’orthographe",
+       "colonnes": [
+        "Le verbe finit par",
+        "On écrit",
+        "Exemple",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "la plupart des lettres",
+         "*~‑ed*",
+         "*work*, *worked*",
+         "travailler"
+        ],
+        [
+         "*~e*",
+         "*~‑d*",
+         "*live*, *lived*",
+         "habiter"
+        ],
+        [
+         "une consonne + *~y*",
+         "*~‑ied*",
+         "*study*, *studied*",
+         "étudier"
+        ],
+        [
+         "une voyelle + *~y*",
+         "*~‑ed*",
+         "*stay*, *stayed*",
+         "rester"
+        ],
+        [
+         "une voyelle et une consonne, avec l’accent sur la fin",
+         "la consonne double",
+         "*stop*, *stopped*",
+         "arrêter"
+        ],
+        [
+         "une voyelle + *~l*",
+         "le *~l* double",
+         "*travel*, *travelled*",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Une phrase au passé dit souvent quand : *yesterday*, « hier » ; *last week*, « la semaine dernière » ; *in 1960*.",
+        "« Il y a » suivi d’une durée se dit *ago*, placé après : *two years ago*, « il y a deux ans »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "We visited my aunt in Portsmouth last July. It was fun.",
+         "fr": "Nous avons rendu visite à ma tante à Portsmouth en juillet dernier. C'était sympa.",
+         "source": "N50-S02",
+         "fiche": "G21"
+        },
+        {
+         "en": "We stopped for some pub grub at a place by the river.",
+         "fr": "Nous nous sommes arrêtés manger dans un pub au bord du fleuve.",
+         "source": "N101-S08",
+         "fiche": "G21"
+        },
+        {
+         "en": "She left London a year ago and moved to the Lake District.",
+         "fr": "Elle a quitté Londres il y a un an et s'est installée dans le Lake District.",
+         "source": "N88-S03",
+         "fiche": "G21"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*~‑ed* à toutes les personnes."
+      }
+     ]
+    },
+    {
+     "id": "prononciation",
+     "titre": "Prononcer *~‑ed*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Cette terminaison s’écrit toujours de la même façon, mais se prononce de trois manières. Le plus souvent, le *~e* est muet."
+      },
+      {
+       "type": "tableau",
+       "legende": "Trois prononciations",
+       "colonnes": [
+        "Le verbe finit par le son",
+        "On entend",
+        "Exemples"
+       ],
+       "lignes": [
+        [
+         "t ou d",
+         "une syllabe de plus, « id »",
+         "*wanted*, *visited*, *decided*"
+        ],
+        [
+         "p, k, f, s, ch, sh",
+         "« t »",
+         "*stopped*, *worked*, *watched*"
+        ],
+        [
+         "tous les autres sons",
+         "« d »",
+         "*lived*, *called*, *stayed*"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "L’erreur la plus fréquente est d’ajouter une syllabe partout. *Worked* et *lived* n’en ont qu’une seule : écoute-les."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "We wanted to go to the Isle of Wight but it wasn't possible.",
+         "fr": "Nous voulions aller à l'île de Wight, mais ce n'était pas possible.",
+         "source": "N50-S07",
+         "fiche": "G21"
+        },
+        {
+         "en": "He worked in a factory and then started a job as a reporter.",
+         "fr": "Il a travaillé dans une usine, puis il a commencé à travailler comme journaliste.",
+         "source": "N51-T04",
+         "fiche": "G21"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Une syllabe de plus après t et d seulement."
+      }
+     ]
+    },
+    {
+     "id": "irreguliers",
+     "titre": "Les verbes irréguliers",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Les verbes les plus courants ne prennent pas *~‑ed*. Il faut apprendre leur forme. Chacun a trois formes : la base, le passé, et le participe passé, qui servira au chapitre 14. Les voici par familles, car ils se ressemblent."
+      },
+      {
+       "type": "tableau",
+       "legende": "Les plus fréquents",
+       "colonnes": [
+        "Base",
+        "Passé",
+        "Participe passé",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*be*",
+         "*was*, *were*",
+         "*been*",
+         "être"
+        ],
+        [
+         "*have*",
+         "*had*",
+         "*had*",
+         "avoir"
+        ],
+        [
+         "*do*",
+         "*did*",
+         "*done*",
+         "faire"
+        ],
+        [
+         "*go*",
+         "*went*",
+         "*gone*",
+         "aller"
+        ],
+        [
+         "*come*",
+         "*came*",
+         "*come*",
+         "venir"
+        ],
+        [
+         "*get*",
+         "*got*",
+         "*got*",
+         "obtenir, devenir"
+        ],
+        [
+         "*say*",
+         "*said*",
+         "*said*",
+         "dire"
+        ],
+        [
+         "*make*",
+         "*made*",
+         "*made*",
+         "faire, fabriquer"
+        ],
+        [
+         "*take*",
+         "*took*",
+         "*taken*",
+         "prendre"
+        ],
+        [
+         "*see*",
+         "*saw*",
+         "*seen*",
+         "voir"
+        ],
+        [
+         "*know*",
+         "*knew*",
+         "*known*",
+         "savoir, connaître"
+        ],
+        [
+         "*give*",
+         "*gave*",
+         "*given*",
+         "donner"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Les trois formes sont identiques",
+       "colonnes": [
+        "Base",
+        "Passé",
+        "Participe passé",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*put*",
+         "*put*",
+         "*put*",
+         "mettre"
+        ],
+        [
+         "*cut*",
+         "*cut*",
+         "*cut*",
+         "couper"
+        ],
+        [
+         "*cost*",
+         "*cost*",
+         "*cost*",
+         "coûter"
+        ],
+        [
+         "*let*",
+         "*let*",
+         "*let*",
+         "laisser"
+        ],
+        [
+         "*read*",
+         "*read|red*",
+         "*read|red*",
+         "lire"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Passé et participe sont identiques",
+       "colonnes": [
+        "Base",
+        "Passé",
+        "Participe passé",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*buy*",
+         "*bought*",
+         "*bought*",
+         "acheter"
+        ],
+        [
+         "*bring*",
+         "*brought*",
+         "*brought*",
+         "apporter"
+        ],
+        [
+         "*think*",
+         "*thought*",
+         "*thought*",
+         "penser"
+        ],
+        [
+         "*teach*",
+         "*taught*",
+         "*taught*",
+         "enseigner"
+        ],
+        [
+         "*find*",
+         "*found*",
+         "*found*",
+         "trouver"
+        ],
+        [
+         "*tell*",
+         "*told*",
+         "*told*",
+         "dire, raconter"
+        ],
+        [
+         "*hear*",
+         "*heard*",
+         "*heard*",
+         "entendre"
+        ],
+        [
+         "*pay*",
+         "*paid*",
+         "*paid*",
+         "payer"
+        ],
+        [
+         "*understand*",
+         "*understood*",
+         "*understood*",
+         "comprendre"
+        ],
+        [
+         "*feel*",
+         "*felt*",
+         "*felt*",
+         "sentir, se sentir"
+        ],
+        [
+         "*keep*",
+         "*kept*",
+         "*kept*",
+         "garder"
+        ],
+        [
+         "*leave*",
+         "*left*",
+         "*left*",
+         "partir, quitter"
+        ],
+        [
+         "*lose*",
+         "*lost*",
+         "*lost*",
+         "perdre"
+        ],
+        [
+         "*meet*",
+         "*met*",
+         "*met*",
+         "rencontrer"
+        ],
+        [
+         "*send*",
+         "*sent*",
+         "*sent*",
+         "envoyer"
+        ],
+        [
+         "*spend*",
+         "*spent*",
+         "*spent*",
+         "dépenser, passer du temps"
+        ],
+        [
+         "*sleep*",
+         "*slept*",
+         "*slept*",
+         "dormir"
+        ],
+        [
+         "*sit*",
+         "*sat*",
+         "*sat*",
+         "être assis"
+        ],
+        [
+         "*win*",
+         "*won*",
+         "*won*",
+         "gagner"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Trois formes différentes",
+       "colonnes": [
+        "Base",
+        "Passé",
+        "Participe passé",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*begin*",
+         "*began*",
+         "*begun*",
+         "commencer"
+        ],
+        [
+         "*drink*",
+         "*drank*",
+         "*drunk*",
+         "boire"
+        ],
+        [
+         "*sing*",
+         "*sang*",
+         "*sung*",
+         "chanter"
+        ],
+        [
+         "*break*",
+         "*broke*",
+         "*broken*",
+         "casser"
+        ],
+        [
+         "*choose*",
+         "*chose*",
+         "*chosen*",
+         "choisir"
+        ],
+        [
+         "*speak*",
+         "*spoke*",
+         "*spoken*",
+         "parler"
+        ],
+        [
+         "*drive*",
+         "*drove*",
+         "*driven*",
+         "conduire"
+        ],
+        [
+         "*write*",
+         "*wrote*",
+         "*written*",
+         "écrire"
+        ],
+        [
+         "*eat*",
+         "*ate*",
+         "*eaten*",
+         "manger"
+        ],
+        [
+         "*fall*",
+         "*fell*",
+         "*fallen*",
+         "tomber"
+        ],
+        [
+         "*forget*",
+         "*forgot*",
+         "*forgotten*",
+         "oublier"
+        ],
+        [
+         "*wear*",
+         "*wore*",
+         "*worn*",
+         "porter un vêtement"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "À part *be*, chaque verbe a une seule forme au passé pour toutes les personnes : *I went*, *she went*, *they went*.",
+        "*Read* s’écrit toujours pareil, mais se prononce au passé comme la couleur *red*.",
+        "Inutile de tout apprendre d’un coup : commence par le premier tableau."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Last month, we went to Portsmouth to see my aunt.",
+         "fr": "Le mois dernier, nous sommes allés à Portsmouth voir ma tante.",
+         "source": "N56-S01",
+         "fiche": "G22"
+        },
+        {
+         "en": "A few years ago, I met a beautiful girl at a party.",
+         "fr": "Il y a quelques années, j'ai rencontré une belle fille à une fête.",
+         "source": "N92-S07",
+         "fiche": "G22"
+        },
+        {
+         "en": "Oh no! I left my handbag on the kitchen table.",
+         "fr": "Oh non ! J'ai laissé mon sac à main sur la table de la cuisine.",
+         "source": "N55-S10",
+         "fiche": "G22"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Go*, *went*, *gone* : trois formes à apprendre ensemble."
+      }
+     ]
+    },
+    {
+     "id": "did",
+     "titre": "Demander et nier : *did*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "C’est le système du chapitre 8, en plus simple. *Do* et *does* deviennent tous les deux *did*. Comme *did* porte la marque du passé, le verbe revient à sa base."
+      },
+      {
+       "type": "tableau",
+       "legende": "La question au passé",
+       "colonnes": [
+        "Auxiliaire",
+        "Sujet",
+        "Verbe",
+        "Complément",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*Did*",
+         "*you*",
+         "*work*",
+         "*yesterday?*",
+         "As-tu travaillé hier ?"
+        ],
+        [
+         "*Did*",
+         "*she*",
+         "*go*",
+         "*to York?*",
+         "Est-elle allée à York ?"
+        ]
+       ],
+       "roles": [
+        "aux",
+        "sujet",
+        "verbe",
+        "reste",
+        ""
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "La négation au passé",
+       "colonnes": [
+        "Sujet",
+        "Auxiliaire",
+        "Verbe",
+        "Complément",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I*",
+         "*didn’t*",
+         "*work*",
+         "*yesterday*",
+         "Je n’ai pas travaillé hier."
+        ],
+        [
+         "*She*",
+         "*didn’t*",
+         "*go*",
+         "*to York*",
+         "Elle n’est pas allée à York."
+        ]
+       ],
+       "roles": [
+        "sujet",
+        "aux",
+        "verbe",
+        "reste",
+        ""
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Une seule marque du passé : *She went*, mais *She didn’t go*. Jamais *~She didn’t went*.",
+        "Bonne nouvelle : la forme irrégulière disparaît donc dans les questions et les négations.",
+        "La réponse courte reprend *did* : *Yes, I did.* *No, I didn’t.*",
+        "*Be* n’a jamais besoin de *did* : *Were you there?*",
+        "Si *who* ou *what* est le sujet, pas de *did* non plus : *What happened?*, « que s’est-il passé ? »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Did you lock all the doors?",
+         "fr": "Tu as fermé toutes les portes à clé ?",
+         "source": "N55-S05",
+         "fiche": "G23"
+        },
+        {
+         "en": "Where did you stay? In a hotel?",
+         "fr": "Où avez-vous logé ? À l'hôtel ?",
+         "source": "N56-S03",
+         "fiche": "G23"
+        },
+        {
+         "en": "Sorry, love. I didn't go shopping yesterday.",
+         "fr": "Désolé, mon amour. Je ne suis pas allé faire les courses hier.",
+         "source": "N53-S02",
+         "fiche": "G23"
+        },
+        {
+         "en": "What happened to her? Where is she now?",
+         "fr": "Que lui est-il arrivé ? Où est-elle maintenant ?",
+         "source": "N92-S11",
+         "fiche": "G23"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Did* ou *didn’t*, puis la base du verbe."
+      }
+     ]
+    },
+    {
+     "id": "was-ing",
+     "titre": "Ce qui était en train de se passer",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "On retrouve la forme du chapitre 9, avec *be* au passé : *I was working*, « je travaillais, j’étais en train de travailler ». Elle plante le décor. L’événement qui survient se met au passé simple."
+      },
+      {
+       "type": "tableau",
+       "legende": "Le décor et l’événement",
+       "colonnes": [
+        "Le décor : *was* + ‑ing",
+        "L’événement : passé simple",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I was cooking*",
+         "*when he called.*",
+         "Je cuisinais quand il a appelé."
+        ],
+        [
+         "*They were sleeping*",
+         "*when the phone rang.*",
+         "Ils dormaient quand le téléphone a sonné."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Les trois formes",
+       "colonnes": [
+        "",
+        "En anglais",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "Affirmation",
+         "*I was working.*",
+         "Je travaillais."
+        ],
+        [
+         "Négation",
+         "*I wasn’t working.*",
+         "Je ne travaillais pas."
+        ],
+        [
+         "Question",
+         "*Were you working?*",
+         "Est-ce que tu travaillais ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "L’imparfait français ne se traduit pas toujours ainsi. Essaie « en train de » : si la phrase garde son sens, cette forme convient.",
+        "Pour un état, le passé simple suffit : *I knew*, « je savais » ; *it was*, « c’était » ; *I wanted*, « je voulais »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Well, this morning I was doing the housework when my mobile rang.",
+         "fr": "Eh bien, ce matin, je faisais le ménage quand mon portable a sonné.",
+         "source": "N58-S08",
+         "fiche": "G24"
+        },
+        {
+         "en": "That was when I was working in London.",
+         "fr": "C'était quand je travaillais à Londres.",
+         "source": "N63-S04",
+         "fiche": "G24"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "En cours : *I was cooking*. Événement : *he called*."
+      }
+     ]
+    },
+    {
+     "id": "used-to",
+     "titre": "*Used to* : autrefois",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Pour une habitude ou une situation d’autrefois, qui a cessé, l’anglais a une tournure à part : *used to* suivi de la base du verbe. Le français dit « avant, je… »."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Used to*",
+       "colonnes": [
+        "",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "Affirmation",
+         "*I used to live in York.*",
+         "Avant, j’habitais à York."
+        ],
+        [
+         "Négation",
+         "*I didn’t use to like tea.*",
+         "Avant, je n’aimais pas le thé."
+        ],
+        [
+         "Question",
+         "*Did you use to smoke?*",
+         "Est-ce que tu fumais, avant ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "La forme est la même à toutes les personnes. Après *did*, on écrit *~use*, sans *~d*.",
+        "Elle n’existe pas au présent. Pour une habitude actuelle, on dit *I usually walk*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "It used to be nationalised but now it is under private management.",
+         "fr": "Il était autrefois nationalisé, mais il est maintenant géré par le privé.",
+         "source": "N61-S03",
+         "fiche": "G25"
+        },
+        {
+         "en": "They used to be very close when they were at university.",
+         "fr": "Ils étaient très proches quand ils étaient à l'université.",
+         "source": "N90-T02",
+         "fiche": "G25"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Autrefois, mais plus maintenant : *used to*."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Past simple (I worked)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Table of irregular verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/table-of-irregular-verbs",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Past continuous (I was working)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Used to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to",
+     "consulte_le": "2026-12-20"
+    }
+   ]
   },
   {
    "n": 14,
-   "titre": "*I have done* : du passé au présent"
+   "titre": "*I have done* : du passé au présent",
+   "intro": "*I have worked* ressemble à « j’ai travaillé », mais ne s’emploie pas de la même façon. Ce temps, appelé *present perfect*, regarde le passé depuis le présent.",
+   "sections": [
+    {
+     "id": "forme",
+     "titre": "*Have* + participe passé",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "On emploie *have* ou *has*, puis le participe passé. Pour un verbe régulier, c’est la forme en *~‑ed*. Pour un irrégulier, c’est la troisième forme des tableaux du chapitre 13."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Finish* au present perfect",
+       "colonnes": [
+        "Sujet",
+        "Auxiliaire",
+        "Participe",
+        "Forme courte",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I*",
+         "*have*",
+         "*finished*",
+         "*I’ve finished*",
+         "j’ai fini"
+        ],
+        [
+         "*you*",
+         "*have*",
+         "*finished*",
+         "*you’ve finished*",
+         "tu as fini, vous avez fini"
+        ],
+        [
+         "*he*",
+         "*has*",
+         "*finished*",
+         "*he’s finished*",
+         "il a fini"
+        ],
+        [
+         "*she*",
+         "*has*",
+         "*finished*",
+         "*she’s finished*",
+         "elle a fini"
+        ],
+        [
+         "*we*",
+         "*have*",
+         "*finished*",
+         "*we’ve finished*",
+         "nous avons fini"
+        ],
+        [
+         "*they*",
+         "*have*",
+         "*finished*",
+         "*they’ve finished*",
+         "ils ont fini, elles ont fini"
+        ]
+       ],
+       "roles": [
+        "sujet",
+        "aux",
+        "verbe",
+        "",
+        ""
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Demander et nier",
+       "colonnes": [
+        "",
+        "En anglais",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "Négation",
+         "*I haven’t finished.*",
+         "Je n’ai pas fini."
+        ],
+        [
+         "Question",
+         "*Have you finished?*",
+         "As-tu fini ?"
+        ],
+        [
+         "Réponse courte",
+         "*Yes, I have.* *No, I haven’t.*",
+         "Oui. Non."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "L’auxiliaire est toujours *have*, même quand le français dit « être » : *She has left*, « elle est partie ».",
+        "Le participe ne s’accorde jamais.",
+        "*Have* est ici un auxiliaire : il se débrouille seul, sans *do*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I've rented a cottage near the town of Windermere",
+         "fr": "J'ai loué un cottage près de la ville de Windermere,",
+         "source": "N87-S07",
+         "fiche": "G26"
+        },
+        {
+         "en": "She's invited us to go and stay with her for a few days.",
+         "fr": "Elle nous a invités à venir passer quelques jours chez elle.",
+         "source": "N88-S06",
+         "fiche": "G26"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Have* ou *has* + participe passé."
+      }
+     ]
+    },
+    {
+     "id": "emplois",
+     "titre": "Un passé qui touche le présent",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "On choisit ce temps quand ce qui compte est le résultat maintenant, ou l’expérience qu’on a acquise jusqu’à aujourd’hui. Le moment exact n’est pas dit."
+      },
+      {
+       "type": "tableau",
+       "legende": "Les emplois",
+       "colonnes": [
+        "On parle de",
+        "En anglais",
+        "Ce que cela veut dire maintenant"
+       ],
+       "lignes": [
+        [
+         "un résultat",
+         "*I’ve lost my key.*",
+         "Je ne l’ai toujours pas."
+        ],
+        [
+         "une nouvelle récente",
+         "*She’s arrived.*",
+         "Elle est là."
+        ],
+        [
+         "une expérience",
+         "*I’ve been to Scotland.*",
+         "Je connais l’Écosse."
+        ],
+        [
+         "une période pas finie",
+         "*I’ve seen him this week.*",
+         "La semaine continue."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*She’s been to York* : elle y est allée et elle en est revenue. *She’s gone to York* : elle est partie et elle y est encore."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I've found your passport. - Thank heavens! I thought I'd lost it.",
+         "fr": "J'ai trouvé ton passeport. - Dieu merci ! Je croyais l'avoir perdu.",
+         "source": "N97-T03",
+         "fiche": "G26"
+        },
+        {
+         "en": "Easy. The cow has eaten it all. There's nothing left.",
+         "fr": "Facile. La vache l'a toute mangée. Il ne reste rien.",
+         "source": "N102-S12",
+         "fiche": "G26"
+        },
+        {
+         "en": "I've been to London hundreds of times and I still love it.",
+         "fr": "Je suis allé à Londres des centaines de fois et j'adore toujours autant.",
+         "source": "N101-S01",
+         "fiche": "G26"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "On ne dit pas quand : on dit où on en est."
+      }
+     ]
+    },
+    {
+     "id": "petits-mots",
+     "titre": "Les petits mots qui l’accompagnent",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Quelques adverbes vont souvent avec ce temps. Regarde bien leur place."
+      },
+      {
+       "type": "tableau",
+       "legende": "Adverbes et place",
+       "colonnes": [
+        "Adverbe",
+        "Sens",
+        "Place",
+        "Exemple"
+       ],
+       "lignes": [
+        [
+         "*just*",
+         "venir de",
+         "avant le participe",
+         "*I’ve just arrived.*"
+        ],
+        [
+         "*already*",
+         "déjà",
+         "avant le participe",
+         "*I’ve already eaten.*"
+        ],
+        [
+         "*ever*",
+         "déjà, une fois dans sa vie",
+         "avant le participe, dans une question",
+         "*Have you ever been to York?*"
+        ],
+        [
+         "*never*",
+         "jamais",
+         "avant le participe",
+         "*I’ve never been to York.*"
+        ],
+        [
+         "*yet*",
+         "pas encore, dans une négation",
+         "à la fin",
+         "*I haven’t finished yet.*"
+        ],
+        [
+         "*yet*",
+         "déjà, dans une question",
+         "à la fin",
+         "*Have you finished yet?*"
+        ],
+        [
+         "*still*",
+         "toujours pas",
+         "avant *haven’t*",
+         "*I still haven’t finished.*"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "« Venir de » se dit donc avec *just*, sans aucun verbe « venir » : *I’ve just eaten*, « je viens de manger ».",
+        "*Never* nie déjà : on garde *have* à la forme affirmative."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Too late. I've already bought one!",
+         "fr": "Trop tard. J'en ai déjà acheté un !",
+         "source": "N68-S13",
+         "fiche": "G26"
+        },
+        {
+         "en": "It hasn't finished yet, but she won't be long.",
+         "fr": "Ce n'est pas encore fini, mais elle n'en a plus pour longtemps.",
+         "source": "N78-S05",
+         "fiche": "G26"
+        },
+        {
+         "en": "Have you ever worked in web design or marketing?",
+         "fr": "Avez-vous déjà travaillé dans la conception de sites web ou le marketing ?",
+         "source": "N84-S04",
+         "fiche": "G26"
+        },
+        {
+         "en": "because I've never been abroad.",
+         "fr": "parce que je ne suis jamais allé à l'étranger.",
+         "source": "N89-S04",
+         "fiche": "G26"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Just*, *already*, *never* au milieu. *Yet* à la fin."
+      }
+     ]
+    },
+    {
+     "id": "choisir",
+     "titre": "*I did* ou *I have done* ?",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "C’est la vraie difficulté pour un francophone. Pose-toi une question : le moment est-il terminé ?"
+      },
+      {
+       "type": "tableau",
+       "legende": "Les deux temps côte à côte",
+       "colonnes": [
+        "Moment terminé : passé simple",
+        "Jusqu’à maintenant : present perfect"
+       ],
+       "lignes": [
+        [
+         "*I saw him yesterday.*",
+         "*I’ve seen him today.*"
+        ],
+        [
+         "*I lost my key last week.*",
+         "*I’ve lost my key.*"
+        ],
+        [
+         "*Did you go to York in 2010?*",
+         "*Have you ever been to York?*"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Les mots qui guident",
+       "colonnes": [
+        "Passé simple",
+        "Present perfect"
+       ],
+       "lignes": [
+        [
+         "*yesterday*, hier",
+         "*already*, déjà"
+        ],
+        [
+         "*last week*, la semaine dernière",
+         "*never*, jamais"
+        ],
+        [
+         "*in 2010*, en 2010",
+         "*yet*, pas encore"
+        ],
+        [
+         "*two days ago*, il y a deux jours",
+         "*since Monday*, depuis lundi"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Dès qu’on donne une date ou un moment passé, c’est le passé simple. Jamais *~I have seen him yesterday*.",
+        "Pour demander quand, c’est aussi le passé simple : *When did you arrive?*",
+        "Les Américains disent volontiers *I just arrived*. En anglais britannique, on préfère *I’ve just arrived*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I lost a blue sweater last week and I still haven't found it.",
+         "fr": "J'ai perdu un pull bleu la semaine dernière et je ne l'ai toujours pas retrouvé.",
+         "source": "N100-T04",
+         "fiche": "G27"
+        },
+        {
+         "en": "But I sent you my CV more than six months ago.",
+         "fr": "Mais je vous ai envoyé mon CV il y a plus de six mois.",
+         "source": "N63-S03",
+         "fiche": "G27"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Une date : *I did*. Pas de date : *I have done*."
+      }
+     ]
+    },
+    {
+     "id": "depuis",
+     "titre": "« Depuis » : *for* et *since*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Le français dit « je le **connais** depuis dix ans », au présent. L’anglais dit *I’ve known him for ten years*, au present perfect : la chose a commencé dans le passé et continue."
+      },
+      {
+       "type": "tableau",
+       "legende": "*For* ou *since* ?",
+       "colonnes": [
+        "Préposition",
+        "Suivie de",
+        "Exemples",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*for*",
+         "une durée",
+         "*for two hours*, *for ten years*",
+         "depuis deux heures, depuis dix ans"
+        ],
+        [
+         "*since*",
+         "un point de départ",
+         "*since Monday*, *since 2010*",
+         "depuis lundi, depuis 2010"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Le temps du verbe change tout",
+       "colonnes": [
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "*I’ve lived here for ten years.*",
+         "J’habite ici depuis dix ans. J’y suis encore."
+        ],
+        [
+         "*I lived there for ten years.*",
+         "J’y ai habité pendant dix ans. C’est fini."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "C’est l’erreur la plus fréquente des francophones : *~I know him for ten years* ne se dit pas.",
+        "Pour poser la question, on dit *How long* : *How long have you lived here?*, « depuis combien de temps habites-tu ici ? »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Of course you have. We've known each other for years.",
+         "fr": "Bien sûr que oui. Nous nous connaissons depuis des années.",
+         "source": "N90-S03",
+         "fiche": "G27"
+        },
+        {
+         "en": "I used to be married but I haven't seen my wife for ages.",
+         "fr": "J'étais marié, mais je n'ai pas vu ma femme depuis une éternité.",
+         "source": "N98-S04",
+         "fiche": "G27"
+        },
+        {
+         "en": "Yes, I have. I worked in publishing for ten years.",
+         "fr": "Oui. J'ai travaillé dans l'édition pendant dix ans.",
+         "source": "N79-S06",
+         "fiche": "G27"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "« Depuis » : *have* + participe, avec *for* ou *since*."
+      }
+     ]
+    },
+    {
+     "id": "been-ing",
+     "titre": "*I’ve been waiting* : l’action qui dure",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Pour une activité commencée dans le passé et qui dure encore, on combine les deux systèmes : *have been* et le verbe en *~‑ing*. Le français emploie le présent : « j’attends depuis une heure »."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Wait* sous cette forme",
+       "colonnes": [
+        "",
+        "En anglais",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "Affirmation",
+         "*I’ve been waiting for an hour.*",
+         "J’attends depuis une heure."
+        ],
+        [
+         "Avec *he*, *she*, *it*",
+         "*She’s been waiting for an hour.*",
+         "Elle attend depuis une heure."
+        ],
+        [
+         "Question",
+         "*Have you been waiting long?*",
+         "Attends-tu depuis longtemps ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Les verbes d’état vus au chapitre 9 gardent la forme simple : *I’ve known her for years*.",
+        "Si tu comptes ce qui est fait, prends aussi la forme simple : *I’ve written ten emails*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "What's more, I've been driving for two hours and I'm tired.",
+         "fr": "De plus, je conduis depuis deux heures et je suis fatigué.",
+         "source": "N85-S05",
+         "fiche": "G28"
+        },
+        {
+         "en": "Here they are at last! We've been waiting for hours.",
+         "fr": "Les voilà enfin ! Ça fait des heures que nous attendons.",
+         "source": "N82-T03",
+         "fiche": "G28"
+        },
+        {
+         "en": "I apologise for the inconvenience, but we've been working since six.",
+         "fr": "Je vous prie de nous excuser pour la gêne occasionnée, mais nous travaillons depuis six heures.",
+         "source": "N85-S09",
+         "fiche": "G28"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Ça dure encore : *I’ve been waiting*."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present perfect simple (I have worked)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Past simple or present perfect?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — For or since?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/for-or-since",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Present perfect continuous (I have been working)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous-i-have-been-working",
+     "consulte_le": "2026-12-20"
+    }
+   ]
   },
   {
    "n": 15,
-   "titre": "Le futur"
+   "titre": "Le futur",
+   "intro": "L’anglais n’a pas de terminaison pour le futur. Il se sert de plusieurs tournures, selon qu’on prévoit, qu’on a l’intention ou qu’on a déjà tout arrangé.",
+   "sections": [
+    {
+     "id": "will",
+     "titre": "*Will* + la base du verbe",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Will* se place devant la base du verbe et ne change jamais. Dans la conversation, on dit presque toujours *~’ll*."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Come* avec *will*",
+       "colonnes": [
+        "Sujet",
+        "Auxiliaire",
+        "Verbe",
+        "Forme courte",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I*",
+         "*will*",
+         "*come*",
+         "*I’ll come*",
+         "je viendrai"
+        ],
+        [
+         "*you*",
+         "*will*",
+         "*come*",
+         "*you’ll come*",
+         "tu viendras, vous viendrez"
+        ],
+        [
+         "*he*",
+         "*will*",
+         "*come*",
+         "*he’ll come*",
+         "il viendra"
+        ],
+        [
+         "*she*",
+         "*will*",
+         "*come*",
+         "*she’ll come*",
+         "elle viendra"
+        ],
+        [
+         "*we*",
+         "*will*",
+         "*come*",
+         "*we’ll come*",
+         "nous viendrons"
+        ],
+        [
+         "*they*",
+         "*will*",
+         "*come*",
+         "*they’ll come*",
+         "ils viendront, elles viendront"
+        ]
+       ],
+       "roles": [
+        "sujet",
+        "aux",
+        "verbe",
+        "",
+        ""
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Demander et nier",
+       "colonnes": [
+        "",
+        "En anglais",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "Négation",
+         "*I won’t come.*",
+         "Je ne viendrai pas."
+        ],
+        [
+         "Question",
+         "*Will you come?*",
+         "Viendras-tu ?"
+        ],
+        [
+         "Réponse courte",
+         "*Yes, I will.* *No, I won’t.*",
+         "Oui. Non."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*Won’t* est la forme courte de *will not*.",
+        "Après *will*, ni *~to* ni *~s* : *She will come*, jamais *~She will comes*.",
+        "« Il y aura » se dit *there will be*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "What time will she get back?",
+         "fr": "À quelle heure rentrera-t-elle ?",
+         "source": "N72-T02",
+         "fiche": "G30"
+        },
+        {
+         "en": "\"It's OK to play the guitar, but you'll never get rich!\"",
+         "fr": "« C'est bien de jouer de la guitare, mais tu ne deviendras jamais riche ! »",
+         "source": "N66-S12",
+         "fiche": "G30"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Will* ou *won’t*, puis la base du verbe."
+      }
+     ]
+    },
+    {
+     "id": "emplois-will",
+     "titre": "Quand employer *will*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Will* sert à prévoir, mais aussi à décider sur le moment, à proposer et à promettre."
+      },
+      {
+       "type": "tableau",
+       "legende": "Les emplois de *will*",
+       "colonnes": [
+        "Ce qu’on fait",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "prévoir",
+         "*It’ll take two hours.*",
+         "Ça prendra deux heures."
+        ],
+        [
+         "décider en parlant",
+         "*I’ll have a coffee.*",
+         "Je vais prendre un café."
+        ],
+        [
+         "proposer",
+         "*I’ll help you.*",
+         "Je vais t’aider."
+        ],
+        [
+         "promettre",
+         "*I won’t be late.*",
+         "Je ne serai pas en retard."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "En français, on dit souvent « je vais l’appeler » quand on se décide. L’anglais dit alors *I’ll call him*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "It'll take two hours. I apologise for the inconvenience.",
+         "fr": "Ça prendra deux heures. Je vous prie de nous excuser pour la gêne occasionnée.",
+         "source": "N85-T04",
+         "fiche": "G30"
+        },
+        {
+         "en": "Of course not. I'll call him right now.",
+         "fr": "Bien sûr que non. Je vais l'appeler tout de suite.",
+         "source": "N60-S10",
+         "fiche": "G30"
+        },
+        {
+         "en": "I'll bring you some soup and then take your prescription to the pharmacy.",
+         "fr": "Je vais t'apporter de la soupe, puis porter ton ordonnance à la pharmacie.",
+         "source": "N72-T05",
+         "fiche": "G30"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Je me décide à l’instant : *I’ll*…"
+      }
+     ]
+    },
+    {
+     "id": "going-to",
+     "titre": "*Be going to* : l’intention",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Quand la décision est déjà prise, on emploie *be going to* suivi de la base du verbe. Cette tournure ressemble à notre « je vais faire »."
+      },
+      {
+       "type": "tableau",
+       "legende": "*Be going to*",
+       "colonnes": [
+        "",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "Affirmation",
+         "*I’m going to wait.*",
+         "Je vais attendre."
+        ],
+        [
+         "Avec *he*, *she*, *it*",
+         "*She’s going to wait.*",
+         "Elle va attendre."
+        ],
+        [
+         "Négation",
+         "*I’m not going to wait.*",
+         "Je ne vais pas attendre."
+        ],
+        [
+         "Question",
+         "*Are you going to wait?*",
+         "Vas-tu attendre ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "C’est *be* qui s’accorde, qui passe devant le sujet et qui prend *not*. *Going to* ne change pas.",
+        "On l’emploie aussi quand un indice annonce la suite : *Look at those clouds! It’s going to rain*, « regarde ces nuages, il va pleuvoir ».",
+        "Ne confonds pas avec le déplacement : *I’m going to the cinema*, « je vais au cinéma ». Après *to*, il y a ici un lieu, pas un verbe."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I'm going to buy a new car.",
+         "fr": "Je vais acheter une nouvelle voiture.",
+         "source": "N49-S01",
+         "fiche": "G31"
+        },
+        {
+         "en": "Oh no, it's going to rain.",
+         "fr": "Oh non, il va pleuvoir.",
+         "source": "N43-T03",
+         "fiche": "G31"
+        },
+        {
+         "en": "How are you going to get to York for the interview?",
+         "fr": "Comment vas-tu aller à York pour l'entretien ?",
+         "source": "N59-S01",
+         "fiche": "G31"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Be* + *going to* + la base du verbe."
+      }
+     ]
+    },
+    {
+     "id": "present",
+     "titre": "Le présent pour parler de l’avenir",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Comme le français, l’anglais peut employer le présent pour l’avenir. Il choisit la forme en *~‑ing* pour ce qui est arrangé, et le présent simple pour un horaire."
+      },
+      {
+       "type": "tableau",
+       "legende": "Deux présents à sens futur",
+       "colonnes": [
+        "Forme",
+        "On parle de",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "présent en ‑ing",
+         "un rendez-vous, un projet fixé",
+         "*I’m seeing Kate tomorrow.*",
+         "Je vois Kate demain."
+        ],
+        [
+         "présent simple",
+         "un horaire, un programme",
+         "*The train leaves at nine.*",
+         "Le train part à neuf heures."
+        ]
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I'm having lunch with Daisy tomorrow. - Give her my love.",
+         "fr": "Je déjeune avec Daisy demain. - Embrasse-la pour moi.",
+         "source": "N107-T01",
+         "fiche": "G31"
+        },
+        {
+         "en": "Mike and Lisa are arriving this afternoon.",
+         "fr": "Mike et Lisa arrivent cet après-midi.",
+         "source": "N41-T01",
+         "fiche": "G31"
+        },
+        {
+         "en": "Just think, I start my new job in a fortnight!",
+         "fr": "Dire que je commence mon nouveau travail dans quinze jours !",
+         "source": "N103-S01",
+         "fiche": "G31"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "C’est arrangé : *I’m seeing her tomorrow*."
+      }
+     ]
+    },
+    {
+     "id": "choisir",
+     "titre": "Choisir entre les quatre",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Les quatre tournures sont souvent possibles. Elles ne disent pas tout à fait la même chose."
+      },
+      {
+       "type": "tableau",
+       "legende": "Quatre façons de parler de l’avenir",
+       "colonnes": [
+        "En anglais",
+        "Ce que tu veux dire"
+       ],
+       "lignes": [
+        [
+         "*I’ll call her.*",
+         "Je viens de le décider."
+        ],
+        [
+         "*I’m going to call her.*",
+         "J’en ai l’intention depuis un moment."
+        ],
+        [
+         "*I’m seeing her tomorrow.*",
+         "C’est convenu avec elle."
+        ],
+        [
+         "*The film starts at eight.*",
+         "C’est l’horaire."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Au début, si tu hésites, garde *I’m going to* pour tes projets et *I’ll* pour le reste. On te comprendra toujours."
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Décision sur le moment : *will*. Intention : *going to*."
+      }
+     ]
+    },
+    {
+     "id": "quand",
+     "titre": "Après « quand », pas de futur",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Le français dit « quand il **arrivera** ». L’anglais garde le présent : *when he arrives*. C’est vrai après tous les mots qui introduisent un moment à venir."
+      },
+      {
+       "type": "tableau",
+       "legende": "Le présent après ces mots",
+       "colonnes": [
+        "Mot",
+        "Sens",
+        "Exemple"
+       ],
+       "lignes": [
+        [
+         "*when*",
+         "quand",
+         "*When I get home, I’ll call you.*"
+        ],
+        [
+         "*as soon as*",
+         "dès que",
+         "*I’ll call you as soon as I arrive.*"
+        ],
+        [
+         "*before*",
+         "avant que, avant de",
+         "*I’ll call you before I leave.*"
+        ],
+        [
+         "*until*",
+         "jusqu’à ce que",
+         "*I’ll wait until you come back.*"
+        ],
+        [
+         "*if*",
+         "si",
+         "*If it rains, I’ll stay here.*"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Jamais *~When I will get home*. Le futur ne se met que dans l’autre moitié de la phrase.",
+        "Cette règle ne concerne pas la question : *When will you arrive?*, « quand arriveras-tu ? »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "You'll recognise him as soon as he gets off the plane.",
+         "fr": "Tu le reconnaîtras dès qu'il descendra de l'avion.",
+         "source": "N41-S04",
+         "fiche": "G30"
+        },
+        {
+         "en": "When we get to Glasgow, we'll take a ferry around the islands.",
+         "fr": "Quand nous arriverons à Glasgow, nous prendrons un ferry pour faire le tour des îles.",
+         "source": "N74-S03",
+         "fiche": "G30"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*When I get home, I’ll call you.*"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Future: will and shall",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Future: be going to (I am going to work)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-going-to-i-am-going-to-work",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Future: present continuous to talk about the future",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-present-continuous-to-talk-about-the-future-i-m-working-tomorrow",
+     "consulte_le": "2026-12-20"
+    }
+   ]
   },
   {
    "n": 16,
-   "titre": "Les modaux"
+   "titre": "Les modaux",
+   "intro": "Pouvoir, devoir, vouloir bien : l’anglais exprime ces idées avec de petits auxiliaires, les **modaux**. Ils suivent tous les mêmes règles, et ces règles sont simples.",
+   "sections": [
+    {
+     "id": "regles",
+     "titre": "Une règle pour tous",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Un modal se place devant la base du verbe. Il a une seule forme pour toutes les personnes. Il se débrouille seul pour demander et pour nier, sans *do*."
+      },
+      {
+       "type": "tableau",
+       "legende": "Un modèle : *can*",
+       "colonnes": [
+        "Sujet",
+        "Modal",
+        "Verbe",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*I*",
+         "*can*",
+         "*swim*",
+         "Je sais nager."
+        ],
+        [
+         "*She*",
+         "*can*",
+         "*swim*",
+         "Elle sait nager."
+        ],
+        [
+         "*They*",
+         "*can’t*",
+         "*swim*",
+         "Ils ne savent pas nager."
+        ]
+       ],
+       "roles": [
+        "sujet",
+        "aux",
+        "verbe",
+        ""
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Les modaux",
+       "colonnes": [
+        "Modal",
+        "Forme négative",
+        "Idée principale"
+       ],
+       "lignes": [
+        [
+         "*can*",
+         "*can’t*, *cannot*",
+         "pouvoir, savoir faire"
+        ],
+        [
+         "*could*",
+         "*couldn’t*",
+         "pouvait, pourrait"
+        ],
+        [
+         "*must*",
+         "*mustn’t*",
+         "devoir"
+        ],
+        [
+         "*should*",
+         "*shouldn’t*",
+         "devrait : un conseil"
+        ],
+        [
+         "*may*",
+         "*may not*",
+         "peut-être ; avoir la permission"
+        ],
+        [
+         "*might*",
+         "*might not*",
+         "peut-être"
+        ],
+        [
+         "*will*",
+         "*won’t*",
+         "le futur"
+        ],
+        [
+         "*would*",
+         "*wouldn’t*",
+         "le conditionnel"
+        ],
+        [
+         "*shall*",
+         "*shan’t*",
+         "proposer, dans une question"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Pas de *~s* avec *he*, *she* et *it* : *She can*, jamais *~She cans*.",
+        "Pas de *to* après un modal : *I can swim*, jamais *~I can to swim*.",
+        "On ne met jamais deux modaux à la suite."
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "Modal + base du verbe. Ni *~s*, ni *to*, ni *do*."
+      }
+     ]
+    },
+    {
+     "id": "can",
+     "titre": "*Can* et *could* : pouvoir",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Can* traduit à la fois « pouvoir » et « savoir faire ». *Could* sert pour le passé, « je pouvais », et pour le conditionnel, « je pourrais »."
+      },
+      {
+       "type": "tableau",
+       "legende": "« Pouvoir » à tous les temps",
+       "colonnes": [
+        "Temps",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "Présent",
+         "*I can come.*",
+         "Je peux venir."
+        ],
+        [
+         "Négation",
+         "*I can’t come.*",
+         "Je ne peux pas venir."
+        ],
+        [
+         "Question",
+         "*Can you come?*",
+         "Peux-tu venir ?"
+        ],
+        [
+         "Conditionnel",
+         "*I could come.*",
+         "Je pourrais venir."
+        ],
+        [
+         "Capacité passée",
+         "*I could swim when I was four.*",
+         "Je savais nager à quatre ans."
+        ],
+        [
+         "Passé, une réussite précise",
+         "*I was able to come.*",
+         "J’ai pu venir."
+        ],
+        [
+         "Futur",
+         "*I’ll be able to come.*",
+         "Je pourrai venir."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*Can* n’a pas de futur. On le remplace par *be able to* : *I’ll be able to*, jamais *~I will can*.",
+        "Pour demander, *Can I…?* est courant, *Could I…?* est plus poli.",
+        "*Can* s’entend à peine, tandis que *can’t* est long et net. Écoute la différence : *I can swim*, *I can’t swim*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Can I help you?",
+         "fr": "Je peux vous aider ?",
+         "source": "N17-S01",
+         "fiche": "G32"
+        },
+        {
+         "en": "She could play the guitar and the piano when she was ten.",
+         "fr": "Elle savait jouer de la guitare et du piano à dix ans.",
+         "source": "N66-T03",
+         "fiche": "G32"
+        },
+        {
+         "en": "No, it's more like eighty. You could take the train.",
+         "fr": "Non, plutôt quatre-vingts. Tu pourrais prendre le train.",
+         "source": "N60-S03",
+         "fiche": "G32"
+        },
+        {
+         "en": "But you won't be able to work if you're ill, will you?",
+         "fr": "Mais tu ne pourras pas travailler si tu es malade, n'est-ce pas ?",
+         "source": "N77-S04",
+         "fiche": "G32"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Can* : je peux, je sais faire. *Could* : je pouvais, je pourrais."
+      }
+     ]
+    },
+    {
+     "id": "must",
+     "titre": "*Must* et *have to* : devoir",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Les deux se traduisent par « devoir » ou « il faut ». *Must* vient plutôt de celui qui parle, *have to* plutôt d’une règle ou des circonstances. *Have to* n’est pas un modal : c’est un verbe ordinaire, qui emploie *do*."
+      },
+      {
+       "type": "tableau",
+       "legende": "« Devoir » à tous les temps",
+       "colonnes": [
+        "Temps",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "Présent",
+         "*I must go.*",
+         "Il faut que j’y aille."
+        ],
+        [
+         "Présent",
+         "*I have to go.*",
+         "Je dois y aller."
+        ],
+        [
+         "Question",
+         "*Do you have to go?*",
+         "Dois-tu y aller ?"
+        ],
+        [
+         "Passé",
+         "*I had to go.*",
+         "J’ai dû y aller."
+        ],
+        [
+         "Futur",
+         "*I’ll have to go.*",
+         "Je devrai y aller."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Attention à la négation",
+       "colonnes": [
+        "En anglais",
+        "En français",
+        "Idée"
+       ],
+       "lignes": [
+        [
+         "*You mustn’t stay.*",
+         "Tu ne dois pas rester.",
+         "c’est interdit"
+        ],
+        [
+         "*You don’t have to stay.*",
+         "Tu n’es pas obligé de rester.",
+         "tu es libre"
+        ],
+        [
+         "*You needn’t stay.*",
+         "Inutile que tu restes.",
+         "tu es libre"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "C’est le faux pas classique : *You mustn’t come* veut dire « ne viens surtout pas ».",
+        "*I’ve got to go* a le même sens que *I have to go*, en plus familier.",
+        "*Must* sert aussi à deviner : *You must be Anne*, « tu dois être Anne ». Le contraire est *can’t* : *It can’t be true*, « ça ne peut pas être vrai »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Nonsense. You must do what the doctor says.",
+         "fr": "C'est absurde. Tu dois faire ce que dit le médecin.",
+         "source": "N72-S06",
+         "fiche": "G33"
+        },
+        {
+         "en": "Yes, but you have to travel via New York.",
+         "fr": "Oui, mais vous devez passer par New York.",
+         "source": "N48-S08",
+         "fiche": "G33"
+        },
+        {
+         "en": "You needn't worry, darling. Money can't buy everything.",
+         "fr": "Inutile de t'inquiéter, mon chéri. L'argent n'achète pas tout.",
+         "source": "N65-S08",
+         "fiche": "G33"
+        },
+        {
+         "en": "Hi, you must be Anne. I'm Rob.",
+         "fr": "Salut, tu dois être Anne. Moi, c'est Rob.",
+         "source": "N40-T04",
+         "fiche": "G33"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Mustn’t* interdit. *Don’t have to* libère."
+      }
+     ]
+    },
+    {
+     "id": "should",
+     "titre": "*Should* : conseiller",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Should* correspond à « tu devrais ». C’est un conseil, pas un ordre."
+      },
+      {
+       "type": "tableau",
+       "legende": "Du conseil à l’obligation",
+       "colonnes": [
+        "En anglais",
+        "En français",
+        "Force"
+       ],
+       "lignes": [
+        [
+         "*You should go.*",
+         "Tu devrais y aller.",
+         "un conseil"
+        ],
+        [
+         "*You’d better go.*",
+         "Tu ferais mieux d’y aller.",
+         "c’est pressant"
+        ],
+        [
+         "*You must go.*",
+         "Tu dois y aller.",
+         "une obligation"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Demander et nier",
+       "colonnes": [
+        "",
+        "En anglais",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "Négation",
+         "*You shouldn’t go.*",
+         "Tu ne devrais pas y aller."
+        ],
+        [
+         "Question",
+         "*Should I go?*",
+         "Est-ce que je devrais y aller ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*You’d better* vient de *you had better*. Il se comporte comme un modal : pas de *to*, et *not* vient après, *You’d better not go*.",
+        "*Ought to* a le sens de *should*. Il est plus rare et garde son *to* : *I ought to go*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "We really should leave. It's late.",
+         "fr": "Nous devrions vraiment partir. Il est tard.",
+         "source": "N72-T01",
+         "fiche": "G34"
+        },
+        {
+         "en": "You shouldn't go out. I'll take it.",
+         "fr": "Tu ne devrais pas sortir. Je vais la porter.",
+         "source": "N72-S12",
+         "fiche": "G34"
+        },
+        {
+         "en": "We'd better call the doctor.",
+         "fr": "Nous ferions mieux d'appeler le médecin.",
+         "source": "N71-S06",
+         "fiche": "G34"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*You should* : tu devrais."
+      }
+     ]
+    },
+    {
+     "id": "may",
+     "titre": "*May* et *might* : peut-être",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Là où le français ajoute « peut-être », l’anglais emploie volontiers un modal : *She might come*, « elle viendra peut-être »."
+      },
+      {
+       "type": "tableau",
+       "legende": "Du plus sûr au moins sûr",
+       "colonnes": [
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "*It’s true.*",
+         "C’est vrai."
+        ],
+        [
+         "*It must be true.*",
+         "Ça doit être vrai."
+        ],
+        [
+         "*It may be true.*",
+         "C’est peut-être vrai."
+        ],
+        [
+         "*It might be true.*",
+         "C’est peut-être vrai, mais je m’engage moins."
+        ],
+        [
+         "*It can’t be true.*",
+         "Ça ne peut pas être vrai."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*May* et *might* valent aussi pour l’avenir : *It might rain tomorrow*. On n’ajoute pas *will*.",
+        "*May I…?* est une façon soignée de demander la permission : *May I come in?*, « puis-je entrer ? »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "She might get the job, but I doubt it.",
+         "fr": "Elle aura peut-être le poste, mais j'en doute.",
+         "source": "N78-T01",
+         "fiche": "G35"
+        },
+        {
+         "en": "If not, you may get worse.",
+         "fr": "Sinon, ton état risque d'empirer.",
+         "source": "N72-S07",
+         "fiche": "G35"
+        },
+        {
+         "en": "It's fabulous. May I try it on please?",
+         "fr": "C'est magnifique. Puis-je l'essayer, s'il vous plaît ?",
+         "source": "N64-S10",
+         "fiche": "G35"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*She might come* : elle viendra peut-être."
+      }
+     ]
+    },
+    {
+     "id": "would",
+     "titre": "*Would* : le conditionnel",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Would* suivi de la base du verbe correspond à notre conditionnel : *I would come*, « je viendrais ». À l’oral, on dit *I’d come*."
+      },
+      {
+       "type": "tableau",
+       "legende": "Les formes",
+       "colonnes": [
+        "",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "Affirmation",
+         "*I’d come.*",
+         "Je viendrais."
+        ],
+        [
+         "Négation",
+         "*I wouldn’t come.*",
+         "Je ne viendrais pas."
+        ],
+        [
+         "Question",
+         "*Would you come?*",
+         "Viendrais-tu ?"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Souhaiter et demander poliment",
+       "colonnes": [
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "*I’d like a coffee.*",
+         "Je voudrais un café."
+        ],
+        [
+         "*I’d like to go.*",
+         "Je voudrais y aller."
+        ],
+        [
+         "*Would you like some tea?*",
+         "Voulez-vous du thé ?"
+        ],
+        [
+         "*I’d rather stay.*",
+         "Je préférerais rester."
+        ],
+        [
+         "*Would you help me?*",
+         "Voudrais-tu m’aider ?"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*I want* est assez direct. Pour demander, *I’d like* est plus poli.",
+        "Ne confonds pas *Do you like tea?*, « aimes-tu le thé ? », et *Would you like some tea?*, « veux-tu du thé ? ».",
+        "« Je voudrais que tu viennes » se dit *I’d like you to come*, sans *~that*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I'd like a coffee please. - Large or small?",
+         "fr": "Je voudrais un café, s'il vous plaît. - Grand ou petit ?",
+         "source": "N69-T04",
+         "fiche": "G36"
+        },
+        {
+         "en": "I'd like you to come next Monday.",
+         "fr": "J'aimerais que vous veniez lundi prochain.",
+         "source": "N57-T03",
+         "fiche": "G36"
+        },
+        {
+         "en": "That would be great. I enjoy learning new skills.",
+         "fr": "Ce serait super. J'aime acquérir de nouvelles compétences.",
+         "source": "N81-S07",
+         "fiche": "G36"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*I’d like* : je voudrais."
+      }
+     ]
+    },
+    {
+     "id": "shall",
+     "titre": "*Shall I?* *Shall we?* : proposer",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "*Shall* s’emploie surtout dans une question, avec *I* ou *we*, pour proposer quelque chose. Le français se contente du présent."
+      },
+      {
+       "type": "tableau",
+       "legende": "Proposer",
+       "colonnes": [
+        "En anglais",
+        "En français",
+        "On propose"
+       ],
+       "lignes": [
+        [
+         "*Shall I help you?*",
+         "Je t’aide ?",
+         "un service"
+        ],
+        [
+         "*Shall we go?*",
+         "On y va ?",
+         "une activité ensemble"
+        ]
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Shall I bring you some soup in bed?",
+         "fr": "Je t'apporte de la soupe au lit ?",
+         "source": "N77-S02",
+         "fiche": "G35"
+        },
+        {
+         "en": "Me too. Which city shall we visit first?",
+         "fr": "Moi aussi. Quelle ville allons-nous visiter en premier ?",
+         "source": "N74-S02",
+         "fiche": "G35"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Shall we go?* : on y va ?"
+      }
+     ]
+    },
+    {
+     "id": "si",
+     "titre": "Avec « si » : *if*",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Les modaux *will* et *would* servent dans les phrases avec « si ». Le français fait presque la même chose."
+      },
+      {
+       "type": "tableau",
+       "legende": "Deux hypothèses",
+       "colonnes": [
+        "Hypothèse",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "possible",
+         "*If it rains, I’ll stay here.*",
+         "S’il pleut, je resterai ici."
+        ],
+        [
+         "imaginaire",
+         "*If I had a car, I’d drive.*",
+         "Si j’avais une voiture, je conduirais."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Pour l’hypothèse imaginaire, le verbe après *if* est au passé simple, comme notre imparfait. Il ne parle pourtant pas du passé.",
+        "On ne met ni *will* ni *would* juste après *if*.",
+        "« À ta place » se dit *If I were you* : *If I were you, I’d wait*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "I'll buy you a coffee at Boomer's if you come.",
+         "fr": "Je t'offre un café chez Boomer's si tu viens.",
+         "source": "N70-S02",
+         "fiche": "G42"
+        },
+        {
+         "en": "If we won the jackpot, we would need to move house.",
+         "fr": "Si nous gagnions le gros lot, il nous faudrait déménager.",
+         "source": "N68-S04",
+         "fiche": "G42"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*If* + présent, *will*. *If* + passé, *would*."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Modality: forms",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/modality-forms",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Can",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/can",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Must",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Should",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/should",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — May",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/may",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Would",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/would",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Conditionals: if",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+     "consulte_le": "2026-12-20"
+    }
+   ]
   },
   {
    "n": 17,
-   "titre": "Comparer"
+   "titre": "Comparer",
+   "intro": "Plus grand, le plus grand, aussi grand : l’anglais a deux façons de comparer, selon que l’adjectif est court ou long.",
+   "sections": [
+    {
+     "id": "plus-que",
+     "titre": "Plus… que",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Un adjectif court prend la terminaison *~‑er*. Un adjectif long garde sa forme et se fait précéder de *more*. Dans les deux cas, « que » se dit *than*."
+      },
+      {
+       "type": "tableau",
+       "legende": "Adjectif court ou long",
+       "colonnes": [
+        "Adjectif",
+        "Plus… que",
+        "Exemple",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "court : *old*",
+         "*older than*",
+         "*He’s older than me.*",
+         "Il est plus âgé que moi."
+        ],
+        [
+         "finit par *~y* : *easy*",
+         "*easier than*",
+         "*It’s easier than French.*",
+         "C’est plus facile que le français."
+        ],
+        [
+         "long : *expensive*",
+         "*more expensive than*",
+         "*It’s more expensive than tea.*",
+         "C’est plus cher que le thé."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "L’orthographe",
+       "colonnes": [
+        "L’adjectif",
+        "Ce qui change",
+        "Exemple",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "la plupart",
+         "on ajoute *~‑er*",
+         "*old*, *older*",
+         "vieux"
+        ],
+        [
+         "finit par *~e*",
+         "on ajoute *~‑r*",
+         "*nice*, *nicer*",
+         "agréable"
+        ],
+        [
+         "une voyelle et une consonne",
+         "la consonne double",
+         "*big*, *bigger*",
+         "grand, gros"
+        ],
+        [
+         "finit par *~y*",
+         "*~y* devient *~i*",
+         "*happy*, *happier*",
+         "heureux"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Est court un adjectif d’une syllabe, ou de deux syllabes s’il finit par *~y*. Les autres prennent en général *more*.",
+        "On ne cumule pas les deux marques : *bigger*, jamais *~more bigger*.",
+        "« Beaucoup plus grand » se dit *much bigger*, jamais *~very bigger*. « Un peu plus grand » se dit *a bit bigger*."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "My son's bigger and stronger than your son,",
+         "fr": "Mon fils est plus grand et plus fort que ton fils,",
+         "source": "N44-S01",
+         "fiche": "G37"
+        },
+        {
+         "en": "Maybe, but he's more ambitious than other children.",
+         "fr": "Peut-être, mais il est plus ambitieux que les autres enfants.",
+         "source": "N44-S08",
+         "fiche": "G37"
+        },
+        {
+         "en": "Politics is much more important than politicians.",
+         "fr": "La politique est bien plus importante que les politiciens.",
+         "source": "N47-T05",
+         "fiche": "G37"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Older than*, *more expensive than*."
+      }
+     ]
+    },
+    {
+     "id": "le-plus",
+     "titre": "Le plus",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Même séparation : *the* et la terminaison *~‑est* pour un adjectif court, *the most* pour un adjectif long."
+      },
+      {
+       "type": "tableau",
+       "legende": "Les trois degrés",
+       "colonnes": [
+        "Adjectif",
+        "Plus",
+        "Le plus",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*old*",
+         "*older*",
+         "*the oldest*",
+         "vieux"
+        ],
+        [
+         "*nice*",
+         "*nicer*",
+         "*the nicest*",
+         "agréable"
+        ],
+        [
+         "*big*",
+         "*bigger*",
+         "*the biggest*",
+         "grand, gros"
+        ],
+        [
+         "*easy*",
+         "*easier*",
+         "*the easiest*",
+         "facile"
+        ],
+        [
+         "*famous*",
+         "*more famous*",
+         "*the most famous*",
+         "célèbre"
+        ],
+        [
+         "*expensive*",
+         "*more expensive*",
+         "*the most expensive*",
+         "cher"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "Le lieu qui suit s’introduit par *in*, là où le français dit « de » : *the oldest pub in York*, « le plus vieux pub de York »."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "The Beatles are probably the most famous rock band of all time.",
+         "fr": "Les Beatles sont probablement le groupe de rock le plus célèbre de tous les temps.",
+         "source": "N66-S01",
+         "fiche": "G37"
+        },
+        {
+         "en": "London is one of the most exciting cities in the world.",
+         "fr": "Londres est l'une des villes les plus passionnantes du monde.",
+         "source": "N100-S01",
+         "fiche": "G37"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*The oldest*, *the most famous*."
+      }
+     ]
+    },
+    {
+     "id": "irreguliers",
+     "titre": "Les irréguliers",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Ils sont peu nombreux et très fréquents."
+      },
+      {
+       "type": "tableau",
+       "legende": "À apprendre",
+       "colonnes": [
+        "Adjectif",
+        "Plus",
+        "Le plus",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*good*",
+         "*better*",
+         "*the best*",
+         "bon, meilleur, le meilleur"
+        ],
+        [
+         "*bad*",
+         "*worse*",
+         "*the worst*",
+         "mauvais, pire, le pire"
+        ],
+        [
+         "*far*",
+         "*further*",
+         "*the furthest*",
+         "loin, plus loin, le plus loin"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "legende": "Les quantités se comparent aussi",
+       "colonnes": [
+        "Mot",
+        "Plus",
+        "Le plus",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*much*, *many*",
+         "*more*",
+         "*the most*",
+         "beaucoup, plus, le plus"
+        ],
+        [
+         "*little*",
+         "*less*",
+         "*the least*",
+         "peu, moins, le moins"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*Farther* existe aussi à côté de *further*, pour les distances."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "In fact, anything is better than your car.",
+         "fr": "En fait, n'importe quoi est mieux que ta voiture.",
+         "source": "N49-S05",
+         "fiche": "G37"
+        },
+        {
+         "en": "What's the best restaurant in Nottingham?",
+         "fr": "Quel est le meilleur restaurant de Nottingham ?",
+         "source": "N47-T03",
+         "fiche": "G37"
+        },
+        {
+         "en": "No, worse than that. Much much worse!",
+         "fr": "Non, pire que ça. Bien, bien pire !",
+         "source": "N108-S03",
+         "fiche": "G37"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*Good*, *better*, *the best*."
+      }
+     ]
+    },
+    {
+     "id": "aussi-moins",
+     "titre": "Aussi… que, moins… que",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "Pour l’égalité, l’adjectif se glisse entre deux *as*. Pour l’infériorité, on emploie *less* et *than*."
+      },
+      {
+       "type": "tableau",
+       "legende": "Toutes les comparaisons",
+       "colonnes": [
+        "Idée",
+        "En anglais",
+        "En français"
+       ],
+       "lignes": [
+        [
+         "plus… que",
+         "*He’s taller than me.*",
+         "Il est plus grand que moi."
+        ],
+        [
+         "aussi… que",
+         "*He’s as tall as me.*",
+         "Il est aussi grand que moi."
+        ],
+        [
+         "pas aussi… que",
+         "*He’s not as tall as me.*",
+         "Il n’est pas aussi grand que moi."
+        ],
+        [
+         "moins… que",
+         "*It’s less expensive than tea.*",
+         "C’est moins cher que le thé."
+        ],
+        [
+         "le moins",
+         "*It’s the least expensive.*",
+         "C’est le moins cher."
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "« Que » se dit donc *than* après « plus » et « moins », mais *as* après « aussi ».",
+        "Avec un adjectif court, on préfère *not as tall as* à *~less tall than*.",
+        "Après *than* et *as*, on dit couramment *me*. *Than I am* est plus soigné."
+       ]
+      },
+      {
+       "type": "exemples",
+       "phrases": [
+        {
+         "en": "Look at him! He is as tall as I am and as slim as you were.",
+         "fr": "Regarde-le ! Il est aussi grand que moi et aussi mince que tu l'étais.",
+         "source": "N101-T04",
+         "fiche": "G37"
+        },
+        {
+         "en": "One thing's sure: life's less hectic here than in London.",
+         "fr": "Une chose est sûre : la vie est moins trépidante ici qu'à Londres.",
+         "source": "N87-T05",
+         "fiche": "G37"
+        },
+        {
+         "en": "The least expensive. And I'd rather have an automatic.",
+         "fr": "La moins chère. Et je préférerais une automatique.",
+         "source": "N104-S06",
+         "fiche": "G37"
+        }
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*As tall as*, mais *taller than*."
+      }
+     ]
+    },
+    {
+     "id": "adverbes",
+     "titre": "Comparer des actions",
+     "blocs": [
+      {
+       "type": "texte",
+       "texte": "On compare aussi la façon de faire. L’adverbe, « lentement », se forme souvent en ajoutant *~‑ly* à l’adjectif : *slow*, *slowly*. Il prend alors *more*."
+      },
+      {
+       "type": "tableau",
+       "legende": "Comparer avec un adverbe",
+       "colonnes": [
+        "Adverbe",
+        "Plus",
+        "Sens"
+       ],
+       "lignes": [
+        [
+         "*slowly*",
+         "*more slowly*",
+         "lentement, plus lentement"
+        ],
+        [
+         "*carefully*",
+         "*more carefully*",
+         "prudemment, plus prudemment"
+        ],
+        [
+         "*fast*",
+         "*faster*",
+         "vite, plus vite"
+        ],
+        [
+         "*hard*",
+         "*harder*",
+         "dur, plus dur"
+        ],
+        [
+         "*well*",
+         "*better*",
+         "bien, mieux"
+        ],
+        [
+         "*badly*",
+         "*worse*",
+         "mal, plus mal"
+        ]
+       ]
+      },
+      {
+       "type": "comprendre",
+       "points": [
+        "*Fast* et *hard* s’emploient tels quels, comme adjectifs et comme adverbes : *a fast car*, *He drives fast*."
+       ]
+      },
+      {
+       "type": "retenir",
+       "texte": "*More slowly*, mais *faster* et *better*."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Comparison: adjectives (bigger, biggest, more interesting)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — As … as",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-as",
+     "consulte_le": "2026-12-20"
+    },
+    {
+     "organisme": "Cambridge Dictionary",
+     "titre": "English Grammar Today — Comparison: adverbs (worse, more easily)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adverbs-worse-more-easily",
+     "consulte_le": "2026-12-20"
+    }
+   ]
   }
  ],
  "avertissement": "Les exemples viennent des leçons, ceux des tableaux ont été écrits pour ce précis. Ces explications n’ont pas été relues par un enseignant."
