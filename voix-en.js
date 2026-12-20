@@ -8,10 +8,10 @@
    navigateur ne donne que le texte qu'il a compris. Safari passe par le service d'Apple (Siri ou
    Dictée activés) ; Firefox (160 et suivants) reconnaît sur l'ordinateur après téléchargement de
    son modèle.
-   iPhone et iPad (20 décembre 2026) : un appui ouvre un panneau qui guide (attends, parle, entendu) ; jamais de second appui.
-   Depuis iOS 27, une écoute sur deux n'entend plus rien (bug WebKit 321436, non corrigé). Contournement rapporté dans ce bug :
-   l'appareil dit un mot (« Yes? », « Oui ? ») juste avant chaque écoute, et l'écoute n'est jamais coupée, elle s'arrête
-   d'elle-même. « Annuler » ferme donc le panneau et laisse l'écoute finir sans en tenir compte. Sur ordinateur, rien ne change. */
+   iPhone et iPad (20 décembre 2026, demande de CilMac) : le plus simple possible. Un appui, « Vas-y, parle », et « Fin »
+   quand on a terminé ; rien ne s'écrit avant « Fin ». Depuis iOS 27, une écoute sur deux n'entend plus rien (bug WebKit
+   321436, non corrigé). Contournement rapporté dans ce bug : la voix de l'appareil sert juste avant chaque écoute (ici à
+   volume nul), et l'écoute n'est jamais coupée : « Fin » prend les mots déjà compris et elle s'arrête seule derrière. */
 const VoixEn=(()=>{
  const Recognition=globalThis.SpeechRecognition||globalThis.webkitSpeechRecognition||null;
  const ICON='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
@@ -57,78 +57,89 @@ const VoixEn=(()=>{
  }
  const HEARD=text=>`Entendu : « ${text} ». Corrige au clavier si besoin, puis vérifie.`;
  const write=(area,text)=>{area.value=text;area.dispatchEvent(new Event('input',{bubbles:true}));};
- // ——— iPhone et iPad. mic : l'écoute en cours, qu'on ne coupe pas ; wanted : la demande affichée, vide après « Annuler ». ———
- let mic=null,wanted=null,panel=null,closing=null,spoken=null;
- const DEAF='Si cela se répète, ferme complètement Safari, rouvre-le et réessaie, ou dicte avec le micro du clavier.';
- const PHASES={
-  wait:()=>['Attends…','Le micro s’ouvre.'],
-  talk:L=>[`Parle en ${L.name}`,'Puis fais une pause : le texte s’écrit tout seul.'],
-  hear:()=>['Je t’entends…','Fais une pause quand tu as fini.'],
-  think:()=>['C’est entendu','Je cherche ce que tu as dit…'],
-  done:(L,text)=>[`« ${text} »`,'C’est écrit.'],
-  fail:(L,text)=>['Ça n’a pas marché',text]
- };
- function show(phase,text){
+ // ——— iPhone et iPad. mic : l'écoute en cours, qu'on ne coupe pas ; wanted : la demande affichée, vide une fois finie. ———
+ let mic=null,wanted=null,panel=null,spoken=null;
+ const DEAF='Réessaie. Si cela se répète, ferme complètement Safari et rouvre-le.';
+ function show(phase,text=''){
   if(!panel){
    panel=document.createElement('dialog');panel.className='voice-panel';panel.setAttribute('aria-label','Dictée');
-   panel.innerHTML=`<div class="vp-mic" aria-hidden="true">${ICON}</div><p class="vp-title" role="status"></p><p class="vp-hint"></p><div class="vp-actions"><button type="button" data-voice="retry">Réessayer</button><button type="button" data-voice="cancel"></button></div>`;
-   panel.addEventListener('click',e=>{const a=e.target.closest?.('[data-voice]')?.dataset.voice;if(a==='retry'&&wanted)ask(wanted);else if(a==='cancel'||e.target===panel)cancel();});
-   panel.addEventListener('cancel',e=>{e.preventDefault();cancel();});
+   panel.innerHTML=`<div class="vp-mic" aria-hidden="true">${ICON}</div><p class="vp-title" role="status"></p><p class="vp-hint"></p><button type="button" class="vp-end" data-voice="end"></button>`;
+   panel.addEventListener('click',e=>{if(e.target.closest?.('[data-voice]'))end();else if(e.target===panel)close();});
+   panel.addEventListener('cancel',e=>{e.preventDefault();close();});
    document.body.append(panel);
   }
-  clearTimeout(closing);
-  const [title,hint]=PHASES[phase](wanted.L,text),set=(s,v)=>{panel.querySelector(s).textContent=v;};
-  panel.dataset.phase=phase;set('.vp-title',title);set('.vp-hint',hint);set('[data-voice=cancel]',phase==='fail'?'Fermer':'Annuler');
-  panel.querySelector('[data-voice=retry]').hidden=phase!=='fail';panel.querySelector('[data-voice=cancel]').hidden=phase==='done';
+  const set=(s,v)=>{panel.querySelector(s).textContent=v;};
+  panel.dataset.phase=phase;
+  set('.vp-title',{wait:'Un instant…',talk:'Vas-y, parle',heard:'C’est entendu',fail:'Ça n’a pas marché'}[phase]);
+  set('.vp-hint',phase==='fail'?text:text?`« ${text} »`:phase==='talk'?`en ${wanted.L.name}`:'');
+  set('.vp-end',phase==='fail'?'Fermer':'Fin');panel.querySelector('.vp-end').disabled=phase==='wait';
   if(!panel.open)panel.showModal();
  }
- function cancel(){
-  wanted=null;clearTimeout(closing);if(panel?.open)panel.close();
-  if(mic&&(mic.phase==='hear'||mic.phase==='think'))mic.spent=true; // des mots déjà dits ne doivent pas arriver plus tard
+ // Ferme sans rien écrire (à côté du panneau, changement de page).
+ function close(){
+  wanted=null;if(panel?.open)panel.close();
+  if(mic){clearTimeout(mic.soon);if(mic.results||mic.speech)mic.spent=true;} // des mots déjà dits ne doivent pas arriver plus tard
  }
  function ask(request){
-  wanted=request;
+  wanted={...request,text:'',ending:false};
   if(!mic)return open(request.L);
-  // Une écoute annulée tourne encore : on la reprend si elle convient, sinon on attend sa fin.
-  if(!mic.spent&&mic.L===request.L){show(mic.phase);if(mic.phase==='talk')limit(mic,20000);}else{show('wait');limit(mic,6000);}
+  // L'écoute précédente tourne encore : on la reprend si elle n'a rien entendu, sinon on attend sa fin.
+  if(!mic.spent&&mic.L===request.L&&mic.talking){show('talk');limit(mic,20000);}else{show('wait');if(mic.talking)limit(mic,6000);}
+ }
+ // « Fin » : un court délai laisse arriver le dernier mot.
+ function end(){
+  if(!wanted||panel.dataset.phase==='fail')return close();
+  if(wanted.ending)return;
+  wanted.ending=true;
+  if(!mic||wanted.text)return deliver();
+  show('wait',mic.results?heard(mic.results,false,mic.L):'');
+  if(mic.results)soon(mic);else limit(mic,4000);
+ }
+ function soon(me){clearTimeout(me.soon);me.soon=setTimeout(()=>{if(mic===me&&wanted?.ending&&!me.spent)deliver();},400);}
+ function deliver(){
+  const {area,bar,L}=wanted,search=area.type==='search',text=mic?.results?heard(mic.results,search,L):wanted.text;
+  if(!text)return show('fail',`Je n’ai rien entendu. ${DEAF}`);
+  if(mic)mic.spent=true;close();
+  if(area.isConnected===false)return;
+  if(!search)status(bar).textContent=HEARD(text);
+  write(area,text);
  }
  // Écoute muette : on renonce, seul cas où elle est coupée.
  function limit(me,ms){clearTimeout(me.timer);me.timer=setTimeout(()=>{if(mic!==me)return;me.error='aborted';try{me.rec.abort();}catch{}finish(me);},ms);}
- function step(me,phase,ms){if(me.spent)return;me.phase=phase;limit(me,ms);if(wanted?.L===me.L)show(phase);}
+ // L'écoute s'est arrêtée : on garde les mots jusqu'à « Fin ».
  function finish(me){
-  clearTimeout(me.timer);if(mic!==me)return;mic=null;if(!wanted)return;
-  if(me.spent||wanted.L!==me.L)open(wanted.L);
+  clearTimeout(me.timer);clearTimeout(me.soon);if(mic!==me)return;mic=null;
+  if(!wanted)return;
+  if(me.spent||wanted.L!==me.L)return open(wanted.L);
+  if(me.results)wanted.text=heard(me.results,wanted.area.type==='search',me.L);
+  if(wanted.text)wanted.ending?deliver():show('heard',wanted.text);
   else show('fail',!me.error||me.error==='no-speech'||me.error==='aborted'?`Je n’ai rien entendu. ${DEAF}`:message(me.error));
  }
  function open(L){
-  const rec=new Recognition(),me=mic={rec,L,phase:'wait',spent:false,error:'',timer:null};
-  rec.lang=L.code;rec.interimResults=false;rec.continuous=false;rec.maxAlternatives=1;
-  rec.onspeechstart=()=>step(me,'hear',30000);
-  rec.onspeechend=()=>step(me,'think',10000);
+  const rec=new Recognition(),me=mic={rec,L,talking:false,speech:false,spent:false,error:'',timer:null,results:null,soon:null};
+  rec.lang=L.code;rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;
+  rec.onspeechstart=()=>{me.speech=true;if(!wanted?.ending)limit(me,60000);};
   rec.onresult=e=>{
-   if(me.spent||wanted?.L!==L)return;
-   const {area,bar}=wanted,search=area.type==='search',text=heard(e,search,L);if(!text)return;
-   me.spent=true;show('done',text);wanted=null;closing=setTimeout(()=>panel.close(),1200);
-   if(area.isConnected===false)return;
-   if(!search)status(bar).textContent=HEARD(text);
-   write(area,text);
+   if(me.spent)return;
+   me.results=e;if(wanted?.L!==L)return;
+   if(wanted.ending)soon(me);else{limit(me,60000);show('talk',heard(e,false,L));}
   };
   rec.onerror=e=>{me.error=e.error;};
   rec.onend=()=>finish(me);
   show('wait');
-  prompt(L.code,()=>{
+  wake(L.code,()=>{
    if(mic!==me)return;
-   if(wanted?.L!==L){me.spent=true;finish(me);return;} // annulé ou changé avant l'ouverture du micro
-   step(me,'talk',20000);
+   if(wanted?.L!==L){me.spent=true;finish(me);return;} // fermé ou changé avant l'ouverture du micro
+   me.talking=true;show('talk');limit(me,20000);
    try{rec.start();}catch(err){me.error=err?.name||'erreur inconnue';finish(me);}
   });
  }
- // Un mot dit par l'appareil, puis la suite ; si la voix ne répond pas, on continue quand même au bout de 4 secondes.
- function prompt(code,then){
+ // La voix de l'appareil, muette, puis la suite ; si elle ne répond pas, on continue au bout d'une seconde et demie.
+ function wake(code,then){
   if(typeof LessonAudio!=='undefined')LessonAudio.stop();
   if(!globalThis.speechSynthesis)return then();
-  let gone=false;const go=()=>{if(gone)return;gone=true;clearTimeout(late);then();},late=setTimeout(()=>{speechSynthesis.cancel();go();},4000);
-  spoken=new SpeechSynthesisUtterance(code==='fr-FR'?'Oui ?':'Yes?');spoken.lang=code;spoken.onend=spoken.onerror=go; // gardé dans spoken : sinon Safari peut oublier la fin
+  let gone=false;const go=()=>{if(gone)return;gone=true;clearTimeout(late);then();},late=setTimeout(()=>{speechSynthesis.cancel();go();},1500);
+  spoken=new SpeechSynthesisUtterance('a');spoken.lang=code;spoken.volume=0;spoken.rate=2;spoken.onend=spoken.onerror=go; // gardé dans spoken : sinon Safari peut oublier la fin
   speechSynthesis.speak(spoken);
  }
  // ——— Ordinateur. ———
@@ -199,7 +210,7 @@ const VoixEn=(()=>{
   if(active&&!active.area.isConnected)stop(true);
  }
  document.addEventListener('click',e=>{const b=e.target.closest?.('.voice-button');if(!b)return;e.preventDefault();const bar=b.closest('.voice-bar');listen(bar.previousElementSibling,bar,b.dataset.voiceLang,b);});
- globalThis.addEventListener?.('hashchange',()=>{stop(true);if(touch)cancel();});
+ globalThis.addEventListener?.('hashchange',()=>{stop(true);if(touch)close();});
  const root=document.body;
  if(root&&typeof MutationObserver!=='undefined'){new MutationObserver(enhance).observe(root,{childList:true,subtree:true});enhance();}
  return {supported:!!Recognition,listen,message,enhance,singular,get listening(){return !!active;}};

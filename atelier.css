@@ -298,12 +298,12 @@ mark.atelier-missing{background:#f5e8bb}
 .atelier-lessons-band .atelier-all-lessons{margin:0}
 .atelier-lessons-band>.atelier-all-lessons,.atelier-lessons-band>.atelier-hint{display:flex;clear:both;margin:12px 0 0}
 @media(max-width:900px){.atelier-lessons-band .atelier-field legend{float:none;display:block;padding:0;margin:0 0 8px}.atelier-lessons-band .atelier-lesson-selects{display:flex;margin:10px 0 0;flex-wrap:wrap}.atelier-lessons-band .atelier-lesson-selects label{flex:1 1 100%}.atelier-lessons-band .atelier-lesson-selects select{max-width:none;flex:1;min-width:0}}
-/* iPhone et iPad : panneau de dictée (voix-en.js). Gris : attendre ; rouge : parler ; vert : compris. */
+/* iPhone et iPad : panneau de dictée (voix-en.js). Gris : un instant ; rouge : parler ; vert : entendu. */
 .voice-panel{--vp:#7b837a;width:min(420px,92vw);margin:auto auto max(20px,env(safe-area-inset-bottom));padding:24px 20px 20px;text-align:center;border-top:6px solid var(--vp)}
-.voice-panel[data-phase=talk],.voice-panel[data-phase=hear]{--vp:#b3402c}.voice-panel[data-phase=think],.voice-panel[data-phase=done]{--vp:#4f7345}.voice-panel[data-phase=fail]{--vp:#8a6a2f}
+.voice-panel[data-phase=talk]{--vp:#b3402c}.voice-panel[data-phase=heard]{--vp:#4f7345}.voice-panel[data-phase=fail]{--vp:#8a6a2f}
 .vp-mic{width:76px;height:76px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:var(--vp);color:#fff}.vp-mic svg{width:38px;height:38px}
-.voice-panel[data-phase=talk] .vp-mic,.voice-panel[data-phase=hear] .vp-mic{animation:vp-ring 1.3s ease-out infinite}
+.voice-panel[data-phase=talk] .vp-mic{animation:vp-ring 1.3s ease-out infinite}
 @keyframes vp-ring{from{box-shadow:0 0 0 0 #b3402c66}to{box-shadow:0 0 0 22px #b3402c00}}
 @media(prefers-reduced-motion:reduce){.voice-panel .vp-mic{animation:none!important}}
 .vp-title{margin:0;font-size:25px;font-weight:700;line-height:1.3;color:var(--vp);overflow-wrap:anywhere}.vp-hint{margin:6px 0 0;min-height:3em;font-size:16px;line-height:1.5;color:#4c514a}
-.vp-actions{display:flex;justify-content:center;gap:12px;min-height:48px;margin-top:12px}.vp-actions button{min-height:48px;padding:10px 22px;font-size:17px}.vp-actions [hidden]{display:none}
+.vp-end{width:100%;min-height:60px;margin-top:12px;font-size:21px;font-weight:700;background:var(--vp);border-color:var(--vp);color:#fff}.vp-end:disabled{opacity:.45}
