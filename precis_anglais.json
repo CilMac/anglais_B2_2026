@@ -8962,5 +8962,1334 @@
    ]
   }
  ],
+ "annexes": {
+  "n": "annexes",
+  "titre": "Tableaux récapitulatifs",
+  "intro": "Tout le précis en six groupes de tableaux, à consulter quand tu as un doute. Les explications sont dans les chapitres indiqués.",
+  "sections": [
+   {
+    "id": "pronoms",
+    "titre": "Pronoms et possessifs",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "Les personnes",
+      "colonnes": [
+       "Personne",
+       "Sujet",
+       "Complément",
+       "Possessif devant un nom",
+       "Possessif seul"
+      ],
+      "lignes": [
+       [
+        "je",
+        "*I*",
+        "*me*",
+        "*my*",
+        "*mine*"
+       ],
+       [
+        "tu, vous",
+        "*you*",
+        "*you*",
+        "*your*",
+        "*yours*"
+       ],
+       [
+        "il",
+        "*he*",
+        "*him*",
+        "*his*",
+        "*his*"
+       ],
+       [
+        "elle",
+        "*she*",
+        "*her*",
+        "*her*",
+        "*hers*"
+       ],
+       [
+        "il, elle (une chose)",
+        "*it*",
+        "*it*",
+        "*its*",
+        "ne s’emploie pas"
+       ],
+       [
+        "nous",
+        "*we*",
+        "*us*",
+        "*our*",
+        "*ours*"
+       ],
+       [
+        "ils, elles",
+        "*they*",
+        "*them*",
+        "*their*",
+        "*theirs*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Les pronoms réfléchis",
+      "colonnes": [
+       "Sujet",
+       "Réfléchi",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*I*",
+        "*myself*",
+        "moi-même"
+       ],
+       [
+        "*you*, une personne",
+        "*yourself*",
+        "toi-même, vous-même"
+       ],
+       [
+        "*he*",
+        "*himself*",
+        "lui-même"
+       ],
+       [
+        "*she*",
+        "*herself*",
+        "elle-même"
+       ],
+       [
+        "*it*",
+        "*itself*",
+        "lui-même, elle-même (une chose)"
+       ],
+       [
+        "*we*",
+        "*ourselves*",
+        "nous-mêmes"
+       ],
+       [
+        "*you*, plusieurs personnes",
+        "*yourselves*",
+        "vous-mêmes"
+       ],
+       [
+        "*they*",
+        "*themselves*",
+        "eux-mêmes, elles-mêmes"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Dans une phrase",
+      "colonnes": [
+       "Forme",
+       "En anglais",
+       "En français"
+      ],
+      "lignes": [
+       [
+        "sujet",
+        "*She works here.*",
+        "Elle travaille ici."
+       ],
+       [
+        "complément",
+        "*I know her.*",
+        "Je la connais."
+       ],
+       [
+        "possessif devant un nom",
+        "*It’s her car.*",
+        "C’est sa voiture."
+       ],
+       [
+        "possessif seul",
+        "*It’s hers.*",
+        "C’est la sienne."
+       ],
+       [
+        "réfléchi",
+        "*She hurt herself.*",
+        "Elle s’est blessée."
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Montrer",
+      "colonnes": [
+       "",
+       "Singulier",
+       "Pluriel"
+      ],
+      "lignes": [
+       [
+        "près",
+        "*this*",
+        "*these*"
+       ],
+       [
+        "loin",
+        "*that*",
+        "*those*"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       2,
+       5,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "id": "auxiliaires",
+    "titre": "Les auxiliaires : *be*, *have*, *do*",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "Au présent",
+      "colonnes": [
+       "Sujet",
+       "*Be*",
+       "*Have*",
+       "*Do*"
+      ],
+      "lignes": [
+       [
+        "*I*",
+        "*am*",
+        "*have*",
+        "*do*"
+       ],
+       [
+        "*he*, *she*, *it*",
+        "*is*",
+        "*has*",
+        "*does*"
+       ],
+       [
+        "*you*, *we*, *they*",
+        "*are*",
+        "*have*",
+        "*do*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Au passé",
+      "colonnes": [
+       "Sujet",
+       "*Be*",
+       "*Have*",
+       "*Do*"
+      ],
+      "lignes": [
+       [
+        "*I*, *he*, *she*, *it*",
+        "*was*",
+        "*had*",
+        "*did*"
+       ],
+       [
+        "*you*, *we*, *they*",
+        "*were*",
+        "*had*",
+        "*did*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Les formes négatives courtes",
+      "colonnes": [
+       "Auxiliaire",
+       "Présent",
+       "Passé"
+      ],
+      "lignes": [
+       [
+        "*be*",
+        "*I’m not*, *isn’t*, *aren’t*",
+        "*wasn’t*, *weren’t*"
+       ],
+       [
+        "*have*",
+        "*haven’t*, *hasn’t*",
+        "*hadn’t*"
+       ],
+       [
+        "*do*",
+        "*don’t*, *doesn’t*",
+        "*didn’t*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "À quoi ils servent",
+      "colonnes": [
+       "Auxiliaire",
+       "Suivi de",
+       "Il sert à former",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*be*",
+        "verbe en ‑ing",
+        "une action en cours",
+        "*She’s working.*"
+       ],
+       [
+        "*have*",
+        "participe passé",
+        "le present perfect",
+        "*She’s finished.*"
+       ],
+       [
+        "*do*",
+        "base du verbe",
+        "la question et la négation",
+        "*Does she work?*"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       2,
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "id": "conjugaisons",
+    "titre": "Les conjugaisons",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "*Work* à tous les temps du précis",
+      "colonnes": [
+       "Temps",
+       "Affirmation",
+       "Négation",
+       "Question"
+      ],
+      "lignes": [
+       [
+        "présent simple",
+        "*She works.*",
+        "*She doesn’t work.*",
+        "*Does she work?*"
+       ],
+       [
+        "présent en ‑ing",
+        "*She’s working.*",
+        "*She isn’t working.*",
+        "*Is she working?*"
+       ],
+       [
+        "passé simple",
+        "*She worked.*",
+        "*She didn’t work.*",
+        "*Did she work?*"
+       ],
+       [
+        "passé en ‑ing",
+        "*She was working.*",
+        "*She wasn’t working.*",
+        "*Was she working?*"
+       ],
+       [
+        "present perfect",
+        "*She’s worked.*",
+        "*She hasn’t worked.*",
+        "*Has she worked?*"
+       ],
+       [
+        "present perfect en ‑ing",
+        "*She’s been working.*",
+        "*She hasn’t been working.*",
+        "*Has she been working?*"
+       ],
+       [
+        "futur avec *will*",
+        "*She’ll work.*",
+        "*She won’t work.*",
+        "*Will she work?*"
+       ],
+       [
+        "futur avec *going to*",
+        "*She’s going to work.*",
+        "*She isn’t going to work.*",
+        "*Is she going to work?*"
+       ],
+       [
+        "conditionnel",
+        "*She’d work.*",
+        "*She wouldn’t work.*",
+        "*Would she work?*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Quel temps pour quoi dire",
+      "colonnes": [
+       "On parle de",
+       "Temps",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "une habitude, un fait",
+        "présent simple",
+        "*I work every day.*"
+       ],
+       [
+        "ce qui se passe maintenant",
+        "présent en ‑ing",
+        "*I’m working now.*"
+       ],
+       [
+        "un moment passé et terminé",
+        "passé simple",
+        "*I worked yesterday.*"
+       ],
+       [
+        "ce qui était en cours",
+        "passé en ‑ing",
+        "*I was working when he called.*"
+       ],
+       [
+        "une habitude d’autrefois",
+        "*used to*",
+        "*I used to work in York.*"
+       ],
+       [
+        "un passé relié au présent",
+        "present perfect",
+        "*I’ve finished my work.*"
+       ],
+       [
+        "ce qui dure depuis un moment",
+        "present perfect en ‑ing",
+        "*I’ve been working for two hours.*"
+       ],
+       [
+        "une décision prise à l’instant",
+        "*will*",
+        "*I’ll call her.*"
+       ],
+       [
+        "une intention",
+        "*going to*",
+        "*I’m going to call her.*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "*Be* à tous les temps",
+      "colonnes": [
+       "Temps",
+       "Avec *I*",
+       "Avec *she*",
+       "Avec *they*"
+      ],
+      "lignes": [
+       [
+        "présent",
+        "*I’m*",
+        "*she’s*",
+        "*they’re*"
+       ],
+       [
+        "passé",
+        "*I was*",
+        "*she was*",
+        "*they were*"
+       ],
+       [
+        "present perfect",
+        "*I’ve been*",
+        "*she’s been*",
+        "*they’ve been*"
+       ],
+       [
+        "futur",
+        "*I’ll be*",
+        "*she’ll be*",
+        "*they’ll be*"
+       ],
+       [
+        "conditionnel",
+        "*I’d be*",
+        "*she’d be*",
+        "*they’d be*"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       7,
+       8,
+       9,
+       13,
+       14,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "id": "modaux",
+    "titre": "Les modaux",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "Sens et exemples",
+      "colonnes": [
+       "Modal",
+       "Négation",
+       "Sens",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*can*",
+        "*can’t*",
+        "pouvoir, savoir faire",
+        "*I can swim.*"
+       ],
+       [
+        "*could*",
+        "*couldn’t*",
+        "pouvait, pourrait",
+        "*You could wait.*"
+       ],
+       [
+        "*must*",
+        "*mustn’t*",
+        "devoir ; à la négation, interdire",
+        "*I must go.*"
+       ],
+       [
+        "*should*",
+        "*shouldn’t*",
+        "devrait",
+        "*You should rest.*"
+       ],
+       [
+        "*may*",
+        "*may not*",
+        "peut-être ; puis-je",
+        "*May I come in?*"
+       ],
+       [
+        "*might*",
+        "*might not*",
+        "peut-être",
+        "*It might rain.*"
+       ],
+       [
+        "*will*",
+        "*won’t*",
+        "futur",
+        "*I’ll help you.*"
+       ],
+       [
+        "*would*",
+        "*wouldn’t*",
+        "conditionnel",
+        "*I’d like a coffee.*"
+       ],
+       [
+        "*shall*",
+        "*shan’t*",
+        "proposer",
+        "*Shall we go?*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "« Pouvoir » et « devoir » aux autres temps",
+      "colonnes": [
+       "Temps",
+       "Pouvoir",
+       "Devoir"
+      ],
+      "lignes": [
+       [
+        "présent",
+        "*I can go.*",
+        "*I have to go.*"
+       ],
+       [
+        "passé",
+        "*I was able to go.*",
+        "*I had to go.*"
+       ],
+       [
+        "futur",
+        "*I’ll be able to go.*",
+        "*I’ll have to go.*"
+       ],
+       [
+        "conditionnel",
+        "*I could go.*",
+        "*I’d have to go.*"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "prepositions",
+    "titre": "Les prépositions",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "*In*, *on*, *at*",
+      "colonnes": [
+       "Préposition",
+       "Lieu",
+       "Temps"
+      ],
+      "lignes": [
+       [
+        "*in*",
+        "*in the box*, *in York*",
+        "*in March*, *in 1960*"
+       ],
+       [
+        "*on*",
+        "*on the table*",
+        "*on Monday*"
+       ],
+       [
+        "*at*",
+        "*at home*, *at school*",
+        "*at nine o’clock*, *at night*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Se situer",
+      "colonnes": [
+       "Préposition",
+       "Sens",
+       "Exemple",
+       "Traduction"
+      ],
+      "lignes": [
+       [
+        "*next to*",
+        "à côté de",
+        "*next to the bank*",
+        "à côté de la banque"
+       ],
+       [
+        "*near*",
+        "près de",
+        "*near the station*",
+        "près de la gare"
+       ],
+       [
+        "*opposite*",
+        "en face de",
+        "*opposite the hotel*",
+        "en face de l’hôtel"
+       ],
+       [
+        "*between*",
+        "entre",
+        "*between you and me*",
+        "entre toi et moi"
+       ],
+       [
+        "*in front of*",
+        "devant",
+        "*in front of the house*",
+        "devant la maison"
+       ],
+       [
+        "*behind*",
+        "derrière",
+        "*behind the door*",
+        "derrière la porte"
+       ],
+       [
+        "*above*",
+        "au-dessus de",
+        "*above the shop*",
+        "au-dessus du magasin"
+       ],
+       [
+        "*under*",
+        "sous",
+        "*under the table*",
+        "sous la table"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Se déplacer",
+      "colonnes": [
+       "Préposition",
+       "Sens",
+       "Exemple",
+       "Traduction"
+      ],
+      "lignes": [
+       [
+        "*to*",
+        "à, vers",
+        "*go to London*",
+        "aller à Londres"
+       ],
+       [
+        "*from*",
+        "de",
+        "*come from Scotland*",
+        "venir d’Écosse"
+       ],
+       [
+        "*into*",
+        "dans, en entrant",
+        "*walk into the room*",
+        "entrer dans la pièce"
+       ],
+       [
+        "*out of*",
+        "hors de",
+        "*get out of the car*",
+        "sortir de la voiture"
+       ],
+       [
+        "*through*",
+        "à travers",
+        "*walk through the park*",
+        "traverser le parc"
+       ],
+       [
+        "*across*",
+        "d’un côté à l’autre",
+        "*swim across the river*",
+        "traverser la rivière à la nage"
+       ],
+       [
+        "*along*",
+        "le long de",
+        "*walk along the beach*",
+        "marcher le long de la plage"
+       ],
+       [
+        "*around*",
+        "autour de, dans",
+        "*travel around Britain*",
+        "voyager à travers la Grande-Bretagne"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "La durée",
+      "colonnes": [
+       "Préposition",
+       "Sens",
+       "Exemple",
+       "Traduction"
+      ],
+      "lignes": [
+       [
+        "*for*",
+        "pendant, depuis",
+        "*for ten years*",
+        "pendant dix ans"
+       ],
+       [
+        "*since*",
+        "depuis",
+        "*since Monday*",
+        "depuis lundi"
+       ],
+       [
+        "*during*",
+        "pendant",
+        "*during the film*",
+        "pendant le film"
+       ],
+       [
+        "*before*",
+        "avant",
+        "*before lunch*",
+        "avant le déjeuner"
+       ],
+       [
+        "*after*",
+        "après",
+        "*after work*",
+        "après le travail"
+       ],
+       [
+        "*until*",
+        "jusqu’à",
+        "*until nine*",
+        "jusqu’à neuf heures"
+       ],
+       [
+        "*by*",
+        "au plus tard",
+        "*by Monday*",
+        "pour lundi"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Relier",
+      "colonnes": [
+       "Préposition",
+       "Sens",
+       "Exemple",
+       "Traduction"
+      ],
+      "lignes": [
+       [
+        "*of*",
+        "de",
+        "*a cup of tea*",
+        "une tasse de thé"
+       ],
+       [
+        "*for*",
+        "pour",
+        "*a present for you*",
+        "un cadeau pour toi"
+       ],
+       [
+        "*with*",
+        "avec",
+        "*with milk*",
+        "avec du lait"
+       ],
+       [
+        "*without*",
+        "sans",
+        "*without sugar*",
+        "sans sucre"
+       ],
+       [
+        "*by*",
+        "en, par",
+        "*by train*",
+        "en train"
+       ],
+       [
+        "*about*",
+        "au sujet de",
+        "*a film about London*",
+        "un film sur Londres"
+       ],
+       [
+        "*like*",
+        "comme",
+        "*like me*",
+        "comme moi"
+       ],
+       [
+        "*against*",
+        "contre",
+        "*against the wall*",
+        "contre le mur"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "id": "verbes",
+    "titre": "Les verbes irréguliers",
+    "blocs": [
+     {
+      "type": "tableau",
+      "legende": "Par ordre alphabétique",
+      "colonnes": [
+       "Base",
+       "Passé",
+       "Participe passé",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*be*",
+        "*was*, *were*",
+        "*been*",
+        "être"
+       ],
+       [
+        "*bear*",
+        "*bore*",
+        "*borne*",
+        "supporter"
+       ],
+       [
+        "*become*",
+        "*became*",
+        "*become*",
+        "devenir"
+       ],
+       [
+        "*begin*",
+        "*began*",
+        "*begun*",
+        "commencer"
+       ],
+       [
+        "*bet*",
+        "*bet*",
+        "*bet*",
+        "parier"
+       ],
+       [
+        "*break*",
+        "*broke*",
+        "*broken*",
+        "casser ; enfreindre"
+       ],
+       [
+        "*bring*",
+        "*brought*",
+        "*brought*",
+        "apporter"
+       ],
+       [
+        "*build*",
+        "*built*",
+        "*built*",
+        "construire"
+       ],
+       [
+        "*buy*",
+        "*bought*",
+        "*bought*",
+        "acheter"
+       ],
+       [
+        "*choose*",
+        "*chose*",
+        "*chosen*",
+        "choisir"
+       ],
+       [
+        "*come*",
+        "*came*",
+        "*come*",
+        "venir"
+       ],
+       [
+        "*cost*",
+        "*cost*",
+        "*cost*",
+        "coûter"
+       ],
+       [
+        "*cut*",
+        "*cut*",
+        "*cut*",
+        "couper ; baisser, réduire"
+       ],
+       [
+        "*do*",
+        "*did*",
+        "*done*",
+        "faire"
+       ],
+       [
+        "*drink*",
+        "*drank*",
+        "*drunk*",
+        "boire"
+       ],
+       [
+        "*drive*",
+        "*drove*",
+        "*driven*",
+        "conduire"
+       ],
+       [
+        "*eat*",
+        "*ate*",
+        "*eaten*",
+        "manger"
+       ],
+       [
+        "*fall*",
+        "*fell*",
+        "*fallen*",
+        "tomber"
+       ],
+       [
+        "*feel*",
+        "*felt*",
+        "*felt*",
+        "se sentir ; ressentir"
+       ],
+       [
+        "*fight*",
+        "*fought*",
+        "*fought*",
+        "combattre, lutter contre"
+       ],
+       [
+        "*find*",
+        "*found*",
+        "*found*",
+        "trouver"
+       ],
+       [
+        "*fly*",
+        "*flew*",
+        "*flown*",
+        "prendre l'avion ; voler ; (temps) filer"
+       ],
+       [
+        "*forget*",
+        "*forgot*",
+        "*forgotten*",
+        "oublier"
+       ],
+       [
+        "*get*",
+        "*got*",
+        "*got*",
+        "obtenir, recevoir ; devenir ; arriver"
+       ],
+       [
+        "*give*",
+        "*gave*",
+        "*given*",
+        "donner"
+       ],
+       [
+        "*go*",
+        "*went*",
+        "*gone*",
+        "aller"
+       ],
+       [
+        "*grow*",
+        "*grew*",
+        "*grown*",
+        "grandir, devenir"
+       ],
+       [
+        "*hang*",
+        "*hung*",
+        "*hung*",
+        "accrocher ; (hang out) traîner, se détendre"
+       ],
+       [
+        "*have*",
+        "*had*",
+        "*had*",
+        "avoir ; prendre (un repas, une boisson)"
+       ],
+       [
+        "*hear*",
+        "*heard*",
+        "*heard*",
+        "entendre"
+       ],
+       [
+        "*hold*",
+        "*held*",
+        "*held*",
+        "tenir"
+       ],
+       [
+        "*hurt*",
+        "*hurt*",
+        "*hurt*",
+        "blesser, faire mal"
+       ],
+       [
+        "*keep*",
+        "*kept*",
+        "*kept*",
+        "garder ; (keep + -ing) continuer à"
+       ],
+       [
+        "*know*",
+        "*knew*",
+        "*known*",
+        "savoir ; connaître"
+       ],
+       [
+        "*lay*",
+        "*laid*",
+        "*laid*",
+        "poser ; (lay the table) mettre la table"
+       ],
+       [
+        "*learn*",
+        "*learnt*",
+        "*learnt*",
+        "apprendre"
+       ],
+       [
+        "*leave*",
+        "*left*",
+        "*left*",
+        "partir (de) ; quitter ; laisser"
+       ],
+       [
+        "*lend*",
+        "*lent*",
+        "*lent*",
+        "prêter"
+       ],
+       [
+        "*let*",
+        "*let*",
+        "*let*",
+        "laisser, permettre"
+       ],
+       [
+        "*lie*",
+        "*lay*",
+        "*lain*",
+        "être allongé"
+       ],
+       [
+        "*lose*",
+        "*lost*",
+        "*lost*",
+        "perdre"
+       ],
+       [
+        "*make*",
+        "*made*",
+        "*made*",
+        "faire, fabriquer ; rendre"
+       ],
+       [
+        "*mean*",
+        "*meant*",
+        "*meant*",
+        "vouloir dire, signifier"
+       ],
+       [
+        "*meet*",
+        "*met*",
+        "*met*",
+        "rencontrer, retrouver ; aller chercher"
+       ],
+       [
+        "*pay*",
+        "*paid*",
+        "*paid*",
+        "payer"
+       ],
+       [
+        "*put*",
+        "*put*",
+        "*put*",
+        "mettre"
+       ],
+       [
+        "*read*",
+        "*read|red*",
+        "*read|red*",
+        "lire"
+       ],
+       [
+        "*ring*",
+        "*rang*",
+        "*rung*",
+        "sonner"
+       ],
+       [
+        "*run*",
+        "*ran*",
+        "*run*",
+        "courir ; couler (nez)"
+       ],
+       [
+        "*say*",
+        "*said*",
+        "*said*",
+        "dire"
+       ],
+       [
+        "*see*",
+        "*saw*",
+        "*seen*",
+        "voir"
+       ],
+       [
+        "*send*",
+        "*sent*",
+        "*sent*",
+        "envoyer"
+       ],
+       [
+        "*shine*",
+        "*shone*",
+        "*shone*",
+        "briller"
+       ],
+       [
+        "*show*",
+        "*showed*",
+        "*shown*",
+        "montrer"
+       ],
+       [
+        "*sing*",
+        "*sang*",
+        "*sung*",
+        "chanter"
+       ],
+       [
+        "*sit*",
+        "*sat*",
+        "*sat*",
+        "s'asseoir, être assis"
+       ],
+       [
+        "*sleep*",
+        "*slept*",
+        "*slept*",
+        "dormir"
+       ],
+       [
+        "*speak*",
+        "*spoke*",
+        "*spoken*",
+        "parler"
+       ],
+       [
+        "*spell*",
+        "*spelt*",
+        "*spelt*",
+        "épeler"
+       ],
+       [
+        "*spend*",
+        "*spent*",
+        "*spent*",
+        "dépenser ; passer (du temps)"
+       ],
+       [
+        "*stand*",
+        "*stood*",
+        "*stood*",
+        "être debout ; supporter"
+       ],
+       [
+        "*strike*",
+        "*struck*",
+        "*struck*",
+        "frapper"
+       ],
+       [
+        "*swear*",
+        "*swore*",
+        "*sworn*",
+        "jurer"
+       ],
+       [
+        "*take*",
+        "*took*",
+        "*taken*",
+        "prendre ; emmener, porter"
+       ],
+       [
+        "*teach*",
+        "*taught*",
+        "*taught*",
+        "enseigner"
+       ],
+       [
+        "*tell*",
+        "*told*",
+        "*told*",
+        "dire, raconter"
+       ],
+       [
+        "*think*",
+        "*thought*",
+        "*thought*",
+        "penser, croire ; réfléchir"
+       ],
+       [
+        "*understand*",
+        "*understood*",
+        "*understood*",
+        "comprendre"
+       ],
+       [
+        "*wear*",
+        "*wore*",
+        "*worn*",
+        "porter (un vêtement)"
+       ],
+       [
+        "*win*",
+        "*won*",
+        "*won*",
+        "gagner"
+       ],
+       [
+        "*write*",
+        "*wrote*",
+        "*written*",
+        "écrire"
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       13,
+       14
+      ]
+     }
+    ]
+   }
+  ],
+  "sources": []
+ },
  "avertissement": "Les exemples viennent des leçons, ceux des tableaux ont été écrits pour ce précis. Ces explications n’ont pas été relues par un enseignant."
 }

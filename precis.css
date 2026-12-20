@@ -29,6 +29,7 @@
 .precis-page .precis-examples{list-style:none;padding:0}.precis-examples li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
 .precis-examples .english-audio{font-size:20px}.precis-page .precis-examples .fr{font-size:17px;margin:2px 0}
 .precis-page .precis-refs{font-size:14px;margin:2px 0 0;color:var(--muted)}.precis-refs a{color:#415f66;text-decoration:underline;text-underline-offset:3px}
+.precis-see{font-size:15px;color:var(--muted)}.precis-see a{color:#415f66;text-decoration:underline;text-underline-offset:3px}
 .precis-keep{margin-top:22px;padding:12px 18px;background:#f0edf5;border-left:3px solid #b5a6c3}
 .precis-keep h3{margin:0 0 2px}.precis-keep p{margin:0}
 .precis-turn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:36px 0 0;padding:18px 0;max-width:none;border-top:1px solid var(--line);border-bottom:0;overflow:visible}.precis-turn a{color:#415f66;text-decoration:underline;text-underline-offset:3px}.precis-turn a:only-child:last-child{margin-left:auto}
