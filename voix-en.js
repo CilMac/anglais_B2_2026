@@ -8,9 +8,10 @@
    navigateur ne donne que le texte qu'il a compris. Safari passe par le service d'Apple (Siri ou
    Dictée activés) ; Firefox (160 et suivants) reconnaît sur l'ordinateur après téléchargement de
    son modèle.
-   iPhone et iPad (20 décembre 2026) : depuis iOS 27, une écoute sur deux n'entend plus rien (bug WebKit 321436, non corrigé).
-   Contournement rapporté dans ce bug : l'appareil dit un mot (« Yes? », « Oui ? ») juste avant chaque écoute, et l'écoute
-   n'est jamais coupée, elle s'arrête d'elle-même après la réponse. Sur ordinateur, rien ne change. */
+   iPhone et iPad (20 décembre 2026) : un appui ouvre un panneau qui guide (attends, parle, entendu) ; jamais de second appui.
+   Depuis iOS 27, une écoute sur deux n'entend plus rien (bug WebKit 321436, non corrigé). Contournement rapporté dans ce bug :
+   l'appareil dit un mot (« Yes? », « Oui ? ») juste avant chaque écoute, et l'écoute n'est jamais coupée, elle s'arrête
+   d'elle-même. « Annuler » ferme donc le panneau et laisse l'écoute finir sans en tenir compte. Sur ordinateur, rien ne change. */
 const VoixEn=(()=>{
  const Recognition=globalThis.SpeechRecognition||globalThis.webkitSpeechRecognition||null;
  const ICON='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
@@ -33,7 +34,7 @@ const VoixEn=(()=>{
  const SEARCHES='input[type=search]';
  let active=null;
  const status=bar=>bar.querySelector('.voice-status');
- const buttonHTML=(lang,listening)=>lang?ICON+`<span>${listening&&!touch?'Stop':LANGS[lang].short}</span>`:ICON+`<span>${listening?(touch?'J’écoute…':'Arrêter l’écoute'):LABEL}</span>`;
+ const buttonHTML=(lang,listening)=>lang?ICON+`<span>${listening?'Stop':LANGS[lang].short}</span>`:ICON+`<span>${listening?'Arrêter l’écoute':LABEL}</span>`;
  function setState(bar,button,listening,text){
   for(const b of bar.querySelectorAll('button')){
    const on=listening&&b===button;
@@ -43,57 +44,116 @@ const VoixEn=(()=>{
   if(text!==undefined)status(bar).textContent=text;
  }
  function stop(abort){
-  if(!active)return;
-  if(touch){active.ignored=true;return;} // ne jamais couper l'écoute sur iPhone : on ignorera seulement ce qu'elle entend
-  const a=active;active=null;
+  if(!active)return;const a=active;active=null;
   try{abort?a.rec.abort():a.rec.stop();}catch{}
   setState(a.bar,a.button,false);
  }
- const DEAF='Je n’ai rien entendu. Si cela se répète, ferme complètement Safari, rouvre-le et réessaie, ou dicte avec le micro du clavier.';
+ // Texte compris par le navigateur, prêt à écrire dans le champ.
+ function heard(e,search,L){
+  let text=Array.from(e.results).map(r=>r[0]?.transcript||'').join(' ').replace(/\s+/g,' ').trim();
+  // La reconnaissance ajoute souvent un point final (« maison. ») : une recherche ne trouverait plus rien.
+  if(search)text=text.replace(/^[\s.,;:!?¡¿…«»"“”]+|[\s.,;:!?¡¿…«»"“”]+$/gu,'');
+  return search&&L.code==='fr-FR'?singular(text):text;
+ }
+ const HEARD=text=>`Entendu : « ${text} ». Corrige au clavier si besoin, puis vérifie.`;
+ const write=(area,text)=>{area.value=text;area.dispatchEvent(new Event('input',{bubbles:true}));};
+ // ——— iPhone et iPad. mic : l'écoute en cours, qu'on ne coupe pas ; wanted : la demande affichée, vide après « Annuler ». ———
+ let mic=null,wanted=null,panel=null,closing=null,spoken=null;
+ const DEAF='Si cela se répète, ferme complètement Safari, rouvre-le et réessaie, ou dicte avec le micro du clavier.';
+ const PHASES={
+  wait:()=>['Attends…','Le micro s’ouvre.'],
+  talk:L=>[`Parle en ${L.name}`,'Puis fais une pause : le texte s’écrit tout seul.'],
+  hear:()=>['Je t’entends…','Fais une pause quand tu as fini.'],
+  think:()=>['C’est entendu','Je cherche ce que tu as dit…'],
+  done:(L,text)=>[`« ${text} »`,'C’est écrit.'],
+  fail:(L,text)=>['Ça n’a pas marché',text]
+ };
+ function show(phase,text){
+  if(!panel){
+   panel=document.createElement('dialog');panel.className='voice-panel';panel.setAttribute('aria-label','Dictée');
+   panel.innerHTML=`<div class="vp-mic" aria-hidden="true">${ICON}</div><p class="vp-title" role="status"></p><p class="vp-hint"></p><div class="vp-actions"><button type="button" data-voice="retry">Réessayer</button><button type="button" data-voice="cancel"></button></div>`;
+   panel.addEventListener('click',e=>{const a=e.target.closest?.('[data-voice]')?.dataset.voice;if(a==='retry'&&wanted)ask(wanted);else if(a==='cancel'||e.target===panel)cancel();});
+   panel.addEventListener('cancel',e=>{e.preventDefault();cancel();});
+   document.body.append(panel);
+  }
+  clearTimeout(closing);
+  const [title,hint]=PHASES[phase](wanted.L,text),set=(s,v)=>{panel.querySelector(s).textContent=v;};
+  panel.dataset.phase=phase;set('.vp-title',title);set('.vp-hint',hint);set('[data-voice=cancel]',phase==='fail'?'Fermer':'Annuler');
+  panel.querySelector('[data-voice=retry]').hidden=phase!=='fail';panel.querySelector('[data-voice=cancel]').hidden=phase==='done';
+  if(!panel.open)panel.showModal();
+ }
+ function cancel(){
+  wanted=null;clearTimeout(closing);if(panel?.open)panel.close();
+  if(mic&&(mic.phase==='hear'||mic.phase==='think'))mic.spent=true; // des mots déjà dits ne doivent pas arriver plus tard
+ }
+ function ask(request){
+  wanted=request;
+  if(!mic)return open(request.L);
+  // Une écoute annulée tourne encore : on la reprend si elle convient, sinon on attend sa fin.
+  if(!mic.spent&&mic.L===request.L){show(mic.phase);if(mic.phase==='talk')limit(mic,20000);}else{show('wait');limit(mic,6000);}
+ }
+ // Écoute muette : on renonce, seul cas où elle est coupée.
+ function limit(me,ms){clearTimeout(me.timer);me.timer=setTimeout(()=>{if(mic!==me)return;me.error='aborted';try{me.rec.abort();}catch{}finish(me);},ms);}
+ function step(me,phase,ms){if(me.spent)return;me.phase=phase;limit(me,ms);if(wanted?.L===me.L)show(phase);}
+ function finish(me){
+  clearTimeout(me.timer);if(mic!==me)return;mic=null;if(!wanted)return;
+  if(me.spent||wanted.L!==me.L)open(wanted.L);
+  else show('fail',!me.error||me.error==='no-speech'||me.error==='aborted'?`Je n’ai rien entendu. ${DEAF}`:message(me.error));
+ }
+ function open(L){
+  const rec=new Recognition(),me=mic={rec,L,phase:'wait',spent:false,error:'',timer:null};
+  rec.lang=L.code;rec.interimResults=false;rec.continuous=false;rec.maxAlternatives=1;
+  rec.onspeechstart=()=>step(me,'hear',30000);
+  rec.onspeechend=()=>step(me,'think',10000);
+  rec.onresult=e=>{
+   if(me.spent||wanted?.L!==L)return;
+   const {area,bar}=wanted,search=area.type==='search',text=heard(e,search,L);if(!text)return;
+   me.spent=true;show('done',text);wanted=null;closing=setTimeout(()=>panel.close(),1200);
+   if(area.isConnected===false)return;
+   if(!search)status(bar).textContent=HEARD(text);
+   write(area,text);
+  };
+  rec.onerror=e=>{me.error=e.error;};
+  rec.onend=()=>finish(me);
+  show('wait');
+  prompt(L.code,()=>{
+   if(mic!==me)return;
+   if(wanted?.L!==L){me.spent=true;finish(me);return;} // annulé ou changé avant l'ouverture du micro
+   step(me,'talk',20000);
+   try{rec.start();}catch(err){me.error=err?.name||'erreur inconnue';finish(me);}
+  });
+ }
  // Un mot dit par l'appareil, puis la suite ; si la voix ne répond pas, on continue quand même au bout de 4 secondes.
- let spoken=null; // gardé ici : sans référence, Safari peut oublier l'événement de fin
  function prompt(code,then){
   if(typeof LessonAudio!=='undefined')LessonAudio.stop();
-  let gone=false;const go=()=>{if(gone)return;gone=true;clearTimeout(limit);then();},limit=setTimeout(()=>{speechSynthesis.cancel();go();},4000);
-  spoken=new SpeechSynthesisUtterance(code==='fr-FR'?'Oui ?':'Yes?');spoken.lang=code;spoken.onend=spoken.onerror=go;
+  if(!globalThis.speechSynthesis)return then();
+  let gone=false;const go=()=>{if(gone)return;gone=true;clearTimeout(late);then();},late=setTimeout(()=>{speechSynthesis.cancel();go();},4000);
+  spoken=new SpeechSynthesisUtterance(code==='fr-FR'?'Oui ?':'Yes?');spoken.lang=code;spoken.onend=spoken.onerror=go; // gardé dans spoken : sinon Safari peut oublier la fin
   speechSynthesis.speak(spoken);
  }
+ // ——— Ordinateur. ———
  // Un clic lance l'écoute ; un second clic sur le même bouton l'arrête.
  // lang : imposée par le bouton (recherche), sinon celle du champ (Atelier).
  function listen(area,bar,lang,button){
   button=button||bar.querySelector('button');
-  if(touch&&active){status(bar).textContent=active.ignored?'L’écoute précédente se termine. Réessaie dans un instant.':'Je t’écoute : parle, puis attends. L’écoute s’arrête toute seule.';return;}
+  if(touch){ask({area,bar,L:LANGS[lang]||LANGS[String(area.lang||'').slice(0,2)]||LANGS.en});return;}
   if(active){const same=active.button===button;stop(false);if(same)return;}
   const L=LANGS[lang]||LANGS[String(area.lang||'').slice(0,2)]||LANGS.en,search=area.type==='search';
   const rec=new Recognition();
   rec.lang=L.code;rec.interimResults=false;rec.continuous=false;rec.maxAlternatives=1;
-  let done=false,timer=null;const me=active={rec,area,bar,button};
-  const watch=ms=>{if(!touch)return;clearTimeout(timer);timer=setTimeout(()=>{if(active===me)deaf();},ms);};
-  // Rien entendu du tout : on renonce. Fermer Safari est le seul remède sûr quand le service est bloqué.
-  const deaf=()=>{clearTimeout(timer);if(active===me)active=null;const quiet=me.ignored||done;done=true;setState(bar,button,false,quiet?undefined:DEAF);try{rec.abort();}catch{}};
-  rec.onspeechstart=()=>watch(30000);
+  let done=false;active={rec,area,bar,button};
   rec.onresult=e=>{
-   if(me.ignored)return;
-   let text=Array.from(e.results).map(r=>r[0]?.transcript||'').join(' ').replace(/\s+/g,' ').trim();
-   // La reconnaissance ajoute souvent un point final (« maison. ») : une recherche ne trouverait plus rien.
-   if(search)text=text.replace(/^[\s.,;:!?¡¿…«»"“”]+|[\s.,;:!?¡¿…«»"“”]+$/gu,'');
-   if(search&&L.code==='fr-FR')text=singular(text);
+   const text=heard(e,search,L);
    if(!text)return;done=true;
-   if(!touch&&active?.rec===rec)active=null; // une recherche peut redessiner la page dès l'événement input
+   if(active?.rec===rec)active=null; // une recherche peut redessiner la page dès l'événement input
    // Recherche : le texte entendu est dans le champ, la bulle d'état s'efface.
-   setState(bar,button,false,search?'':`Entendu : « ${text} ». Corrige au clavier si besoin, puis vérifie.`);
-   area.value=text;area.dispatchEvent(new Event('input',{bubbles:true}));
+   setState(bar,button,false,search?'':HEARD(text));
+   write(area,text);
   };
-  rec.onerror=e=>{if(done||me.ignored)return;if(touch&&e.error==='aborted'){done=true;status(bar).textContent=DEAF;return;}done=true;const m=message(e.error);if(m)status(bar).textContent=m;};
-  rec.onend=()=>{clearTimeout(timer);if(active?.rec===rec)active=null;setState(bar,button,false);if(!done&&!me.ignored)status(bar).textContent='Je n’ai rien entendu. Réessaie.';};
-  const begin=()=>{
-   if(me.ignored){if(active===me)active=null;setState(bar,button,false,'');return;} // page quittée avant l'écoute
-   setState(bar,button,true,`Parle en ${L.name}… (${touch?'l’écoute s’arrête toute seule':'clique de nouveau pour arrêter'})`);
-   watch(20000);
-   try{rec.start();}catch(err){clearTimeout(timer);active=null;setState(bar,button,false,message(err?.name));}
-  };
-  if(touch&&globalThis.speechSynthesis)prompt(L.code,()=>{if(active===me)begin();});else begin();
-  if(touch&&!button.classList.contains('is-listening'))setState(bar,button,true,'Un instant…');
+  rec.onerror=e=>{done=true;const m=message(e.error);if(m)status(bar).textContent=m;};
+  rec.onend=()=>{if(active?.rec===rec)active=null;setState(bar,button,false);if(!done)status(bar).textContent='Je n’ai rien entendu. Réessaie.';};
+  setState(bar,button,true,`Parle en ${L.name}… (clique de nouveau pour arrêter)`);
+  try{rec.start();}catch(err){active=null;setState(bar,button,false,message(err?.name));}
  }
  // Recherche dictée en français : « médicament » et « médicaments » se prononcent pareil, et la
  // reconnaissance choisit souvent le pluriel, que le dictionnaire ne contient pas. Un mot inconnu des
@@ -136,10 +196,10 @@ const VoixEn=(()=>{
    bar.innerHTML=Object.entries(LANGS).map(([k,L])=>`<button type="button" class="voice-button" data-voice-lang="${k}" aria-pressed="false" aria-label="Dicter en ${L.name}" title="Dicter en ${L.name}">${buttonHTML(k)}</button>`).join('')+'<span class="voice-status" role="status"></span>';
    input.after(bar);
   }
-  if(active&&!active.ignored&&!active.area.isConnected)stop(true);
+  if(active&&!active.area.isConnected)stop(true);
  }
  document.addEventListener('click',e=>{const b=e.target.closest?.('.voice-button');if(!b)return;e.preventDefault();const bar=b.closest('.voice-bar');listen(bar.previousElementSibling,bar,b.dataset.voiceLang,b);});
- globalThis.addEventListener?.('hashchange',()=>stop(true));
+ globalThis.addEventListener?.('hashchange',()=>{stop(true);if(touch)cancel();});
  const root=document.body;
  if(root&&typeof MutationObserver!=='undefined'){new MutationObserver(enhance).observe(root,{childList:true,subtree:true});enhance();}
  return {supported:!!Recognition,listen,message,enhance,singular,get listening(){return !!active;}};
