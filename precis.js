@@ -1,0 +1,52 @@
+'use strict';
+/* Précis de grammaire : un petit manuel progressif (precis_anglais.json), ouvert depuis la rubrique Grammaire.
+   Adresse : #grammaire/precis/2 pour le chapitre 2. Sommaire à gauche, chapitre à droite.
+   Pensé pour ordinateur et tablette : l'entrée n'apparaît pas sur téléphone (precis.css). */
+const PrecisView=(()=>{
+  let book=null;
+  function load(json){book=json?.chapitres?.some(c=>c.sections)?json:null;}
+  const written=()=>book.chapitres.filter(c=>c.sections);
+  // *mot* : anglais écoutable ; *~mot* : anglais muet ; **mot** : terme à retenir.
+  const rich=t=>String(t).split('**').map((part,i)=>i%2?`<strong>${esc(part)}</strong>`:GrammarView.inline(part)).join('');
+  function link(){return book?`<a class="panel grammar-overview-link precis-link" href="#grammaire/precis"><strong>${esc(book.titre)} →</strong><span>${esc(book.accroche)}</span></a>`:'';}
+
+  const blocks={
+    texte:b=>`<p>${rich(b.texte)}</p>`,
+    tableau:b=>`<div class="precis-scroll"><table class="precis-table"><caption>${rich(b.legende)}</caption><thead><tr>${b.colonnes.map((c,i)=>`<th scope="col"${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</th>`).join('')}</tr></thead><tbody>${b.lignes.map(l=>`<tr>${l.map((c,i)=>i?`<td${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</td>`:`<th scope="row"${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`,
+    comprendre:b=>`<h3>À comprendre</h3><ul>${b.points.map(p=>`<li>${rich(p)}</li>`).join('')}</ul>`,
+    exemples:b=>`<h3>Dans les leçons</h3><ul class="precis-examples">${b.phrases.map(example).join('')}</ul>`,
+    retenir:b=>`<div class="precis-keep"><h3>À retenir</h3><p>${rich(b.texte)}</p></div>`
+  };
+  function example(e){
+    const [lesson,line]=e.source.split('-');
+    return `<li>${english(e.en)}${french(e.fr)}<p class="precis-refs">${e.fiche?`<a href="#grammaire/${esc(e.fiche)}">Fiche ${esc(e.fiche)}</a> · `:''}<a href="#lecons/${esc(lesson)}/${esc(line)}">Leçon ${esc(lesson.slice(1))}</a></p></li>`;
+  }
+
+  // Les titres contiennent parfois de l'anglais : dans le sommaire et les liens, il reste muet.
+  const label=t=>esc(String(t).replace(/\*~?/g,''));
+  function contents(current){
+    return `<nav class="precis-contents" data-precis-nav aria-label="Sommaire du précis"><ol>${book.chapitres.map(c=>{
+      if(!c.sections)return `<li class="precis-soon"><span>${c.n}. ${label(c.titre)}</span><small>à venir</small></li>`;
+      const here=c===current;
+      return `<li><a href="#grammaire/precis/${c.n}"${here?' aria-current="page"':''}>${c.n}. ${label(c.titre)}</a>${here?`<ul>${c.sections.map((s,i)=>`<li><button type="button" data-precis-section="precis-${esc(s.id)}">${c.n}.${i+1} ${label(s.titre)}</button></li>`).join('')}</ul>`:''}</li>`;
+    }).join('')}</ol></nav>`;
+  }
+  function render(number){
+    if(!book)return GrammarView.render();
+    const list=written(),c=list.find(x=>String(x.n)===number)||list[0],at=list.indexOf(c);
+    const turn=(x,text)=>x?`<a href="#grammaire/precis/${x.n}">${text}</a>`:'';
+    return `<div class="precis"><nav class="grammar-breadcrumb" aria-label="Retour aux fiches"><a class="return-pill rp-methode" data-page-return href="#grammaire"><span class="rp-arrow" aria-hidden="true">←</span>Les fiches de grammaire</a></nav>
+      <div class="precis-layout">${contents(c)}<article class="precis-page">
+        <p class="precis-book">${esc(book.titre)} · chapitre ${c.n}</p><h1>${rich(c.titre)}</h1><p class="precis-intro">${rich(c.intro)}</p>
+        ${c.sections.map((s,i)=>`<section id="precis-${esc(s.id)}" tabindex="-1"><h2><span>${c.n}.${i+1}</span> ${rich(s.titre)}</h2>${s.blocs.map(b=>blocks[b.type](b)).join('')}</section>`).join('')}
+        <nav class="precis-turn" data-precis-nav aria-label="Tourner la page">${turn(list[at-1],'← Chapitre précédent')}${turn(list[at+1],'Chapitre suivant →')}</nav>
+        <footer><p>${esc(book.avertissement)}</p>${(c.sources||[]).map(s=>`<p><a class="grammar-external" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.organisme)} · ${esc(s.titre)}</a></p>`).join('')}</footer>
+      </article></div></div>`;
+  }
+  globalThis.document?.addEventListener('click',e=>{
+    const button=e.target.closest?.('[data-precis-section]');if(!button)return;
+    const section=document.getElementById(button.dataset.precisSection);
+    section?.scrollIntoView({block:'start'});section?.focus({preventScroll:true});
+  });
+  return {load,link,render};
+})();

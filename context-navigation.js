@@ -12,7 +12,7 @@ const ContextNavigation=(()=>{
   // Libellé : l'endroit exact où l'on revient (fiche, expression, chapitre), sinon la rubrique ; couleur : celle du groupe.
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();
-    if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
+    if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='precis'?'Retour au précis':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier'].includes(id)))return 'Retour à l’expression';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){
@@ -27,6 +27,8 @@ const ContextNavigation=(()=>{
   document.addEventListener('click',e=>{
     const link=e.target.closest('a[href^="#"]');if(!link||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.defaultPrevented)return;
     const destination=link.getAttribute('href');if(!/^#(lecons|dictionnaire|guide|expressions|favoris|recherche|grammaire|atelier)(\/|$)/.test(destination)||destination===hash())return;
+    // D'un chapitre du précis à l'autre, on tourne les pages : pas de retour à mémoriser.
+    if(link.closest('[data-precis-nav]')){trail.length=0;pending=null;update();return;}
     const ancestor=trail.findLastIndex(item=>item.hash===destination);
     if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,restore:ancestor};
     else if(link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,source:capture(link)};

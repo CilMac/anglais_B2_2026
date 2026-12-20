@@ -1,0 +1,39 @@
+/* Précis de grammaire : sommaire à gauche, chapitre à droite. Pas de fond vert : le vert signale l'anglais à écouter. */
+.precis{max-width:1180px;margin:auto}
+.precis-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start;margin-top:18px}
+.precis-contents{position:sticky;top:calc(var(--navigation-height,170px) + 16px);max-height:calc(100dvh - var(--navigation-height,170px) - 32px);overflow-y:auto;font-size:15px;line-height:1.45;display:block;margin:0;padding:0;border:0;max-width:none}
+.precis-contents ol,.precis-contents ul{list-style:none;margin:0;padding:0}
+.precis-contents a,.precis-contents .precis-soon{display:block;padding:6px 10px;border-radius:8px}
+.precis-contents a:hover{background:#eef3f6}
+.precis-contents a[aria-current]{background:#dce8f1;color:#243e4c;font-weight:600}
+.precis-contents ul{margin:4px 0 10px 14px;border-left:2px solid #c5d7e4}
+.precis-contents button{display:block;width:100%;text-align:left;font-size:14px;line-height:1.4;padding:6px 10px;border:0;background:none;border-radius:0 8px 8px 0;color:var(--ink)}
+.precis-contents button:hover{background:#eef3f6}
+.precis-soon{color:#6b6f66}.precis-soon small{margin-left:6px;font-size:12px;white-space:nowrap}
+.precis-page{background:#fffefb;border:1px solid var(--line);border-top:4px solid #c5d7e4;border-radius:0 0 14px 14px;padding:26px 34px 22px;overflow-wrap:anywhere}
+.precis-book{margin:0;font-size:14px;color:var(--muted)}
+.precis-page h1{font:400 34px/1.25 Georgia,serif;margin:4px 0 12px}
+.precis-page h2{font:400 25px/1.3 Georgia,serif;margin:0 0 10px}.precis-page h2 span{color:#54707f}
+.precis-page h3{font-size:16px;margin:22px 0 6px}
+.precis-page section{margin-top:38px;padding-top:26px;border-top:1px solid var(--line);outline:0}
+.precis-page p{margin:0 0 12px}.precis-page>.precis-intro{font-size:18px}
+.precis-page ul{margin:0;padding-left:22px}.precis-page li{margin:6px 0}
+.precis .word-audio{font-style:normal;font-size:1.06em}
+.precis-scroll{overflow-x:auto;margin:16px 0}
+.precis-table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.precis-table caption{text-align:left;font-weight:600;padding-bottom:8px}
+.precis-table th,.precis-table td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line);font-weight:400}
+.precis-table tbody tr,.precis-table tbody tr:nth-child(even),.precis-table tbody tr:nth-child(even)>*{background:none}.precis-table th,.precis-table td{overflow-wrap:normal;min-width:0}
+.precis-table thead th{background:#e1ecf3;color:#2f4957;font-size:14px;font-weight:600}
+.precis-table tbody tr>.role-sujet,.precis-table th.role-sujet{background:#e1ecf3}.precis-table tbody tr>.role-aux,.precis-table th.role-aux{background:#fae7d6}.precis-table tbody tr>.role-verbe,.precis-table th.role-verbe{background:#ece6f3}.precis-table tbody tr>.role-reste,.precis-table th.role-reste{background:#f4eddc}
+.precis-page .precis-examples{list-style:none;padding:0}.precis-examples li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+.precis-examples .english-audio{font-size:20px}.precis-page .precis-examples .fr{font-size:17px;margin:2px 0}
+.precis-page .precis-refs{font-size:14px;margin:2px 0 0;color:var(--muted)}.precis-refs a{color:#415f66;text-decoration:underline;text-underline-offset:3px}
+.precis-keep{margin-top:22px;padding:12px 18px;background:#f0edf5;border-left:3px solid #b5a6c3}
+.precis-keep h3{margin:0 0 2px}.precis-keep p{margin:0}
+.precis-turn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:36px 0 0;padding:18px 0;max-width:none;border-top:1px solid var(--line);border-bottom:0;overflow:visible}.precis-turn a{color:#415f66;text-decoration:underline;text-underline-offset:3px}.precis-turn a:only-child:last-child{margin-left:auto}
+.precis-page footer{padding:0;margin:0;border:0;text-align:left;font-size:14px;color:var(--muted)}.precis-page footer p{margin:4px 0}
+@media(max-width:900px){.precis-layout{grid-template-columns:200px minmax(0,1fr);gap:18px}.precis-page{padding:20px}.precis-table{font-size:15px}.precis-table th,.precis-table td{padding:7px 6px}}
+/* Téléphone, debout ou couché : pas d'entrée dans la rubrique ; si l'adresse est ouverte quand même, tout s'empile. */
+@media(max-width:700px),(max-height:500px) and (pointer:coarse){.precis-link{display:none}}
+@media(max-width:700px){.precis-layout{grid-template-columns:minmax(0,1fr)}.precis-contents{position:static;max-height:none}.precis-page{padding:16px 14px}}
