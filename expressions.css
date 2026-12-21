@@ -45,3 +45,11 @@
 
 /* Téléphone (3 décembre 2026) : les trois collections tiennent sur une ligne (« De la méthode » ne se coupe plus). */
 @media(max-width:600px){.expression-collections{gap:6px}.expression-collections .expression-collection-button{flex:1 1 auto;padding:9px 8px;font-size:15px;white-space:nowrap;text-align:center}}
+
+/* Thèmes (21 décembre 2026) : une pastille par thème, avec le nombre d'expressions trouvées. Texte à l'encre : le vert signale l'anglais à écouter. */
+.expression-themes{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%;width:100%}
+.expressions-tools .expression-theme{min-height:40px;padding:6px 13px;border:1px solid #d5cbe0;border-radius:20px;background:#fffefb;color:var(--ink);font-size:15px;line-height:1.3}
+.expressions-tools .expression-theme:hover{background:#f4f0f8}
+.expressions-tools .expression-theme span{margin-left:3px;font-size:13px;color:var(--muted)}
+.expressions-tools .expression-theme[aria-pressed=true]{background:var(--lavender);border-color:#a08fb5;font-weight:600}
+.expressions-tools .expression-theme:disabled{opacity:.45;cursor:default;background:none}

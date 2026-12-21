@@ -1,6 +1,1106 @@
 {
  "titre": "Précis de grammaire",
  "accroche": "Un petit manuel qui part de zéro : on comprend, chapitre après chapitre, avec des tableaux et des exemples.",
+ "presentation": {
+  "n": "presentation",
+  "titre": "Présentation générale",
+  "intro": "L’anglais vu d’en haut, avant d’entrer dans le détail : comment il est fait, ce qui le rend facile, ce qui surprend un francophone. Ouvre ce qui t’intéresse ; les chapitres reprennent ensuite l’essentiel pas à pas.",
+  "sections": [
+   {
+    "id": "pres-origine",
+    "titre": "D’où vient l’anglais",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L’anglais est une langue germanique, cousine de l’allemand et du néerlandais. Mais après la conquête normande de 1066, il a reçu des milliers de mots français. Il a donc souvent deux mots pour une même idée : un mot ancien, courant, et un mot venu du français, plus soutenu."
+     },
+     {
+      "type": "tableau",
+      "legende": "Deux mots pour une idée",
+      "colonnes": [
+       "Mot ancien",
+       "Mot venu du français",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*begin*",
+        "*commence*",
+        "commencer"
+       ],
+       [
+        "*buy*",
+        "*purchase*",
+        "acheter"
+       ],
+       [
+        "*help*",
+        "*aid*",
+        "aide"
+       ],
+       [
+        "*freedom*",
+        "*liberty*",
+        "liberté"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "L’animal et sa viande",
+      "colonnes": [
+       "L’animal",
+       "La viande",
+       "En français"
+      ],
+      "lignes": [
+       [
+        "*cow*",
+        "*beef*",
+        "vache, bœuf"
+       ],
+       [
+        "*pig*",
+        "*pork*",
+        "cochon, porc"
+       ],
+       [
+        "*sheep*",
+        "*mutton*",
+        "mouton"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Les petits mots de tous les jours sont restés germaniques : *the*, *and*, *in*, *I*, *you*.",
+       "À l’écrit, tu reconnais donc beaucoup de mots. Attention quand même aux faux amis : *library* est une bibliothèque, et *actually* veut dire « en fait »."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-simple",
+    "titre": "Ce qui est simple, ce qui l’est moins",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L’anglais a peu de formes à apprendre. Sa difficulté est ailleurs : dans l’ordre des mots, le choix du temps et la prononciation."
+     },
+     {
+      "type": "tableau",
+      "legende": "Plus simple qu’en français",
+      "colonnes": [
+       "Point",
+       "En français",
+       "En anglais"
+      ],
+      "lignes": [
+       [
+        "Le genre",
+        "le mur, la porte",
+        "*the wall*, *the door*"
+       ],
+       [
+        "L’adjectif",
+        "petit, petite, petits",
+        "*small*, toujours"
+       ],
+       [
+        "Tu ou vous",
+        "deux mots",
+        "*you*, toujours"
+       ],
+       [
+        "La conjugaison",
+        "je parle, nous parlons",
+        "*I speak*, *we speak*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Moins simple qu’en français",
+      "colonnes": [
+       "Point",
+       "En français",
+       "En anglais"
+      ],
+      "lignes": [
+       [
+        "La question",
+        "Tu aimes le thé ?",
+        "*Do you like tea?*"
+       ],
+       [
+        "Le présent",
+        "je travaille",
+        "*I work* ou *I’m working*"
+       ],
+       [
+        "Le passé composé",
+        "j’ai travaillé",
+        "*I worked* ou *I’ve worked*"
+       ],
+       [
+        "L’écrit et l’oral",
+        "des règles assez régulières",
+        "*though*, *through*, *tough* : trois sons différents"
+       ]
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Peu de formes, mais chacune compte."
+     }
+    ]
+   },
+   {
+    "id": "pres-phrase",
+    "titre": "La phrase : tout est dans l’ordre",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Comme les mots changent peu de forme, c’est leur place qui dit qui fait quoi. *The dog sees the cat* et *The cat sees the dog* ont les mêmes mots, mais pas le même sens."
+     },
+     {
+      "type": "tableau",
+      "legende": "L’ordre habituel",
+      "colonnes": [
+       "Sujet",
+       "Verbe",
+       "Complément",
+       "Lieu",
+       "Temps"
+      ],
+      "lignes": [
+       [
+        "*Kate*",
+        "*bought*",
+        "*a book*",
+        "*in York*",
+        "*yesterday*"
+       ],
+       [
+        "*We*",
+        "*play*",
+        "*tennis*",
+        "*in the park*",
+        "*on Sundays*"
+       ]
+      ],
+      "roles": [
+       "sujet",
+       "verbe",
+       "reste",
+       "",
+       ""
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Les types de phrases",
+      "colonnes": [
+       "Type",
+       "En anglais",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "Affirmer",
+        "*She speaks German.*",
+        "Elle parle allemand."
+       ],
+       [
+        "Nier",
+        "*She doesn’t speak German.*",
+        "Elle ne parle pas allemand."
+       ],
+       [
+        "Demander",
+        "*Does she speak German?*",
+        "Parle-t-elle allemand ?"
+       ],
+       [
+        "Donner un ordre",
+        "*Speak German!*",
+        "Parle allemand !"
+       ],
+       [
+        "S’exclamer",
+        "*What a lovely garden!*",
+        "Quel beau jardin !"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Le sujet est toujours exprimé, sauf dans un ordre : *It’s raining*, « il pleut ».",
+       "« Il y a » se dit *there is* au singulier et *there are* au pluriel.",
+       "On ne sépare pas le verbe de son complément : *I speak English well*, jamais *~I speak well English*.",
+       "L’adverbe de fréquence se place avant le verbe : *I often read*."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Sujet, verbe, complément, puis le lieu et le temps."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       1,
+       7,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-nom",
+    "titre": "Autour du nom",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un groupe du nom se construit toujours dans le même sens : un petit mot qui présente, puis l’adjectif, puis le nom."
+     },
+     {
+      "type": "tableau",
+      "legende": "Le groupe du nom",
+      "colonnes": [
+       "Petit mot",
+       "Adjectif",
+       "Nom",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*the*",
+        "*old*",
+        "*house*",
+        "la vieille maison"
+       ],
+       [
+        "*my*",
+        "*new*",
+        "*neighbours*",
+        "mes nouveaux voisins"
+       ],
+       [
+        "*some*",
+        "*fresh*",
+        "*bread*",
+        "du pain frais"
+       ],
+       [
+        "*these*",
+        "*red*",
+        "*shoes*",
+        "ces chaussures rouges"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "L’adjectif ne prend jamais de *~s*.",
+       "Certains noms ne se comptent pas et restent au singulier : *information*, *advice*, *luggage*.",
+       "Deux noms peuvent se suivre. Le dernier est le plus important : *a coffee cup* est une tasse à café, *a bus station* une gare routière.",
+       "Pour dire à qui c’est, on ajoute *~’s* au possesseur : *Kate’s car*, « la voiture de Kate »."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Petit mot, adjectif, nom. L’adjectif ne bouge pas."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       3,
+       4,
+       5,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-verbe",
+    "titre": "Le verbe : très peu de formes",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un verbe français a des dizaines de formes. Un verbe anglais en a cinq au plus, et tous les temps se fabriquent avec elles."
+     },
+     {
+      "type": "tableau",
+      "legende": "Les formes du verbe",
+      "colonnes": [
+       "Base",
+       "Avec *~s*",
+       "En ‑ing",
+       "Passé",
+       "Participe passé"
+      ],
+      "lignes": [
+       [
+        "*work*",
+        "*works*",
+        "*working*",
+        "*worked*",
+        "*worked*"
+       ],
+       [
+        "*speak*",
+        "*speaks*",
+        "*speaking*",
+        "*spoke*",
+        "*spoken*"
+       ],
+       [
+        "*go*",
+        "*goes*",
+        "*going*",
+        "*went*",
+        "*gone*"
+       ],
+       [
+        "*put*",
+        "*puts*",
+        "*putting*",
+        "*put*",
+        "*put*"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "La plupart des verbes sont réguliers : le passé et le participe se terminent en *~‑ed*.",
+       "Les irréguliers sont surtout des verbes de tous les jours. On apprend trois formes : *speak*, *spoke*, *spoken*.",
+       "*Be* est à part, avec huit formes : *be*, *am*, *is*, *are*, *was*, *were*, *been*, *being*."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Cinq formes au plus : le reste est l’affaire des auxiliaires."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       7,
+       9,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-auxiliaires",
+    "titre": "Les auxiliaires : la clé de l’anglais",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un auxiliaire est un petit verbe qui en aide un autre : *be*, *have*, *do*, et les modaux comme *can* ou *will*. Presque tout passe par lui : la négation, la question, la réponse courte."
+     },
+     {
+      "type": "tableau",
+      "legende": "Un même mécanisme partout",
+      "colonnes": [
+       "Affirmer",
+       "Nier",
+       "Demander"
+      ],
+      "lignes": [
+       [
+        "*She is tired.*",
+        "*She isn’t tired.*",
+        "*Is she tired?*"
+       ],
+       [
+        "*He can swim.*",
+        "*He can’t swim.*",
+        "*Can he swim?*"
+       ],
+       [
+        "*They have left.*",
+        "*They haven’t left.*",
+        "*Have they left?*"
+       ],
+       [
+        "*You like tea.*",
+        "*You don’t like tea.*",
+        "*Do you like tea?*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Reprendre l’auxiliaire",
+      "colonnes": [
+       "Emploi",
+       "En anglais",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "Répondre en deux mots",
+        "*Do you like tea?* *Yes, I do.*",
+        "Aimes-tu le thé ? Oui."
+       ],
+       [
+        "Dire « n’est-ce pas ? »",
+        "*You like tea, don’t you?*",
+        "Tu aimes le thé, n’est-ce pas ?"
+       ],
+       [
+        "Dire « moi aussi »",
+        "*I like tea.* *So do I.*",
+        "J’aime le thé. Moi aussi."
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Pour nier, on ajoute *not* après l’auxiliaire. Pour demander, on place l’auxiliaire avant le sujet.",
+       "S’il n’y a pas d’auxiliaire, *do* vient jouer ce rôle.",
+       "La marque du temps ou de la personne passe alors sur lui : *She likes tea*, mais *Does she like tea?*"
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Cherche l’auxiliaire : c’est lui qui bouge."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       2,
+       8,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-temps",
+    "titre": "Le temps et l’aspect",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L’anglais n’a que deux temps conjugués : le présent et le passé. Mais il ajoute toujours un point de vue sur l’action, qu’on appelle l’**aspect**. L’action est-elle un simple fait ? Est-elle en cours ? Est-elle déjà faite ?"
+     },
+     {
+      "type": "tableau",
+      "legende": "Deux temps, quatre points de vue",
+      "colonnes": [
+       "Point de vue",
+       "Présent",
+       "Passé",
+       "Ce qu’on regarde"
+      ],
+      "lignes": [
+       [
+        "simple",
+        "*I work*",
+        "*I worked*",
+        "le fait"
+       ],
+       [
+        "*be* + ‑ing",
+        "*I’m working*",
+        "*I was working*",
+        "l’action en cours"
+       ],
+       [
+        "*have* + participe",
+        "*I’ve worked*",
+        "*I’d worked*",
+        "ce qui est déjà fait à ce moment-là"
+       ],
+       [
+        "*have been* + ‑ing",
+        "*I’ve been working*",
+        "*I’d been working*",
+        "ce qui dure jusqu’à ce moment-là"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Le futur se dit avec d’autres mots, surtout *will* et *be going to* : *I’ll work*, *I’m going to work*.",
+       "*I’d worked* correspond à « j’avais travaillé » : *When I arrived, she had left*, « Quand je suis arrivé, elle était partie ».",
+       "Avec un moment passé et terminé, on emploie le passé simple : *I saw him yesterday*, jamais *~I have seen him yesterday*."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Se demander d’abord quand, puis de quel point de vue."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       7,
+       9,
+       13,
+       14,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-modaux",
+    "titre": "Les modaux : ce qu’on pense de l’action",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un modal ne raconte pas l’action. Il dit qu’elle est possible, obligatoire, conseillée ou probable. Il se place devant la base du verbe et ne change jamais avec la personne."
+     },
+     {
+      "type": "tableau",
+      "legende": "Ce que disent les modaux",
+      "colonnes": [
+       "Idée",
+       "En anglais",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "Savoir faire",
+        "*She can swim.*",
+        "Elle sait nager."
+       ],
+       [
+        "Obligation",
+        "*You must stop.*",
+        "Tu dois t’arrêter."
+       ],
+       [
+        "Interdiction",
+        "*You mustn’t smoke here.*",
+        "Il ne faut pas fumer ici."
+       ],
+       [
+        "Conseil",
+        "*You should rest.*",
+        "Tu devrais te reposer."
+       ],
+       [
+        "Possibilité",
+        "*It might rain.*",
+        "Il pleuvra peut-être."
+       ],
+       [
+        "Quasi-certitude",
+        "*That must be Kate.*",
+        "Ça doit être Kate."
+       ],
+       [
+        "Politesse",
+        "*Could you help me, please?*",
+        "Pourriez-vous m’aider, s’il vous plaît ?"
+       ]
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Modal + base du verbe, sans *~s* et sans *to*."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-petits-mots",
+    "titre": "Les petits mots qui changent tout",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Une préposition ou une particule placée après un verbe peut en changer complètement le sens. Il faut donc apprendre le verbe avec son petit mot."
+     },
+     {
+      "type": "tableau",
+      "legende": "Un verbe, plusieurs sens",
+      "colonnes": [
+       "En anglais",
+       "Sens",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*look at*",
+        "regarder",
+        "*Look at this photo.*"
+       ],
+       [
+        "*look for*",
+        "chercher",
+        "*I’m looking for my keys.*"
+       ],
+       [
+        "*look after*",
+        "s’occuper de",
+        "*She looks after the children.*"
+       ],
+       [
+        "*look up*",
+        "chercher dans un dictionnaire",
+        "*Look up this word.*"
+       ],
+       [
+        "*give up*",
+        "renoncer, arrêter",
+        "*He gave up smoking.*"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Avec un verbe comme *turn off*, « éteindre », le nom se place après ou au milieu : *Turn off the light*, *Turn the light off*. Le pronom se place toujours au milieu : *Turn it off*.",
+       "Dans une question, la préposition reste souvent à la fin : *What are you looking at?*",
+       "Après une préposition, le verbe est en ‑ing : *without speaking*, « sans parler »."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "On apprend le verbe et son petit mot ensemble."
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-deux-verbes",
+    "titre": "Enchaîner deux verbes",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "En français, le second verbe est presque toujours à l’infinitif. En anglais, c’est le premier verbe qui décide de la forme du second."
+     },
+     {
+      "type": "tableau",
+      "legende": "Quatre constructions",
+      "colonnes": [
+       "Construction",
+       "En anglais",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*to* + base",
+        "*I want to leave.*",
+        "Je veux partir."
+       ],
+       [
+        "‑ing",
+        "*I enjoy reading.*",
+        "J’aime lire."
+       ],
+       [
+        "base seule",
+        "*Let me help.*",
+        "Laisse-moi aider."
+       ],
+       [
+        "une personne, puis *to* + base",
+        "*I want you to come.*",
+        "Je veux que tu viennes."
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "« Je veux que » ne se traduit jamais mot à mot : *~I want that you come* n’existe pas.",
+       "Parfois, la forme change le sens : *He stopped smoking*, « il a arrêté de fumer » ; *He stopped to smoke*, « il s’est arrêté pour fumer ».",
+       "« Pour » suivi d’un verbe se dit simplement *to* : *I came to see you*, « je suis venu pour te voir »."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "Apprendre chaque verbe avec la forme qui le suit."
+     }
+    ]
+   },
+   {
+    "id": "pres-relier",
+    "titre": "Relier ses idées",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Pour faire des phrases plus longues, on relie deux idées par un petit mot, ou on précise un nom avec *who*, *which* ou *that*."
+     },
+     {
+      "type": "tableau",
+      "legende": "Les mots de liaison",
+      "colonnes": [
+       "Mot",
+       "Sens",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*because*",
+        "parce que",
+        "*I’m staying because it’s raining.*"
+       ],
+       [
+        "*so*",
+        "donc",
+        "*It’s raining, so I’m staying.*"
+       ],
+       [
+        "*although*",
+        "bien que",
+        "*Although it’s raining, I’m going out.*"
+       ],
+       [
+        "*when*",
+        "quand",
+        "*Call me when you arrive.*"
+       ],
+       [
+        "*if*",
+        "si",
+        "*If it rains, I’ll stay.*"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "legende": "Préciser un nom",
+      "colonnes": [
+       "Mot",
+       "Pour",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*who*",
+        "une personne",
+        "*the man who lives here*"
+       ],
+       [
+        "*which*",
+        "une chose",
+        "*the bus which goes to York*"
+       ],
+       [
+        "*that*",
+        "l’une ou l’autre",
+        "*the bus that goes to York*"
+       ],
+       [
+        "*whose*",
+        "« dont », pour la possession",
+        "*the woman whose car is red*"
+       ],
+       [
+        "rien",
+        "quand le mot serait complément",
+        "*the book I bought*"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "« Le livre que j’ai acheté » se dit donc sans rien au milieu : *the book I bought*. On peut aussi dire *the book that I bought*.",
+       "Pour rapporter des paroles au passé, le verbe recule souvent d’un temps : *I’m tired* devient *He said he was tired*."
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       15,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-passif",
+    "titre": "Le passif : quand l’acteur ne compte pas",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le passif met en avant ce qui subit l’action. Il se forme avec *be* et le participe passé. L’anglais l’emploie beaucoup, souvent là où le français dit « on »."
+     },
+     {
+      "type": "tableau",
+      "legende": "De l’actif au passif",
+      "colonnes": [
+       "Actif",
+       "Passif",
+       "Sens du passif"
+      ],
+      "lignes": [
+       [
+        "*They speak English here.*",
+        "*English is spoken here.*",
+        "On parle anglais ici."
+       ],
+       [
+        "*Someone stole my bike.*",
+        "*My bike was stolen.*",
+        "On m’a volé mon vélo."
+       ],
+       [
+        "*They will finish the work tomorrow.*",
+        "*The work will be finished tomorrow.*",
+        "Le travail sera terminé demain."
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "C’est *be* qui porte le temps : *is*, *was*, *will be*.",
+       "L’auteur de l’action s’introduit par *by* : *This book was written by Orwell*.",
+       "« Je suis né » se dit avec *be* au passé : *I was born in Lyon*, jamais *~I am born in Lyon*."
+      ]
+     },
+     {
+      "type": "retenir",
+      "texte": "*Be* + participe passé."
+     }
+    ]
+   },
+   {
+    "id": "pres-mots",
+    "titre": "Fabriquer des mots",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L’anglais fabrique facilement des mots nouveaux : il ajoute un morceau, colle deux mots, ou emploie le même mot comme nom et comme verbe."
+     },
+     {
+      "type": "tableau",
+      "legende": "Ajouter un morceau",
+      "colonnes": [
+       "Morceau",
+       "Effet",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "*~un‑*",
+        "le contraire",
+        "*happy*, *unhappy*"
+       ],
+       [
+        "*~‑er*",
+        "celui qui fait",
+        "*teach*, *teacher*"
+       ],
+       [
+        "*~‑ness*",
+        "un nom, à partir d’un adjectif",
+        "*kind*, *kindness*"
+       ],
+       [
+        "*~‑ful*",
+        "avec",
+        "*care*, *careful*"
+       ],
+       [
+        "*~‑less*",
+        "sans",
+        "*care*, *careless*"
+       ],
+       [
+        "*~‑ly*",
+        "un adverbe",
+        "*slow*, *slowly*"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Deux mots collés : *bedroom*, « chambre » ; *toothbrush*, « brosse à dents ».",
+       "Le même mot, nom ou verbe : *a drink*, « une boisson » ; *to drink*, « boire ».",
+       "Quelques adverbes sont irréguliers : *good* donne *well*, et *fast* reste *fast*."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-britannique",
+    "titre": "L’anglais britannique, à l’oral et à l’écrit",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Ce carnet suit l’usage britannique. L’anglais américain est très proche. Il diffère surtout par la prononciation, par quelques mots et par quelques points de grammaire."
+     },
+     {
+      "type": "tableau",
+      "legende": "Britannique et américain",
+      "colonnes": [
+       "Point",
+       "Britannique",
+       "Américain"
+      ],
+      "lignes": [
+       [
+        "Orthographe",
+        "*colour*, *centre*",
+        "*~color*, *~center*"
+       ],
+       [
+        "Appartement",
+        "*flat*",
+        "*~apartment*"
+       ],
+       [
+        "Ascenseur",
+        "*lift*",
+        "*~elevator*"
+       ],
+       [
+        "Automne",
+        "*autumn*",
+        "*~fall*"
+       ],
+       [
+        "Ce qui vient d’arriver",
+        "*I’ve just finished.*",
+        "*~I just finished.*"
+       ],
+       [
+        "Participe de *get*",
+        "*got*",
+        "*~gotten*"
+       ],
+       [
+        "Proposer",
+        "*Shall I open the window?*",
+        "*~Can I open the window?*"
+       ]
+      ]
+     },
+     {
+      "type": "comprendre",
+      "points": [
+       "Le tableau montre l’usage le plus courant de chaque côté : certaines de ces formes s’entendent aux deux endroits.",
+       "À l’oral, on contracte presque toujours : *I’m*, *don’t*, *she’ll*. Dans une lettre officielle, on écrit plutôt les formes entières.",
+       "La politesse passe par la tournure : *I’d like a coffee, please* est plus aimable que *I want a coffee*."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pres-pieges",
+    "titre": "Dix pièges pour un francophone",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Ces erreurs viennent du français, traduit mot à mot. Les repérer tôt fait gagner beaucoup de temps."
+     },
+     {
+      "type": "tableau",
+      "legende": "Ce qu’on est tenté de dire",
+      "colonnes": [
+       "À éviter",
+       "On dit",
+       "Sens"
+      ],
+      "lignes": [
+       [
+        "*~I have twenty years.*",
+        "*I’m twenty.*",
+        "J’ai vingt ans."
+       ],
+       [
+        "*~I am agree.*",
+        "*I agree.*",
+        "Je suis d’accord."
+       ],
+       [
+        "*~a car red*",
+        "*a red car*",
+        "une voiture rouge"
+       ],
+       [
+        "*~She is doctor.*",
+        "*She’s a doctor.*",
+        "Elle est médecin."
+       ],
+       [
+        "*~The life is beautiful.*",
+        "*Life is beautiful.*",
+        "La vie est belle."
+       ],
+       [
+        "*~informations*",
+        "*information*",
+        "des informations"
+       ],
+       [
+        "*~People is nice.*",
+        "*People are nice.*",
+        "Les gens sont gentils."
+       ],
+       [
+        "*~I look the photo.*",
+        "*I look at the photo.*",
+        "Je regarde la photo."
+       ],
+       [
+        "*~Explain me the rule.*",
+        "*Explain the rule to me.*",
+        "Explique-moi la règle."
+       ],
+       [
+        "*~I live here since 2010.*",
+        "*I’ve lived here since 2010.*",
+        "J’habite ici depuis 2010."
+       ]
+      ]
+     },
+     {
+      "type": "renvoi",
+      "chapitres": [
+       2,
+       3,
+       4,
+       12,
+       14
+      ]
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "organisme": "British Council",
+    "titre": "Verb phrases",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-phrases"
+   },
+   {
+    "organisme": "British Council",
+    "titre": "British English and American English",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/british-english-american-english"
+   },
+   {
+    "organisme": "Wikipedia",
+    "titre": "Influence of French on English",
+    "url": "https://en.wikipedia.org/wiki/Influence_of_French_on_English"
+   }
+  ]
+ },
  "chapitres": [
   {
    "n": 1,

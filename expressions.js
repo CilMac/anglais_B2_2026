@@ -16,8 +16,10 @@ const ExpressionView=(()=>{
   // Quotidien et Familières n’ont pas encore de contenu anglais : le sélecteur n’apparaît que si l’une d’elles est chargée.
   const hasExtras=()=>records.some(r=>r.type==='expressions'&&r.extra);
   const EXTRAS=['quotidien','familier'];
+  const RANGES=[[1,20],[21,40],[41,60],[61,80],[81,100],[101,110]];
   const REGISTERS=['courant','familier','très familier'];
-  const state={query:'',lesson:'',favorites:false};
+  const EMPTY={query:'',lesson:'',theme:'',form:'',favorites:false};
+  const state={...EMPTY};
   const extraState={quotidien:{query:'',category:'',favorites:false},familier:{query:'',category:'',favorites:false}};
   const extraError={quotidien:false,familier:false};
   let returnState=null;
@@ -51,9 +53,22 @@ const ExpressionView=(()=>{
   const quotidienRecords=json=>extraRecords('quotidien',json);
 
   function terms(view){return norm(view.query).trim().split(/\s+/).filter(Boolean);}
-  function rows(){
+  // Filtre des leçons : une seule (« N12 ») ou une tranche (« 21-40 »).
+  const inLesson=r=>{
+    if(!state.lesson||r.lesson===state.lesson)return true;
+    const [from,to]=state.lesson.split('-').map(Number),n=Number(r.lesson?.slice(1));
+    return n>=from&&n<=to;
+  };
+  // Thème et type : classement fait pour ce carnet (expressions-classement-en.js).
+  function rows(theme=state.theme){
     const t=terms(state);
-    return items().filter(r=>(!state.lesson||r.lesson===state.lesson)&&(!state.favorites||favorites.has(r.id))&&t.every(x=>r.key.includes(x)));
+    return items().filter(r=>inLesson(r)&&(!theme||ExpressionClasses.theme(r.id)===theme)&&(!state.form||ExpressionClasses.type(r.id)===state.form)&&(!state.favorites||favorites.has(r.id))&&t.every(x=>r.key.includes(x)));
+  }
+  // Les nombres suivent les autres filtres ; un thème sans résultat est désactivé.
+  function themeChips(){
+    const counts={};
+    for(const r of rows('')){const k=ExpressionClasses.theme(r.id);counts[k]=(counts[k]||0)+1;counts['']=(counts['']||0)+1;}
+    return [['','Tous les thèmes'],...ExpressionClasses.themes].map(([key,label])=>`<button type="button" class="expression-theme" data-expression-theme="${key}" aria-pressed="${state.theme===key}"${counts[key]||state.theme===key?'':' disabled'}>${esc(label)} <span>${counts[key]||0}</span></button>`).join('');
   }
   function extraRows(key){
     const v=extraState[key],t=terms(v);
@@ -113,14 +128,21 @@ const ExpressionView=(()=>{
     }
     const selected=!EXTRAS.includes(route().id)&&route().id;
     const available=[...new Set(items().map(r=>r.lesson).filter(Boolean))].sort((a,b)=>Number(a.slice(1))-Number(b.slice(1)));
-    return intro('Expressions',collections.methode.subtitle,'Comprendre · Échanger',false,'expressions')+`<div class="toolbar expressions-tools">${switcher(current)}${selected?`<a class="return-pill rp-expressions" data-page-return href="#expressions"><span class="rp-arrow" aria-hidden="true">←</span>Toutes les expressions</a>`:`<input id="expression-search" type="search" aria-label="Rechercher une expression" placeholder="Anglais, français, exemple ou nuance…" value="${esc(state.query)}">${fold('expressions',`<select id="expression-lesson" aria-label="Leçon d’origine"><option value="">Toutes les leçons</option>${available.map(id=>`<option value="${id}" ${state.lesson===id?'selected':''}>Leçon ${id.slice(1)}</option>`).join('')}</select><label><input type="checkbox" id="expression-favorites" ${state.favorites?'checked':''}> Mes favoris</label><button id="expression-reset" type="button">Effacer les filtres</button>`)}`}</div><p class="muted expression-help">Retrouve l’exemple et les explications dans « Contexte et nuance ». Clique sur l’anglais vert pour l’écouter.</p><div id="expression-results">${results()}</div>`;
+    return intro('Expressions',collections.methode.subtitle,'Comprendre · Échanger',false,'expressions')+`<div class="toolbar expressions-tools">${switcher(current)}${selected?`<a class="return-pill rp-expressions" data-page-return href="#expressions"><span class="rp-arrow" aria-hidden="true">←</span>Toutes les expressions</a>`:`<input id="expression-search" type="search" aria-label="Rechercher une expression" placeholder="Anglais, français, exemple ou nuance…" value="${esc(state.query)}">${fold('expressions',`<select id="expression-lesson" aria-label="Leçon d’origine"><option value="">Toutes les leçons</option><optgroup label="Par tranche">${RANGES.map(([a,b])=>`<option value="${a}-${b}" ${state.lesson===`${a}-${b}`?'selected':''}>Leçons ${a} à ${b}</option>`).join('')}</optgroup><optgroup label="Une seule leçon">${available.map(id=>`<option value="${id}" ${state.lesson===id?'selected':''}>Leçon ${id.slice(1)}</option>`).join('')}</optgroup></select><select id="expression-form" aria-label="Type d’expression"><option value="">Tous les types</option>${ExpressionClasses.types.map(([key,label])=>`<option value="${key}" ${state.form===key?'selected':''}>${esc(label)}</option>`).join('')}</select><label><input type="checkbox" id="expression-favorites" ${state.favorites?'checked':''}> Mes favoris</label><button id="expression-reset" type="button">Effacer les filtres</button><div id="expression-themes" class="expression-themes" role="group" aria-label="Thème">${themeChips()}</div>`)}`}</div><p class="muted expression-help">Retrouve l’exemple et les explications dans « Contexte et nuance ». Clique sur l’anglais vert pour l’écouter.</p><div id="expression-results">${results()}</div>`;
   }
-  function refresh(){const el=document.querySelector('#expression-results');if(el)el.innerHTML=results();}
+  function refresh(){
+    const el=document.querySelector('#expression-results');if(el)el.innerHTML=results();
+    const chips=document.querySelector('#expression-themes');if(!chips)return;
+    const focused=document.activeElement?.dataset?.expressionTheme;
+    chips.innerHTML=themeChips();
+    if(focused!==undefined)chips.querySelector(`[data-expression-theme="${focused}"]`)?.focus();
+  }
   const view=()=>collection()==='methode'?state:extraState[collection()];
   if(typeof document!=='undefined'){
     document.addEventListener('input',e=>{if(e.target.id==='expression-search'){view().query=e.target.value;refresh();}});
     document.addEventListener('change',e=>{
       if(e.target.id==='expression-lesson'){state.lesson=e.target.value;refresh();}
+      if(e.target.id==='expression-form'){state.form=e.target.value;refresh();}
       if(e.target.id==='expression-category'&&collection()!=='methode'){view().category=e.target.value;refresh();}
       if(e.target.id==='expression-favorites'){view().favorites=e.target.checked;refresh();}
     });
@@ -130,8 +152,9 @@ const ExpressionView=(()=>{
         document.querySelector('#expression-results .expression-grid')?.classList.toggle('expression-compact',compact());
         const button=document.querySelector('#expression-compact');button.setAttribute('aria-checked',String(compact()));button.querySelector('span').textContent=compact()?'ON':'OFF';
       }
-      {const a=e.target.closest('[data-expression-lesson]');if(a)Object.assign(state,{query:'',lesson:a.dataset.expressionLesson,favorites:false});}
-      if(e.target.closest('#expression-reset')){if(collection()!=='methode')Object.assign(view(),{query:'',category:'',favorites:false});else Object.assign(state,{query:'',lesson:'',favorites:false});document.querySelector('#main').innerHTML=render();document.querySelector('#expression-search').focus();}
+      {const chip=e.target.closest('[data-expression-theme]');if(chip){state.theme=state.theme===chip.dataset.expressionTheme?'':chip.dataset.expressionTheme;refresh();if(typeof updateFolds==='function')updateFolds();}}
+      {const a=e.target.closest('[data-expression-lesson]');if(a)Object.assign(state,EMPTY,{lesson:a.dataset.expressionLesson});}
+      if(e.target.closest('#expression-reset')){if(collection()!=='methode')Object.assign(view(),{query:'',category:'',favorites:false});else Object.assign(state,EMPTY);document.querySelector('#main').innerHTML=render();document.querySelector('#expression-search').focus();}
       const link=e.target.closest('[data-expression-source]');
       if(!window.ContextNavigation&&link&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){returnState={origin:location.hash,destination:link.getAttribute('href'),scroll:scrollY,open:[...document.querySelectorAll('.expression-context[open]')].map(d=>d.closest('article').id)};}
     });
@@ -150,5 +173,5 @@ const ExpressionView=(()=>{
   }
   // Encart des Leçons (6 décembre 2026) : nombre d'expressions de la méthode d'une leçon, et lien qui ouvre la liste filtrée.
   const lessonCount=id=>items().filter(r=>r.lesson===id).length;
-  return {hasExtras,lessonCount,captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);},render,refresh,afterRender,card,rows,familiarRows,quotidienRows,familiarRecords,quotidienRecords,validate};
+  return {hasExtras,lessonCount,captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);},render,refresh,afterRender,card,rows:()=>rows(),familiarRows,quotidienRows,familiarRecords,quotidienRecords,validate};
 })();
