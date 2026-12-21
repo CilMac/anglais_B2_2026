@@ -1,7 +1,7 @@
 'use strict';
 /* Précis de grammaire : un petit manuel progressif (precis_anglais.json), ouvert depuis la rubrique Grammaire.
    Adresse : #grammaire/precis/2 pour le chapitre 2. Sommaire à gauche, chapitre à droite.
-   Pensé pour ordinateur et tablette : l'entrée n'apparaît pas sur téléphone (precis.css). */
+   Sur téléphone tenu debout, le sommaire se replie derrière un bouton (21 décembre 2026, demande de CilMac). */
 const PrecisView=(()=>{
   let book=null;
   const opened=new Map(); // chapitre → sous-rubriques ouvertes, gardées tant que le carnet reste ouvert
@@ -33,7 +33,7 @@ const PrecisView=(()=>{
   // Les titres contiennent parfois de l'anglais : dans le sommaire et les liens, il reste muet.
   const label=t=>esc(String(t).replace(/\*~?/g,''));
   function contents(current){
-    return `<nav class="precis-contents" data-precis-nav aria-label="Sommaire du précis"><ol>${pages().map(c=>{
+    return `<button type="button" class="precis-toggle" aria-expanded="false" aria-controls="precis-contents">Sommaire</button><nav class="precis-contents" id="precis-contents" data-precis-nav aria-label="Sommaire du précis"><ol>${pages().map(c=>{
       if(!c.sections)return `<li class="precis-soon"><span>${c.n}. ${label(c.titre)}</span><small>à venir</small></li>`;
       const here=c===current;
       return `<li><a href="#grammaire/precis/${c.n}"${here?' aria-current="page"':''}>${numbered(c)}</a>${here?`<ul>${c.sections.map((s,i)=>`<li><button type="button" data-precis-section="precis-${esc(s.id)}">${mark(c,i)?mark(c,i)+' ':''}${label(s.titre)}</button></li>`).join('')}</ul>`:''}</li>`;
@@ -52,10 +52,14 @@ const PrecisView=(()=>{
         <footer><p>${esc(book.avertissement)}</p>${(c.sources||[]).map(s=>`<p><a class="grammar-external" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.organisme)} · ${esc(s.titre)}</a></p>`).join('')}</footer>
       </article></div></div>`;
   }
+  // Le bouton n'est visible que sur téléphone tenu debout (precis.css) ; ailleurs, le sommaire est toujours affiché.
+  const fold=open=>document.querySelector('.precis-toggle')?.setAttribute('aria-expanded',String(open));
   globalThis.document?.addEventListener('click',e=>{
+    const toggle=e.target.closest?.('.precis-toggle');if(toggle){fold(toggle.getAttribute('aria-expanded')!=='true');return;}
     const button=e.target.closest?.('[data-precis-section]');if(!button)return;
     const section=document.getElementById(button.dataset.precisSection);
     if(!section)return;
+    fold(false);
     section.open=true;section.scrollIntoView({block:'start'});section.querySelector('summary').focus({preventScroll:true});
   });
   // « toggle » ne remonte pas dans la page : on l'écoute à la descente.

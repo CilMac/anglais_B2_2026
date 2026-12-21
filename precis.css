@@ -42,6 +42,19 @@
 .precis-turn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:36px 0 0;padding:18px 0;max-width:none;border-top:1px solid var(--line);border-bottom:0;overflow:visible}.precis-turn a{color:#415f66;text-decoration:underline;text-underline-offset:3px}.precis-turn a:only-child:last-child{margin-left:auto}
 .precis-page footer{padding:0;margin:0;border:0;text-align:left;font-size:14px;color:var(--muted)}.precis-page footer p{margin:4px 0}
 @media(max-width:900px){.precis-layout{grid-template-columns:200px minmax(0,1fr);gap:18px}.precis-page{padding:20px}.precis-table{font-size:15px}.precis-table th,.precis-table td{padding:7px 6px}}
-/* Téléphone, debout ou couché : pas d'entrée dans la rubrique ; si l'adresse est ouverte quand même, tout s'empile. */
-@media(max-width:700px),(max-height:500px) and (pointer:coarse){.precis-link{display:none}}
-@media(max-width:700px){.precis-layout{grid-template-columns:minmax(0,1fr)}.precis-contents{position:static;max-height:none}.precis-page{padding:16px 14px}}
+/* Téléphone tenu debout (21 décembre 2026) : sommaire derrière un bouton ; tableaux aérés, qu'on fait glisser du doigt pour voir à droite (demande de CilMac).
+   En paysage, même présentation que sur tablette. */
+.precis-toggle{display:none}
+@media(max-width:700px){
+.precis-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+.precis-toggle{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:1px solid #c5d7e4;border-radius:12px;background:#dce8f1;color:#243e4c;font-size:16px;font-weight:600;text-align:left}
+.precis-toggle::after{content:'';width:9px;height:9px;margin-left:auto;border-right:2px solid #54707f;border-bottom:2px solid #54707f;transform:rotate(45deg) translateY(-2px)}
+.precis-toggle[aria-expanded=true]::after{transform:rotate(-135deg) translateY(-2px)}
+.precis-contents{position:static;max-height:none;font-size:16px}
+.precis-toggle[aria-expanded=false]+.precis-contents{display:none}
+.precis-contents a{padding:9px 10px}.precis-contents button{font-size:15px;padding:9px 10px}
+.precis-page{padding:16px 10px}.precis-page h1{font-size:28px}.precis-page h2{font-size:21px}
+.precis-acc>summary{padding:10px 12px}.precis-acc-body{padding:14px 10px}
+.precis-table{width:max-content;min-width:100%}.precis-table th,.precis-table td{min-width:84px;max-width:160px;padding:10px}
+.precis-table:not(:has(thead th:nth-child(3))){width:100%}.precis-table:not(:has(thead th:nth-child(3))) :is(th,td){max-width:none}
+}
