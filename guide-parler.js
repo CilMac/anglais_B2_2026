@@ -2,7 +2,7 @@
    Adresses : #guide/pub-restaurant, puis #guide/pub-restaurant/<repère> pour une phrase. */
 const GuideParler = (() => {
   let situations = [], points = [], themes = [], tables = [], tableSources = [], rows = new Map();
-  const lexicon = { direction: 'fr-en', letter: 'A', query: '' }, search = { query: '', shown: 40 };
+  const lexicon = { direction: 'fr-en', letter: 'A', query: '' }, search = { query: '', shown: 40, kind: 'tout' };
   const GRAMMAR = { id: 'grammaire', titre: 'Grammaire pour parler' }, WORDS = { id: 'vocabulaire', titre: 'Vocabulaire par thème' }, TABLES = { id: 'tableaux', titre: 'Tableaux' }, LEXICON = { id: 'lexique', titre: 'Lexique A–Z' };
   const KINDS = { e: 'L’essentiel', p: 'Les phrases à transformer', r: 'Ce qu’on peut te répondre', x: 'En cas de problème', d: 'Dialogue', m: 'Les mots utiles' };
 
@@ -32,6 +32,10 @@ const GuideParler = (() => {
   const note = r => r.note ? `<p class="gp-note">${inline(r.note)}</p>` : '';
   const line = (r, extra = '') => `<li class="gp-line" id="${esc(r.id)}"><div class="gp-text">${extra}<p class="english">${english(r.en)}</p>${french(r.fr)}${note(r)}</div>${favoriteButton(r.id)}</li>`;
   const section = (title, sub, body, id = '') => `<details class="gp-section"${id ? ` id="${id}"` : ''}><summary><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ''}</summary>${body}</details>`;
+  const onComputer = () => !globalThis.matchMedia?.('(pointer:coarse),(max-width:900px)').matches;
+  // Petit accordéon à l'intérieur d'une partie (22 décembre 2026) : ouvert sur ordinateur, replié sur iPhone et iPad.
+  const fold = (title, sub, body) => `<details class="gp-fold"${onComputer() ? ' open' : ''}><summary><h3>${title}</h3>${sub ? `<span>${sub}</span>` : ''}</summary><div class="gp-fold-body">${body}</div></details>`;
+  const count = (n, one, many) => `${n} ${n > 1 ? many : one}`;
   const listen = (key, label) => `<button type="button" class="speak gp-listen" data-gp-play="${key}">▶ ${label}</button>`;
 
   // Recherche dans tout le guide, depuis son accueil : chaque mot tapé doit commencer un mot de la phrase.
@@ -43,19 +47,30 @@ const GuideParler = (() => {
       .filter(x => x.ok).sort((a, b) => Number(b.exact) - Number(a.exact) || Number(b.r.type === 'mot') - Number(a.r.type === 'mot') || a.size - b.size).map(x => x.r);
   }
   const result = r => `<article class="guide-search-result gp">${favoriteButton(r.id)}<p class="english">${english(r.en)}</p>${french(r.fr)}<a href="#guide/${r.situation.id}/${r.id}">${esc(r.situation.titre)} → ${esc(r.kind)}</a></article>`;
+  // Accueil : une famille par accordéon (22 décembre 2026, demande de CilMac), ouvertes sur ordinateur, repliées sur iPhone et iPad.
+  // Ce qu'on ouvre ou replie est gardé tant que le carnet reste ouvert.
+  const familyChoice = new Map();
+  const familyOpen = titre => familyChoice.get(titre) ?? onComputer();
   function homeBody() {
     if (tokens(search.query).length) {
-      const list = matching(search.query);
-      return `<p class="muted" role="status">${list.length.toLocaleString('fr-FR')} ${list.length > 1 ? 'résultats' : 'résultat'}</p>${list.length ? `<div class="guide-search-list">${list.slice(0, search.shown).map(result).join('')}</div>${list.length > search.shown ? `<p><button type="button" data-gp-more>Afficher la suite (${list.length - search.shown})</button></p>` : ''}` : '<p class="empty">Aucun résultat. Essaie un autre mot, ou la loupe pour chercher dans tout le carnet.</p>'}`;
+      // Filtres (22 décembre 2026, demande de CilMac) ; les lignes des tableaux comptent avec les mots.
+      const all = matching(search.query), sorts = { tout: all, phrases: all.filter(r => r.type === 'phrase'), mots: all.filter(r => r.type !== 'phrase') }, list = sorts[search.kind];
+      const filters = all.length ? `<div class="guide-view-buttons gp-kinds" role="group" aria-label="Filtrer les résultats">${[['tout', 'Tout'], ['phrases', 'Phrases'], ['mots', 'Mots']].map(([k, l]) => `<button type="button" data-gp-kind="${k}" aria-pressed="${search.kind === k}">${l} <small>${sorts[k].length.toLocaleString('fr-FR')}</small></button>`).join('')}</div>` : '';
+      if (all.length && !list.length) return `${filters}<p class="empty" role="status">${search.kind === 'mots' ? 'Aucun mot trouvé, mais il y a des phrases.' : 'Aucune phrase trouvée, mais il y a des mots.'} Touche « Tout » pour tout voir.</p>`;
+      return `${filters}<p class="${all.length ? 'visually-hidden' : 'muted'}" role="status">${list.length.toLocaleString('fr-FR')} ${list.length > 1 ? 'résultats' : 'résultat'}</p>${list.length ? `<div class="guide-search-list">${list.slice(0, search.shown).map(result).join('')}</div>${list.length > search.shown ? `<p><button type="button" data-gp-more>Afficher la suite (${list.length - search.shown})</button></p>` : ''}` : '<p class="empty">Aucun résultat. Essaie un autre mot, ou la loupe pour chercher dans tout le carnet.</p>'}`;
     }
     const card = (href, titre, text) => `<a class="gp-card" href="#guide/${href}"><strong>${esc(titre)} →</strong><span>${esc(text)}</span></a>`;
-    return `<section class="gp-home"><h2>Situations</h2><div class="gp-cards">${situations.map(s => card(s.id, s.titre, s.description)).join('')}</div></section>
-      <section class="gp-home"><h2>Grammaire, mots et repères</h2><div class="gp-cards">
-      ${card(GRAMMAR.id, GRAMMAR.titre, `${points.length} points pour construire tes propres phrases, avec le piège à éviter pour chacun.`)}
-      ${card(WORDS.id, WORDS.titre, `${allWords().length.toLocaleString('fr-FR')} mots et expressions, rangés en ${themes.length} thèmes.`)}
-      ${card(TABLES.id, TABLES.titre, 'Nombres, heure, dates, prix, mesures, panneaux, épeler…')}
-      ${card(LEXICON.id, LEXICON.titre, 'Tous les mots du guide, du français à l’anglais ou l’inverse.')}</div></section>`;
+    const tools = [[GRAMMAR, `${points.length} points pour construire tes propres phrases, avec le piège à éviter pour chacun.`],
+      [WORDS, `${allWords().length.toLocaleString('fr-FR')} mots et expressions, rangés en ${themes.length} thèmes.`],
+      [TABLES, 'Nombres, heure, dates, prix, mesures, panneaux, épeler…'],
+      [LEXICON, 'Tous les mots du guide, du français à l’anglais ou l’inverse.']].map(([page, description]) => ({ ...page, description }));
+    const families = [...new Set(situations.map(s => s.famille))].map(f => [f, situations.filter(s => s.famille === f)]);
+    return [...families, ['Grammaire, mots et repères', tools]].map(([titre, pages]) => `<details class="gp-family" data-gp-family="${esc(titre)}"${familyOpen(titre) ? ' open' : ''}><summary><h2>${esc(titre)}</h2><span>${pages.map(p => esc(p.titre)).join(' · ')}</span></summary><div class="gp-cards">${pages.map(p => card(p.id, p.titre, p.description)).join('')}</div></details>`).join('');
   }
+  document.addEventListener('click', e => {
+    const family = e.target.closest('.gp-family>summary')?.parentElement;
+    if (family) familyChoice.set(family.dataset.gpFamily, !family.open);
+  });
   const home = () => `<div class="gp">${intro('Guide de conversation', '', '', false, 'guide')}
       <div class="toolbar"><label for="gp-search">Chercher dans le Guide</label><input id="gp-search" type="search" value="${esc(search.query)}" placeholder="Addition, booking, en retard…"></div>
       <div id="gp-home-results">${homeBody()}</div>
@@ -72,7 +87,7 @@ const GuideParler = (() => {
   function renderWords() {
     const body = themes.map(x => {
       const groups = [...x.situations.flatMap(id => find(id).mots), ...x.groupes], n = groups.reduce((a, g) => a + g.lignes.length, 0);
-      return section(esc(x.titre), `${n} mots`, `<div class="gp-words">${groups.map(g => `<section><h3>${esc(g.titre)}</h3><ul>${g.lignes.map(wordLine).join('')}</ul></section>`).join('')}</div>`, `gp-mots-${x.id}`);
+      return section(esc(x.titre), `${n} mots`, `<div class="gp-words">${groups.map(g => fold(esc(g.titre), count(g.lignes.length, 'mot', 'mots'), `<ul>${g.lignes.map(wordLine).join('')}</ul>`)).join('')}</div>`, `gp-mots-${x.id}`);
     }).join('');
     return frame(WORDS.titre, 'Mots et repères', 'Clique sur un mot anglais pour l’écouter. Pour chercher un mot précis, ouvre le <a href="#guide/lexique">lexique A–Z</a>.', body, ABOUT_WORDS);
   }
@@ -134,12 +149,12 @@ const GuideParler = (() => {
       <div class="intro guide-chapter-head"><h1>${esc(s.titre)}</h1><span class="guide-part-pill">${esc(s.famille)}</span></div>
       <p class="gp-lead">${esc(s.description)}</p>
       ${section('L’essentiel', `${s.essentiel.length} phrases à savoir par cœur`, listen('e', 'Tout écouter') + `<ul class="gp-list">${s.essentiel.map(r => line(r)).join('')}</ul>`)}
-      ${section('Les phrases à transformer', 'Garde le début, change la fin', `<div class="gp-patterns">${s.patrons.map(p => `<article class="gp-pattern"><h3><span lang="en-GB">${esc(p.modele)}</span> <small>${esc(p.fr)}</small></h3><p class="gp-note">${inline(p.usage)} <a href="#grammaire/${p.fiche}">Fiche ${p.fiche} →</a></p><ul class="gp-list">${p.exemples.map(r => line(r)).join('')}</ul></article>`).join('')}</div>`)}
-      ${section('Ce qu’on peut te répondre', 'Écoute d’abord, puis cherche ta réponse', `<ul class="gp-list">${s.reponses.map(r => `<li class="gp-exchange"><ul>${line(r, '<span class="gp-who">On te dit</span>')}${r.reponses.map(x => line(x, '<span class="gp-who gp-you">Tu réponds</span>')).join('')}</ul></li>`).join('')}</ul>`)}
+      ${section('Les phrases à transformer', 'Garde le début, change la fin', `<div class="gp-patterns">${s.patrons.map(p => `${fold(`<span lang="en-GB">${esc(p.modele)}</span>`, esc(p.fr), `<p class="gp-note">${inline(p.usage)} <a href="#grammaire/${p.fiche}">Fiche ${p.fiche} →</a></p><ul class="gp-list">${p.exemples.map(r => line(r)).join('')}</ul>`)}`).join('')}</div>`)}
+      ${section('Ce qu’on peut te répondre', 'Écoute d’abord, puis cherche ta réponse', `<ul class="gp-list">${s.reponses.map(r => `<li class="gp-exchange"><ul>${line(r, '<span class="gp-who">On te dit</span>')}</ul><details class="gp-answers"><summary>${count(r.reponses.length, 'réponse possible', 'réponses possibles')}</summary><ul>${r.reponses.map(x => line(x, '<span class="gp-who gp-you">Tu réponds</span>')).join('')}</ul></details></li>`).join('')}</ul>`)}
       ${section('En cas de problème', 'Rester poli et se faire comprendre', `<ul class="gp-list">${s.problemes.map(r => line(r)).join('')}</ul>`)}
-      ${section(s.dialogues.length > 1 ? 'Les dialogues' : 'Le dialogue', 'À écouter d’un bout à l’autre', s.dialogues.map((d, i) => `<article class="gp-dialogue"><h3>${esc(d.titre)}</h3>${listen(`d${i + 1}`, 'Écouter le dialogue')}<ul class="gp-list">${d.repliques.map(r => line(r, `<span class="gp-who${r.qui === 'Toi' ? ' gp-you' : ''}">${esc(r.qui)}</span>`)).join('')}</ul></article>`).join(''))}
+      ${section(s.dialogues.length > 1 ? 'Les dialogues' : 'Le dialogue', 'À écouter d’un bout à l’autre', s.dialogues.map((d, i) => fold(esc(d.titre), count(d.repliques.length, 'réplique', 'répliques'), `${listen(`d${i + 1}`, 'Écouter le dialogue')}<ul class="gp-list">${d.repliques.map(r => line(r, `<span class="gp-who${r.qui === 'Toi' ? ' gp-you' : ''}">${esc(r.qui)}</span>`)).join('')}</ul>`)).join(''))}
       ${section('Le bon ton et les usages', '', `<div class="gp-tone">${s.ton.map((t, i) => `<h3 id="gp-${s.id}-ton-${i + 1}">${esc(t.titre)}</h3><ul>${t.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>`).join('')}</div>`)}
-      ${section('Les mots utiles', `${s.mots.reduce((n, g) => n + g.lignes.length, 0)} mots et expressions`, `<div class="gp-words">${s.mots.map(g => `<section><h3>${esc(g.titre)}</h3><ul>${g.lignes.map(wordLine).join('')}</ul></section>`).join('')}</div>`)}
+      ${section('Les mots utiles', `${s.mots.reduce((n, g) => n + g.lignes.length, 0)} mots et expressions`, `<div class="gp-words">${s.mots.map(g => fold(esc(g.titre), count(g.lignes.length, 'mot', 'mots'), `<ul>${g.lignes.map(wordLine).join('')}</ul>`)).join('')}</div>`)}
       <details class="guide-about"><summary>Sources des informations pratiques</summary><p>Les phrases, dialogues et explications ont été écrits pour ce carnet, sans relecture par un enseignant. Les usages et les règles viennent de :</p><ul>${s.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul></details></div>`;
   }
 
@@ -148,7 +163,7 @@ const GuideParler = (() => {
     if (tab !== 'guide' || !has(id) || !detail) return;
     const el = document.getElementById(detail);
     if (!el) return;
-    el.closest('details')?.setAttribute('open', '');
+    for (let d = el.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;   // la partie, et le petit accordéon à l'intérieur
     if (el.matches('details')) { el.open = true; el.scrollIntoView({ block: 'start' }); return; }
     el.classList.add('gp-found');
     el.scrollIntoView({ block: 'center' });
@@ -175,12 +190,15 @@ const GuideParler = (() => {
   });
 
   document.addEventListener('click', e => {
+    const kind = e.target.closest('[data-gp-kind]')?.dataset.gpKind;
+    if (kind) { search.kind = kind; search.shown = 40; document.querySelector('#gp-home-results').innerHTML = homeBody(); document.querySelector(`[data-gp-kind="${kind}"]`)?.focus({ preventScroll: true }); return; }
     if (!e.target.closest('[data-gp-more]')) return;
     search.shown += 40; document.querySelector('#gp-home-results').innerHTML = homeBody();
   });
   document.addEventListener('input', e => {
     if (e.target.id !== 'gp-search') return;
     search.query = e.target.value; search.shown = 40;
+    if (!search.query.trim()) search.kind = 'tout';   // nouvelle recherche : sans filtre
     document.querySelector('#gp-home-results').innerHTML = homeBody();
   });
 
