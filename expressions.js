@@ -1,9 +1,9 @@
-/* Expressions : trois collections, comme le modèle italien ; seule « De la méthode » a un contenu anglais pour l’instant.
+/* Expressions : trois collections, comme le modèle italien.
    « De la méthode » : textes sources et identifiants de favoris inchangés (#expressions, #expressions/expr-001).
-   « Quotidien » : phrases de la vie de tous les jours, hors méthode (fichier à venir),
+   « Quotidien » : phrases de la vie de tous les jours, hors méthode (expressions_quotidien_en.json),
    adresses #expressions/quotidien et #expressions/quotidien/Q001, favoris « quo-Q001 ». Source Cambridge Dictionary
    quand la tournure y est décrite, sinon « construction courante ».
-   « Familières » : collection hors méthode (fichier à venir), vérifiée dans le Cambridge Dictionary,
+   « Familières » : collection hors méthode (expressions_familieres_en.json), vérifiée dans le Cambridge Dictionary,
    adresses #expressions/familier et #expressions/familier/F001, favoris « fam-F001 ». */
 const ExpressionView=(()=>{
   // Filtres repliables sur téléphone (app.js) ; sans app.js (tests), les filtres restent tels quels.

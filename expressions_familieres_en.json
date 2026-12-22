@@ -1,0 +1,1293 @@
+{
+ "schema_version": 3,
+ "title": "Expressions anglaises familières",
+ "description": "Tournures familières britanniques, hors méthode, avec registre et mises en garde.",
+ "entries": [
+  {
+   "id": "F001",
+   "en": "I'm knackered.",
+   "fr": "Je suis crevé(e).",
+   "category": "fatigue et flemme",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Après une longue journée ou un gros effort : « I’m too knackered to go out ».",
+   "note": "Se dit aussi d’un objet usé ou en panne.",
+   "caution": "À garder pour les proches. Ailleurs, dis « I’m exhausted » ou « I’m really tired ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : knackered",
+    "url": "https://dictionary.cambridge.org/dictionary/english/knackered"
+   }
+  },
+  {
+   "id": "F002",
+   "en": "I'm gutted.",
+   "fr": "Je suis dégoûté(e).",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Après une grosse déception : un examen raté, un match perdu, un voyage annulé.",
+   "note": "Plus fort que « disappointed ». Ne parle pas de dégoût au sens propre : pour ça, c’est « disgusted ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : gutted",
+    "url": "https://dictionary.cambridge.org/dictionary/english-french/gutted"
+   }
+  },
+  {
+   "id": "F003",
+   "en": "I'm chuffed to bits.",
+   "fr": "Je suis super content(e).",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour une bonne nouvelle, un cadeau, une réussite.",
+   "note": "« I’m chuffed » suffit ; « to bits » renforce. Très britannique : ailleurs, on risque de ne pas te comprendre.",
+   "verification": {
+    "titre": "Cambridge Dictionary : to bits",
+    "url": "https://dictionary.cambridge.org/dictionary/english/to-bits"
+   }
+  },
+  {
+   "id": "F004",
+   "en": "That's rubbish!",
+   "fr": "C’est nul ! / N’importe quoi !",
+   "category": "avis et goûts",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour juger mauvais un film, un repas, une excuse, ou contester ce qu’on vient d’entendre.",
+   "note": "Rubbish, c’est d’abord les ordures. « I’m rubbish at maths » : je suis nul en maths.",
+   "caution": "Lancé à quelqu’un, « That’s rubbish! » contredit sèchement.",
+   "verification": {
+    "titre": "Cambridge Dictionary : rubbish",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/rubbish"
+   }
+  },
+  {
+   "id": "F005",
+   "en": "Fair enough.",
+   "fr": "D’accord, je comprends.",
+   "category": "accord et invitations",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour accepter une raison ou une décision, même sans être tout à fait du même avis.",
+   "note": "Proche de « ça se tient » ou « c’est normal ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : fair enough",
+    "url": "https://dictionary.cambridge.org/dictionary/english/fair-enough"
+   }
+  },
+  {
+   "id": "F006",
+   "en": "You're having a laugh!",
+   "fr": "Tu plaisantes !",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Devant un prix ou une demande que tu trouves abusifs : « £500? You’re having a laugh! ».",
+   "note": "À ne pas confondre avec « have a laugh », bien s’amuser.",
+   "caution": "C’est une protestation : évite-la avec un inconnu si tu veux rester poli.",
+   "verification": {
+    "titre": "Cambridge Dictionary : you’re having a laugh",
+    "url": "https://dictionary.cambridge.org/dictionary/english/you-re-having-a-laugh"
+   }
+  },
+  {
+   "id": "F007",
+   "en": "It's doing my head in.",
+   "fr": "Ça me prend la tête.",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour un bruit, un problème ou une situation qui t’use : « This noise is doing my head in ».",
+   "note": "On peut changer la personne : « It’s doing her head in ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : do someone’s head in",
+    "url": "https://dictionary.cambridge.org/dictionary/english/do-head-in"
+   }
+  },
+  {
+   "id": "F008",
+   "en": "And Bob's your uncle!",
+   "fr": "Et le tour est joué !",
+   "category": "facile ou pas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "À la fin d’une explication, pour dire que c’est tout simple : « Press this button, and Bob’s your uncle! ».",
+   "note": "Aucun rapport avec un oncle Bob. La tournure est vieillotte : on la dit souvent avec le sourire.",
+   "verification": {
+    "titre": "Cambridge Dictionary : Bob’s your uncle",
+    "url": "https://dictionary.cambridge.org/dictionary/english/bob?q=bob-s-your-uncle"
+   }
+  },
+  {
+   "id": "F009",
+   "en": "Don't be daft!",
+   "fr": "Ne dis pas de bêtises !",
+   "category": "taquiner et se moquer",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour écarter gentiment une idée, par exemple si quelqu’un veut payer à ta place : « Don’t be daft, let me pay! ».",
+   "note": "Daft veut dire bête, un peu fou. Le ton est souvent affectueux.",
+   "verification": {
+    "titre": "Cambridge Dictionary : daft",
+    "url": "https://dictionary.cambridge.org/dictionary/english/daft"
+   }
+  },
+  {
+   "id": "F010",
+   "en": "I'm skint.",
+   "fr": "Je suis fauché(e).",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand on n’a plus d’argent, souvent pour un moment seulement : « I’m skint until Friday ».",
+   "note": "Mot britannique. « I’m broke » se comprend partout.",
+   "verification": {
+    "titre": "Cambridge Dictionary : skint",
+    "url": "https://dictionary.cambridge.org/dictionary/english/skint"
+   }
+  },
+  {
+   "id": "F011",
+   "en": "Blimey!",
+   "fr": "Ça alors !",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Devant quelque chose d’étonnant : « Blimey, what a lot of food! ».",
+   "note": "Exclamation britannique un peu vieillotte, sans grossièreté.",
+   "verification": {
+    "titre": "Cambridge Dictionary : blimey",
+    "url": "https://dictionary.cambridge.org/dictionary/english/blimey"
+   }
+  },
+  {
+   "id": "F012",
+   "en": "Bloody hell!",
+   "fr": "Bon sang ! / Merde alors !",
+   "category": "ras-le-bol et colère",
+   "register": "très familier",
+   "intensity": 3,
+   "usage": "Sous le coup de la colère ; on l’entend aussi sous le coup de la surprise.",
+   "note": "Bloody sert aussi à renforcer : « It’s bloody cold! ».",
+   "caution": "C’est un juron. Sache le reconnaître, mais évite-le avec des inconnus, au travail ou devant des enfants.",
+   "verification": {
+    "titre": "Cambridge Dictionary : bloody hell",
+    "url": "https://dictionary.cambridge.org/dictionary/english/bloody-hell"
+   }
+  },
+  {
+   "id": "F013",
+   "en": "Ta!",
+   "fr": "Merci !",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour un petit service : on te tend une tasse, on te tient la porte.",
+   "note": "Mot britannique. « Ta very much » existe aussi.",
+   "caution": "Trop léger pour un vrai remerciement : dis alors « Thank you very much ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : ta",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/ta"
+   }
+  },
+  {
+   "id": "F014",
+   "en": "All right, mate?",
+   "fr": "Salut, ça va ?",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "En croisant un ami ou une connaissance.",
+   "note": "C’est surtout un bonjour britannique. On répond « Not bad, thanks. You? », sans raconter sa vie. Mate, « mon vieux », se dit surtout entre hommes.",
+   "verification": {
+    "titre": "Cambridge Dictionary : all right",
+    "url": "https://dictionary.cambridge.org/dictionary/english/all-right"
+   }
+  },
+  {
+   "id": "F015",
+   "en": "I can't be bothered.",
+   "fr": "J’ai la flemme.",
+   "category": "fatigue et flemme",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand on n’a pas le courage de faire quelque chose : « I can’t be bothered to cook ».",
+   "note": "Surtout britannique. Suivi de to + verbe ou d’un verbe en -ing.",
+   "caution": "En réponse à une demande, cela paraît impoli.",
+   "verification": {
+    "titre": "Cambridge Dictionary : can’t be bothered",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/can-t-be-bothered"
+   }
+  },
+  {
+   "id": "F016",
+   "en": "What a nightmare!",
+   "fr": "Quel cauchemar !",
+   "category": "ras-le-bol et colère",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Pour des bouchons, des démarches, un voyage raté.",
+   "note": "S’emploie comme en français. « The traffic was a nightmare ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : nightmare",
+    "url": "https://dictionary.cambridge.org/dictionary/english/nightmare"
+   }
+  },
+  {
+   "id": "F017",
+   "en": "That's a bit much.",
+   "fr": "C’est un peu exagéré.",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Devant une demande ou une attitude peu raisonnable.",
+   "note": "A bit atténue seulement en apparence : c’est une vraie critique, à la britannique.",
+   "verification": {
+    "titre": "Cambridge Dictionary : be a bit much",
+    "url": "https://dictionary.cambridge.org/dictionary/english/be-a-bit-much"
+   }
+  },
+  {
+   "id": "F018",
+   "en": "It's a piece of cake.",
+   "fr": "C’est du gâteau.",
+   "category": "facile ou pas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une tâche très facile : « The exam was a piece of cake ».",
+   "note": "Même image qu’en français, mais avec « a piece of ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : a piece of cake",
+    "url": "https://dictionary.cambridge.org/dictionary/english/piece-of-cake"
+   }
+  },
+  {
+   "id": "F019",
+   "en": "I'm fed up.",
+   "fr": "J’en ai marre.",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand quelque chose dure depuis trop longtemps : « I’m fed up with this rain ».",
+   "note": "On précise avec with, puis un nom ou un verbe en -ing.",
+   "verification": {
+    "titre": "Cambridge Dictionary : fed up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/fed-up"
+   }
+  },
+  {
+   "id": "F020",
+   "en": "Give it a rest!",
+   "fr": "Arrête un peu !",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui répète toujours la même chose ou fait du bruit.",
+   "note": "Mot à mot, « donne-lui du repos ».",
+   "caution": "Le ton est agacé : à garder pour les proches.",
+   "verification": {
+    "titre": "Cambridge Dictionary : give it a rest",
+    "url": "https://dictionary.cambridge.org/dictionary/english/give-it-a-rest"
+   }
+  },
+  {
+   "id": "F021",
+   "en": "Get a move on!",
+   "fr": "Grouille-toi !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour presser quelqu’un : « Get a move on, or you’ll be late! ».",
+   "note": "Plus doux : « We’d better hurry ».",
+   "caution": "C’est un ordre : pas avec un inconnu.",
+   "verification": {
+    "titre": "Cambridge Dictionary : get a move on",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english-french/get-a-move-on"
+   }
+  },
+  {
+   "id": "F022",
+   "en": "I haven't got a clue.",
+   "fr": "Je n’en ai aucune idée.",
+   "category": "facile ou pas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand on ne sait pas du tout répondre.",
+   "note": "A clue est un indice. Variante : « I have no clue ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : not have a clue",
+    "url": "https://dictionary.cambridge.org/dictionary/english/not-have-a-clue"
+   }
+  },
+  {
+   "id": "F023",
+   "en": "It cost a bomb.",
+   "fr": "Ça a coûté une fortune.",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour un achat très cher.",
+   "note": "Tournure britannique. Cost ne change pas au passé.",
+   "verification": {
+    "titre": "Cambridge Dictionary : cost a bomb",
+    "url": "https://dictionary.cambridge.org/dictionary/english/bomb"
+   }
+  },
+  {
+   "id": "F024",
+   "en": "What a rip-off!",
+   "fr": "Quelle arnaque !",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand le prix est bien trop élevé pour ce que c’est.",
+   "note": "Le verbe existe aussi : « We got ripped off », on s’est fait avoir.",
+   "caution": "Dit devant le vendeur, c’est une accusation.",
+   "verification": {
+    "titre": "Cambridge Dictionary : rip-off",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/rip-off"
+   }
+  },
+  {
+   "id": "F025",
+   "en": "It's on me.",
+   "fr": "C’est moi qui paie.",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Au pub ou au restaurant : « Dinner’s on me ».",
+   "note": "« It’s on the house » : c’est la maison qui offre.",
+   "verification": {
+    "titre": "Cambridge Dictionary : on",
+    "url": "https://dictionary.cambridge.org/dictionary/english/on"
+   }
+  },
+  {
+   "id": "F026",
+   "en": "He's lost the plot.",
+   "fr": "Il a perdu la boule.",
+   "category": "taquiner et se moquer",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "De quelqu’un qui fait n’importe quoi ou ne comprend plus ce qui se passe.",
+   "note": "The plot est l’intrigue d’une histoire : il a perdu le fil.",
+   "caution": "Peut blesser : ne le dis pas d’une personne vraiment malade.",
+   "verification": {
+    "titre": "Cambridge Dictionary : lose the plot",
+    "url": "https://dictionary.cambridge.org/dictionary/english/lose-the-plot"
+   }
+  },
+  {
+   "id": "F027",
+   "en": "Are you winding me up?",
+   "fr": "Tu me fais marcher ?",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand tu soupçonnes une blague.",
+   "note": "Wind someone up veut dire faire marcher, mais aussi agacer : « It really winds me up ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : wind someone up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/wind-up"
+   }
+  },
+  {
+   "id": "F028",
+   "en": "You're having me on!",
+   "fr": "Tu me fais marcher !",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand une nouvelle paraît trop grosse pour être vraie.",
+   "note": "À distinguer de « You’re having a laugh! », qui proteste contre un abus.",
+   "verification": {
+    "titre": "Cambridge Dictionary : have someone on",
+    "url": "https://dictionary.cambridge.org/dictionary/english/have-on"
+   }
+  },
+  {
+   "id": "F029",
+   "en": "Chin up!",
+   "fr": "Courage !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "À quelqu’un qui traverse un moment difficile.",
+   "note": "Mot à mot, « menton en l’air » : garde la tête haute.",
+   "caution": "Trop léger après un deuil ou un drame.",
+   "verification": {
+    "titre": "Cambridge Dictionary : chin up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/chin-up"
+   }
+  },
+  {
+   "id": "F030",
+   "en": "Nice one!",
+   "fr": "Bien joué !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand quelqu’un a fait quelque chose de bien.",
+   "note": "Tournure britannique. Dite d’un ton plat, elle devient ironique.",
+   "verification": {
+    "titre": "Cambridge Dictionary : nice one",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/nice-one"
+   }
+  },
+  {
+   "id": "F031",
+   "en": "Good for you!",
+   "fr": "Tant mieux pour toi, bravo !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour saluer une réussite ou une bonne décision.",
+   "note": "La variante « Good on you! » est surtout australienne.",
+   "caution": "Le ton compte : dit sèchement, cela devient ironique.",
+   "verification": {
+    "titre": "Cambridge Dictionary : good for you",
+    "url": "https://dictionary.cambridge.org/dictionary/english/good-for"
+   }
+  },
+  {
+   "id": "F032",
+   "en": "Brilliant!",
+   "fr": "Génial !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une bonne nouvelle ou quelque chose qui t’a plu.",
+   "note": "Très courant au Royaume-Uni ; rien à voir ici avec l’intelligence.",
+   "verification": {
+    "titre": "Cambridge Dictionary : brilliant",
+    "url": "https://dictionary.cambridge.org/dictionary/english/brilliant"
+   }
+  },
+  {
+   "id": "F033",
+   "en": "It's not my cup of tea.",
+   "fr": "Ce n’est pas mon truc.",
+   "category": "avis et goûts",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour dire poliment qu’on n’aime pas : « Ballet isn’t really my cup of tea ».",
+   "note": "S’emploie surtout à la forme négative.",
+   "verification": {
+    "titre": "Cambridge Dictionary : not be someone’s cup of tea",
+    "url": "https://dictionary.cambridge.org/dictionary/english/not-be-cup-of-tea"
+   }
+  },
+  {
+   "id": "F034",
+   "en": "Are you up for it?",
+   "fr": "Ça te tente ?",
+   "category": "accord et invitations",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Après avoir proposé une activité : « We’re going swimming. Are you up for it? ».",
+   "note": "Réponse possible : « Yes, I’m up for that! ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : up for something",
+    "url": "https://dictionary.cambridge.org/dictionary/english/up-for"
+   }
+  },
+  {
+   "id": "F035",
+   "en": "Count me in!",
+   "fr": "J’en suis !",
+   "category": "accord et invitations",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour accepter de participer.",
+   "note": "Le contraire : « Count me out ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : count someone in",
+    "url": "https://dictionary.cambridge.org/dictionary/english/count-in"
+   }
+  },
+  {
+   "id": "F036",
+   "en": "I could murder a curry.",
+   "fr": "Je me ferais bien un curry.",
+   "category": "manger et boire",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand on a une grosse envie de manger ou de boire quelque chose : « I could murder a cup of tea ».",
+   "note": "Tournure britannique : on « tuerait » pour l’avoir.",
+   "verification": {
+    "titre": "Cambridge Dictionary : could murder",
+    "url": "https://dictionary.cambridge.org/dictionary/english/could-murder"
+   }
+  },
+  {
+   "id": "F037",
+   "en": "Mind your own business!",
+   "fr": "Occupe-toi de tes affaires !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 3,
+   "usage": "Pour couper court à une question indiscrète.",
+   "note": "Plus poli : « I’d rather not say ».",
+   "caution": "Impoli, sauf entre proches et sur le ton de la plaisanterie.",
+   "verification": {
+    "titre": "Cambridge Dictionary : mind your own business",
+    "url": "https://dictionary.cambridge.org/dictionary/english/mind-own-business"
+   }
+  },
+  {
+   "id": "F038",
+   "en": "Shut up!",
+   "fr": "Ferme-la !",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 3,
+   "usage": "Pour faire taire quelqu’un, sous le coup de l’agacement.",
+   "note": "Entre amis, peut aussi vouloir dire « Tu rigoles ! » devant une nouvelle étonnante.",
+   "caution": "Impoli. Pour demander le silence : « Could you be quiet, please? ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : shut up",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/shut-up"
+   }
+  },
+  {
+   "id": "F039",
+   "en": "Gosh!",
+   "fr": "Oh là là !",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour marquer l’étonnement : « Gosh, is that the time? ».",
+   "note": "Exclamation un peu vieillotte, sans grossièreté.",
+   "verification": {
+    "titre": "Cambridge Dictionary : gosh",
+    "url": "https://dictionary.cambridge.org/dictionary/english/gosh"
+   }
+  },
+  {
+   "id": "F040",
+   "en": "Touch wood.",
+   "fr": "Je touche du bois.",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Après avoir dit que tout va bien : « I’ve never been ill, touch wood ».",
+   "note": "Les Américains disent « knock on wood ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : touch wood",
+    "url": "https://dictionary.cambridge.org/dictionary/english/touch-wood"
+   }
+  },
+  {
+   "id": "F041",
+   "en": "It's all gone pear-shaped.",
+   "fr": "Tout est parti de travers.",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand un projet tourne mal.",
+   "note": "Tournure britannique : mot à mot, « en forme de poire ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : go pear-shaped",
+    "url": "https://dictionary.cambridge.org/dictionary/english/go-pear-shaped"
+   }
+  },
+  {
+   "id": "F042",
+   "en": "I'm over the moon.",
+   "fr": "Je suis aux anges.",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour une très grande joie : « I’m over the moon about my new job ».",
+   "note": "Mot à mot, « au-dessus de la lune ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : be over the moon",
+    "url": "https://dictionary.cambridge.org/dictionary/english/be-over-the-moon"
+   }
+  },
+  {
+   "id": "F043",
+   "en": "Keep your hair on!",
+   "fr": "Du calme !",
+   "category": "taquiner et se moquer",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui s’énerve pour peu de chose.",
+   "note": "Tournure britannique. Aucun rapport avec les cheveux de la personne.",
+   "caution": "Peut énerver davantage : à garder pour les proches.",
+   "verification": {
+    "titre": "Cambridge Dictionary : keep your hair on",
+    "url": "https://dictionary.cambridge.org/dictionary/english/keep-hair-on"
+   }
+  },
+  {
+   "id": "F044",
+   "en": "Pull the other one!",
+   "fr": "À d’autres !",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand tu ne crois pas du tout ce qu’on te raconte.",
+   "note": "La suite complète est « it’s got bells on ». L’image vient de « pull someone’s leg ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : pull the other one",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/pull-the-other-leg-one-it-s-got-bells-on"
+   }
+  },
+  {
+   "id": "F045",
+   "en": "Are you pulling my leg?",
+   "fr": "Tu te moques de moi ?",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand tu soupçonnes une plaisanterie.",
+   "note": "Mot à mot, « tu me tires la jambe ? ». C’est une blague, pas une vraie tromperie.",
+   "verification": {
+    "titre": "Cambridge Dictionary : pull someone’s leg",
+    "url": "https://dictionary.cambridge.org/dictionary/english/pull-leg"
+   }
+  },
+  {
+   "id": "F046",
+   "en": "I'm up to my eyes in work.",
+   "fr": "Je suis débordé(e) de travail.",
+   "category": "fatigue et flemme",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Quand tu as beaucoup trop à faire.",
+   "note": "L’image va jusqu’aux yeux ; le français dit « jusqu’au cou ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : be up to your eyes in something",
+    "url": "https://dictionary.cambridge.org/dictionary/english/be-up-to-eyes-in"
+   }
+  },
+  {
+   "id": "F047",
+   "en": "It's driving me up the wall.",
+   "fr": "Ça me rend fou / folle.",
+   "category": "ras-le-bol et colère",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Pour un bruit ou une habitude insupportable.",
+   "note": "Mot à mot, « ça me fait grimper au mur ». On peut dire « He’s driving me up the wall ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : drive someone up the wall",
+    "url": "https://dictionary.cambridge.org/dictionary/english/drive-up-the-wall"
+   }
+  },
+  {
+   "id": "F048",
+   "en": "I've had enough!",
+   "fr": "J’en ai assez !",
+   "category": "ras-le-bol et colère",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Quand tu veux que quelque chose s’arrête : « I’ve had enough. I’m going home ».",
+   "note": "On précise avec of : « I’ve had enough of this noise ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : have had enough",
+    "url": "https://dictionary.cambridge.org/dictionary/english/have-had-enough"
+   }
+  },
+  {
+   "id": "F049",
+   "en": "Right, I'm off.",
+   "fr": "Bon, j’y vais.",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour annoncer ton départ : « Right, I’m off. See you tomorrow! ».",
+   "note": "Right sert ici à conclure, comme « bon » en français.",
+   "verification": {
+    "titre": "Cambridge Dictionary : off",
+    "url": "https://dictionary.cambridge.org/dictionary/english/off"
+   }
+  },
+  {
+   "id": "F050",
+   "en": "Long time no see!",
+   "fr": "Ça fait un bail !",
+   "category": "saluer et remercier",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En retrouvant quelqu’un que tu n’as pas vu depuis longtemps.",
+   "note": "Phrase figée, volontairement sans grammaire.",
+   "verification": {
+    "titre": "Cambridge Dictionary : long time no see",
+    "url": "https://dictionary.cambridge.org/dictionary/english/long-time-no-see"
+   }
+  },
+  {
+   "id": "F051",
+   "en": "Don't be cheeky!",
+   "fr": "Ne sois pas insolent(e) !",
+   "category": "taquiner et se moquer",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À un enfant qui répond, ou à un ami qui te taquine.",
+   "note": "Cheeky mêle insolence et humour. « Cheeky! » tout seul se dit avec le sourire.",
+   "verification": {
+    "titre": "Cambridge Dictionary : cheeky",
+    "url": "https://dictionary.cambridge.org/dictionary/english/cheeky"
+   }
+  },
+  {
+   "id": "F052",
+   "en": "It's a doddle.",
+   "fr": "C’est simple comme bonjour.",
+   "category": "facile ou pas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une tâche très facile : « The exam was a doddle ».",
+   "note": "Mot britannique, de même sens que « a piece of cake ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : doddle",
+    "url": "https://dictionary.cambridge.org/dictionary/english/doddle"
+   }
+  },
+  {
+   "id": "F053",
+   "en": "Easy-peasy!",
+   "fr": "Fastoche !",
+   "category": "facile ou pas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour dire que c’est très facile, d’un ton enfantin.",
+   "note": "Mot britannique d’enfant, que les adultes reprennent pour plaisanter.",
+   "verification": {
+    "titre": "Cambridge Dictionary : easy-peasy",
+    "url": "https://dictionary.cambridge.org/dictionary/english/easy-peasy"
+   }
+  },
+  {
+   "id": "F054",
+   "en": "It's sod's law.",
+   "fr": "C’est la loi de l’emmerdement maximum.",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand le pire arrive au plus mauvais moment.",
+   "note": "Version britannique de « Murphy’s law », la loi de Murphy.",
+   "caution": "Sod est un mot grossier, et le dictionnaire signale l’expression comme choquante. Version sans risque : « Murphy’s law ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : Sod’s law",
+    "url": "https://dictionary.cambridge.org/dictionary/english/sod-s-law"
+   }
+  },
+  {
+   "id": "F055",
+   "en": "I'm gobsmacked.",
+   "fr": "J’en reste baba.",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand tu es si surpris que tu ne sais plus quoi dire.",
+   "note": "Mot britannique. Gob désigne familièrement la bouche.",
+   "verification": {
+    "titre": "Cambridge Dictionary : gobsmacked",
+    "url": "https://dictionary.cambridge.org/dictionary/english/gobsmacked"
+   }
+  },
+  {
+   "id": "F056",
+   "en": "For goodness' sake!",
+   "fr": "Bon sang !",
+   "category": "ras-le-bol et colère",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Quand quelque chose t’agace ou n’avance pas : « For goodness’ sake, hurry up! ».",
+   "note": "Goodness évite de dire God : c’est la version polie de « For God’s sake ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : for goodness’ sake",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/for-goodness-sake"
+   }
+  },
+  {
+   "id": "F057",
+   "en": "You're a star!",
+   "fr": "Tu es un amour !",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour remercier quelqu’un qui t’a bien aidé : « Thanks for helping. You’re a star! ».",
+   "note": "Rien à voir avec la célébrité.",
+   "verification": {
+    "titre": "Cambridge Dictionary : you’re a star",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/you-re-a-star"
+   }
+  },
+  {
+   "id": "F058",
+   "en": "No worries!",
+   "fr": "Pas de souci !",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "En réponse à un merci ou à une excuse.",
+   "note": "Plus détendu que « You’re welcome » ou « That’s all right ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : no worries",
+    "url": "https://dictionary.cambridge.org/dictionary/english/no-worries"
+   }
+  },
+  {
+   "id": "F059",
+   "en": "Fingers crossed!",
+   "fr": "Croisons les doigts !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Avant un examen, un résultat, un pique-nique : « Fingers crossed it doesn’t rain! ».",
+   "note": "Version courte de « Keep your fingers crossed ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : keep your fingers crossed",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/keep-your-fingers-crossed"
+   }
+  },
+  {
+   "id": "F060",
+   "en": "It looks a bit dodgy.",
+   "fr": "Ça m’a l’air louche.",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une affaire, un site, une chaise bancale ou un plat douteux.",
+   "note": "Dodgy, très britannique, va de malhonnête à peu fiable.",
+   "verification": {
+    "titre": "Cambridge Dictionary : dodgy",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/dodgy"
+   }
+  },
+  {
+   "id": "F061",
+   "en": "I've got a few bits and bobs to do.",
+   "fr": "J’ai deux ou trois bricoles à faire.",
+   "category": "entre amis",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour des petites tâches ou des petits achats sans importance.",
+   "note": "Tournure britannique ; « bits and pieces » a le même sens.",
+   "verification": {
+    "titre": "Cambridge Dictionary : bits and bobs",
+    "url": "https://dictionary.cambridge.org/dictionary/english/bits-and-bobs"
+   }
+  },
+  {
+   "id": "F062",
+   "en": "Suit yourself!",
+   "fr": "Comme tu voudras !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui refuse ta proposition.",
+   "note": "Vexé ou amusé selon le ton. Rien à voir avec « Help yourself », sers-toi.",
+   "caution": "Souvent un peu sec. Plus aimable : « It’s up to you ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : suit yourself",
+    "url": "https://dictionary.cambridge.org/dictionary/english/suit-yourself"
+   }
+  },
+  {
+   "id": "F063",
+   "en": "Get a grip!",
+   "fr": "Ressaisis-toi !",
+   "category": "encourager et féliciter",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui panique ou se laisse aller.",
+   "note": "Version longue : « Get a grip on yourself ».",
+   "caution": "Brusque : quelqu’un de vraiment mal a besoin d’autre chose.",
+   "verification": {
+    "titre": "Cambridge Dictionary : get a grip",
+    "url": "https://dictionary.cambridge.org/dictionary/english/get-a-grip-on"
+   }
+  },
+  {
+   "id": "F064",
+   "en": "We had a good natter.",
+   "fr": "On a bien papoté.",
+   "category": "entre amis",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Après un long moment à parler de tout et de rien.",
+   "note": "Mot britannique, qui est aussi un verbe : « They were nattering for hours ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : natter",
+    "url": "https://dictionary.cambridge.org/dictionary/english/natter"
+   }
+  },
+  {
+   "id": "F065",
+   "en": "I'm easy.",
+   "fr": "Ça m’est égal, choisis.",
+   "category": "accord et invitations",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand on te laisse choisir : « Indian or Chinese? » « I’m easy ».",
+   "note": "Ne veut pas dire « je suis facile » dans ce contexte.",
+   "caution": "Hors d’une réponse à un choix, la phrase peut avoir un sous-entendu sexuel. En cas de doute : « I don’t mind ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : I’m easy",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/i-m-easy"
+   }
+  },
+  {
+   "id": "F066",
+   "en": "I'm shattered.",
+   "fr": "Je suis épuisé(e).",
+   "category": "fatigue et flemme",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Après une très grosse journée.",
+   "note": "Britannique dans ce sens. À la lettre, shattered veut dire brisé en mille morceaux.",
+   "verification": {
+    "titre": "Cambridge Dictionary : shattered",
+    "url": "https://dictionary.cambridge.org/dictionary/english/shattered"
+   }
+  },
+  {
+   "id": "F067",
+   "en": "It's not rocket science.",
+   "fr": "Ce n’est pas sorcier.",
+   "category": "facile ou pas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour dire que c’est facile à comprendre.",
+   "note": "Mot à mot, « ce n’est pas de la science des fusées ».",
+   "caution": "Dit à quelqu’un qui peine, cela paraît moqueur.",
+   "verification": {
+    "titre": "Cambridge Dictionary : it’s not rocket science",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/it-s-not-rocket-science"
+   }
+  },
+  {
+   "id": "F068",
+   "en": "That's daylight robbery!",
+   "fr": "C’est du vol !",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Devant un prix scandaleux : « £6 for an orange juice? ».",
+   "note": "Mot à mot, « du vol en plein jour ». Tournure britannique.",
+   "verification": {
+    "titre": "Cambridge Dictionary : daylight robbery",
+    "url": "https://dictionary.cambridge.org/dictionary/english/daylight-robbery"
+   }
+  },
+  {
+   "id": "F069",
+   "en": "He's so full of himself.",
+   "fr": "Il se la raconte.",
+   "category": "taquiner et se moquer",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "De quelqu’un qui se croit très important.",
+   "note": "On change la personne : « She’s full of herself ».",
+   "caution": "C’est une critique : à ne pas dire devant la personne.",
+   "verification": {
+    "titre": "Cambridge Dictionary : be full of yourself",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/be-full-of"
+   }
+  },
+  {
+   "id": "F070",
+   "en": "I've got butterflies in my stomach.",
+   "fr": "J’ai le trac.",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Avant un examen, un discours ou un rendez-vous.",
+   "note": "Mot à mot, « des papillons dans l’estomac ». Il s’agit surtout de nervosité, pas forcément d’amour.",
+   "verification": {
+    "titre": "Cambridge Dictionary : have butterflies in your stomach",
+    "url": "https://dictionary.cambridge.org/dictionary/english/have-butterflies-in-stomach"
+   }
+  },
+  {
+   "id": "F071",
+   "en": "It gives me the creeps.",
+   "fr": "Ça me donne la chair de poule.",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour un lieu, un film ou une personne qui met mal à l’aise.",
+   "note": "On peut dire « He gives me the creeps ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : give someone the creeps",
+    "url": "https://dictionary.cambridge.org/dictionary/english/creep"
+   }
+  },
+  {
+   "id": "F072",
+   "en": "She's got the hump.",
+   "fr": "Elle fait la tête.",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "De quelqu’un qui est vexé.",
+   "note": "Tournure britannique. A hump est une bosse.",
+   "verification": {
+    "titre": "Cambridge Dictionary : get the hump",
+    "url": "https://dictionary.cambridge.org/dictionary/english/get-the-hump"
+   }
+  },
+  {
+   "id": "F073",
+   "en": "Stop moaning!",
+   "fr": "Arrête de râler !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui se plaint sans cesse.",
+   "note": "Moan veut dire râler, ou gémir. Surtout britannique dans le sens de râler.",
+   "caution": "Agacé : à garder pour les proches.",
+   "verification": {
+    "titre": "Cambridge Dictionary : moan",
+    "url": "https://dictionary.cambridge.org/dictionary/english/moan"
+   }
+  },
+  {
+   "id": "F074",
+   "en": "I'm stuffed.",
+   "fr": "Je n’en peux plus, j’ai trop mangé.",
+   "category": "manger et boire",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À la fin d’un gros repas.",
+   "note": "Plus familier que « I’m full ». Stuffed veut dire farci.",
+   "caution": "À éviter à une table un peu chic : « I’m full, thank you » suffit.",
+   "verification": {
+    "titre": "Cambridge Dictionary : stuffed",
+    "url": "https://dictionary.cambridge.org/dictionary/english/stuffed"
+   }
+  },
+  {
+   "id": "F075",
+   "en": "Give me a shout.",
+   "fr": "Fais-moi signe.",
+   "category": "entre amis",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour demander qu’on te prévienne : « Give me a shout when you’re ready ».",
+   "note": "Personne n’a besoin de crier : un message suffit.",
+   "verification": {
+    "titre": "Cambridge Dictionary : give someone a shout",
+    "url": "https://dictionary.cambridge.org/dictionary/english/give-a-shout"
+   }
+  },
+  {
+   "id": "F076",
+   "en": "Cheerio!",
+   "fr": "Salut, à la prochaine !",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "En partant.",
+   "note": "Britannique et un peu vieillot. Ne pas confondre avec « Cheers! ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : cheerio",
+    "url": "https://dictionary.cambridge.org/dictionary/english/cheerio"
+   }
+  },
+  {
+   "id": "F077",
+   "en": "Let's play it by ear.",
+   "fr": "On verra sur le moment.",
+   "category": "entre amis",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on préfère ne rien fixer à l’avance.",
+   "note": "L’image vient de la musique : jouer à l’oreille, sans partition.",
+   "verification": {
+    "titre": "Cambridge Dictionary : play it by ear",
+    "url": "https://dictionary.cambridge.org/dictionary/english/play-it-by-ear"
+   }
+  },
+  {
+   "id": "F078",
+   "en": "I really fancy him.",
+   "fr": "Il me plaît vraiment.",
+   "category": "joie et émotions",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour avouer une attirance.",
+   "note": "Britannique. Avec une chose, sens innocent : « I fancy a coffee ».",
+   "caution": "Il s’agit d’attirance physique : ne l’emploie pas pour dire que tu apprécies quelqu’un.",
+   "verification": {
+    "titre": "Cambridge Dictionary : fancy",
+    "url": "https://dictionary.cambridge.org/dictionary/english/fancy"
+   }
+  },
+  {
+   "id": "F079",
+   "en": "It's a bit naff.",
+   "fr": "C’est un peu ringard.",
+   "category": "avis et goûts",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour un vêtement, un décor ou une chanson de mauvais goût.",
+   "note": "Mot britannique.",
+   "caution": "Vexant si tu parles d’une chose que la personne aime.",
+   "verification": {
+    "titre": "Cambridge Dictionary : naff",
+    "url": "https://dictionary.cambridge.org/dictionary/english/naff"
+   }
+  },
+  {
+   "id": "F080",
+   "en": "Stop faffing about!",
+   "fr": "Arrête de perdre du temps !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "À quelqu’un qui s’occupe de tout sauf de l’essentiel.",
+   "note": "Tournure britannique. On dit aussi « faffing around ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : faff about",
+    "url": "https://dictionary.cambridge.org/dictionary/english/faff-about-around"
+   }
+  },
+  {
+   "id": "F081",
+   "en": "What a faff!",
+   "fr": "Quelle galère !",
+   "category": "ras-le-bol et colère",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une tâche pénible et compliquée pour rien.",
+   "note": "Britannique. Le nom va avec le verbe « faff about ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : faff",
+    "url": "https://dictionary.cambridge.org/dictionary/english/faff"
+   }
+  },
+  {
+   "id": "F082",
+   "en": "I'm having second thoughts.",
+   "fr": "J’hésite, finalement.",
+   "category": "surprise et doute",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand tu commences à douter d’une décision.",
+   "note": "Pour annoncer un changement d’avis : « On second thoughts, I’ll have tea ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : second thought",
+    "url": "https://dictionary.cambridge.org/dictionary/english/second-thought"
+   }
+  },
+  {
+   "id": "F083",
+   "en": "Hard luck!",
+   "fr": "Pas de chance !",
+   "category": "encourager et féliciter",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour consoler après un petit échec : « We lost again. » « Oh, hard luck! ».",
+   "note": "Tournure britannique. « Bad luck! » a le même sens.",
+   "verification": {
+    "titre": "Cambridge Dictionary : hard luck",
+    "url": "https://dictionary.cambridge.org/dictionary/english/hard-luck"
+   }
+  },
+  {
+   "id": "F084",
+   "en": "That's your hard luck!",
+   "fr": "Tant pis pour toi !",
+   "category": "protester et presser",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand tu trouves que la personne l’a bien cherché.",
+   "note": "Un seul mot, your, et la compassion de « Hard luck! » disparaît.",
+   "caution": "Sans pitié : ne le confonds pas avec « Hard luck! ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : that’s your hard luck",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/that-s-hard-luck"
+   }
+  },
+  {
+   "id": "F085",
+   "en": "What on earth is going on?",
+   "fr": "Mais qu’est-ce qui se passe ?",
+   "category": "surprise et doute",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Devant du bruit, du désordre ou une scène étonnante.",
+   "note": "On earth renforce la question. On peut dire « Why on earth…? » ou « Where on earth…? ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : what on earth",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/what-on-earth"
+   }
+  },
+  {
+   "id": "F086",
+   "en": "It was a good laugh.",
+   "fr": "On s’est bien marrés.",
+   "category": "entre amis",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour raconter une bonne soirée.",
+   "note": "Se dit aussi d’une personne drôle : « She’s a good laugh ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : laugh",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/laugh"
+   }
+  },
+  {
+   "id": "F087",
+   "en": "It was just for a laugh.",
+   "fr": "C’était juste pour rire.",
+   "category": "taquiner et se moquer",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour expliquer une blague ou une bêtise.",
+   "note": "Mot à mot, « juste pour un rire ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : for a laugh",
+    "url": "https://dictionary.cambridge.org/dictionary/english/laugh"
+   }
+  },
+  {
+   "id": "F088",
+   "en": "It's my round.",
+   "fr": "C’est ma tournée.",
+   "category": "manger et boire",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au pub, quand c’est à toi de payer à boire à tout le groupe.",
+   "note": "Chacun paie sa tournée à tour de rôle : oublier la sienne est mal vu.",
+   "verification": {
+    "titre": "Cambridge Dictionary : round",
+    "url": "https://dictionary.cambridge.org/dictionary/english/round"
+   }
+  },
+  {
+   "id": "F089",
+   "en": "I've got a hangover.",
+   "fr": "J’ai la gueule de bois.",
+   "category": "manger et boire",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le lendemain d’une soirée trop arrosée.",
+   "note": "L’adjectif : « I’m hungover ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : hangover",
+    "url": "https://dictionary.cambridge.org/dictionary/english/hangover"
+   }
+  },
+  {
+   "id": "F090",
+   "en": "I owe you one.",
+   "fr": "Je te revaudrai ça.",
+   "category": "saluer et remercier",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour remercier quelqu’un qui t’a rendu service.",
+   "note": "One désigne ici un service en retour.",
+   "verification": {
+    "titre": "Cambridge Dictionary : I owe you one",
+    "url": "https://dictionary.cambridge.org/dictionary/english/i-owe-one"
+   }
+  }
+ ]
+}

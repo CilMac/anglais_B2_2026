@@ -1,0 +1,1171 @@
+{
+ "schema_version": 3,
+ "title": "Expressions anglaises du quotidien",
+ "description": "Petites phrases de tous les jours, hors méthode, en anglais britannique.",
+ "entries": [
+  {
+   "id": "Q001",
+   "en": "Put the kettle on.",
+   "fr": "Mets l’eau à chauffer.",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour lancer un thé ou un café. « I’ll put the kettle on » revient à dire « je vais faire du thé ».",
+   "note": "The kettle, c’est la bouilloire. Tournure surtout britannique.",
+   "verification": {
+    "titre": "Cambridge Dictionary : put the kettle on",
+    "url": "https://dictionary.cambridge.org/dictionary/english/kettle"
+   }
+  },
+  {
+   "id": "Q002",
+   "en": "Do you fancy a cup of tea?",
+   "fr": "Ça te dit, un thé ?",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour proposer quelque chose à boire, à manger ou à faire : « Do you fancy a walk? ».",
+   "note": "Fancy, au sens d’avoir envie, est britannique. Attention : « fancy someone », c’est être attiré par quelqu’un.",
+   "verification": {
+    "titre": "Cambridge Dictionary : fancy",
+    "url": "https://dictionary.cambridge.org/dictionary/english/fancy"
+   }
+  },
+  {
+   "id": "Q003",
+   "en": "What's for tea?",
+   "fr": "Qu’est-ce qu’on mange ce soir ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À la maison, pour connaître le menu du soir.",
+   "note": "Pour une partie des Britanniques, tea désigne le repas du soir. Les autres disent « What’s for dinner? ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : tea",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/tea"
+   }
+  },
+  {
+   "id": "Q004",
+   "en": "Dinner's ready!",
+   "fr": "À table !",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour appeler tout le monde quand le repas est prêt.",
+   "note": "Mot à mot, « le dîner est prêt » : l’anglais annonce le repas, le français appelle à table.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q005",
+   "en": "Can you put the bins out?",
+   "fr": "Tu peux sortir les poubelles ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "La veille ou le matin du ramassage.",
+   "note": "Bin est le mot britannique pour la poubelle ; les Américains disent « trash can ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q006",
+   "en": "I'm just popping out.",
+   "fr": "Je sors deux minutes.",
+   "category": "sortie",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une courte absence : « I’m just popping out to the shops ».",
+   "note": "Pop ajoute l’idée d’un aller-retour rapide. On dit aussi « pop in », passer voir quelqu’un en vitesse.",
+   "verification": {
+    "titre": "Cambridge Dictionary : pop",
+    "url": "https://dictionary.cambridge.org/dictionary/english/pop"
+   }
+  },
+  {
+   "id": "Q007",
+   "en": "We've run out of milk.",
+   "fr": "On n’a plus de lait.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand il ne reste plus rien : « We’ve run out of bread ».",
+   "note": "L’anglais emploie le present perfect : le lait est fini, et ça compte maintenant.",
+   "verification": {
+    "titre": "Cambridge Dictionary : run out",
+    "url": "https://dictionary.cambridge.org/dictionary/english/run-out"
+   }
+  },
+  {
+   "id": "Q008",
+   "en": "I'm running late.",
+   "fr": "Je suis en retard.",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour prévenir avant d’arriver : « Sorry, I’m running late. I’ll be there in ten minutes ».",
+   "note": "Tu es encore en route ou pas parti. Une fois sur place, dis plutôt « Sorry I’m late ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : run",
+    "url": "https://dictionary.cambridge.org/dictionary/english/run"
+   }
+  },
+  {
+   "id": "Q009",
+   "en": "It's bucketing down.",
+   "fr": "Il pleut à verse.",
+   "category": "météo",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Quand il pleut très fort.",
+   "note": "A bucket est un seau : il pleut des seaux. Tournure britannique. Forme neutre : « It’s pouring ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : bucket down",
+    "url": "https://dictionary.cambridge.org/dictionary/english/bucket-down"
+   }
+  },
+  {
+   "id": "Q010",
+   "en": "Mind your head!",
+   "fr": "Attention à la tête !",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Devant une porte basse ou une poutre.",
+   "note": "Mind veut dire ici « fais attention à ». Même tournure dans le métro de Londres : « Mind the gap ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : mind",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/mind"
+   }
+  },
+  {
+   "id": "Q011",
+   "en": "Can I ring you back?",
+   "fr": "Je peux te rappeler ?",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on t’appelle au mauvais moment : « I’m a bit busy. Can I ring you back? ».",
+   "note": "Ring, pour téléphoner, est britannique. « Call you back » se comprend partout.",
+   "verification": {
+    "titre": "Cambridge Dictionary : ring back",
+    "url": "https://dictionary.cambridge.org/dictionary/english/ring-back"
+   }
+  },
+  {
+   "id": "Q012",
+   "en": "Text me when you get home.",
+   "fr": "Envoie-moi un message quand tu arrives chez toi.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au moment de se quitter, pour être rassuré.",
+   "note": "Après when, l’anglais garde le présent, même pour parler du futur : jamais « when you will get home ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q013",
+   "en": "Wakey-wakey!",
+   "fr": "Debout là-dedans !",
+   "category": "matin",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour réveiller quelqu’un sur le ton de la plaisanterie.",
+   "note": "Souvent suivi de « rise and shine! ». À réserver à la famille et aux amis.",
+   "verification": {
+    "titre": "Cambridge Dictionary : wakey-wakey",
+    "url": "https://dictionary.cambridge.org/dictionary/english/wakey-wakey"
+   }
+  },
+  {
+   "id": "Q014",
+   "en": "I overslept.",
+   "fr": "Je ne me suis pas réveillé(e) à temps.",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour expliquer un retard : « Sorry I’m late, I overslept ».",
+   "note": "À ne pas confondre avec « I had a lie-in », une grasse matinée voulue.",
+   "verification": {
+    "titre": "Cambridge Dictionary : oversleep",
+    "url": "https://dictionary.cambridge.org/dictionary/english/oversleep"
+   }
+  },
+  {
+   "id": "Q015",
+   "en": "I'm not a morning person.",
+   "fr": "Je ne suis pas du matin.",
+   "category": "matin",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand il ne faut pas trop te parler avant le café.",
+   "note": "Mot à mot, « une personne du matin ». L’inverse : « I’m a night owl ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : morning person",
+    "url": "https://dictionary.cambridge.org/dictionary/english/morning-person"
+   }
+  },
+  {
+   "id": "Q016",
+   "en": "Did you sleep well?",
+   "fr": "Tu as bien dormi ?",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au petit déjeuner, à un proche ou à un invité.",
+   "note": "L’anglais emploie ici le prétérit : la nuit est finie.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q017",
+   "en": "Can you give me a hand?",
+   "fr": "Tu peux me donner un coup de main ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour demander de l’aide, surtout pour une tâche pratique : « Can you give me a hand with this table? ».",
+   "note": "Avec with, on précise la chose ; on peut aussi dire « give me a hand clearing up ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : give someone a hand",
+    "url": "https://dictionary.cambridge.org/dictionary/english/give-a-hand"
+   }
+  },
+  {
+   "id": "Q018",
+   "en": "The dishwasher's packed up.",
+   "fr": "Le lave-vaisselle est tombé en panne.",
+   "category": "maison",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand un appareil s’arrête de marcher : « My phone’s packed up ».",
+   "note": "Tournure britannique. Forme neutre : « The dishwasher has broken down ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : pack up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/pack-up"
+   }
+  },
+  {
+   "id": "Q019",
+   "en": "Don't forget to lock up.",
+   "fr": "N’oublie pas de tout fermer à clé.",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À la dernière personne qui quitte la maison ou le bureau.",
+   "note": "Up ajoute l’idée de tout fermer, portes et fenêtres.",
+   "verification": {
+    "titre": "Cambridge Dictionary : lock up",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/lock-sth-up"
+   }
+  },
+  {
+   "id": "Q020",
+   "en": "I'll do the hoovering.",
+   "fr": "Je vais passer l’aspirateur.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour se répartir le ménage.",
+   "note": "Hoover est une marque devenue un mot courant au Royaume-Uni. Les Américains disent « vacuuming ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : hoovering",
+    "url": "https://dictionary.cambridge.org/dictionary/english/hoovering"
+   }
+  },
+  {
+   "id": "Q021",
+   "en": "Can you hang the washing out?",
+   "fr": "Tu peux étendre le linge ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand la machine est finie et qu’il fait beau.",
+   "note": "The washing, c’est la lessive ; the washing-up, c’est la vaisselle.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q022",
+   "en": "Who left the light on?",
+   "fr": "Qui a laissé la lumière allumée ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le grand classique des parents.",
+   "note": "Leave something on : laisser allumé. Le contraire : « turn the light off ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q023",
+   "en": "Tuck in!",
+   "fr": "Allez-y, mangez !",
+   "category": "repas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "L’hôte invite tout le monde à commencer.",
+   "note": "Tournure britannique et chaleureuse. L’anglais n’a pas d’équivalent exact de « bon appétit ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : tuck in",
+    "url": "https://dictionary.cambridge.org/dictionary/english/tuck-in-tuck-into"
+   }
+  },
+  {
+   "id": "Q024",
+   "en": "Would you like seconds?",
+   "fr": "Tu en reprends ?",
+   "category": "repas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour proposer de resservir un plat.",
+   "note": "Seconds, toujours au pluriel ici, désigne une deuxième portion.",
+   "verification": {
+    "titre": "Cambridge Dictionary : seconds",
+    "url": "https://dictionary.cambridge.org/dictionary/english/seconds"
+   }
+  },
+  {
+   "id": "Q025",
+   "en": "I'm full, thanks.",
+   "fr": "Je n’ai plus faim, merci.",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour refuser d’être resservi.",
+   "note": "Full veut dire plein. Pour adoucir : « It was delicious, but I’m full ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : full",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/full"
+   }
+  },
+  {
+   "id": "Q026",
+   "en": "Shall we get a takeaway?",
+   "fr": "On prend un plat à emporter ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand personne n’a envie de cuisiner.",
+   "note": "Takeaway est britannique et désigne le plat ou le restaurant. Les Américains disent « takeout ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : takeaway",
+    "url": "https://dictionary.cambridge.org/dictionary/english/takeaway"
+   }
+  },
+  {
+   "id": "Q027",
+   "en": "I'm just nipping to the shops.",
+   "fr": "Je fais un saut au magasin.",
+   "category": "courses",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour une course rapide : « Can you nip to the shop for me? ».",
+   "note": "Nip, très britannique, s’emploie comme pop : on y va et on revient vite.",
+   "verification": {
+    "titre": "Cambridge Dictionary : nip",
+    "url": "https://dictionary.cambridge.org/dictionary/english/nip"
+   }
+  },
+  {
+   "id": "Q028",
+   "en": "Is this on offer?",
+   "fr": "C’est en promotion ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au magasin, devant un article.",
+   "note": "Ne veut pas dire « offert » : gratuit se dit « free ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : on offer",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/offer"
+   }
+  },
+  {
+   "id": "Q029",
+   "en": "Do you need anything from the shops?",
+   "fr": "Tu as besoin de quelque chose au magasin ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de partir faire des courses.",
+   "note": "The shops, au pluriel, désigne les commerces du coin en général.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q030",
+   "en": "I'll pick you up at six.",
+   "fr": "Je passe te prendre à six heures.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour aller chercher quelqu’un, souvent en voiture.",
+   "note": "Le pronom se place au milieu : « pick you up », jamais « pick up you ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : pick up",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/pick-up"
+   }
+  },
+  {
+   "id": "Q031",
+   "en": "Can you drop me off at the station?",
+   "fr": "Tu peux me déposer à la gare ?",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour demander qu’on te dépose en chemin.",
+   "note": "C’est le contraire de « pick me up », venir me chercher.",
+   "verification": {
+    "titre": "Cambridge Dictionary : drop off",
+    "url": "https://dictionary.cambridge.org/dictionary/english/drop"
+   }
+  },
+  {
+   "id": "Q032",
+   "en": "Something's come up.",
+   "fr": "J’ai un empêchement.",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour annuler ou reporter sans entrer dans les détails : « Sorry, something’s come up ».",
+   "note": "Mot à mot, « quelque chose est survenu ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : come up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/come-up"
+   }
+  },
+  {
+   "id": "Q033",
+   "en": "There's no rush.",
+   "fr": "Il n’y a pas d’urgence.",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour mettre quelqu’un à l’aise : « Take your time, there’s no rush ».",
+   "note": "On dit aussi « There’s no hurry ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : rush",
+    "url": "https://dictionary.cambridge.org/dictionary/english/rush"
+   }
+  },
+  {
+   "id": "Q034",
+   "en": "What time shall we meet?",
+   "fr": "On se retrouve à quelle heure ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour fixer un rendez-vous.",
+   "note": "Shall we sert à proposer ou à décider ensemble.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q035",
+   "en": "Have you got your keys?",
+   "fr": "Tu as tes clés ?",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Sur le pas de la porte.",
+   "note": "« Have you got » est très courant au Royaume-Uni ; « Do you have your keys? » se dit aussi.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q036",
+   "en": "I'm home!",
+   "fr": "Je suis rentré(e) !",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En passant la porte.",
+   "note": "Pas de at ici. Le français dit aussi « c’est moi ! ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q037",
+   "en": "It's freezing in here!",
+   "fr": "On gèle ici !",
+   "category": "météo",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Dans une pièce mal chauffée. Dehors : « It’s freezing! ».",
+   "note": "Exagération courante : il ne gèle pas forcément.",
+   "verification": {
+    "titre": "Cambridge Dictionary : freezing",
+    "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/freezing?q=freezing_1"
+   }
+  },
+  {
+   "id": "Q038",
+   "en": "It's brightening up.",
+   "fr": "Ça se dégage.",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand le ciel s’éclaircit après la pluie.",
+   "note": "Bright veut dire lumineux. Se dit aussi de quelqu’un qui retrouve le sourire.",
+   "verification": {
+    "titre": "Cambridge Dictionary : brighten up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/brighten-up"
+   }
+  },
+  {
+   "id": "Q039",
+   "en": "What's on telly tonight?",
+   "fr": "Il y a quoi à la télé ce soir ?",
+   "category": "détente",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour choisir le programme de la soirée.",
+   "note": "Telly est le mot familier britannique pour television.",
+   "verification": {
+    "titre": "Cambridge Dictionary : telly",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/telly"
+   }
+  },
+  {
+   "id": "Q040",
+   "en": "I'm having an early night.",
+   "fr": "Je me couche tôt ce soir.",
+   "category": "soir",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour annoncer qu’on va au lit plus tôt que d’habitude.",
+   "note": "Le contraire : « a late night ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : early night",
+    "url": "https://dictionary.cambridge.org/dictionary/english/early"
+   }
+  },
+  {
+   "id": "Q041",
+   "en": "I'm having a lie-in tomorrow.",
+   "fr": "Demain, je fais la grasse matinée.",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "La veille d’un jour de repos.",
+   "note": "Lie-in est britannique ; les Américains disent « sleep in ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : lie-in",
+    "url": "https://dictionary.cambridge.org/dictionary/english/lie-in"
+   }
+  },
+  {
+   "id": "Q042",
+   "en": "Put your feet up.",
+   "fr": "Repose-toi un peu.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À quelqu’un qui a bien travaillé : « Sit down and put your feet up ».",
+   "note": "Mot à mot, « mets les pieds en l’air », mais il suffit de se détendre.",
+   "verification": {
+    "titre": "Cambridge Dictionary : put your feet up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/put-your-feet-up"
+   }
+  },
+  {
+   "id": "Q043",
+   "en": "Say when.",
+   "fr": "Dis-moi stop.",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En servant à boire ou à manger à quelqu’un.",
+   "note": "On répond « When! » ou, plus simplement, « That’s fine, thanks ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : say when",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/say-when"
+   }
+  },
+  {
+   "id": "Q044",
+   "en": "The kettle's just boiled.",
+   "fr": "L’eau vient de bouillir.",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour inviter quelqu’un à prendre un thé.",
+   "note": "En anglais, c’est la bouilloire qui bout, pas l’eau. Just indique que c’est tout récent.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q045",
+   "en": "Same again, please.",
+   "fr": "La même chose, s’il vous plaît.",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au pub, pour recommander la même boisson.",
+   "note": "Phrase raccourcie, normale au comptoir. En posant la question : « Same again? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q046",
+   "en": "Keep the change.",
+   "fr": "Gardez la monnaie.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En payant en espèces, dans un taxi par exemple.",
+   "note": "The change, c’est la monnaie qu’on te rend.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q047",
+   "en": "Can I pay by card?",
+   "fr": "Je peux payer par carte ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au magasin, au pub ou au restaurant.",
+   "note": "On dit « by card », mais « in cash » pour les espèces.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q048",
+   "en": "Are you in the queue?",
+   "fr": "Vous faites la queue ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de te placer dans une file. Doubler est très mal vu au Royaume-Uni.",
+   "note": "Queue est britannique ; les Américains disent « Are you in line? ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : queue",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/queue"
+   }
+  },
+  {
+   "id": "Q049",
+   "en": "Sorry to bother you.",
+   "fr": "Désolé(e) de vous déranger.",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour aborder quelqu’un poliment : « Sorry to bother you, but is this seat free? ».",
+   "note": "On enchaîne en général avec but.",
+   "verification": {
+    "titre": "Cambridge Dictionary : sorry to bother you",
+    "url": "https://dictionary.cambridge.org/dictionary/english/sorry-to-bother-you"
+   }
+  },
+  {
+   "id": "Q050",
+   "en": "Where's the loo?",
+   "fr": "Où sont les toilettes ?",
+   "category": "interaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Chez des amis ou au pub.",
+   "note": "Mot britannique. Plus neutre : « Where’s the toilet? ». Les Américains disent « bathroom » ou « restroom ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : loo",
+    "url": "https://dictionary.cambridge.org/dictionary/english/loo"
+   }
+  },
+  {
+   "id": "Q051",
+   "en": "Budge up!",
+   "fr": "Pousse-toi un peu !",
+   "category": "interaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour avoir une place sur le canapé ou sur un banc.",
+   "note": "Tournure britannique. Avec un inconnu : « Could you move up a bit, please? ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : budge up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/budge-up"
+   }
+  },
+  {
+   "id": "Q052",
+   "en": "Can you turn it down?",
+   "fr": "Tu peux baisser le son ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand la musique ou la télé est trop forte.",
+   "note": "Le contraire : « turn it up ». Le pronom it se place au milieu.",
+   "verification": {
+    "titre": "Cambridge Dictionary : turn down",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english-french/turn-down"
+   }
+  },
+  {
+   "id": "Q053",
+   "en": "I can't find my glasses.",
+   "fr": "Je ne trouve pas mes lunettes.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Vérifie d’abord sur ton front.",
+   "note": "Glasses est toujours au pluriel : « Where are they? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q054",
+   "en": "Take your shoes off.",
+   "fr": "Enlève tes chaussures.",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En entrant dans la maison.",
+   "note": "Avec un invité, plus poli : « Would you mind taking your shoes off? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q055",
+   "en": "My battery's flat.",
+   "fr": "Je n’ai plus de batterie.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour un téléphone ou une voiture.",
+   "note": "Flat, dans ce sens, est britannique ; les Américains disent « dead ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : flat",
+    "url": "https://dictionary.cambridge.org/dictionary/english/flat"
+   }
+  },
+  {
+   "id": "Q056",
+   "en": "You're breaking up.",
+   "fr": "Ça coupe, je t’entends mal.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand la communication est mauvaise.",
+   "note": "Le même verbe veut aussi dire se séparer, pour un couple : le contexte suffit.",
+   "verification": {
+    "titre": "Cambridge Dictionary : break up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/break-up"
+   }
+  },
+  {
+   "id": "Q057",
+   "en": "I've got a puncture.",
+   "fr": "J’ai crevé.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour un vélo ou une voiture.",
+   "note": "Surtout britannique ; les Américains disent « I’ve got a flat (tire) ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : puncture",
+    "url": "https://dictionary.cambridge.org/dictionary/learner-english/puncture"
+   }
+  },
+  {
+   "id": "Q058",
+   "en": "We're nearly there.",
+   "fr": "On est presque arrivés.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Sur la route, en réponse à « Are we nearly there yet? », la question des enfants.",
+   "note": "S’emploie aussi pour un travail presque terminé.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q059",
+   "en": "The train's been cancelled.",
+   "fr": "Le train est annulé.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À la gare, pour prévenir quelqu’un.",
+   "note": "« ’s been » est ici « has been ». En retard : « It’s been delayed ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q060",
+   "en": "Wrap up warm!",
+   "fr": "Couvre-toi bien !",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de sortir dans le froid.",
+   "note": "On dit aussi « Wrap up well ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : wrap up",
+    "url": "https://dictionary.cambridge.org/dictionary/english/wrap-up"
+   }
+  },
+  {
+   "id": "Q061",
+   "en": "It's a bit nippy.",
+   "fr": "Il fait frisquet.",
+   "category": "météo",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand l’air est frais : « It’s a bit nippy this morning ».",
+   "note": "Moins fort que « It’s freezing ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : nippy",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/nippy"
+   }
+  },
+  {
+   "id": "Q062",
+   "en": "It's boiling in here!",
+   "fr": "On étouffe ici !",
+   "category": "météo",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Dans une pièce surchauffée. Dehors : « It’s boiling today! ».",
+   "note": "Mot à mot, « ça bout ». Le contraire : « It’s freezing in here! ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : boiling",
+    "url": "https://dictionary.cambridge.org/dictionary/essential-american-english/boiling"
+   }
+  },
+  {
+   "id": "Q063",
+   "en": "Let's call it a day.",
+   "fr": "On s’arrête là pour aujourd’hui.",
+   "category": "organisation",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quand on a assez travaillé.",
+   "note": "S’emploie surtout pour un travail, ou pour une activité qu’on arrête.",
+   "verification": {
+    "titre": "Cambridge Dictionary : call it a day",
+    "url": "https://dictionary.cambridge.org/dictionary/english/call-it-a-day"
+   }
+  },
+  {
+   "id": "Q064",
+   "en": "Night-night!",
+   "fr": "Bonne nuit !",
+   "category": "soir",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Surtout aux enfants, ou tendrement entre proches.",
+   "note": "Forme neutre : « Good night ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : night-night",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/night-night"
+   }
+  },
+  {
+   "id": "Q065",
+   "en": "Sweet dreams!",
+   "fr": "Fais de beaux rêves !",
+   "category": "soir",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au moment du coucher, après « Good night ».",
+   "note": "Mot à mot, « doux rêves ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q066",
+   "en": "How do you take your tea?",
+   "fr": "Tu prends ton thé comment ?",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En préparant le thé d’un invité.",
+   "note": "Réponses possibles : « Milk, no sugar, please » ou « Just as it is ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q067",
+   "en": "I'm gasping for a cuppa.",
+   "fr": "Je meurs d’envie d’une tasse de thé.",
+   "category": "boisson",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Après une longue marche ou une journée sans pause.",
+   "note": "A cuppa est une tasse de thé. « I’m gasping » tout seul veut dire « je meurs de soif ». Tournures britanniques.",
+   "verification": {
+    "titre": "Cambridge Dictionary : be gasping for something",
+    "url": "https://dictionary.cambridge.org/dictionary/english/be-gasping-for"
+   }
+  },
+  {
+   "id": "Q068",
+   "en": "Is there any left?",
+   "fr": "Il en reste ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour savoir s’il reste du gâteau, du café, du pain.",
+   "note": "Left vient de leave : ce qui est laissé. Au pluriel : « Are there any left? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q069",
+   "en": "It smells lovely!",
+   "fr": "Ça sent bon !",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En entrant dans la cuisine.",
+   "note": "Après smell, on met un adjectif. Lovely est très courant au Royaume-Uni.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q070",
+   "en": "Shut the door, there's a draught.",
+   "fr": "Ferme la porte, il y a un courant d’air.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand l’air froid passe.",
+   "note": "Draught se prononce comme « draft », qui est l’orthographe américaine.",
+   "verification": {
+    "titre": "Cambridge Dictionary : draught",
+    "url": "https://dictionary.cambridge.org/dictionary/english/draught"
+   }
+  },
+  {
+   "id": "Q071",
+   "en": "The tap's dripping.",
+   "fr": "Le robinet goutte.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour signaler une petite fuite.",
+   "note": "Tap est britannique ; les Américains disent plutôt « faucet ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q072",
+   "en": "I've got some ironing to do.",
+   "fr": "J’ai du repassage à faire.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour parler des tâches qui attendent.",
+   "note": "L’outil est « the iron », la tâche « the ironing ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q073",
+   "en": "Where's the remote?",
+   "fr": "Où est la télécommande ?",
+   "category": "détente",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "La question du soir, devant la télé.",
+   "note": "Forme courte de « remote control ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : remote control",
+    "url": "https://dictionary.cambridge.org/dictionary/english/remote-control"
+   }
+  },
+  {
+   "id": "Q074",
+   "en": "Speak to you soon.",
+   "fr": "À bientôt au téléphone.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour terminer un appel ou un message.",
+   "note": "Raccourci de « I’ll speak to you soon ». Pour se revoir en personne : « See you soon ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q075",
+   "en": "I'll be back in ten minutes.",
+   "fr": "Je reviens dans dix minutes.",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En quittant la maison ou le bureau un instant.",
+   "note": "In indique ici le délai : dans dix minutes, pas pendant dix minutes.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q076",
+   "en": "Are you free on Saturday?",
+   "fr": "Tu es libre samedi ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de proposer quelque chose.",
+   "note": "On met on devant un jour. Free veut aussi dire gratuit : le contexte suffit.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q077",
+   "en": "I must dash.",
+   "fr": "Il faut que je file.",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour partir vite, sans vexer : « Sorry, I must dash! ».",
+   "note": "Tournure britannique. Dash, c’est se précipiter.",
+   "verification": {
+    "titre": "Cambridge Dictionary : dash",
+    "url": "https://dictionary.cambridge.org/dictionary/english/dash"
+   }
+  },
+  {
+   "id": "Q078",
+   "en": "Have a safe journey!",
+   "fr": "Bon voyage !",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À quelqu’un qui prend la route ou le train.",
+   "note": "Journey est le trajet ; « Have a good trip! » parle de tout le voyage.",
+   "verification": {
+    "titre": "Cambridge Dictionary : journey",
+    "url": "https://dictionary.cambridge.org/dictionary/english/journey"
+   }
+  },
+  {
+   "id": "Q079",
+   "en": "Is anyone sitting here?",
+   "fr": "La place est libre ?",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Dans le train, au café ou au pub, avant de t’asseoir.",
+   "note": "Attention à la réponse : « No » veut dire que la place est libre.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q080",
+   "en": "After you.",
+   "fr": "Après vous.",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour laisser passer quelqu’un devant toi, ou le laisser se servir.",
+   "note": "Simple et toujours poli.",
+   "verification": {
+    "titre": "Cambridge Dictionary : after you",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/after-you"
+   }
+  },
+  {
+   "id": "Q081",
+   "en": "It's drizzling.",
+   "fr": "Il bruine.",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand il tombe une pluie très fine.",
+   "note": "The drizzle est la bruine. Plus fort : « It’s raining », puis « It’s pouring ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : drizzle",
+    "url": "https://dictionary.cambridge.org/dictionary/english/drizzle"
+   }
+  },
+  {
+   "id": "Q082",
+   "en": "Take an umbrella, just in case.",
+   "fr": "Prends un parapluie, au cas où.",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de sortir sous un ciel incertain.",
+   "note": "« Just in case » s’emploie seul, en fin de phrase, comme « au cas où ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : just in case",
+    "url": "https://dictionary.cambridge.org/dictionary/english/just-in-case"
+   }
+  },
+  {
+   "id": "Q083",
+   "en": "Get well soon!",
+   "fr": "Remets-toi vite !",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À une personne malade, de vive voix ou sur une carte.",
+   "note": "Well veut dire ici en bonne santé.",
+   "verification": {
+    "titre": "Cambridge Dictionary : get well",
+    "url": "https://dictionary.cambridge.org/dictionary/english/well"
+   }
+  },
+  {
+   "id": "Q084",
+   "en": "I've caught a cold.",
+   "fr": "J’ai attrapé un rhume.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour expliquer que tu te reposes ou que tu éternues.",
+   "note": "Le cold est ici le rhume. « I’m cold » veut dire « j’ai froid ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : catch a cold",
+    "url": "https://dictionary.cambridge.org/dictionary/english/catch-a-cold"
+   }
+  },
+  {
+   "id": "Q085",
+   "en": "I'm going to have a nap.",
+   "fr": "Je vais faire une petite sieste.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Après le déjeuner, par exemple.",
+   "note": "On dit « have a nap » ou « take a nap ».",
+   "verification": {
+    "titre": "Cambridge Dictionary : nap",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/nap"
+   }
+  },
+  {
+   "id": "Q086",
+   "en": "How was your day?",
+   "fr": "Tu as passé une bonne journée ?",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand quelqu’un rentre le soir.",
+   "note": "Réponse courante : « Not bad, thanks. How was yours? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q087",
+   "en": "Did you have a nice weekend?",
+   "fr": "Tu as passé un bon week-end ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le lundi matin, au travail.",
+   "note": "On répond en deux mots et on retourne la question : « Yes, thanks. Did you? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q088",
+   "en": "I'm just looking, thanks.",
+   "fr": "Je regarde seulement, merci.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au magasin, quand un vendeur propose son aide.",
+   "note": "Just veut dire ici seulement. Le thanks évite de paraître sec.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q089",
+   "en": "We've missed the bus.",
+   "fr": "On a raté le bus.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En arrivant trop tard à l’arrêt.",
+   "note": "Miss veut dire ici rater. « I miss you » : tu me manques.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q090",
+   "en": "I'm stuck in traffic.",
+   "fr": "Je suis coincé(e) dans les bouchons.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour prévenir que tu seras en retard. Passager seulement, si tu écris un message !",
+   "note": "Traffic ne se met pas au pluriel.",
+   "verification": {
+    "titre": "Cambridge Dictionary : stuck",
+    "url": "https://dictionary.cambridge.org/dictionary/english/stuck"
+   }
+  }
+ ]
+}
