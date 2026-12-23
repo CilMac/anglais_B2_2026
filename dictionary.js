@@ -87,6 +87,8 @@ const DictionaryView = (() => {
     }
   });
   document.addEventListener('click',e=>{
+    // Venir d'une leçon : une ancienne recherche ne doit pas masquer ses mots. Le retour, lui, retrouve la recherche d'avant.
+    if(e.target.closest('[data-lesson-dictionary]')&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey)Object.assign(state,{query:'',category:'',favorites:false,page:1});
     if(e.target.closest('#dictionary-compact')){
       settings.dictionaryCompact=!settings.dictionaryCompact;save();
       document.querySelector('#vocab-results').classList.toggle('dictionary-compact',settings.dictionaryCompact);

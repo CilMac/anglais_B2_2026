@@ -22,7 +22,7 @@ const PrecisView=(()=>{
     tableau:b=>`<div class="precis-scroll"><table class="precis-table"><caption>${rich(b.legende)}</caption><thead><tr>${b.colonnes.map((c,i)=>`<th scope="col"${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</th>`).join('')}</tr></thead><tbody>${b.lignes.map(l=>`<tr>${l.map((c,i)=>i?`<td${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</td>`:`<th scope="row"${b.roles?.[i]?` class="role-${esc(b.roles[i])}"`:''}>${rich(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`,
     comprendre:b=>`<h3>À comprendre</h3><ul>${b.points.map(p=>`<li>${rich(p)}</li>`).join('')}</ul>`,
     exemples:b=>`<h3>Dans les leçons</h3><ul class="precis-examples">${b.phrases.map(example).join('')}</ul>`,
-    renvoi:b=>`<p class="precis-see" data-precis-nav>${b.chapitres.length>1?'Voir les chapitres':'Voir le chapitre'} ${b.chapitres.map(n=>`<a href="#grammaire/precis/${n}">${n}</a>`).join(', ')}</p>`,
+    renvoi:b=>`<p class="precis-see">${b.chapitres.length>1?'Voir les chapitres':'Voir le chapitre'} ${b.chapitres.map(n=>`<a href="#grammaire/precis/${n}">${n}</a>`).join(', ')}</p>`,
     retenir:b=>`<div class="precis-keep"><h3>À retenir</h3><p>${rich(b.texte)}</p></div>`
   };
   function example(e){

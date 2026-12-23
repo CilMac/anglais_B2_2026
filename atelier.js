@@ -578,10 +578,12 @@ const AtelierView=(()=>{
   const autoNote=(s,knownLabel)=>{const v=s.auto?.get(s.index);if(!v)return '';const changed=s.verdicts.get(s.index)!==v;
     return `<p class="atelier-result atelier-auto ${s.verdicts.get(s.index)==='known'?'is-good':'is-bad'}">${changed?'Verdict changé par toi.':v==='known'?`✓ Réponse juste : compté « ${knownLabel} ».`:'✗ Des mots diffèrent : compté « À revoir ».'}${changed?'':` <span>${v==='known'?'Tu peux encore choisir « À revoir ».':`Si l’écart te paraît acceptable, choisis « ${knownLabel} ».`}</span>`}</p>`;};
   function judge(verdict){session.verdicts.set(session.index,verdict);remember(session.activity,session.items[session.index],verdict);}
+  // Une séance entamée n'est jamais remplacée sans accord.
+  const mayReplace=()=>!(session&&!session.finished&&(session.revealed.size||[...session.typed.values()].some(v=>v.trim())))||confirm('Remplacer la séance en cours ? Elle n’est pas terminée.');
   function act(action,arg){
     if(action==='clear-review'){const p=prefs();if(confirm('Vider la liste des éléments à revoir de cette activité ?')){settings.atelierReview={...(settings.atelierReview||{}),[p.activity]:[]};setPrefs({reviewOnly:false});update('#atelier-setup-title');}return;}
     if(action==='start'){
-      if(session&&!session.finished&&(session.revealed.size||[...session.typed.values()].some(v=>v.trim()))&&!confirm('Remplacer la séance en cours ? Elle n’est pas terminée.'))return;
+      if(!mayReplace())return;
       const items=shuffle(pool()).slice(0,Number(prefs().count));if(!items.length)return;
       start(items);update('#atelier-q-title');sayVisible();return;
     }
@@ -612,9 +614,11 @@ const AtelierView=(()=>{
   const lessonPreset=(kind,n)=>({...LESSON_PRESET[kind],...(kind==='ecouter'&&prefs().listen==='sons'?{listen:'dictee'}:{}),mode:'one',from:n,to:n,reviewOnly:false});
   function lessonCount(kind,n){return LESSON_PRESET[kind]?pool({...prefs(),...lessonPreset(kind,n)}).length:0;}
   if(typeof document!=='undefined'){
-    document.addEventListener('click',e=>{const a=e.target.closest?.('[data-atelier-lesson]');if(!a)return;const k=a.dataset.atelierLesson;
+    // Sur window, donc avant context-navigation.js : un refus laisse la leçon et la séance telles quelles, sans retour mémorisé.
+    globalThis.addEventListener?.('click',e=>{const a=e.target.closest?.('[data-atelier-lesson]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const k=a.dataset.atelierLesson;
+      if(!mayReplace()){e.preventDefault();return;}
       if(k==='plage'){const [lo,hi]=String(a.dataset.lessonN).split('-').map(Number);session=null;editing=false;setPrefs({mode:'range',from:lo,to:hi,reviewOnly:false});return;}
-      if(!LESSON_PRESET[k])return;session=null;editing=false;setPrefs(lessonPreset(k,Number(a.dataset.lessonN)));});
+      if(!LESSON_PRESET[k])return;session=null;editing=false;setPrefs(lessonPreset(k,Number(a.dataset.lessonN)));},true);
     document.addEventListener('click',e=>{const b=e.target.closest('[data-atelier]');if(!b||!b.closest('.atelier'))return;e.preventDefault();act(b.dataset.atelier,b.dataset.arg);});
     document.addEventListener('change',e=>{
       const t=e.target;if(!t.closest?.('.atelier'))return;

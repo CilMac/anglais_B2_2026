@@ -12,8 +12,9 @@ const ContextNavigation=(()=>{
   // Libellé : l'endroit exact où l'on revient (fiche, expression, chapitre), sinon la rubrique ; couleur : celle du groupe.
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();
-    if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='precis'?'Retour au précis':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
+    if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='precis'?(!detail||detail==='presentation'?'Retour à la présentation':detail==='annexes'?'Retour aux tableaux':'Retour au précis'):id==='francais'?'Retour à la comparaison':'Retour à la fiche';
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier','particules'].includes(id)))return 'Retour à l’expression';
+    if(tab==='guide'&&id)return ({lexique:'Retour au lexique',vocabulaire:'Retour au vocabulaire',tableaux:'Retour aux tableaux',grammaire:'Retour à la grammaire pour parler'})[id]||'Retour à la situation';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){
     const panel=link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':link.closest('#settings')?'Retour aux réglages':'';
@@ -24,19 +25,27 @@ const ContextNavigation=(()=>{
       details:[...document.querySelectorAll('#main details')].map((el,index)=>({index,open:el.open})),
       scrolls:[...document.querySelectorAll('#main .table-wrap')].map((el,index)=>({index,left:el.scrollLeft,top:el.scrollTop}))};
   }
+  // On reste sur place : une phrase de la leçon affichée, ou la liste depuis la fiche d'un mot. Aucun retour ne s'ajoute,
+  // et celui qui était déjà là reste (23 décembre 2026, demande de CilMac).
+  function staysHere(destination){
+    const {tab,id}=route(),[to,target]=destination.slice(1).split('/');
+    return tab===to&&(tab==='lecons'?!!id&&target===id:tab==='dictionnaire'&&!target);
+  }
   document.addEventListener('click',e=>{
     const link=e.target.closest('a[href^="#"]');if(!link||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.defaultPrevented)return;
     const destination=link.getAttribute('href');if(!/^#(lecons|dictionnaire|guide|expressions|favoris|recherche|grammaire|atelier)(\/|$)/.test(destination)||destination===hash())return;
-    // D'un chapitre du précis à l'autre, on tourne les pages : pas de retour à mémoriser.
-    if(link.closest('[data-precis-nav]')){trail.length=0;pending=null;update();return;}
+    // D'un chapitre du précis à l'autre, ou d'une collection d'expressions à l'autre, on reste sur place : pas de retour à mémoriser.
+    if(link.closest('[data-precis-nav],.expression-collections')){trail.length=0;pending=null;update();return;}
     const ancestor=trail.findLastIndex(item=>item.hash===destination);
     if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,restore:ancestor};
+    else if(link.closest('#main')&&staysHere(destination))pending={destination,stay:true};
     else if(link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,source:capture(link)};
     else{trail.length=0;pending=null;update();}
   },true);
   function handle(){
     const action=pending;pending=null;let restore=-1;
     if(action?.destination===hash()){
+      if(action.stay){update();return false;}
       if(action.source){trail.push(action.source);if(trail.length>20)trail.shift();update();return false;}
       restore=action.restore;
     }else if(trail.at(-1)?.hash===hash())restore=trail.length-1;
