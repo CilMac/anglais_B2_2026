@@ -33,8 +33,8 @@ const GuideParler = (() => {
   const line = (r, extra = '') => `<li class="gp-line" id="${esc(r.id)}"><div class="gp-text">${extra}<p class="english">${english(r.en)}</p>${french(r.fr)}${note(r)}</div>${favoriteButton(r.id)}</li>`;
   const section = (title, sub, body, id = '') => `<details class="gp-section"${id ? ` id="${id}"` : ''}><summary><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ''}</summary>${body}</details>`;
   const onComputer = () => !globalThis.matchMedia?.('(pointer:coarse),(max-width:900px)').matches;
-  // Petit accordéon à l'intérieur d'une partie (22 décembre 2026) : ouvert sur ordinateur, replié sur iPhone et iPad.
-  const fold = (title, sub, body) => `<details class="gp-fold"${onComputer() ? ' open' : ''}><summary><h3>${title}</h3>${sub ? `<span>${sub}</span>` : ''}</summary><div class="gp-fold-body">${body}</div></details>`;
+  // Petit accordéon à l'intérieur d'une partie (22 décembre 2026) : replié à l'arrivée sur tous les appareils (23 décembre 2026, demande de CilMac).
+  const fold = (title, sub, body) => `<details class="gp-fold"><summary><h3>${title}</h3>${sub ? `<span>${sub}</span>` : ''}</summary><div class="gp-fold-body">${body}</div></details>`;
   const count = (n, one, many) => `${n} ${n > 1 ? many : one}`;
   const listen = (key, label) => `<button type="button" class="speak gp-listen" data-gp-play="${key}">▶ ${label}</button>`;
 
@@ -51,6 +51,23 @@ const GuideParler = (() => {
   // Ce qu'on ouvre ou replie est gardé tant que le carnet reste ouvert.
   const familyChoice = new Map();
   const familyOpen = titre => familyChoice.get(titre) ?? onComputer();
+  // Deux onglets (23 décembre 2026, demande de CilMac) : les situations, puis les outils, qui ne sont pas de même nature.
+  // L'onglet choisi est gardé tant que le carnet reste ouvert ; une teinte pastel par famille et par outil.
+  const HOME_TABS = [['situations', 'Situations'], ['reperes', 'Grammaire, mots et repères']], TINTS = ['sable', 'bleu', 'peche', 'lavande', 'rose'];
+  let homeTab = 'situations';
+  const homeTabs = () => `<div class="gp-tabs" role="tablist" aria-label="Contenu du guide">${HOME_TABS.map(([id, titre]) => `<button type="button" role="tab" id="gp-tab-${id}" class="gp-tab" data-gp-tab="${id}" data-tint="${id === 'situations' ? 'sable' : 'bleu'}" aria-selected="${homeTab === id}" aria-controls="gp-tab-panel" tabindex="${homeTab === id ? 0 : -1}">${titre}</button>`).join('')}</div>`;
+  function chooseTab(id, focus) {
+    homeTab = id;
+    document.querySelector('#gp-home-results').innerHTML = homeBody();
+    if (focus) document.querySelector(`#gp-tab-${id}`).focus({ preventScroll: true });
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-gp-tab]'); if (b) chooseTab(b.dataset.gpTab, true); });
+  document.addEventListener('keydown', e => {
+    const b = e.target.closest?.('[data-gp-tab]');
+    if (!b || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+    e.preventDefault();
+    chooseTab(e.key === 'Home' ? 'situations' : e.key === 'End' ? 'reperes' : b.dataset.gpTab === 'situations' ? 'reperes' : 'situations', true);
+  });
   function homeBody() {
     if (tokens(search.query).length) {
       // Filtres (22 décembre 2026, demande de CilMac) ; les lignes des tableaux comptent avec les mots.
@@ -59,13 +76,15 @@ const GuideParler = (() => {
       if (all.length && !list.length) return `${filters}<p class="empty" role="status">${search.kind === 'mots' ? 'Aucun mot trouvé, mais il y a des phrases.' : 'Aucune phrase trouvée, mais il y a des mots.'} Touche « Tout » pour tout voir.</p>`;
       return `${filters}<p class="${all.length ? 'visually-hidden' : 'muted'}" role="status">${list.length.toLocaleString('fr-FR')} ${list.length > 1 ? 'résultats' : 'résultat'}</p>${list.length ? `<div class="guide-search-list">${list.slice(0, search.shown).map(result).join('')}</div>${list.length > search.shown ? `<p><button type="button" data-gp-more>Afficher la suite (${list.length - search.shown})</button></p>` : ''}` : '<p class="empty">Aucun résultat. Essaie un autre mot, ou la loupe pour chercher dans tout le carnet.</p>'}`;
     }
-    const card = (href, titre, text) => `<a class="gp-card" href="#guide/${href}"><strong>${esc(titre)} →</strong><span>${esc(text)}</span></a>`;
+    const card = (href, titre, text, tint = '') => `<a class="gp-card"${tint ? ` data-tint="${tint}"` : ''} href="#guide/${href}"><strong>${esc(titre)} →</strong><span>${esc(text)}</span></a>`;
     const tools = [[GRAMMAR, `${points.length} points pour construire tes propres phrases, avec le piège à éviter pour chacun.`],
       [WORDS, `${allWords().length.toLocaleString('fr-FR')} mots et expressions, rangés en ${themes.length} thèmes.`],
       [TABLES, 'Nombres, heure, dates, prix, mesures, panneaux, épeler…'],
       [LEXICON, 'Tous les mots du guide, du français à l’anglais ou l’inverse.']].map(([page, description]) => ({ ...page, description }));
     const families = [...new Set(situations.map(s => s.famille))].map(f => [f, situations.filter(s => s.famille === f)]);
-    return [...families, ['Grammaire, mots et repères', tools]].map(([titre, pages]) => `<details class="gp-family" data-gp-family="${esc(titre)}"${familyOpen(titre) ? ' open' : ''}><summary><h2>${esc(titre)}</h2><span>${pages.map(p => esc(p.titre)).join(' · ')}</span></summary><div class="gp-cards">${pages.map(p => card(p.id, p.titre, p.description)).join('')}</div></details>`).join('');
+    const panel = homeTab === 'reperes' ? `<div class="gp-cards gp-tools">${tools.map((p, i) => card(p.id, p.titre, p.description, TINTS[i])).join('')}</div>`
+      : families.map(([titre, pages], i) => `<details class="gp-family" data-tint="${TINTS[i % TINTS.length]}" data-gp-family="${esc(titre)}"${familyOpen(titre) ? ' open' : ''}><summary><h2>${esc(titre)}</h2><span>${pages.map(p => esc(p.titre)).join(' · ')}</span></summary><div class="gp-cards">${pages.map(p => card(p.id, p.titre, p.description)).join('')}</div></details>`).join('');
+    return `${homeTabs()}<div id="gp-tab-panel" role="tabpanel" aria-labelledby="gp-tab-${homeTab}">${panel}</div>`;
   }
   document.addEventListener('click', e => {
     const family = e.target.closest('.gp-family>summary')?.parentElement;

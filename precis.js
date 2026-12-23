@@ -54,12 +54,22 @@ const PrecisView=(()=>{
   }
   // Le bouton n'est visible que sur téléphone tenu debout (precis.css) ; ailleurs, le sommaire est toujours affiché.
   const fold=open=>document.querySelector('.precis-toggle')?.setAttribute('aria-expanded',String(open));
+  // Choisir dans le sommaire replie ce qui était ouvert à droite (23 décembre 2026, demande de CilMac) :
+  // une sous-rubrique s'ouvre seule ; un chapitre arrive entièrement replié.
+  const closeAll=except=>{for(const d of document.querySelectorAll('.precis-acc[open]'))if(d!==except)d.open=false;};
   globalThis.document?.addEventListener('click',e=>{
+    const chapter=e.target.closest?.('#precis-contents a');
+    if(chapter){
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return; // nouvel onglet : cette page ne bouge pas
+      for(const [n,set] of opened)if(chapter.getAttribute('href')===`#grammaire/precis/${n}`)set.clear();
+      if(chapter.hasAttribute('aria-current'))closeAll();
+      return;
+    }
     const toggle=e.target.closest?.('.precis-toggle');if(toggle){fold(toggle.getAttribute('aria-expanded')!=='true');return;}
     const button=e.target.closest?.('[data-precis-section]');if(!button)return;
     const section=document.getElementById(button.dataset.precisSection);
     if(!section)return;
-    fold(false);
+    fold(false);closeAll(section);
     section.open=true;section.scrollIntoView({block:'start'});section.querySelector('summary').focus({preventScroll:true});
   });
   // « toggle » ne remonte pas dans la page : on l'écoute à la descente.

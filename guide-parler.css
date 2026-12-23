@@ -1,16 +1,26 @@
 /* Guide de conversation écrit pour le carnet. */
-.gp-family{border:1px solid #e0cfa6;background:#fbf6ea;border-radius:14px;margin:14px 0;overflow:clip}
+:is(.gp-family,.gp-card,.gp-tab)[data-tint=sable]{--t-bg:#fbf3df;--t-hover:#f5e8c6;--t-line:#e3d09f;--t-ink:#6a5a1f}
+:is(.gp-family,.gp-card,.gp-tab)[data-tint=bleu]{--t-bg:#eaf2f7;--t-hover:#dbe8f0;--t-line:#c2d6e2;--t-ink:#365b6d}
+:is(.gp-family,.gp-card,.gp-tab)[data-tint=peche]{--t-bg:#fceee5;--t-hover:#f8dfd0;--t-line:#ebccb9;--t-ink:#854530}
+:is(.gp-family,.gp-card,.gp-tab)[data-tint=lavande]{--t-bg:#f2edf8;--t-hover:#e6ddf0;--t-line:#d5c9e3;--t-ink:#5a4878}
+:is(.gp-family,.gp-card,.gp-tab)[data-tint=rose]{--t-bg:#fbecf0;--t-hover:#f5dce3;--t-line:#e8c8d1;--t-ink:#823f56}
+.gp-tabs{display:flex;gap:8px;margin:18px 0 0;border-bottom:1px solid var(--line)}
+.gp-tab{flex:1;min-height:52px;margin:0;padding:10px 16px;border:1px solid var(--t-line);border-bottom:4px solid transparent;border-radius:14px 14px 0 0;background:var(--surface);color:var(--muted);font-size:18px;line-height:1.25}
+.gp-tab:hover{background:var(--t-hover)}.gp-tab[aria-selected=true]{background:var(--t-bg);border-bottom-color:var(--t-ink);color:var(--ink);font-weight:600}
+.gp-tab:focus-visible{outline:3px solid var(--t-ink);outline-offset:-3px}
+.gp-cards.gp-tools{margin:14px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.gp-tools .gp-card{background:var(--t-bg);padding:20px}
+.gp-family{border:1px solid var(--t-line);background:var(--t-bg);border-radius:14px;margin:14px 0;overflow:clip}
 .gp-family>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;min-height:56px;padding:12px 20px;cursor:pointer;list-style:none}
 .gp-family>summary::-webkit-details-marker{display:none}
-.gp-family>summary::after{content:'';grid-column:2;grid-row:1/span 2;width:9px;height:9px;border-right:2px solid #6a6131;border-bottom:2px solid #6a6131;transform:rotate(45deg) translateY(-2px)}
+.gp-family>summary::after{content:'';grid-column:2;grid-row:1/span 2;width:9px;height:9px;border-right:2px solid var(--t-ink);border-bottom:2px solid var(--t-ink);transform:rotate(45deg) translateY(-2px)}
 .gp-family[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
-.gp-family>summary:hover{background:#f4e9d2}.gp-family>summary:focus-visible{outline:3px solid #6a6131;outline-offset:-3px}
+.gp-family>summary:hover{background:var(--t-hover)}.gp-family>summary:focus-visible{outline:3px solid var(--t-ink);outline-offset:-3px}
 .gp-family>summary h2{margin:0;font-size:21px;color:var(--ink)}.gp-family>summary span{grid-column:1;font-size:15px;color:var(--muted)}
 .gp-family[open]>summary span{display:none}
 .gp-family>.gp-cards{padding:4px 20px 18px}
 .gp-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
-.gp-card{display:grid;align-content:start;gap:4px;padding:14px 16px;border-radius:10px;border:1px solid #e0cfa6;background:var(--surface);color:var(--ink);text-decoration:none}
-.gp-card strong{color:#6a6131}.gp-card span{font-size:15px;color:var(--muted)}.gp-card:hover{background:#f4e9d2}
+.gp-card{display:grid;align-content:start;gap:4px;padding:14px 16px;border-radius:10px;border:1px solid var(--t-line);background:var(--surface);color:var(--ink);text-decoration:none}
+.gp-card strong{color:var(--t-ink)}.gp-card span{font-size:15px;color:var(--muted)}.gp-card:hover,.gp-tools .gp-card:hover{background:var(--t-hover)}
 .gp-lead{margin:0 0 16px}
 .gp-section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:16px 0}
 .gp-section>summary{cursor:pointer}.gp-section>summary h2{display:inline;margin:0;font-size:21px}.gp-section>summary span{margin-left:10px;color:var(--muted);font-size:15px}
@@ -42,7 +52,7 @@
 .gp-words li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 6px;border-top:1px solid var(--line);border-radius:6px}
 .gp-words .english-audio{font-size:18px}
 .gp .guide-about ul{list-style:disc;padding-left:22px}
-@media(max-width:600px){.gp-family{margin:10px 0}.gp-family>summary{padding:10px 14px}.gp-family>.gp-cards{padding:0 10px 10px;gap:8px}.gp-card{padding:11px 12px}}
+@media(max-width:600px){.gp-cards.gp-tools{grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0}.gp-tabs{gap:6px;margin-top:14px}.gp-tab{padding:8px 10px;font-size:16px}.gp-tools .gp-card{padding:14px}.gp-family{margin:10px 0}.gp-family>summary{padding:10px 14px}.gp-family>.gp-cards{padding:0 10px 10px;gap:8px}.gp-card{padding:11px 12px}}
 @media(max-width:600px){.gp-section{padding:14px 12px}.gp-section>summary span{display:block;margin:2px 0 0 18px}.gp-line{gap:6px;padding:10px 4px}.gp-fold>summary{padding:8px 12px}.gp-fold-body{padding:0 8px 10px}.gp-answers>summary{padding:4px 12px}}
 /* Grammaire pour parler. */
 .gp-rule{margin:12px 0 0}
