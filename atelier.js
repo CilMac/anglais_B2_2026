@@ -172,6 +172,7 @@ const AtelierView=(()=>{
     return parts.filter(Boolean).join(' · ');
   }
   function start(items,label){
+    hush();
     const p=prefs();
     session={items,label:label||describe(p),activity:p.activity,direction:p.direction,listen:p.listen,grammar:p.grammar,index:0,heard:new Set(),choice:new Map(),tiles:new Map(),order:new Map(),target:new Map(),typed:new Map(),revealed:new Set(),verdicts:new Map(),auto:new Map(),finished:false};
     editing=false;
@@ -548,8 +549,10 @@ const AtelierView=(()=>{
   // Sons proches : mot à entendre, tiré une fois par carte.
   function target(){const s=session;if(!s.target.has(s.index))s.target.set(s.index,Math.random()<.5?0:1);return s.target.get(s.index);}
   function storeTyped(){const t=document.querySelector('#atelier-typed');if(session&&t&&!t.readOnly)session.typed.set(session.index,t.value);}
+  // Changer de question ou de séance coupe la voix en cours (23 décembre 2026, accord de CilMac).
+  function hush(){if(typeof LessonAudio!=='undefined')LessonAudio.stop();}
   function go(delta){
-    storeTyped();
+    storeTyped();hush();
     const next=session.index+delta;
     if(next>=session.items.length){session.finished=true;update('#atelier-sum-title');return;}
     session.index=Math.max(0,next);update('#atelier-q-title');sayVisible();

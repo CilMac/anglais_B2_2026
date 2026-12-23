@@ -188,8 +188,8 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .set-acc[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
 .set-acc>summary:hover{filter:brightness(.98)}
 .set-acc>summary:focus-visible{outline:3px solid var(--acc-ink);outline-offset:-3px}
-.set-acc h3{flex:none;margin:0;font-size:17px;color:var(--acc-ink)}
-.set-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--acc-ink);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.set-acc h3{flex:none;margin:0;font-size:17px;color:var(--ink)}
+.set-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--ink);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .set-acc[open] .set-acc-sum{visibility:hidden}
 .set-acc[open]>summary{border-bottom:1px solid var(--acc-line)}
 .set-acc-body{padding:14px 16px 16px}
@@ -304,7 +304,7 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 
 /* Filtres repliables du Dictionnaire et des Expressions, sous 700 px (filterFold dans app.js). */
 .filters-fold{flex:1 1 100%;margin:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
-.filters-fold>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;list-style:none;cursor:pointer;color:#3f5a3a;font-weight:600}
+.filters-fold>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;list-style:none;cursor:pointer;color:var(--ink);font-weight:600}
 .filters-fold>summary::-webkit-details-marker{display:none}
 .filters-fold>summary::after{content:'';margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
 .filters-fold[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}

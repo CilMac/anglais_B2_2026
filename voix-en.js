@@ -148,12 +148,16 @@ const VoixEn=(()=>{
  function listen(area,bar,lang,button){
   button=button||bar.querySelector('button');
   if(touch){ask({area,bar,L:LANGS[lang]||LANGS[String(area.lang||'').slice(0,2)]||LANGS.en});return;}
-  if(active){const same=active.button===button;stop(false);if(same)return;}
+  if(active){
+   const old=active,same=old.button===button;old.replaced=!same;stop(false);if(same)return;
+   if(old.bar!==bar)status(old.bar).textContent=''; // EN puis FR en pleine écoute : la première, qui finit après, ne dit plus rien
+  }
   const L=LANGS[lang]||LANGS[String(area.lang||'').slice(0,2)]||LANGS.en,search=area.type==='search';
   const rec=new Recognition();
   rec.lang=L.code;rec.interimResults=false;rec.continuous=false;rec.maxAlternatives=1;
-  let done=false;active={rec,area,bar,button};
+  let done=false;const me=active={rec,area,bar,button};
   rec.onresult=e=>{
+   if(me.replaced)return;
    const text=heard(e,search,L);
    if(!text)return;done=true;
    if(active?.rec===rec)active=null; // une recherche peut redessiner la page dès l'événement input
@@ -161,8 +165,8 @@ const VoixEn=(()=>{
    setState(bar,button,false,search?'':HEARD(text));
    write(area,text);
   };
-  rec.onerror=e=>{done=true;const m=message(e.error);if(m)status(bar).textContent=m;};
-  rec.onend=()=>{if(active?.rec===rec)active=null;setState(bar,button,false);if(!done)status(bar).textContent='Je n’ai rien entendu. Réessaie.';};
+  rec.onerror=e=>{if(me.replaced)return;done=true;const m=message(e.error);if(m)status(bar).textContent=m;};
+  rec.onend=()=>{if(me.replaced)return;if(active?.rec===rec)active=null;setState(bar,button,false);if(!done)status(bar).textContent='Je n’ai rien entendu. Réessaie.';};
   setState(bar,button,true,`Parle en ${L.name}… (clique de nouveau pour arrêter)`);
   try{rec.start();}catch(err){active=null;setState(bar,button,false,message(err?.name));}
  }

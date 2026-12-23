@@ -13,7 +13,7 @@ const ExpressionView=(()=>{
     quotidien:{title:'Quotidien',subtitle:'La vie quotidienne entre proches.',status:'Quotidien, hors méthode',prefix:'Q',idPrefix:'quo',label:'Expressions du quotidien',all:'Toutes les expressions du quotidien',sourceRequired:false,help:'Hors méthode : petites phrases de tous les jours, surtout entre proches. Une page du Cambridge Dictionary est liée quand la tournure y est décrite ; sinon, la phrase est une construction courante. L’ensemble n’a pas été relu par un linguiste. Clique sur l’anglais vert pour l’écouter.'},
     familier:{title:'Familières',subtitle:'Comprendre les réactions et les tournures familières.',status:'Familières, hors méthode',prefix:'F',idPrefix:'fam',label:'Expressions familières',all:'Toutes les expressions familières',sourceRequired:true,help:'Hors méthode : chaque expression a été vérifiée dans le Cambridge Dictionary, mais l’ensemble n’a pas été relu par un linguiste. Clique sur l’anglais vert pour l’écouter.'}
   };
-  // Quotidien et Familières n’ont pas encore de contenu anglais : le sélecteur n’apparaît que si l’une d’elles est chargée.
+  // Le sélecteur de collections n’apparaît que si Quotidien ou Familières est chargée.
   const hasExtras=()=>records.some(r=>r.type==='expressions'&&r.extra);
   const EXTRAS=['quotidien','familier'];
   const RANGES=[[1,20],[21,40],[41,60],[61,80],[81,100],[101,110]];

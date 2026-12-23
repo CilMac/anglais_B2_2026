@@ -8,7 +8,7 @@ const ContextNavigation=(()=>{
   // fiches de grammaire, liste des expressions) reste toujours à sa place ; le retour général du haut s'efface quand
   // il mène exactement au même endroit. Le lien de la page restaure alors l'état mémorisé, comme le retour général.
   // Appelé aussi juste après le rendu de #main (app.js), pour éviter tout clignotement.
-  function sync(){const last=trail.at(-1);bar.hidden=!last||[...document.querySelectorAll('#main [data-page-return]')].some(a=>a.getAttribute('href')===last.hash);}
+  function sync(){const last=trail.at(-1);bar.hidden=!last||last.hash===hash()||[...document.querySelectorAll('#main [data-page-return]')].some(a=>a.getAttribute('href')===last.hash);}
   // Libellé : l'endroit exact où l'on revient (fiche, expression, chapitre), sinon la rubrique ; couleur : celle du groupe.
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();

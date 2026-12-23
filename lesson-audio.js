@@ -33,7 +33,7 @@ const LessonAudio = (() => {
     if (!card || card === followed) { if (!card) followed = null; return; }
     followed = card;
     const r = card.getBoundingClientRect();
-    const top = (document.querySelector('#context-return:not([hidden])')?.offsetHeight || 0) + 12;
+    const top = Math.max(0, document.querySelector('.navigation-dock')?.getBoundingClientRect().bottom || 0) + 12;
     const bottom = innerHeight - (document.querySelector('.audio-player')?.offsetHeight || 0) - 30;
     if (r.top >= top && r.bottom <= bottom) return;
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;

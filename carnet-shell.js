@@ -126,7 +126,7 @@ const CarnetShell=(()=>{
    status=main.length?`${main.length.toLocaleString('fr-FR')} résultat${main.length>1?'s':''} dans « ${label} »`:`Aucun mot entier « ${word} » dans « ${label} ».`;
    html=refineChips(g)+main.slice(0,shown).map(m=>row(m)).join('');
    if(main.length>shown)html+=`<button type="button" class="sr-more" data-search-more>Afficher ${Math.min(PAGE,main.length-shown)} de plus (${(main.length-shown).toLocaleString('fr-FR')} restants)</button>`;
-   if(near.length)html+=`<details class="sr-near-list" data-search-near${nearOpen||!main.length?' open':''}><summary>Mots proches : commencent par « ${word} » · ${near.length}</summary>${near.slice(0,NEAR).map(m=>row(m,true)).join('')}${near.length>NEAR?`<p class="muted">Les ${NEAR} premiers seulement : précisez la recherche.</p>`:''}</details>`;
+   if(near.length)html+=`<details class="sr-near-list" data-search-near${nearOpen||!main.length?' open':''}><summary>Mots proches : commencent par « ${word} » · ${near.length}</summary>${near.slice(0,NEAR).map(m=>row(m,true)).join('')}${near.length>NEAR?`<p class="muted">Les ${NEAR} premiers seulement : précise ta recherche.</p>`:''}</details>`;
    if(!main.length&&!near.length)html+=`<p class="corpus-none">Rien dans cette rubrique. Essaie l’onglet « Tout », ou retire un filtre.</p>`;
   }
   // Formes ajoutées : on dit de quelle entrée du Dictionnaire elles viennent.

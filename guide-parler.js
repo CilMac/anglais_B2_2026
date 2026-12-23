@@ -76,9 +76,17 @@ const GuideParler = (() => {
       <div id="gp-home-results">${homeBody()}</div>
       <details class="guide-about"><summary>À propos du guide</summary><p>Phrases, dialogues, explications et tableaux ont été écrits pour ce carnet, en anglais britannique, sans relecture par un enseignant. Chaque situation cite les sources de ses informations pratiques.</p></details></div>`;
 
-  const wordLine = r => `<li id="${esc(r.id)}"><span>${english(r.en)}</span><span class="gp-fr" lang="fr">${esc(r.fr)}</span>${favoriteButton(r.id)}</li>`;
+  // Œil sans le français (23 décembre 2026, accord de CilMac) : dans les listes de mots et les tableaux, un clic révèle la traduction.
+  const hiddenFr = r => settings.translation ? esc(r.fr) : `<button type="button" class="gp-show-fr" data-gp-fr="${esc(r.fr)}" aria-label="Voir le français : ${esc(r.en)}">Voir le français</button>`;
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-gp-fr]');
+    if (!b) return;
+    const cell = b.parentElement;
+    cell.textContent = b.dataset.gpFr; cell.tabIndex = -1; cell.focus({ preventScroll: true });
+  });
+  const wordLine = r => `<li id="${esc(r.id)}"><span>${english(r.en)}</span><span class="gp-fr" lang="fr">${hiddenFr(r)}</span>${favoriteButton(r.id)}</li>`;
   const allWords = () => [...rows.values()].filter(r => r.type === 'mot');
-  const frame = (titre, pill, lead, body, about, hide = !settings.translation) => `<div class="gp${hide ? ' gp-hide-fr' : ''}">
+  const frame = (titre, pill, lead, body, about) => `<div class="gp">
       <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
       <div class="intro guide-chapter-head"><h1>${titre}</h1><span class="guide-part-pill">${pill}</span></div>
       <p class="gp-lead">${lead}</p>${body}<details class="guide-about"><summary>À propos de cette page</summary>${about}</details></div>`;
@@ -94,7 +102,7 @@ const GuideParler = (() => {
 
   function renderTables() {
     const body = tables.map(x => `<details class="gp-section" id="gp-tableaux-${x.id}"><summary><h2>${esc(x.titre)}</h2></summary>${x.intro ? `<p class="gp-rule">${inline(x.intro)}</p>` : ''}${listen(`t:${x.id}`, 'Tout écouter')}
-      <table class="gp-table"><thead><tr>${x.colonnes.map(c => `<th scope="col">${esc(c)}</th>`).join('')}<th><span class="visually-hidden">Favori</span></th></tr></thead><tbody>${x.lignes.map(r => `<tr id="${esc(r.id)}"><td>${esc(r.signe)}</td><td>${english(r.en)}</td><td lang="fr">${esc(r.fr)}</td><td>${favoriteButton(r.id)}</td></tr>`).join('')}</tbody></table>
+      <table class="gp-table"><thead><tr>${x.colonnes.map(c => `<th scope="col">${esc(c)}</th>`).join('')}<th><span class="visually-hidden">Favori</span></th></tr></thead><tbody>${x.lignes.map(r => `<tr id="${esc(r.id)}"><td>${esc(r.signe)}</td><td>${english(r.en)}</td><td lang="fr">${hiddenFr(r)}</td><td>${favoriteButton(r.id)}</td></tr>`).join('')}</tbody></table>
       ${x.note ? `<p class="gp-note">${inline(x.note)}</p>` : ''}</details>`).join('');
     return frame(TABLES.titre, 'Mots et repères', 'Les repères à avoir sous la main. Clique sur l’anglais pour l’écouter.', body, `<p>Tableaux écrits pour ce carnet. Les jours fériés et les tailles ont été vérifiés ici :</p><ul>${tableSources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul>`);
   }
@@ -121,7 +129,7 @@ const GuideParler = (() => {
       <div class="toolbar"><label for="gp-lexicon-search">Chercher un mot</label><input id="gp-lexicon-search" type="search" value="${esc(lexicon.query)}" placeholder="Bouilloire, kettle, réserver…"></div>
       <div class="guide-alphabet" role="group" aria-label="Filtrer par initiale">${['all', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '#'].filter(l => l !== '#' || letters.has('#')).map(l => `<button type="button" data-gp-letter="${l}" aria-pressed="${!lexicon.query.trim() && l === lexicon.letter}"${l !== 'all' && !letters.has(l) ? ' disabled' : ''}>${l === 'all' ? 'Toutes' : l}</button>`).join('')}</div></section>
       <div id="gp-lexicon-results">${lexiconResults()}</div>`;
-    return frame(LEXICON.titre, 'Mots et repères', 'Tous les mots du guide, classés sans compter l’article. La recherche fonctionne dans les deux langues.', body, ABOUT_WORDS, false);
+    return frame(LEXICON.titre, 'Mots et repères', 'Tous les mots du guide, classés sans compter l’article. La recherche fonctionne dans les deux langues.', body, ABOUT_WORDS);
   }
 
   function renderGrammar() {
@@ -144,7 +152,7 @@ const GuideParler = (() => {
     if (id === TABLES.id) return renderTables();
     if (id === LEXICON.id) return renderLexicon();
     const s = find(id);
-    return `<div class="gp${settings.translation ? '' : ' gp-hide-fr'}">
+    return `<div class="gp">
       <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
       <div class="intro guide-chapter-head"><h1>${esc(s.titre)}</h1><span class="guide-part-pill">${esc(s.famille)}</span></div>
       <p class="gp-lead">${esc(s.description)}</p>

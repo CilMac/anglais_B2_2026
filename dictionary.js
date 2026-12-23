@@ -63,7 +63,13 @@ const DictionaryView = (() => {
 
   function updateOrLeaveEntry() {
     state.page=1;
-    if(route().id?.startsWith('vocab-'))location.hash='dictionnaire';else refresh();
+    // Depuis une fiche, la liste prend sa place sans redessiner la page : le champ garde le curseur et le clavier.
+    if(route().id?.startsWith('vocab-')){
+      history.replaceState(null,'','#dictionnaire');
+      document.querySelector('#main > a.back[href="#dictionnaire"]')?.remove();
+      window.ContextNavigation?.sync();
+    }
+    refresh();
   }
 
   document.addEventListener('input',e=>{

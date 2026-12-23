@@ -137,7 +137,7 @@
 .lesson-aside .aside-grammar li:first-child{border-top:0;padding-top:2px}
 .lesson-aside a.aside-sheet{display:block;margin:0 0 4px;font-size:15px;font-weight:600;color:#3f5a3a;text-decoration:none}
 .lesson-aside a.aside-sheet:hover{text-decoration:underline}
-.lesson-aside a.aside-example{display:block;margin:4px 0 0;padding-left:18px;position:relative;font-size:15px;color:#52664d;text-decoration:none;font-style:italic}
+.lesson-aside a.aside-example{display:block;margin:4px 0 0;padding-left:18px;position:relative;font-size:15px;color:var(--ink);text-decoration:none;font-style:italic}
 .lesson-aside a.aside-example::before{content:"↳";position:absolute;left:0;font-style:normal;color:var(--muted)}
 .lesson-aside a.aside-example:hover span{text-decoration:underline;text-underline-offset:3px}
 .lesson-shortcuts .lesson-to-aside{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:#e4ede0;border:1px solid #b9c9b1;color:#3f5a3a;font:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 1px 2px #343c3814}

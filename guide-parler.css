@@ -45,7 +45,6 @@
 @media(max-width:600px){.gp-family{margin:10px 0}.gp-family>summary{padding:10px 14px}.gp-family>.gp-cards{padding:0 10px 10px;gap:8px}.gp-card{padding:11px 12px}}
 @media(max-width:600px){.gp-section{padding:14px 12px}.gp-section>summary span{display:block;margin:2px 0 0 18px}.gp-line{gap:6px;padding:10px 4px}.gp-fold>summary{padding:8px 12px}.gp-fold-body{padding:0 8px 10px}.gp-answers>summary{padding:4px 12px}}
 /* Grammaire pour parler. */
-.gp-section[id]{scroll-margin-top:90px}
 .gp-rule{margin:12px 0 0}
 .gp-trap{margin-top:14px;padding:12px 16px;border:1px solid #e3c9b8;border-radius:12px;background:#fbf1ea}
 .gp-trap h3{margin:0 0 4px;font-size:17px}.gp-trap p{margin:0 0 4px}
@@ -60,8 +59,8 @@
 @media(max-width:600px){.gp-table td,.gp-table th{padding:6px 4px}.gp-table td:first-child{white-space:normal}.gp-lexicon li{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.gp-lexicon a{grid-column:1/3;grid-row:2}}
 .gp-table tr.gp-found td{outline:0}
 .gp-lexicon-tools .guide-view-buttons button[aria-pressed=true]{background:#dfead5;border-color:#81966d;font-weight:600}
-@media(max-width:600px){.gp-table{min-width:0;table-layout:fixed;font-size:15px}.gp-table th,.gp-table td{min-width:0;white-space:normal;overflow-wrap:anywhere}.gp-table th:nth-child(1){width:21%}.gp-table th:nth-child(4){width:50px}.gp-table td:first-child{overflow-wrap:normal}}
-.gp-hide-fr .gp-fr,.gp-hide-fr td[lang=fr]{visibility:hidden}
+@media(max-width:600px){.gp-table{min-width:0;table-layout:fixed;font-size:15px}.gp-table th,.gp-table td{min-width:0;white-space:normal;overflow-wrap:anywhere}.gp-table th{font-size:13px;overflow-wrap:normal}.gp-table th:nth-child(1){width:22%}.gp-table th:nth-child(4){width:50px}.gp-table td:first-child{overflow-wrap:normal}}
+.gp-show-fr{min-height:44px;padding:4px 10px;font-size:14px;line-height:1.3;color:var(--ink);background:var(--paper);border:1px dashed #b3b0a4;border-radius:8px}.gp [tabindex="-1"]:focus{outline:0}
 /* Recherche du Guide : filtres, et résultats sur peu de hauteur, l'étoile à droite. */
 .gp-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.gp-kinds button{min-height:44px}.gp-kinds small{color:var(--muted);font-size:14px;font-weight:400}
 .gp-kinds button[aria-pressed=true]{background:#f4e9d2;border-color:#b89a5a;font-weight:600}

@@ -35,8 +35,8 @@
 .atelier-acc[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
 .atelier-acc>summary:hover{filter:brightness(.98)}
 .atelier-acc>summary:focus-visible{outline:3px solid var(--act-strong);outline-offset:-3px}
-.atelier-acc h3{flex:none;margin:0;font:600 17px Georgia,serif;color:var(--act-strong)}
-.atelier-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--act-strong);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.atelier-acc h3{flex:none;margin:0;font:600 17px Georgia,serif;color:var(--ink)}
+.atelier-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--ink);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .atelier-acc[open] .atelier-acc-sum{visibility:hidden}
 .atelier-acc[open]>summary{border-bottom:1px solid var(--act-line)}
 .atelier-acc-body{padding:14px 16px 16px}

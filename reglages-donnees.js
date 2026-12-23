@@ -121,11 +121,12 @@
     return { stored, date: new Date(file.date) };
   }
   function restore(stored) {
+    const before = read();
     try {
       LessonAudio?.stop?.();
       KEYS.forEach(k => localStorage.removeItem(k));
       Object.entries(stored).forEach(([k, v]) => localStorage.setItem(k, v));
-    } catch { say('Impossible d’écrire dans ce navigateur : rien n’a été restauré.'); return; }
+    } catch { try { KEYS.forEach(k => localStorage.removeItem(k)); Object.entries(before).forEach(([k, v]) => localStorage.setItem(k, v)); } catch {} say('Impossible d’écrire dans ce navigateur : rien n’a été restauré.'); return; }
     sessionStorage.setItem('english-gb-data-message', 'Carnet restauré depuis la sauvegarde.');
     location.reload();
   }
