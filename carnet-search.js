@@ -129,7 +129,7 @@ const CarnetSearch=(()=>{
  // Natures du dictionnaire regroupées ; un mot « adjectif / adverbe » figure dans les deux groupes.
  const families=[['nom','Noms',['nom']],['verbe','Verbes',['verbe']],['adjectif','Adjectifs',['adjectif']],['adverbe','Adverbes',['adverbe']],['preposition','Prépositions',['préposition']],['conjonction','Conjonctions',['conjonction']],['pronom','Pronoms, articles, déterminants',['pronom','pronom personnel','possessif','démonstratif','indéfini','interrogatif','relatif','déterminant','article défini','article indéfini']],['numeral','Nombres',['numéral']],['interjection','Interjections',['interjection']],['abreviation','Abréviations',['abréviation']]];
  const familiesOf=d=>{const cats=String(d.category).split(/\s*\/\s*/);return families.filter(([,,keys])=>cats.some(c=>keys.includes(c))).map(([id])=>id);};
- const collections={methode:'De la méthode',quotidien:'Du quotidien',familier:'Familières'};
+ const collections={methode:'De la méthode',quotidien:'Du quotidien',familier:'Familières',particules:'Verbes à particule'};
  const collectionOf=d=>d.extra||'methode';
  const initial=d=>words(d.title)[0]?.[0]||'';
  const byTitle=(a,b)=>norm(a.title).localeCompare(norm(b.title),'en');

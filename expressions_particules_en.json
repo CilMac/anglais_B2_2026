@@ -1,0 +1,1359 @@
+{
+  "schema_version": 1,
+  "title": "Verbes à particule",
+  "description": "Verbes à particule courants en anglais britannique, rangés par thème, avec des exemples des leçons quand il y en a.",
+  "entries": [
+    {
+      "id": "P001",
+      "en": "get up",
+      "fr": "se lever",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Sortir du lit, ou se mettre debout.",
+      "note": "*Wake up*, c’est ouvrir les yeux ; *get up*, c’est quitter le lit.",
+      "lesson": "N92-S02",
+      "example": {
+        "en": "I get up at seven o'clock every single morning.",
+        "fr": "Je me lève à sept heures tous les matins sans exception."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-up"
+      }
+    },
+    {
+      "id": "P002",
+      "en": "wake up",
+      "fr": "se réveiller ; réveiller",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "wake the children up",
+        "wake them up"
+      ],
+      "usage": "Seul, il veut dire « se réveiller ». Avec un complément, « réveiller quelqu’un ».",
+      "note": "Irrégulier : wake, woke, woken.",
+      "example": {
+        "en": "I woke up at five this morning.",
+        "fr": "Je me suis réveillé à cinq heures ce matin."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : wake up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/wake-up"
+      }
+    },
+    {
+      "id": "P003",
+      "en": "sit down",
+      "fr": "s’asseoir",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour s’asseoir ou inviter quelqu’un à le faire.",
+      "note": "*Sit*, seul, dit plutôt qu’on est déjà assis.",
+      "lesson": "N79-S01",
+      "example": {
+        "en": "Do come in and sit down. Sorry about the wait.",
+        "fr": "Entrez donc et asseyez-vous. Désolée pour l'attente."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : sit down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/sit-down"
+      }
+    },
+    {
+      "id": "P004",
+      "en": "hurry up",
+      "fr": "se dépêcher",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour presser quelqu’un, souvent à l’impératif.",
+      "note": "Entre proches seulement : à un inconnu, *Hurry up!* est brusque.",
+      "lesson": "N94-S14",
+      "example": {
+        "en": "Probably. Now hurry up. They'll be here any minute.",
+        "fr": "Probablement. Maintenant, dépêche-toi. Ils seront là d'une minute à l'autre."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : hurry up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/hurry-up"
+      }
+    },
+    {
+      "id": "P005",
+      "en": "slow down",
+      "fr": "ralentir",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "En voiture, à pied, ou pour quelqu’un qui parle trop vite.",
+      "note": "Le contraire est *speed up*.",
+      "lesson": "N83-S12",
+      "example": {
+        "en": "Slow down! Look: what's that flashing light ahead?",
+        "fr": "Ralentis ! Regarde : c'est quoi, cette lumière qui clignote devant ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : slow down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/slow-down"
+      }
+    },
+    {
+      "id": "P006",
+      "en": "settle in",
+      "fr": "s’installer, prendre ses marques",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour une nouvelle maison, un nouveau travail, une nouvelle école.",
+      "note": "On parle du temps qu’il faut pour se sentir chez soi, pas du déménagement.",
+      "lesson": "N87-S04",
+      "example": {
+        "en": "As you can imagine, it took a little while to settle in.",
+        "fr": "Comme tu peux l'imaginer, il m'a fallu un petit moment pour m'installer."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : settle in",
+        "url": "https://dictionary.cambridge.org/dictionary/english/settle-in"
+      }
+    },
+    {
+      "id": "P007",
+      "en": "grow up",
+      "fr": "grandir, devenir adulte",
+      "category": "la journée",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour les personnes. *Where did you grow up?* : où as-tu passé ton enfance ?",
+      "note": "Pour une plante ou une ville, on dit simplement *grow*. *Grow up!* veut dire « Sois un peu adulte ! ».",
+      "example": {
+        "en": "I grew up in a small village near York.",
+        "fr": "J’ai grandi dans un petit village près de York."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : grow up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/grow-up"
+      }
+    },
+    {
+      "id": "P008",
+      "en": "go out",
+      "fr": "sortir",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Quitter la maison, souvent pour s’amuser.",
+      "note": "*Go out with someone* : sortir avec quelqu’un, au sens amoureux aussi.",
+      "lesson": "N72-S12",
+      "example": {
+        "en": "You shouldn't go out. I'll take it.",
+        "fr": "Tu ne devrais pas sortir. Je vais la porter."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : go out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/go-out"
+      }
+    },
+    {
+      "id": "P009",
+      "en": "go back",
+      "fr": "retourner, repartir",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Retourner à l’endroit d’où l’on vient. Le lieu suit avec *to*.",
+      "note": "*Go back* éloigne de celui qui parle ; *come back* rapproche.",
+      "lesson": "N39-S09",
+      "example": {
+        "en": "I don't want to go back to the office!",
+        "fr": "Je ne veux pas retourner au bureau !"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : go back",
+        "url": "https://dictionary.cambridge.org/dictionary/english/go-back"
+      }
+    },
+    {
+      "id": "P010",
+      "en": "come back",
+      "fr": "revenir",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Revenir vers l’endroit où l’on est, ou dont on parle.",
+      "note": "On ne met pas *to* devant *home* : *come back home*.",
+      "lesson": "N74-S06",
+      "example": {
+        "en": "Then we'll come back to the mainland and head south.",
+        "fr": "Ensuite, nous reviendrons sur la terre ferme et nous irons vers le sud."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : come back",
+        "url": "https://dictionary.cambridge.org/dictionary/english/come-back"
+      }
+    },
+    {
+      "id": "P011",
+      "en": "get back",
+      "fr": "rentrer",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Être de retour chez soi, au bureau, à l’hôtel.",
+      "note": "Avec un complément, il veut dire « récupérer » : *I got my money back*.",
+      "lesson": "N93-S05",
+      "example": {
+        "en": "And I really should make Sam's dinner before he gets back.",
+        "fr": "Et je devrais vraiment préparer le dîner de Sam avant qu'il rentre."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get back",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-back"
+      }
+    },
+    {
+      "id": "P012",
+      "en": "come in",
+      "fr": "entrer",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "La façon la plus simple d’inviter quelqu’un à entrer.",
+      "note": "*Do come in* est plus chaleureux, sans être plus pressant.",
+      "lesson": "N95-S02",
+      "example": {
+        "en": "Come in. Let me take your coats.",
+        "fr": "Entrez. Donnez-moi vos manteaux."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : come in",
+        "url": "https://dictionary.cambridge.org/dictionary/english/come-in"
+      }
+    },
+    {
+      "id": "P013",
+      "en": "get out",
+      "fr": "sortir, quitter un lieu fermé",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Sortir d’une maison, d’un lit, d’une voiture. Le lieu suit avec *of*.",
+      "note": "Attention : *Get out!*, seul, met quelqu’un à la porte.",
+      "lesson": "N75-S02",
+      "example": {
+        "en": "Much better. I'm dying to get out of the house.",
+        "fr": "Beaucoup mieux. Je meurs d'envie de sortir de la maison."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-out"
+      }
+    },
+    {
+      "id": "P014",
+      "en": "get off",
+      "fr": "descendre (du bus, du train, de l’avion)",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "get off the bus",
+        "get off it"
+      ],
+      "usage": "Pour les transports où l’on se tient debout : bus, train, avion, bateau.",
+      "note": "Pour une voiture ou un taxi, on dit *get out of*.",
+      "lesson": "N41-S04",
+      "example": {
+        "en": "You'll recognise him as soon as he gets off the plane.",
+        "fr": "Tu le reconnaîtras dès qu'il descendra de l'avion."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-off"
+      }
+    },
+    {
+      "id": "P015",
+      "en": "get away",
+      "fr": "partir un peu, s’échapper",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Partir quelques jours pour souffler.",
+      "note": "*Get away from* quelqu’un ou quelque chose : s’en éloigner, lui échapper.",
+      "lesson": "N88-S14",
+      "example": {
+        "en": "It'll do us the world of good to get away for a bit.",
+        "fr": "Ça nous fera le plus grand bien de partir un peu."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get away",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-away"
+      }
+    },
+    {
+      "id": "P016",
+      "en": "check in",
+      "fr": "s’enregistrer, arriver à l’hôtel",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "À l’aéroport et à l’hôtel.",
+      "note": "En quittant l’hôtel : *check out*.",
+      "example": {
+        "en": "We checked in at the hotel at three.",
+        "fr": "Nous sommes arrivés à l’hôtel à trois heures."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : check in",
+        "url": "https://dictionary.cambridge.org/dictionary/english/check-in"
+      }
+    },
+    {
+      "id": "P017",
+      "en": "drop off",
+      "fr": "déposer",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "drop the children off",
+        "drop them off"
+      ],
+      "usage": "Déposer quelqu’un ou quelque chose en voiture, en passant.",
+      "note": "Sans complément, il peut vouloir dire « s’assoupir ».",
+      "example": {
+        "en": "I’ll drop you off at the airport.",
+        "fr": "Je te déposerai à l’aéroport."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : drop off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/drop-off"
+      }
+    },
+    {
+      "id": "P018",
+      "en": "pick up",
+      "fr": "passer prendre ; ramasser",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "pick Sam up",
+        "pick him up"
+      ],
+      "usage": "Aller chercher quelqu’un, ou ramasser un objet.",
+      "note": "On l’emploie aussi pour une langue apprise sur le tas : *I picked up some Spanish*.",
+      "lesson": "N88-S13",
+      "example": {
+        "en": "No problem. She said she would pick us up at the station and lend us her car.",
+        "fr": "Pas de problème. Elle a dit qu'elle viendrait nous chercher à la gare et nous prêterait sa voiture."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : pick up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/pick-up"
+      }
+    },
+    {
+      "id": "P019",
+      "en": "break down",
+      "fr": "tomber en panne",
+      "category": "se déplacer",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour une voiture ou une machine.",
+      "note": "Pour une personne, *break down* veut dire « s’effondrer, fondre en larmes ».",
+      "example": {
+        "en": "The car broke down on the motorway.",
+        "fr": "La voiture est tombée en panne sur l’autoroute."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : break down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/break-down"
+      }
+    },
+    {
+      "id": "P020",
+      "en": "turn on",
+      "fr": "allumer",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "turn the radio on",
+        "turn it on"
+      ],
+      "usage": "Lumière, radio, chauffage, robinet.",
+      "note": "*Switch on* convient aussi pour un appareil électrique.",
+      "lesson": "N83-S01",
+      "example": {
+        "en": "Do you mind if I turn on the radio while you drive?",
+        "fr": "Ça t'ennuie si j'allume la radio pendant que tu conduis ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : turn on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/turn-on"
+      }
+    },
+    {
+      "id": "P021",
+      "en": "turn off",
+      "fr": "éteindre, couper",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "turn the lights off",
+        "turn them off"
+      ],
+      "usage": "Lumière, appareil, eau, gaz.",
+      "note": "Sur la route, *turn off* veut dire « quitter la route pour une autre ».",
+      "lesson": "N55-S03",
+      "example": {
+        "en": "Did you turn off all the lights and the central heating?",
+        "fr": "Tu as éteint toutes les lumières et le chauffage central ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : turn off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/turn-off"
+      }
+    },
+    {
+      "id": "P022",
+      "en": "turn up",
+      "fr": "monter le son, le chauffage ; arriver, se pointer",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "turn the heating up",
+        "turn it up"
+      ],
+      "usage": "Avec un complément : augmenter. Sans complément : arriver, souvent à l’improviste.",
+      "note": "Au premier sens, le contraire est *turn down*.",
+      "example": {
+        "en": "He turned up an hour late.",
+        "fr": "Il s’est pointé avec une heure de retard."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : turn up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/turn-up"
+      }
+    },
+    {
+      "id": "P023",
+      "en": "put on",
+      "fr": "mettre (un vêtement)",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "put your coat on",
+        "put it on"
+      ],
+      "usage": "Le geste d’enfiler. Pour ce qu’on porte déjà, on dit *wear*.",
+      "note": "*Put on weight* : prendre du poids.",
+      "example": {
+        "en": "Put your coat on, it’s cold outside.",
+        "fr": "Mets ton manteau, il fait froid dehors."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : put on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/put-on"
+      }
+    },
+    {
+      "id": "P024",
+      "en": "take off",
+      "fr": "enlever ; décoller",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "take your shoes off",
+        "take them off"
+      ],
+      "usage": "Avec un complément : enlever un vêtement. Sans complément : décoller, pour un avion.",
+      "note": "Irrégulier : take, took, taken.",
+      "example": {
+        "en": "The plane took off an hour late.",
+        "fr": "L’avion a décollé avec une heure de retard."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : take off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/take-off"
+      }
+    },
+    {
+      "id": "P025",
+      "en": "try on",
+      "fr": "essayer (un vêtement)",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "try the jacket on",
+        "try it on"
+      ],
+      "usage": "Dans une boutique, avant d’acheter.",
+      "note": "*Try*, sans *on*, veut dire « essayer » en général, ou « goûter ».",
+      "lesson": "N64-S10",
+      "example": {
+        "en": "It's fabulous. May I try it on please?",
+        "fr": "C'est magnifique. Puis-je l'essayer, s'il vous plaît ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : try on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/try-on"
+      }
+    },
+    {
+      "id": "P026",
+      "en": "throw away",
+      "fr": "jeter",
+      "category": "allumer, mettre, enlever",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "throw the box away",
+        "throw it away"
+      ],
+      "usage": "Mettre à la poubelle.",
+      "note": "S’emploie aussi pour une chance qu’on gâche. Irrégulier : throw, threw, thrown.",
+      "example": {
+        "en": "Don’t throw the receipt away.",
+        "fr": "Ne jette pas le ticket de caisse."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : throw away",
+        "url": "https://dictionary.cambridge.org/dictionary/english/throw-away"
+      }
+    },
+    {
+      "id": "P027",
+      "en": "get on",
+      "fr": "s’entendre",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "S’entendre avec quelqu’un : *get on with someone*, *get on well*.",
+      "note": "Tournure surtout britannique ; aux États-Unis, on dit *get along*. *Get on the bus* : monter dans le bus.",
+      "lesson": "N92-S10",
+      "example": {
+        "en": "We shared the same interests and got on well together.",
+        "fr": "Nous avions les mêmes centres d'intérêt et nous nous entendions bien."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-on"
+      }
+    },
+    {
+      "id": "P028",
+      "en": "run into",
+      "fr": "tomber sur ; rentrer dans",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "run into a friend",
+        "run into her"
+      ],
+      "usage": "Rencontrer quelqu’un par hasard. En voiture : heurter.",
+      "note": "Au même sens de rencontre : *bump into*.",
+      "lesson": "N107-S09",
+      "example": {
+        "en": "I used to run into her from time to time in the \"Trip to Jerusalem\".",
+        "fr": "Je tombais sur elle de temps en temps au « Trip to Jerusalem »."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : run into",
+        "url": "https://dictionary.cambridge.org/dictionary/english/run-into"
+      }
+    },
+    {
+      "id": "P029",
+      "en": "hang out",
+      "fr": "passer du temps, traîner",
+      "category": "les autres",
+      "register": "familier",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Passer un moment sans rien faire de précis, seul ou avec des amis.",
+      "note": "Familier. Avec *the washing*, il veut dire « étendre le linge ».",
+      "lesson": "N94-S01",
+      "example": {
+        "en": "It's Friday! We can just stay home and hang out.",
+        "fr": "C'est vendredi ! On peut rester tranquillement à la maison à ne rien faire."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : hang out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/hang-out"
+      }
+    },
+    {
+      "id": "P030",
+      "en": "put up",
+      "fr": "héberger",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "put a friend up",
+        "put him up"
+      ],
+      "usage": "Loger quelqu’un chez soi pour quelques nuits.",
+      "note": "Il veut dire aussi « construire », « accrocher au mur » ou « augmenter » un prix.",
+      "lesson": "N87-S10",
+      "example": {
+        "en": "I can put you up in the spare room and you're welcome to use my car.",
+        "fr": "Je peux te loger dans la chambre d'amis et tu peux utiliser ma voiture si tu veux."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : put up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/put-up"
+      }
+    },
+    {
+      "id": "P031",
+      "en": "look after",
+      "fr": "s’occuper de, garder",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "look after the children",
+        "look after them"
+      ],
+      "usage": "Enfants, malades, animaux, maison.",
+      "note": "Ne pas confondre avec *look for*, chercher.",
+      "example": {
+        "en": "Could you look after the cat this weekend?",
+        "fr": "Tu pourrais t’occuper du chat ce week-end ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : look after",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-after"
+      }
+    },
+    {
+      "id": "P032",
+      "en": "bring up",
+      "fr": "élever (un enfant) ; aborder (un sujet)",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "bring the subject up",
+        "bring it up"
+      ],
+      "usage": "Élever un enfant, ou mettre un sujet sur la table.",
+      "note": "*Grow up*, c’est l’enfant qui grandit ; *bring up*, ce sont les parents qui l’élèvent.",
+      "example": {
+        "en": "She was brought up by her grandparents.",
+        "fr": "Elle a été élevée par ses grands-parents."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : bring up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/bring-up"
+      }
+    },
+    {
+      "id": "P033",
+      "en": "split up",
+      "fr": "se séparer",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour un couple ou un groupe de musique.",
+      "note": "Avec *with* : *She split up with Tom*.",
+      "example": {
+        "en": "They split up last year.",
+        "fr": "Ils se sont séparés l’an dernier."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : split up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/split-up"
+      }
+    },
+    {
+      "id": "P034",
+      "en": "let down",
+      "fr": "décevoir, laisser tomber",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "let your friends down",
+        "let them down"
+      ],
+      "usage": "Ne pas faire ce qu’on avait promis à quelqu’un.",
+      "note": "Le nom est *a letdown*, une déception.",
+      "example": {
+        "en": "I promised to help, and I won’t let you down.",
+        "fr": "J’ai promis d’aider, et je ne te laisserai pas tomber."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : let down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/let-down"
+      }
+    },
+    {
+      "id": "P035",
+      "en": "put up with",
+      "fr": "supporter, tolérer",
+      "category": "les autres",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "put up with the noise",
+        "put up with it"
+      ],
+      "usage": "Accepter quelque chose de désagréable sans rien y changer.",
+      "note": "Trois mots qui ne se séparent jamais.",
+      "example": {
+        "en": "I can’t put up with this noise any longer.",
+        "fr": "Je ne peux plus supporter ce bruit."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : put up with",
+        "url": "https://dictionary.cambridge.org/dictionary/english/put-up-with"
+      }
+    },
+    {
+      "id": "P036",
+      "en": "look for",
+      "fr": "chercher",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "look for the keys",
+        "look for them"
+      ],
+      "usage": "Chercher un objet, une personne, un travail.",
+      "note": "*Find*, c’est trouver ; *look for*, c’est encore chercher.",
+      "lesson": "N37-S06",
+      "example": {
+        "en": "In fact, I'm looking for a job.",
+        "fr": "En fait, je cherche du travail."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : look for",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-for"
+      }
+    },
+    {
+      "id": "P037",
+      "en": "look up",
+      "fr": "chercher (dans un livre, sur Internet)",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "look the word up",
+        "look it up"
+      ],
+      "usage": "Chercher un renseignement : un mot, une adresse, un horaire.",
+      "note": "Pour un objet perdu, on dit *look for*.",
+      "lesson": "N86-S01",
+      "example": {
+        "en": "Let's look up the village of Baldon on the internet and see what it's like.",
+        "fr": "Cherchons le village de Baldon sur Internet pour voir comment c'est."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : look up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-up"
+      }
+    },
+    {
+      "id": "P038",
+      "en": "find out",
+      "fr": "découvrir, se renseigner",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "find the truth out",
+        "find it out"
+      ],
+      "usage": "Apprendre une information, par hasard ou en la cherchant.",
+      "note": "Pour un objet, on dit *find*, sans *out*.",
+      "lesson": "N109-S05",
+      "example": {
+        "en": "Check our Q&A section to find out what travellers really think.",
+        "fr": "Consultez notre rubrique questions-réponses pour découvrir ce que pensent vraiment les voyageurs."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : find out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/find-out"
+      }
+    },
+    {
+      "id": "P039",
+      "en": "work out",
+      "fr": "trouver, calculer ; faire du sport",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "work the price out",
+        "work it out"
+      ],
+      "usage": "Avec un complément : trouver en réfléchissant. Sans complément : s’entraîner, ou bien se terminer.",
+      "note": "*It all worked out in the end* : tout s’est arrangé.",
+      "example": {
+        "en": "I can’t work out how it opens.",
+        "fr": "Je n’arrive pas à trouver comment ça s’ouvre."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : work out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/work-out"
+      }
+    },
+    {
+      "id": "P040",
+      "en": "look into",
+      "fr": "examiner, étudier (une question)",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "look into the problem",
+        "look into it"
+      ],
+      "usage": "Souvent promis par un service client : on va regarder le problème de près.",
+      "note": "Plus sérieux que *look at*.",
+      "example": {
+        "en": "We’ll look into it and call you tomorrow.",
+        "fr": "Nous allons étudier la question et vous appeler demain."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : look into",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-into"
+      }
+    },
+    {
+      "id": "P041",
+      "en": "come across",
+      "fr": "tomber sur, trouver par hasard",
+      "category": "chercher et trouver",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "come across an old photo",
+        "come across it"
+      ],
+      "usage": "Surtout pour un objet, un mot, un article.",
+      "note": "Pour une personne, on dit plutôt *run into*.",
+      "example": {
+        "en": "I came across this photo in a drawer.",
+        "fr": "Je suis tombé sur cette photo dans un tiroir."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : come across",
+        "url": "https://dictionary.cambridge.org/dictionary/english/come-across"
+      }
+    },
+    {
+      "id": "P042",
+      "en": "give up",
+      "fr": "arrêter, abandonner",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "give chocolate up",
+        "give it up"
+      ],
+      "usage": "Arrêter une habitude, ou renoncer. Le verbe qui suit prend *-ing*.",
+      "note": "*I give up!* : je donne ma langue au chat. Irrégulier : give, gave, given.",
+      "lesson": "N98-S09",
+      "example": {
+        "en": "Sorry, I gave up drinking when I met my wife.",
+        "fr": "Désolé, j'ai arrêté de boire quand j'ai rencontré ma femme."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : give up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/give-up"
+      }
+    },
+    {
+      "id": "P043",
+      "en": "go on",
+      "fr": "continuer ; se passer",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Continuer, tout droit ou à faire quelque chose. *What’s going on?* : que se passe-t-il ?",
+      "note": "Le verbe qui suit prend *-ing* : *go on talking*.",
+      "lesson": "N76-S08",
+      "example": {
+        "en": "Go on until you come to the traffic lights at Museum Street.",
+        "fr": "Continuez jusqu'à ce que vous arriviez aux feux de Museum Street."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : go on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/go-on"
+      }
+    },
+    {
+      "id": "P044",
+      "en": "carry on",
+      "fr": "continuer",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Même sens que *go on*, très courant au Royaume-Uni.",
+      "note": "Pour dire ce qu’on continue : *carry on working*, *carry on with your work*.",
+      "example": {
+        "en": "Sorry, carry on, I’m listening.",
+        "fr": "Pardon, continue, je t’écoute."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : carry on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/carry-on"
+      }
+    },
+    {
+      "id": "P045",
+      "en": "put off",
+      "fr": "remettre à plus tard",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "put the meeting off",
+        "put it off"
+      ],
+      "usage": "Reporter un rendez-vous ou une corvée. Le verbe qui suit prend *-ing*.",
+      "note": "Il veut dire aussi « dégoûter, décourager ».",
+      "example": {
+        "en": "We’ve put the party off until Saturday.",
+        "fr": "Nous avons reporté la fête à samedi."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : put off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/put-off"
+      }
+    },
+    {
+      "id": "P046",
+      "en": "run out",
+      "fr": "être à court, s’épuiser",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "*We’ve run out of milk*, ou *The milk has run out* : il n’y a plus de lait.",
+      "note": "Avec *of* devant ce qui manque. Irrégulier : run, ran, run.",
+      "lesson": "N73-S08",
+      "example": {
+        "en": "And she won't be able to help if Sue runs out of money.",
+        "fr": "Et elle ne pourra pas l'aider si Sue se retrouve à court d'argent."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : run out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/run-out"
+      }
+    },
+    {
+      "id": "P047",
+      "en": "cut down",
+      "fr": "réduire",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Consommer moins, sans arrêter tout à fait. Avec *on* : *cut down on sugar*.",
+      "note": "Arrêter tout à fait : *give up*. Avec *a tree*, il veut dire « abattre ».",
+      "example": {
+        "en": "I’m trying to cut down on coffee.",
+        "fr": "J’essaie de réduire le café."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : cut down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/cut-down"
+      }
+    },
+    {
+      "id": "P048",
+      "en": "end up",
+      "fr": "finir par, se retrouver",
+      "category": "continuer ou arrêter",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Pour un résultat qu’on n’avait pas prévu. Le verbe qui suit prend *-ing*.",
+      "note": "Souvent avec un lieu : *We ended up in a pub*.",
+      "example": {
+        "en": "We ended up staying at home.",
+        "fr": "Nous avons fini par rester à la maison."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : end up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/end-up"
+      }
+    },
+    {
+      "id": "P049",
+      "en": "call back",
+      "fr": "rappeler (au téléphone)",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "call your sister back",
+        "call her back"
+      ],
+      "usage": "Rappeler quelqu’un qui a téléphoné.",
+      "note": "*Ring back* est plus britannique. « Rappeler quelque chose à quelqu’un » se dit *remind*.",
+      "lesson": "N58-S04",
+      "example": {
+        "en": "Hi darling. You wanted me to call you back? What's happening?",
+        "fr": "Salut ma chérie. Tu voulais que je te rappelle ? Que se passe-t-il ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : call back",
+        "url": "https://dictionary.cambridge.org/dictionary/english/call-back"
+      }
+    },
+    {
+      "id": "P050",
+      "en": "look forward to",
+      "fr": "avoir hâte de, attendre avec plaisir",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "look forward to the trip",
+        "look forward to it"
+      ],
+      "usage": "Pour un événement agréable à venir, et à la fin d’une lettre.",
+      "note": "*To* est ici une préposition : le verbe qui suit prend *-ing*, *I look forward to meeting you*.",
+      "lesson": "N74-S01",
+      "example": {
+        "en": "I'm really looking forward to this trip.",
+        "fr": "J'ai vraiment hâte de faire ce voyage."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : look forward to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-forward-to"
+      }
+    },
+    {
+      "id": "P051",
+      "en": "calm down",
+      "fr": "se calmer ; calmer",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "calm the baby down",
+        "calm him down"
+      ],
+      "usage": "Seul, il veut dire « se calmer ».",
+      "note": "Dire *Calm down!* à quelqu’un d’énervé l’agace souvent, comme en français.",
+      "example": {
+        "en": "She was angry, but she soon calmed down.",
+        "fr": "Elle était en colère, mais elle s’est vite calmée."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : calm down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/calm-down"
+      }
+    },
+    {
+      "id": "P052",
+      "en": "cheer up",
+      "fr": "reprendre le moral ; remonter le moral",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "cheer your brother up",
+        "cheer him up"
+      ],
+      "usage": "Pour quelqu’un de triste ou de déçu.",
+      "note": "*Cheer up!* : allez, courage !",
+      "example": {
+        "en": "A cup of tea will cheer you up.",
+        "fr": "Un thé te remontera le moral."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : cheer up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/cheer-up"
+      }
+    },
+    {
+      "id": "P053",
+      "en": "make up",
+      "fr": "inventer (une excuse, une histoire)",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "make a story up",
+        "make it up"
+      ],
+      "usage": "Raconter quelque chose de faux.",
+      "note": "*Make up* veut dire aussi « se réconcilier » ; en un mot, *make-up* est le maquillage.",
+      "example": {
+        "en": "He made up an excuse.",
+        "fr": "Il a inventé une excuse."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : make up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/make-up"
+      }
+    },
+    {
+      "id": "P054",
+      "en": "turn down",
+      "fr": "refuser ; baisser",
+      "category": "parler et réagir",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "turn the offer down",
+        "turn it down"
+      ],
+      "usage": "Refuser une offre, un travail, une invitation. Pour un appareil : baisser.",
+      "note": "Moins direct que *refuse*.",
+      "example": {
+        "en": "She turned the job down.",
+        "fr": "Elle a refusé le poste."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : turn down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/turn-down"
+      }
+    },
+    {
+      "id": "P055",
+      "en": "fill in",
+      "fr": "remplir (un formulaire)",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "fill the form in",
+        "fill it in"
+      ],
+      "usage": "Pour un document où l’on écrit ses réponses.",
+      "note": "Aux États-Unis, on dit plutôt *fill out*. Pour un verre : *fill*.",
+      "example": {
+        "en": "Could you fill in this form, please?",
+        "fr": "Pourriez-vous remplir ce formulaire, s’il vous plaît ?"
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : fill in",
+        "url": "https://dictionary.cambridge.org/dictionary/english/fill-in"
+      }
+    },
+    {
+      "id": "P056",
+      "en": "set up",
+      "fr": "créer, organiser, installer",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "set a company up",
+        "set it up"
+      ],
+      "usage": "Une entreprise, une réunion, un appareil.",
+      "note": "Irrégulier, mais il ne change pas : set, set, set.",
+      "example": {
+        "en": "They set up the company in 2015.",
+        "fr": "Ils ont créé l’entreprise en 2015."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : set up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/set-up"
+      }
+    },
+    {
+      "id": "P057",
+      "en": "sort out",
+      "fr": "régler, arranger ; trier",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "sort the problem out",
+        "sort it out"
+      ],
+      "usage": "Résoudre un problème pratique, ou mettre de l’ordre.",
+      "note": "Très courant au Royaume-Uni.",
+      "example": {
+        "en": "Don’t worry, we’ll sort it out.",
+        "fr": "Ne t’inquiète pas, on va régler ça."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : sort out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/sort-out"
+      }
+    },
+    {
+      "id": "P058",
+      "en": "deal with",
+      "fr": "s’occuper de, traiter",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "inséparable",
+      "forms": [
+        "deal with the problem",
+        "deal with it"
+      ],
+      "usage": "Prendre un problème, une tâche ou un client en charge.",
+      "note": "Irrégulier : deal, dealt, dealt.",
+      "example": {
+        "en": "I’ll deal with it tomorrow.",
+        "fr": "Je m’en occuperai demain."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : deal with",
+        "url": "https://dictionary.cambridge.org/dictionary/english/deal-with"
+      }
+    },
+    {
+      "id": "P059",
+      "en": "get by",
+      "fr": "se débrouiller",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Avec peu d’argent, ou avec quelques mots d’une langue.",
+      "note": "On précise avec *on* ou *with* : *get by on a small salary*.",
+      "lesson": "N110-S05",
+      "example": {
+        "en": "And you can certainly get by in most everyday situations.",
+        "fr": "Et vous pouvez certainement vous débrouiller dans la plupart des situations de tous les jours."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : get by",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get-by"
+      }
+    },
+    {
+      "id": "P060",
+      "en": "pay back",
+      "fr": "rembourser",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "séparable",
+      "forms": [
+        "pay your brother back",
+        "pay him back"
+      ],
+      "usage": "On rembourse une personne ou une somme.",
+      "note": "Irrégulier : pay, paid, paid.",
+      "example": {
+        "en": "I’ll pay you back on Friday.",
+        "fr": "Je te rembourserai vendredi."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : pay back",
+        "url": "https://dictionary.cambridge.org/dictionary/english/pay-back"
+      }
+    },
+    {
+      "id": "P061",
+      "en": "catch up",
+      "fr": "rattraper (quelqu’un, son retard)",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Avec *with* devant une personne : *catch up with the others*. Avec *on* devant une tâche : *catch up on my emails*.",
+      "note": "Entre amis, c’est aussi se donner des nouvelles.",
+      "example": {
+        "en": "I need to catch up on my emails.",
+        "fr": "Il faut que je rattrape mon retard dans mes e-mails."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : catch up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/catch-up"
+      }
+    },
+    {
+      "id": "P062",
+      "en": "keep up",
+      "fr": "suivre le rythme",
+      "category": "travail et organisation",
+      "register": "courant",
+      "intensity": 1,
+      "separable": "sans complément",
+      "usage": "Avec *with* : *keep up with the others*.",
+      "note": "*Keep it up!* : continue comme ça !",
+      "example": {
+        "en": "You walk too fast, I can’t keep up.",
+        "fr": "Tu marches trop vite, je n’arrive pas à suivre."
+      },
+      "verification": {
+        "titre": "Cambridge Dictionary : keep up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/keep-up"
+      }
+    }
+  ]
+}

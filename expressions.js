@@ -1,27 +1,34 @@
-/* Expressions : trois collections, comme le modèle italien.
+/* Expressions : quatre collections ; les trois premières suivent le modèle italien.
    « De la méthode » : textes sources et identifiants de favoris inchangés (#expressions, #expressions/expr-001).
    « Quotidien » : phrases de la vie de tous les jours, hors méthode (expressions_quotidien_en.json),
    adresses #expressions/quotidien et #expressions/quotidien/Q001, favoris « quo-Q001 ». Source Cambridge Dictionary
    quand la tournure y est décrite, sinon « construction courante ».
    « Familières » : collection hors méthode (expressions_familieres_en.json), vérifiée dans le Cambridge Dictionary,
-   adresses #expressions/familier et #expressions/familier/F001, favoris « fam-F001 ». */
+   adresses #expressions/familier et #expressions/familier/F001, favoris « fam-F001 ».
+   « Verbes à particule » (23 décembre 2026) : get up, give up… (expressions_particules_en.json), exemples des leçons
+   quand il y en a, adresses #expressions/particules et #expressions/particules/P001, favoris « par-P001 ». */
 const ExpressionView=(()=>{
   // Filtres repliables sur téléphone (app.js) ; sans app.js (tests), les filtres restent tels quels.
   const fold=(k,h)=>typeof filterFold==='function'?filterFold(k,h):h;
   const collections={
     methode:{title:'De la méthode',subtitle:'Des tournures à comprendre et à réutiliser dans leur contexte.',status:'Méthode'},
     quotidien:{title:'Quotidien',subtitle:'La vie quotidienne entre proches.',status:'Quotidien, hors méthode',prefix:'Q',idPrefix:'quo',label:'Expressions du quotidien',all:'Toutes les expressions du quotidien',sourceRequired:false,help:'Hors méthode : petites phrases de tous les jours, surtout entre proches. Une page du Cambridge Dictionary est liée quand la tournure y est décrite ; sinon, la phrase est une construction courante. L’ensemble n’a pas été relu par un linguiste. Clique sur l’anglais vert pour l’écouter.'},
-    familier:{title:'Familières',subtitle:'Comprendre les réactions et les tournures familières.',status:'Familières, hors méthode',prefix:'F',idPrefix:'fam',label:'Expressions familières',all:'Toutes les expressions familières',sourceRequired:true,help:'Hors méthode : chaque expression a été vérifiée dans le Cambridge Dictionary, mais l’ensemble n’a pas été relu par un linguiste. Clique sur l’anglais vert pour l’écouter.'}
+    familier:{title:'Familières',subtitle:'Comprendre les réactions et les tournures familières.',status:'Familières, hors méthode',prefix:'F',idPrefix:'fam',label:'Expressions familières',all:'Toutes les expressions familières',sourceRequired:true,help:'Hors méthode : chaque expression a été vérifiée dans le Cambridge Dictionary, mais l’ensemble n’a pas été relu par un linguiste. Clique sur l’anglais vert pour l’écouter.'},
+    particules:{title:'Verbes à particule',subtitle:'Un petit mot après le verbe, et le sens change.',status:'Exemples des leçons quand il y en a',one:'verbe',many:'verbes',prefix:'P',idPrefix:'par',label:'Verbes à particule',all:'Tous les verbes à particule',sourceRequired:true,help:'« Séparable » : le complément peut se mettre au milieu, et un pronom s’y met toujours (turn it off). « Inséparable » : rien au milieu (look after it). Vérifiés dans le Cambridge Dictionary, sans relecture par un linguiste.'}
   };
+  const SEPARABLE=['séparable','inséparable','sans complément'];
+  // Dans les verbes à particule, *…* marque l’anglais cité : italique à l’écran, retiré pour la recherche.
+  const plain=t=>String(t||'').replace(/\*/g,'');
+  const rich=t=>esc(t).replace(/\*([^*]+)\*/g,'<em lang="en-GB">$1</em>');
   // Le sélecteur de collections n’apparaît que si Quotidien ou Familières est chargée.
   const hasExtras=()=>records.some(r=>r.type==='expressions'&&r.extra);
-  const EXTRAS=['quotidien','familier'];
+  const EXTRAS=['quotidien','familier','particules'];
   const RANGES=[[1,20],[21,40],[41,60],[61,80],[81,100],[101,110]];
   const REGISTERS=['courant','familier','très familier'];
   const EMPTY={query:'',lesson:'',theme:'',form:'',favorites:false};
   const state={...EMPTY};
-  const extraState={quotidien:{query:'',category:'',favorites:false},familier:{query:'',category:'',favorites:false}};
-  const extraError={quotidien:false,familier:false};
+  const extraState={quotidien:{query:'',category:'',favorites:false},familier:{query:'',category:'',favorites:false},particules:{query:'',category:'',favorites:false}};
+  const extraError={quotidien:false,familier:false,particules:false};
   let returnState=null;
   const items=()=>records.filter(r=>r.type==='expressions'&&!r.extra);
   const extraItems=key=>records.filter(r=>r.extra===key);
@@ -37,7 +44,9 @@ const ExpressionView=(()=>{
     const source=v=>v&&typeof v.titre==='string'&&v.titre.trim()&&/^https:\/\/dictionary\.cambridge\.org\//.test(v.url||'');
     for(const e of json.entries){
       const ok=e&&['id','en','fr','category','register','usage','note'].every(k=>typeof e[k]==='string'&&e[k].trim())&&idPattern.test(e.id)&&!ids.has(e.id)&&REGISTERS.includes(e.register)&&[1,2,3].includes(e.intensity)&&(e.caution===undefined||typeof e.caution==='string')&&(source(e.verification)||(!c.sourceRequired&&e.verification===undefined&&e.construction==='courante'));
-      if(!ok)throw Error(`Entrée invalide : ${e?.id||'?'}`);
+      const text=v=>typeof v==='string'&&!!v.trim();
+      const particle=key!=='particules'||ok&&SEPARABLE.includes(e.separable)&&text(e.example?.en)&&text(e.example?.fr)&&(e.lesson===undefined||/^N\d+-S\d+$/.test(e.lesson))&&(e.separable==='sans complément'?e.forms===undefined:Array.isArray(e.forms)&&e.forms.length===2&&e.forms.every(text));
+      if(!ok||!particle)throw Error(`Entrée invalide : ${e?.id||'?'}`);
       ids.add(e.id);
     }
     return json.entries;
@@ -46,11 +55,12 @@ const ExpressionView=(()=>{
     const c=collections[key];
     extraError[key]=false;
     try{
-      return validate(json,key).map(e=>({id:`${c.idPrefix}-${e.id}`,type:'expressions',extra:key,familiar:key==='familier',entry:e,en:e.en,fr:e.fr,cat:e.category,register:e.register,note:[e.usage,e.note,e.caution].filter(Boolean).join(' '),source:`${c.label} · ${e.category}`,lesson:null,href:`#expressions/${key}/${e.id}`}));
+      return validate(json,key).map(e=>({id:`${c.idPrefix}-${e.id}`,type:'expressions',extra:key,familiar:key==='familier',entry:e,en:e.en,fr:e.fr,cat:e.category,register:e.register,note:plain([e.usage,e.note,e.caution].filter(Boolean).join(' ')),...(e.example?{example:e.example}:{}),source:`${c.label} · ${e.category}`,lesson:null,href:`#expressions/${key}/${e.id}`}));
     }catch{extraError[key]=true;return [];}
   }
   const familiarRecords=json=>extraRecords('familier',json);
   const quotidienRecords=json=>extraRecords('quotidien',json);
+  const particleRecords=json=>extraRecords('particules',json);
 
   function terms(view){return norm(view.query).trim().split(/\s+/).filter(Boolean);}
   // Filtre des leçons : une seule (« N12 ») ou une tranche (« 21-40 »).
@@ -88,16 +98,20 @@ const ExpressionView=(()=>{
   }
   const excerpt=r=>excerptFrom(r,[r.note,r.example?.en,r.example?.fr],state);
 
+  function particleDetails(e){
+    const [lesson,line]=e.lesson?.split('-')||[];
+    return `<p class="expression-context-label">${lesson?`Exemple de la leçon ${lesson.slice(1)}`:'Exemple'}</p><p class="english">${english(e.example.en)}</p>${french(e.example.fr)}${lesson?`<p><a data-expression-source href="#lecons/${lesson}/${line}">Voir la phrase dans la leçon →</a></p>`:''}${e.forms?`<p class="expression-context-label">Place du complément</p>${e.forms.map(f=>`<p class="english">${english(f)}</p>`).join('')}`:''}<p>${rich(e.usage)}</p><p class="expression-note">${rich(e.note)}</p>`;
+  }
   function familiarCard(r,{preview=false}={}){
     const e=r.entry,key=r.extra,c=collections[key];
     const basis=e.verification?`<p class="expression-verified">Vérifié dans : <a class="grammar-external" href="${esc(e.verification.url)}" target="_blank" rel="noopener">${esc(e.verification.titre)}<span class="visually-hidden"> (nouvel onglet)</span></a></p>`:`<p class="expression-verified">Construction courante : phrase régulière, sans source particulière à citer.</p>`;
-    return `<article class="card expression-card expression-familiar${!preview&&route().tab==='expressions'&&route().id===key&&route().detail===e.id?' highlight':''}" id="${esc(r.id)}"><div class="expression-card-head"><span class="number">${esc(preview?`${c.title} · ${e.category}`:e.category)}</span><div class="expression-card-actions">${favoriteButton(r.id)}<button type="button" class="expression-listen" data-say="${esc(spoken(r))}" aria-label="Écouter : ${esc(r.en)}">▶</button></div></div><p class="english">${english(r.en,spoken(r))}</p>${french(r.fr)}<p class="expression-register"><span class="pill">${esc(e.register)}</span></p>${e.caution?`<p class="expression-caution"><strong>À savoir :</strong> ${esc(e.caution)}</p>`:''}${preview?'':excerptFrom(r,[e.usage,e.note,e.caution],extraState[key])}<details class="expression-context"><summary>Contexte et nuance</summary><p>${esc(e.usage)}</p><p class="expression-note">${esc(e.note)}</p>${basis}</details>${preview?`<p><a href="${esc(r.href)}">Ouvrir l’expression →</a></p>`:''}</article>`;
+    return `<article class="card expression-card expression-familiar${!preview&&route().tab==='expressions'&&route().id===key&&route().detail===e.id?' highlight':''}" id="${esc(r.id)}"><div class="expression-card-head"><span class="number">${esc(preview?`${c.title} · ${e.category}`:e.category)}</span><div class="expression-card-actions">${favoriteButton(r.id)}<button type="button" class="expression-listen" data-say="${esc(spoken(r))}" aria-label="Écouter : ${esc(r.en)}">▶</button></div></div><p class="english">${english(r.en,spoken(r))}</p>${french(r.fr)}<p class="expression-register">${e.separable?`<span class="pill">${esc(e.separable)}</span>${e.register==='courant'?'':` <span class="pill">${esc(e.register)}</span>`}`:`<span class="pill">${esc(e.register)}</span>`}</p>${e.caution?`<p class="expression-caution"><strong>À savoir :</strong> ${esc(e.caution)}</p>`:''}${preview?'':excerptFrom(r,[plain(e.usage),plain(e.note),e.caution,e.example?.en,e.example?.fr],extraState[key])}<details class="expression-context"><summary>Contexte et nuance</summary>${key==='particules'?particleDetails(e):`<p>${esc(e.usage)}</p><p class="expression-note">${esc(e.note)}</p>`}${basis}</details>${preview?`<p><a href="${esc(r.href)}">Ouvrir l’expression →</a></p>`:''}</article>`;
   }
   function card(r,{preview=false}={}){
     if(r.extra)return familiarCard(r,{preview});
     return `<article class="card expression-card" id="${esc(r.id)}"><div class="expression-card-head"><span class="number">${esc(r.source||'Expressions de la méthode')}</span><div class="expression-card-actions">${favoriteButton(r.id)}<button type="button" class="expression-listen" data-say="${esc(spoken(r))}" aria-label="Écouter : ${esc(r.en)}">▶</button></div></div><p class="english">${english(r.en,spoken(r))}</p>${french(r.fr)}${preview?'':excerpt(r)}${r.example||r.note?`<details class="expression-context"><summary>Contexte et nuance</summary>${r.example?`<p class="expression-context-label">Exemple dans la méthode</p><p class="english">${english(r.example.en)}</p>${french(r.example.fr)}`:''}${r.note?`<p class="expression-note">${esc(r.note)}</p>`:''}${r.lesson?`<p><a data-expression-source href="#lecons/${esc(r.lesson)}/${esc(r.source.match(/S\d+/)?.[0]||'S00')}">Voir la phrase dans la leçon →</a></p>`:''}</details>`:''}${preview?`<p><a href="#expressions/${esc(r.id)}">Ouvrir l’expression →</a></p>`:''}</article>`;
   }
-  // Mode compressé : même interrupteur et mêmes lignes que le Dictionnaire (settings.expressionsCompact, commun aux trois collections).
+  // Mode compressé : même interrupteur et mêmes lignes que le Dictionnaire (settings.expressionsCompact, commun à toutes les collections).
   const compact=()=>!!settings.expressionsCompact;
   const viewBar=status=>`<div class="expression-view-bar"><p class="muted" role="status">${status}</p><button type="button" id="expression-compact" role="switch" aria-checked="${compact()}" aria-controls="expression-results">Mode compressé <span>${compact()?'ON':'OFF'}</span></button></div>`;
   const grid=html=>`<div class="expression-grid${compact()?' expression-compact':''}">${html}</div>`;
@@ -108,7 +122,7 @@ const ExpressionView=(()=>{
       if(extraError[key])return `<p class="muted" role="status">Collection indisponible</p><div class="panel empty"><p>La collection ${c.title} n’a pas pu être chargée. Les expressions de la méthode et les autres rubriques restent accessibles.</p></div>`;
       const selected=route().detail;
       const list=selected?extraItems(key).filter(r=>r.entry.id===selected):extraRows(key);
-      return viewBar(`${list.length} expression${list.length>1?'s':''} · ${c.status}`)+grid(list.length?list.map(r=>familiarCard(r)).join(''):`<p class="empty">${selected?'Cette expression est introuvable. Reviens à la collection.':'Aucune expression trouvée. Essaie un autre terme ou retire un filtre.'}</p>`);
+      return viewBar(`${list.length} ${list.length>1?c.many||'expressions':c.one||'expression'} · ${c.status}`)+grid(list.length?list.map(r=>familiarCard(r)).join(''):`<p class="empty">${selected?'Cette expression est introuvable. Reviens à la collection.':'Aucune expression trouvée. Essaie un autre terme ou retire un filtre.'}</p>`);
     }
     const selected=route().tab==='expressions'&&!EXTRAS.includes(route().id)&&route().id;
     const list=selected?items().filter(r=>r.id===selected):rows();
@@ -173,5 +187,5 @@ const ExpressionView=(()=>{
   }
   // Encart des Leçons (6 décembre 2026) : nombre d'expressions de la méthode d'une leçon, et lien qui ouvre la liste filtrée.
   const lessonCount=id=>items().filter(r=>r.lesson===id).length;
-  return {hasExtras,lessonCount,captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);},render,refresh,afterRender,card,rows:()=>rows(),familiarRows,quotidienRows,familiarRecords,quotidienRecords,validate};
+  return {hasExtras,lessonCount,captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien},particules:{...extraState.particules}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,particules,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);if(particules)Object.assign(extraState.particules,particules);},render,refresh,afterRender,card,rows:()=>rows(),familiarRows,quotidienRows,familiarRecords,quotidienRecords,particleRecords,validate};
 })();

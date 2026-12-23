@@ -13,7 +13,7 @@ const ContextNavigation=(()=>{
   const GROUP={lecons:'methode',dictionnaire:'methode',grammaire:'methode',atelier:'methode',guide:'guide',expressions:'expressions',favoris:'outils',recherche:'outils'};
   function where(){const {tab,id,detail}=route();
     if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='precis'?'Retour au précis':id==='francais'?'Retour à la comparaison':'Retour à la fiche';
-    if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier'].includes(id)))return 'Retour à l’expression';
+    if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier','particules'].includes(id)))return 'Retour à l’expression';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){
     const panel=link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':link.closest('#settings')?'Retour aux réglages':'';

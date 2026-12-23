@@ -5,7 +5,7 @@
    sur les phrases d’exercice (lignes T01… des leçons) et, au choix (3 décembre 2026, demande de CilMac),
    sur les répliques des dialogues (lignes S01…), ou les deux.
    Lot 2 : activité « Mots », cartes à retourner tirées du vocabulaire des leçons, des expressions de la
-   méthode, ou des collections hors méthode Quotidien et Familières (catégorie au lieu des leçons).
+   méthode, ou des verbes à particule (23 décembre 2026 : par thème, au lieu des leçons).
    Lot 3 : activité « Écouter », répliques des dialogues des leçons (lignes S01…) entendues sans le texte :
    dictée (écrire l’anglais) ou compréhension (le sens en français), puis révélation et comparaison.
    Lot 4 : activité « Grammaire », sur le contenu des fiches : leurs QCM, et leurs exemples tirés des leçons,
@@ -17,14 +17,15 @@
 const AtelierView=(()=>{
   const ACTIVITIES=[
     {id:'traduire',title:'Traduire',text:'Les phrases d’exercice et les répliques des leçons : traduire, puis comparer avec la réponse.',ready:true},
-    {id:'mots',title:'Mots',text:'Le vocabulaire et les expressions de la méthode, en cartes à retourner.',ready:true},
+    {id:'mots',title:'Mots',text:'Le vocabulaire, les expressions de la méthode et les verbes à particule, en cartes à retourner.',ready:true},
     {id:'ecouter',title:'Écouter',text:'Les répliques des dialogues, à l’oreille : dictée ou compréhension ; et les mots qui se ressemblent.',ready:true},
     {id:'grammaire',title:'Grammaire',text:'Les QCM des fiches, des phrases à trous ou à remettre dans l’ordre, et les verbes irréguliers.',ready:true}
   ];
   const COUNTS=[10,20,30];
   const WORDS={
     vocabulaire:{title:'Vocabulaire des leçons',lessons:true,categoryLabel:'Nature'},
-    expressions:{title:'Expressions de la méthode',lessons:true}
+    expressions:{title:'Expressions de la méthode',lessons:true},
+    particules:{title:'Verbes à particule',lessons:false,categoryLabel:'Thème'}
   };
   const LISTEN={dictee:'Dictée',sens:'Compréhension',sons:'Sons proches'};
   const SOURCES={exercices:'Exercices',dialogues:'Dialogues',tous:'Les deux'};
@@ -106,6 +107,8 @@ const AtelierView=(()=>{
   function words(kind){
     if(kind==='vocabulaire')return (data.dictionnaire||[]).map(x=>({id:x.id,lesson:sourceLesson(x.source),en:x.mot,fr:x.fr,category:x.categorie_grammaticale||'',note:x.note||'',example:x.exemple,href:`#dictionnaire/${x.id}`,ref:`Dictionnaire · ${sourceRef(x.source)}`})).filter(x=>x.lesson&&x.en&&x.fr);
     if(kind==='expressions')return (data.expressions||[]).map(x=>({id:x.id,lesson:sourceLesson(x.source),en:x.expression,fr:x.fr,category:'',note:x.note||'',example:x.exemple,href:`#expressions/${x.id}`,ref:`Expressions · ${sourceRef(x.source)}`})).filter(x=>x.lesson&&x.en&&x.fr);
+    // *…* marque l’anglais cité dans les notes : retiré ici, la carte montre du texte simple.
+    if(kind==='particules'){const plain=t=>String(t||'').replace(/\*/g,'');return (data.particules?.entries||[]).map(x=>({id:`par-${x.id}`,en:x.en,fr:x.fr,category:x.category,register:x.separable,usage:plain(x.usage),note:plain(x.note),example:x.example,exampleLabel:x.lesson?`Exemple de la leçon ${lessonNumber(x.lesson.split('-')[0])}`:'Exemple',href:`#expressions/particules/${x.id}`,ref:'Verbes à particule'}));}
     return [];
   }
   function wordCategories(kind){return [...new Set(words(kind).map(x=>x.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr'));}
@@ -162,7 +165,7 @@ const AtelierView=(()=>{
     if(p.activity==='ecouter'&&p.listen==='sons')return ['Écouter','sons proches',p.sounds==='all'?'tous les sons':SONS_PROCHES.find(g=>g.id===p.sounds).titre].join(' · ');
     const lessonsText=()=>{const b=bounds(p);return p.mode==='one'?`leçon ${b.lo}`:`leçons ${b.lo} à ${b.hi}`;};
     if(p.activity==='mots'){
-      const w=WORDS[p.words];parts.push(w.title.replace(/\s*\(hors méthode\)/,'')+(w.lessons?'':' (hors méthode)'));
+      const w=WORDS[p.words];parts.push(w.title.replace(/\s*\(hors méthode\)/,''));
       if(p.wordCategory)parts.push(`${w.categoryLabel.toLowerCase()} : ${p.wordCategory}`);
       if(w.lessons)parts.push(lessonsText());
     }else parts.push(lessonsText());
@@ -255,7 +258,7 @@ const AtelierView=(()=>{
       content=pills('atelier-source','Phrases',Object.entries(SOURCES).map(([k,t])=>[k,t,pool({...p,source:k,reviewOnly:false}).length]),p.source,`<p class="atelier-hint">${p.source==='dialogues'?'Les répliques des dialogues des leçons, avec leur traduction.':p.source==='tous'?'Les phrases d’exercice et les répliques des dialogues.':'Les phrases d’exercice des leçons (« Exercise 1 - Translate »), avec leur traduction.'}</p>`)+pills('atelier-direction','Sens',[['fr-en','Français → anglais'],['en-fr','Anglais → français']],p.direction);
     }else if(mots){
       content=pills('atelier-words','Collection',Object.entries(WORDS).map(([k,x])=>[k,x.title.replace(/\s*\(hors méthode\)/,''),pool({...p,words:k,wordCategory:''}).length]),p.words)
-        +(cats.length?`<label class="atelier-select">${w.categoryLabel} <select id="atelier-word-category"><option value="">Toutes</option>${cats.map(c=>`<option value="${esc(c)}" ${p.wordCategory===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>`:'')
+        +(cats.length?`<label class="atelier-select">${w.categoryLabel} <select id="atelier-word-category"><option value="">${w.lessons?'Toutes':'Tous'}</option>${cats.map(c=>`<option value="${esc(c)}" ${p.wordCategory===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>`:'')
         +pills('atelier-direction','Sens',[['fr-en','Français → anglais'],['en-fr','Anglais → français']],p.direction);
     }else if(listen){
       content=pills('atelier-listen','Exercice',Object.entries(LISTEN),p.listen,`<p class="atelier-hint">${p.listen==='dictee'?'Tu écris l’anglais que tu entends.':p.listen==='sens'?'Tu donnes le sens en français de ce que tu entends.':'Deux mots qui se ressemblent, une seule voix : lequel as-tu entendu ?'}</p>`)
@@ -275,7 +278,7 @@ const AtelierView=(()=>{
     const allBox=gram?`<label class="atelier-check atelier-all-lessons"><input type="checkbox" id="atelier-gram-all" ${p.grammarAllLessons!==false?'checked':''}> Toutes les leçons</label>`:'';
     const band=useReview?`<div class="atelier-band-off"><strong>Leçons</strong>${reviewHint}</div>`
       :sons?'<div class="atelier-band-off"><strong>Leçons</strong><p class="atelier-hint">Les sons proches ne dépendent pas d’une leçon : choisis plutôt un son. Tous les mots viennent du carnet.</p></div>'
-      :mots&&!w.lessons?'<div class="atelier-band-off"><strong>Leçons</strong><p class="atelier-hint">Collection hors méthode : le choix des leçons ne s’applique pas, choisis plutôt une catégorie.</p></div>'
+      :mots&&!w.lessons?'<div class="atelier-band-off"><strong>Leçons</strong><p class="atelier-hint">Le choix des leçons ne s’applique pas ici : choisis plutôt un thème.</p></div>'
       :gram&&p.grammarAllLessons!==false?`<div class="atelier-band-off"><strong>Leçons</strong>${allBox}<p class="atelier-hint">${verbes?'Décoche pour ne garder que les verbes rencontrés pour la première fois dans certaines leçons.':'Décoche pour ne garder que les exercices liés à certaines leçons.'}</p></div>`
       :lessonsGroup(p)+(gram?allBox+(p.grammar==='qcm'?'<p class="atelier-hint">QCM : questions des fiches que citent ces leçons (filtre approximatif, les questions ne viennent pas d’une phrase de leçon).</p>':''):'');
     const session_=`${reviewBox}<div class="atelier-session-row">${pills('atelier-count','Nombre de questions',COUNTS.map(c=>[c,String(c)]),p.count)}
@@ -344,7 +347,7 @@ const AtelierView=(()=>{
     const s=session,item=s.items[s.index],shown=s.revealed.has(s.index),verdict=s.verdicts.get(s.index),toEn=s.direction==='fr-en';
     const hint=item.category?`<p class="atelier-card-hint">${esc(item.category)}</p>`:'';
     const prompt=toEn?`<p class="atelier-prompt" lang="fr">${esc(item.fr)}</p>`:`<p class="atelier-prompt atelier-prompt-en">${english(item.en,spoken(item.en))}</p>`;
-    const example=item.example?.en?`<div class="atelier-example"><p class="eyebrow">Exemple dans la méthode</p><p>${english(item.example.en)}</p>${item.example.fr?`<p class="fr" lang="fr">${esc(item.example.fr)}</p>`:''}</div>`:'';
+    const example=item.example?.en?`<div class="atelier-example"><p class="eyebrow">${esc(item.exampleLabel||'Exemple dans la méthode')}</p><p>${english(item.example.en)}</p>${item.example.fr?`<p class="fr" lang="fr">${esc(item.example.fr)}</p>`:''}</div>`:'';
     const answer=shown?`<div class="atelier-answer">
         <p class="eyebrow">${toEn?'En anglais':'En français'}</p>
         ${toEn?`<p class="atelier-solution">${english(item.en,spoken(item.en))}</p>`:`<p class="atelier-solution" lang="fr">${esc(item.fr)}</p>`}
