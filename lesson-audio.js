@@ -125,6 +125,27 @@ const LessonAudio = (() => {
     next(generation);
   }
 
+  // Petit son « faux », commun à tous les exercices (27 décembre 2026, demande de CilMac) : deux notes douces qui descendent,
+  // moins d'une demi-seconde. `then` : ce qui doit être lu ensuite, abandonné si l'on passe à autre chose. Sans son possible, l'exercice continue.
+  let audio = null;
+  function wrong(then) {
+    stop();
+    const Context = globalThis.AudioContext || globalThis.webkitAudioContext;
+    try {
+      if (Context) {
+        audio ||= new Context();
+        const ring = () => [[330, 0], [220, .16]].forEach(([pitch, delay]) => {
+          const at = audio.currentTime + .02 + delay, tone = audio.createOscillator(), gain = audio.createGain();
+          tone.type = 'triangle'; tone.frequency.value = pitch;
+          gain.gain.setValueAtTime(0, at); gain.gain.linearRampToValueAtTime(.2, at + .015); gain.gain.exponentialRampToValueAtTime(.001, at + .24);
+          tone.connect(gain).connect(audio.destination); tone.start(at); tone.stop(at + .26);
+        });
+        audio.state === 'running' ? ring() : audio.resume().then(ring).catch(() => {});
+      }
+    } catch { /* pas de son */ }
+    if (then) { const token = generation; timer = setTimeout(() => { if (token === generation) then(); }, 450); }
+  }
+
   function togglePause() {
     if (!active) return;
     paused = !paused;
@@ -140,5 +161,5 @@ const LessonAudio = (() => {
 
   if (typeof window.addEventListener === 'function') window.addEventListener('hashchange', refresh);
   if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') document.addEventListener('DOMContentLoaded', refresh);
-  return { play, stop, togglePause, refresh };
+  return { play, stop, wrong, togglePause, refresh };
 })();

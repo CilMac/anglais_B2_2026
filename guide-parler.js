@@ -1,6 +1,7 @@
 /* Guide de conversation écrit pour le carnet (20 décembre 2026, demande de CilMac) : guide_anglais.json.
    Adresses : #guide/pub-restaurant, puis #guide/pub-restaurant/<repère> pour une phrase. */
 const GuideParler = (() => {
+  const training = () => globalThis.GuideExercices;   // guide-exercices.js ; sans lui, l'onglet « S'exercer » n'apparaît pas
   let situations = [], points = [], themes = [], tables = [], tableSources = [], rows = new Map();
   const lexicon = { direction: 'fr-en', letter: 'A', query: '' }, search = { query: '', shown: 40, kind: 'tout' };
   const GRAMMAR = { id: 'grammaire', titre: 'Grammaire pour parler' }, WORDS = { id: 'vocabulaire', titre: 'Vocabulaire par thème' }, TABLES = { id: 'tableaux', titre: 'Tableaux' }, LEXICON = { id: 'lexique', titre: 'Lexique A–Z' };
@@ -10,7 +11,7 @@ const GuideParler = (() => {
   function load(json) {
     situations = json?.situations || [];
     points = json?.grammaire || []; themes = json?.themes || []; tables = json?.tableaux || []; tableSources = json?.sources_tableaux || [];
-    rows = new Map();
+    rows = new Map(); training()?.load(json);
     // Grammaire pour parler : gp-grammaire-questions pour un point, gp-grammaire-questions-2 pour une phrase.
     for (const p of points) p.phrases.forEach((r, i) => { r.id = `gp-grammaire-${p.id}-${i + 1}`; rows.set(r.id, { ...r, situation: GRAMMAR, kind: p.titre, type: 'phrase' }); });
     // Vocabulaire : gp-mots-table-3-2 ; tableaux : gp-tableaux-heure-4.
@@ -27,7 +28,7 @@ const GuideParler = (() => {
     }
   }
   const find = id => situations.find(s => s.id === id);
-  const has = id => Boolean(find(id)) || (id === GRAMMAR.id && points.length > 0) || (id === TABLES.id && tables.length > 0) || ([WORDS.id, LEXICON.id].includes(id) && themes.length > 0);
+  const has = id => Boolean(find(id)) || (id === GRAMMAR.id && points.length > 0) || (id === TABLES.id && tables.length > 0) || ([WORDS.id, LEXICON.id].includes(id) && themes.length > 0) || Boolean(training()?.has(id));
   const inline = t => GrammarView.inline(t);
   const note = r => r.note ? `<p class="gp-note">${inline(r.note)}</p>` : '';
   const line = (r, extra = '') => `<li class="gp-line" id="${esc(r.id)}"><div class="gp-text">${extra}<p class="english">${english(r.en)}</p>${french(r.fr)}${note(r)}</div>${favoriteButton(r.id)}</li>`;
@@ -51,11 +52,12 @@ const GuideParler = (() => {
   // Ce qu'on ouvre ou replie est gardé tant que le carnet reste ouvert.
   const familyChoice = new Map();
   const familyOpen = titre => familyChoice.get(titre) ?? onComputer();
-  // Deux onglets (23 décembre 2026, demande de CilMac) : les situations, puis les outils, qui ne sont pas de même nature.
+  // Onglets (23 décembre 2026, demande de CilMac) : les situations, puis les outils, qui ne sont pas de même nature ; les exercices depuis le 27 décembre.
   // L'onglet choisi est gardé tant que le carnet reste ouvert ; une teinte pastel par famille et par outil.
-  const HOME_TABS = [['situations', 'Situations'], ['reperes', 'Grammaire, mots et repères']], TINTS = ['sable', 'bleu', 'peche', 'lavande', 'rose'];
+  const HOME_TABS = [['situations', 'Situations'], ['reperes', 'Grammaire, mots et repères'], ['exercices', 'S’exercer']], TINTS = ['sable', 'bleu', 'peche', 'lavande', 'rose'];
   let homeTab = 'situations';
-  const homeTabs = () => `<div class="gp-tabs" role="tablist" aria-label="Contenu du guide">${HOME_TABS.map(([id, titre]) => `<button type="button" role="tab" id="gp-tab-${id}" class="gp-tab" data-gp-tab="${id}" data-tint="${id === 'situations' ? 'sable' : 'bleu'}" aria-selected="${homeTab === id}" aria-controls="gp-tab-panel" tabindex="${homeTab === id ? 0 : -1}">${titre}</button>`).join('')}</div>`;
+  const tabs = () => HOME_TABS.filter(([id]) => id !== 'exercices' || training()?.has('tri'));
+  const homeTabs = () => `<div class="gp-tabs" role="tablist" aria-label="Contenu du guide">${tabs().map(([id, titre]) => `<button type="button" role="tab" id="gp-tab-${id}" class="gp-tab" data-gp-tab="${id}" data-tint="${{ situations: 'sable', reperes: 'bleu', exercices: 'peche' }[id]}" aria-selected="${homeTab === id}" aria-controls="gp-tab-panel" tabindex="${homeTab === id ? 0 : -1}">${titre}</button>`).join('')}</div>`;
   function chooseTab(id, focus) {
     homeTab = id;
     document.querySelector('#gp-home-results').innerHTML = homeBody();
@@ -66,7 +68,13 @@ const GuideParler = (() => {
     const b = e.target.closest?.('[data-gp-tab]');
     if (!b || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
     e.preventDefault();
-    chooseTab(e.key === 'Home' ? 'situations' : e.key === 'End' ? 'reperes' : b.dataset.gpTab === 'situations' ? 'reperes' : 'situations', true);
+    const ids = tabs().map(t => t[0]), i = ids.indexOf(b.dataset.gpTab), n = ids.length;
+    chooseTab(ids[e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : (i + (e.key === 'ArrowRight' ? 1 : n - 1)) % n], true);
+  });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-gq-level]'); if (!b) return;
+    training().setLevel(b.dataset.gqLevel); chooseTab('exercices');
+    document.querySelector(`[data-gq-level="${b.dataset.gqLevel}"]`).focus({ preventScroll: true });
   });
   function homeBody() {
     if (tokens(search.query).length) {
@@ -82,7 +90,8 @@ const GuideParler = (() => {
       [TABLES, 'Nombres, heure, dates, prix, mesures, panneaux, épeler…'],
       [LEXICON, 'Tous les mots du guide, du français à l’anglais ou l’inverse.']].map(([page, description]) => ({ ...page, description }));
     const families = [...new Set(situations.map(s => s.famille))].map(f => [f, situations.filter(s => s.famille === f)]);
-    const panel = homeTab === 'reperes' ? `<div class="gp-cards gp-tools">${tools.map((p, i) => card(p.id, p.titre, p.description, TINTS[i])).join('')}</div>`
+    const panel = homeTab === 'exercices' ? training().home(card)
+      : homeTab === 'reperes' ? `<div class="gp-cards gp-tools">${tools.map((p, i) => card(p.id, p.titre, p.description, TINTS[i])).join('')}</div>`
       : families.map(([titre, pages], i) => `<details class="gp-family" data-tint="${TINTS[i % TINTS.length]}" data-gp-family="${esc(titre)}"${familyOpen(titre) ? ' open' : ''}><summary><h2>${esc(titre)}</h2><span>${pages.map(p => esc(p.titre)).join(' · ')}</span></summary><div class="gp-cards">${pages.map(p => card(p.id, p.titre, p.description)).join('')}</div></details>`).join('');
     return `${homeTabs()}<div id="gp-tab-panel" role="tabpanel" aria-labelledby="gp-tab-${homeTab}">${panel}</div>`;
   }
@@ -170,6 +179,7 @@ const GuideParler = (() => {
     if (id === WORDS.id) return renderWords();
     if (id === TABLES.id) return renderTables();
     if (id === LEXICON.id) return renderLexicon();
+    if (training()?.has(id)) { const p = training().render(id); return frame(p.titre, p.pill, p.lead, p.body, p.about); }
     const s = find(id);
     return `<div class="gp">
       <div class="guide-breadcrumb"><a class="return-pill rp-guide" data-page-return href="#guide"><span class="rp-arrow" aria-hidden="true">←</span>Retour au guide</a></div>
@@ -187,6 +197,7 @@ const GuideParler = (() => {
 
   function afterRender() {
     const { tab, id, detail } = route();
+    if (tab === 'guide' && training()?.has(id)) { training().arrive(); return; }
     if (tab !== 'guide' || !has(id) || !detail) return;
     const el = document.getElementById(detail);
     if (!el) return;

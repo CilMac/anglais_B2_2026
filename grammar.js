@@ -77,7 +77,7 @@ const GrammarView=(()=>{
         const correct=id===q.bonne_reponse,solution=q.options.find(o=>o.id===q.bonne_reponse);
         box.querySelector('#demo-feedback').innerHTML=`<div class="feedback ${correct?'':'error'}"><strong>${correct?'Bonne réponse !':'La bonne réponse est :'}</strong>${block(solution)}<p>${esc(q.explication)}</p><details class="demo-solutions"><summary>Traduction des autres propositions</summary>${q.options.filter(o=>o.id!==q.bonne_reponse).map(block).join('')}</details></div>`;
       }
-      box.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>answer(b.dataset.answer));
+      box.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{answer(b.dataset.answer);if(b.dataset.answer!==q.bonne_reponse)LessonAudio.wrong();});
       if(answers.has(key))answer(answers.get(key));
       if(questions.length>1){
         box.querySelector('#demo-prev').onclick=()=>{index--;draw();};

@@ -573,10 +573,12 @@ const AtelierView=(()=>{
     const s=session,item=s.items[s.index],typed=(s.typed.get(s.index)||'').trim();
     const expected=s.activity==='ecouter'&&s.listen==='dictee'?item.en:s.activity==='grammaire'&&item.kind==='trous'?item.target:item.kind==='verbes'?item.en:null;
     if(!expected||!typed||s.verdicts.has(s.index))return;
-    const v=(item.kind==='verbes'?ComparaisonEn.verb(typed,item.verb):compare(typed,expected).same)?'known':'review';s.auto.set(s.index,v);judge(v);
+    const v=(item.kind==='verbes'?ComparaisonEn.verb(typed,item.verb):compare(typed,expected).same)?'known':'review';s.auto.set(s.index,v);judge(v);return v;
   }
   const autoNote=(s,knownLabel)=>{const v=s.auto?.get(s.index);if(!v)return '';const changed=s.verdicts.get(s.index)!==v;
     return `<p class="atelier-result atelier-auto ${s.verdicts.get(s.index)==='known'?'is-good':'is-bad'}">${changed?'Verdict changé par toi.':v==='known'?`✓ Réponse juste : compté « ${knownLabel} ».`:'✗ Des mots diffèrent : compté « À revoir ».'}${changed?'':` <span>${v==='known'?'Tu peux encore choisir « À revoir ».':`Si l’écart te paraît acceptable, choisis « ${knownLabel} ».`}</span>`}</p>`;};
+  // Réponse corrigée par le site : le petit son si elle est fausse, puis la lecture automatique habituelle.
+  function sayResult(wrong){if(wrong&&typeof LessonAudio!=='undefined')LessonAudio.wrong(()=>sayVisible(true));else sayVisible(true);}
   function judge(verdict){session.verdicts.set(session.index,verdict);remember(session.activity,session.items[session.index],verdict);}
   // Une séance entamée n'est jamais remplacée sans accord.
   const mayReplace=()=>!(session&&!session.finished&&(session.revealed.size||[...session.typed.values()].some(v=>v.trim())))||confirm('Remplacer la séance en cours ? Elle n’est pas terminée.');
@@ -590,16 +592,16 @@ const AtelierView=(()=>{
     if(!session&&action!=='settings')return;
     if(action==='resume'){editing=false;update('#atelier-q-title');sayVisible();}
     if(action==='settings'){storeTyped();editing=true;update('#atelier-setup-title');}
-    if(action==='reveal'){storeTyped();session.revealed.add(session.index);autoJudge();update('[data-atelier="known"]');sayVisible(true);}
+    if(action==='reveal'){storeTyped();session.revealed.add(session.index);const v=autoJudge();update('[data-atelier="known"]');sayResult(v==='review');}
     if(action==='known'||action==='review'){judge(action);go(1);}
-    if(action==='choose'&&!session.revealed.has(session.index)){const item=session.items[session.index];session.choice.set(session.index,arg);session.revealed.add(session.index);judge((item.kind==='sons'?Number(arg)===target():arg===item.q.bonne_reponse)?'known':'review');update('.atelier-result');sayVisible(true);}
+    if(action==='choose'&&!session.revealed.has(session.index)){const item=session.items[session.index];session.choice.set(session.index,arg);session.revealed.add(session.index);judge((item.kind==='sons'?Number(arg)===target():arg===item.q.bonne_reponse)?'known':'review');update('.atelier-result');sayResult(session.verdicts.get(session.index)==='review');}
     if((action==='tile'||action==='untile'||action==='untile-all')&&!session.revealed.has(session.index)){
       const k=Number(arg),order=session.order.get(session.index)||[];
       if(action==='tile'&&!order.includes(k))order.push(k);
       if(action==='untile')order.splice(order.indexOf(k),1);
       if(action==='untile-all')order.length=0;
       const tiles=session.tiles.get(session.index),item=session.items[session.index];
-      if(order.length===tiles.length){session.revealed.add(session.index);judge(order.map(i=>tiles[i]).join(' ')===item.words.join(' ')?'known':'review');update('.atelier-result');sayVisible(true);}
+      if(order.length===tiles.length){session.revealed.add(session.index);judge(order.map(i=>tiles[i]).join(' ')===item.words.join(' ')?'known':'review');update('.atelier-result');sayResult(session.verdicts.get(session.index)==='review');}
       else update(action==='tile'?'.atelier-tiles button':'.atelier-tiles button');
     }
     if(action==='listen')listen();
