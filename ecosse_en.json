@@ -63,5 +63,49 @@
   {"id": "E60", "theme": "dehors", "en": "passing place", "fr": "endroit pour se croiser sur une route à une voie", "usage": "dire", "example": {"en": "Pull into the passing place and let them by.", "fr": "Range-toi à l’endroit prévu et laisse-les passer."}},
   {"id": "E61", "theme": "dehors", "en": "ceilidh", "fr": "soirée de musique et de danse", "usage": "dire", "example": {"en": "There's a ceilidh in the village hall on Saturday.", "fr": "Samedi, il y a un ceilidh à la salle des fêtes."}, "note": "« kéli » : le « dh » ne s’entend pas."},
   {"id": "E62", "theme": "dehors", "en": "Hogmanay", "fr": "la Saint-Sylvestre", "usage": "dire", "example": {"en": "We're spending Hogmanay in Edinburgh.", "fr": "On passe la Saint-Sylvestre à Édimbourg."}, "note": "« hog-ma-né »."}
- ]
+ ],
+  "accent": {
+    "sons": [
+      {"titre": "Le « r » s’entend toujours", "texte": "En Angleterre, le « r » de car est muet. En Écosse, presque tout le monde le prononce, souvent d’un petit coup de langue. Le « r » vraiment roulé, lui, est devenu très rare.", "ex": [["car", "« carr »"], ["girl", "parfois en deux temps : « gueu-reul »"], ["world", "parfois en deux temps : « weu-reuld »"]]},
+      {"titre": "Le « ch » de loch se racle", "texte": "Au fond de la gorge, comme la jota espagnole. Tu l’entendras surtout dans les noms de lieux.", "ex": [["loch", "« lokh », et non « lok »"]], "voir": ["E44", "E29", "E03"]},
+      {"titre": "Which n’est pas witch", "texte": "« wh » commence par un souffle, comme si le « h » passait devant.", "ex": [["which", "« hwitch »"], ["whisky", "« hwiski »"]]},
+      {"titre": "Day et go : une voyelle qui ne glisse pas", "texte": "En Angleterre, la voyelle change en route. En Écosse, elle reste droite, presque comme en français.", "ex": [["day", "« dé »"], ["go", "« gô »"], ["home", "« hôm »"]]},
+      {"titre": "Good rime avec food", "texte": "Une seule voyelle là où l’Angleterre en a deux. Elle tire vers le « u » de « lune ».", "ex": [["good", "même voyelle que food"], ["pull", "comme pool"]]},
+      {"titre": "Le « t » avalé", "texte": "Dans la conversation familière, le « t » du milieu disparaît : la voix se bloque un instant. Le « g » de -ing tombe souvent aussi.", "ex": [["butter", "« beu’eur »"], ["water", "« wa’eur »"], ["going", "goin’"]]},
+      {"titre": "Des mots qui changent de voyelle", "texte": "Là, ce n’est plus seulement l’accent : ces formes viennent du scots, la langue voisine de l’anglais.", "ex": [["house", "hoose"], ["out", "oot"], ["down", "doon"], ["head", "heid"]], "voir": ["E15", "E16", "E17"]},
+      {"titre": "« -nae » veut dire « n’t »", "texte": "À reconnaître absolument : sinon, tu comprends le contraire. Et not devient souvent no : « I’m no sure ».", "ex": [["can't", "cannae"], ["don't", "dinnae"], ["didn't", "didnae"], ["isn't", "isnae"], ["wouldn't", "wouldnae"]], "voir": ["E13", "E14"]}
+    ],
+    "noms": [
+      ["Edinburgh", "« ÈD-in-beu-ra »", "la capitale"],
+      ["Glasgow", "« GLAZ-go »", "avec un « z »"],
+      ["Milngavie", "« meul-GAÏ »", "près de Glasgow"],
+      ["Islay", "« AÏ-la »", "île de l’Ouest"],
+      ["Kirkcudbright", "« keur-COU-bri »", "ville du Sud-Ouest"],
+      ["Kirkcaldy", "« keur-CO-di »", "le « l » est muet"],
+      ["Culzean", "« keu-LÈNE »", "château ; le « z » est muet"],
+      ["Glamis", "« glamz »", "château"],
+      ["Anstruther", "« ÈNN-steur »", "port de pêche ; nom donné sur place"]
+    ],
+    "phrases": [
+      ["Sorry, could you say that again, please?", "Pardon, vous pouvez répéter, s’il vous plaît ?"],
+      ["Could you speak a bit more slowly, please?", "Vous pouvez parler un peu plus lentement, s’il vous plaît ?"],
+      ["Sorry, I'm not used to the accent yet.", "Désolé, je ne suis pas encore habitué à l’accent."]
+    ]
+  },
+  "sur_place": {
+    "avant": [
+      "Passeport et autorisation de voyage (ETA) : les Français ont besoin des deux. Les règles peuvent changer avant 2028 : vérifie sur GOV.UK, le site officiel.",
+      "Billets : les banques écossaises impriment les leurs, en livres. Dépense-les avant de quitter l’Écosse : ailleurs, un magasin peut les refuser.",
+      "Édimbourg : depuis juillet 2026, une taxe de 5 % s’ajoute au prix de l’hébergement."
+    ],
+    "situations": [
+      {"titre": "Sur la route", "savoir": ["On roule à gauche. Sur une route à une voie, range-toi dans le passing place s’il est à ta gauche ; s’il est à droite, attends en face. Laisse aussi passer ceux qui te suivent, et ne t’y gare jamais.", "Alcool au volant : la limite est la même qu’en France, 0,5 g par litre de sang."], "dire": [["Is it single-track all the way?", "C’est une route à une voie jusqu’au bout ?"], ["Is the road open today?", "La route est ouverte aujourd’hui ?"], ["Where's the nearest petrol station?", "Où est la station-service la plus proche ?"], ["Can we park here?", "On peut se garer ici ?"], ["Sorry, we're used to driving on the right.", "Désolés, on a l’habitude de rouler à droite."]], "entendre": [["Just pull in and let them by.", "Range-toi et laisse-les passer."], ["Take your time, it's a twisty road.", "Prenez votre temps, ça tourne beaucoup."], ["Watch out for the deer at night.", "Attention aux cerfs, la nuit."]]},
+      {"titre": "Prendre le ferry", "savoir": ["Avec une voiture, réserve. Après l’heure limite, ta place peut être donnée à un autre. Cette heure change selon la traversée : elle est sur ta confirmation."], "dire": [["I'd like to book the ferry to Mull, please.", "Je voudrais réserver le ferry pour Mull, s’il vous plaît."], ["Two adults and a car, please.", "Deux adultes et une voiture, s’il vous plaît."], ["What time do we have to check in?", "À quelle heure faut-il se présenter ?"], ["Is the ferry running today?", "Le ferry circule aujourd’hui ?"], ["Which lane do we go in?", "On se met dans quelle file ?"]], "entendre": [["You'll need to be here half an hour before.", "Il faudra être là une demi-heure avant."], ["The next sailing's cancelled because of the wind.", "La prochaine traversée est annulée à cause du vent."], ["Stay in lane two, please.", "Restez dans la file deux, s’il vous plaît."]]},
+      {"titre": "Autour d’un whisky", "savoir": ["Smoky : fumé. Peaty : au goût de tourbe."], "dire": [["I'd like to try a local whisky.", "J’aimerais goûter un whisky d’ici."], ["Is this one very smoky?", "Celui-ci est très fumé ?"], ["Could I have a little water with it, please?", "Je pourrais avoir un peu d’eau avec, s’il vous plaît ?"], ["I'm driving. Can I take my sample away?", "Je conduis. Je peux emporter mon échantillon ?"], ["Just a small one, please.", "Juste un petit, s’il vous plaît."]], "entendre": [["Would you like a wee drop of water in it?", "Vous voulez une petite goutte d’eau dedans ?"], ["Single or double?", "Simple ou double ?"], ["This one's quite peaty.", "Celui-ci a un goût de tourbe assez marqué."]]},
+      {"titre": "Manger écossais", "savoir": ["Avec les frites, on te proposera salt and vinegar. À Édimbourg, c’est plutôt salt and sauce : une sauce brune et vinaigrée."], "dire": [["We'd like to try something Scottish.", "On aimerait goûter quelque chose d’écossais."], ["Do you have vegetarian haggis?", "Vous avez du haggis végétarien ?"], ["What's in the Cullen skink?", "Qu’est-ce qu’il y a dans la Cullen skink ?"], ["Is it very spicy?", "C’est très épicé ?"]], "entendre": [["Salt and sauce on your chips?", "Sel et sauce sur les frites ?"], ["Do you want a tattie scone with that?", "Vous voulez une galette de pomme de terre avec ça ?"], ["The soup of the day's lentil.", "La soupe du jour est aux lentilles."]]},
+      {"titre": "Marcher dans les collines", "savoir": ["Urgence en montagne : appelle le 999, demande Police, puis Mountain Rescue.", "On peut marcher presque partout, en respectant les lieux et les gens. Une petite tente est permise deux ou trois nuits, mais certaines zones du Loch Lomond demandent un permis de mars à septembre."], "dire": [["Is this the right path for the loch?", "C’est le bon chemin pour le loch ?"], ["How long does it take to get to the top?", "Il faut combien de temps pour arriver en haut ?"], ["What's the forecast for tomorrow?", "Quel temps annonce-t-on pour demain ?"], ["Are the midges bad at the moment?", "Il y a beaucoup de moucherons en ce moment ?"], ["We're lost. Can you show us on the map?", "On est perdus. Vous pouvez nous montrer sur la carte ?"], ["We need mountain rescue.", "Il nous faut les secours en montagne."]], "entendre": [["You'll need good boots, it's boggy up there.", "Il vous faut de bonnes chaussures, c’est marécageux là-haut."], ["The weather can turn quickly.", "Le temps peut changer vite."], ["Shut the gate behind you.", "Refermez la barrière derrière vous."]]},
+      {"titre": "Au ceilidh", "savoir": ["Pas besoin de connaître les danses : souvent, quelqu’un (the caller) annonce les pas."], "dire": [["Where can we get tickets for the ceilidh?", "Où peut-on acheter des billets pour le ceilidh ?"], ["I've never done this before.", "Je n’ai jamais fait ça."], ["Would you like to dance?", "Tu veux danser ?"], ["What do I do now?", "Je fais quoi, maintenant ?"], ["I need a wee break!", "J’ai besoin d’une petite pause !"]], "entendre": [["Take your partners, please.", "Choisissez votre partenaire, s’il vous plaît."], ["Just follow everyone else.", "Fais comme tout le monde."], ["Och, you're doing fine!", "Mais si, tu t’en sors très bien !"]]},
+      {"titre": "Bavarder avec les gens", "savoir": ["Where do you stay? veut souvent dire « Tu habites où ? », et non « Tu loges où ? »."], "dire": [["We're from France.", "On vient de France."], ["It's our first time in Scotland.", "C’est la première fois qu’on vient en Écosse."], ["We're here for two weeks.", "On est là pour deux semaines."], ["Where can we hear some live music?", "Où peut-on écouter des musiciens ?"], ["It's a beautiful place.", "C’est un endroit magnifique."]], "entendre": [["Are you enjoying your holiday?", "Vos vacances se passent bien ?"], ["Where are you off to the day?", "Vous allez où, aujourd’hui ?"], ["Haste ye back!", "Revenez vite !"]]}
+    ]
+  }
 }

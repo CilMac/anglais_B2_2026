@@ -1,5 +1,7 @@
 /* Cinq à la fois (28 décembre 2026, demande de CilMac) : apprendre les expressions cinq par cinq :
-   celles du quotidien (#expressions/quotidien/cinq) et celles de la méthode (#expressions/methode/cinq, expressions-cinq-methode.js).
+   celles du quotidien (#expressions/quotidien/cinq) et celles de la méthode (#expressions/methode/cinq, expressions-cinq-methode.js),
+   ainsi que les mots d'Écosse (#ecosse/cinq, ecosse_en.json) : un mot « à dire » se retrouve d'après le français, un mot « à comprendre »
+   se reconnaît (on choisit son sens). Leur suivi est dans settings.cinqEcosse.
    Une séance : revoir les ratées, découvrir cinq expressions, les retrouver d'après une situation, compléter le mot manquant.
    On n'interroge jamais sur une expression qui n'a pas encore été montrée. Suivi gardé dans settings.cinq et settings.cinqMethode.
    Quotidien : on retrouve l'expression d'après une situation. Méthode : d'après le français, puis dans la phrase de la leçon ;
@@ -100,17 +102,30 @@ const CinqView = (() => {
   };
   // Expressions voisines : jamais proposées ensemble, deux réponses pourraient convenir.
   const VOISINES = `Q006 Q027 Q075 Q077|Q040 Q064 Q065|Q037 Q061 Q070|Q009 Q081 Q082 Q038|Q060 Q061 Q082|Q001 Q002 Q044 Q066 Q067|Q016 Q086 Q087|Q003 Q004 Q023 Q024 Q025 Q068 Q069|Q003 Q026|Q008 Q014 Q032 Q059 Q089 Q090|Q007 Q029 Q027|Q034 Q076 Q030|Q048 Q049 Q079 Q051|Q040 Q041 Q042 Q085 Q015|Q011 Q012 Q074 Q056 Q055|Q030 Q031|Q012 Q078|Q019 Q035|Q005 Q017 Q020 Q021 Q072|Q018 Q071|Q046 Q047|Q039 Q073|Q010 Q080|Q013 Q014 Q041|Q042 Q063|Q036 Q086|Q022 Q070|Q024 Q043 Q045|Q033 Q063|Q028 Q088|Q077 Q078|Q058 Q089|Q083 Q084|Q002 Q023`.split('|').map(g => g.split(' '));
+  const VOISINS_ECOSSE = 'E21 E22|E24 E25|E29 E30|E33 E34|E36 E40|E41 E42|E44 E48 E49|E45 E46|E47 E52 E56|E54 E55'.split('|').map(g => g.split(' '));
+  // Le mot caché dans la phrase d'exemple, tel qu'il y est écrit (bairn → bairns) ; deux cas à part.
+  const ECOSSE = { E07: { line: 'Where do you stay?', lineFr: 'Tu habites où ?' }, E09: { word: 'morn' } };
+  function scottish(w) {
+    const x = ECOSSE[w.id] || {}, line = x.line || w.example.en, low = line.toLowerCase(), forms = w.en.split(', ').map(f => f.replace(/^(to|the) /, '').replace(/[!-]$/, '').toLowerCase());
+    const whole = f => place(low, f) >= 0 && !/\p{L}/u.test(low[place(low, f) + f.length] || ' '), form = forms.find(whole) || forms.find(f => low.includes(f)), at = low.lastIndexOf(form);
+    const surface = x.word || line.slice(at, at + form.length) + (w.en.endsWith('-') ? '' : line.slice(at + form.length).match(/^\p{L}*/u)[0]), lineFr = x.lineFr || w.example.fr;
+    return { id: w.id, en: w.en, fr: w.fr, note: w.note || '', say: w.en.replace(/-$/, ''), cue: w.fr, line, word: surface, label: /[A-Z]/.test(w.en) ? surface : '', listen: w.usage === 'comprendre',
+      // Quand la traduction de la phrase contient le mot (haggis, ceilidh…), on donne son sens à la place.
+      lineFr, hint: lineFr.toLowerCase().includes(surface.toLowerCase()) ? w.fr : lineFr };
+  }
   const shuffle = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   // Chaque collection : ses fiches { id, en, fr, say, cue, word, line, lineFr, … }, ses voisines, sa place dans les réglages.
   const pack = (() => { let source = null, made = null; return (from, make) => (from !== source && (source = from, made = make(from)), made); });
-  const cacheQ = pack(), cacheM = pack();
+  const cacheQ = pack(), cacheM = pack(), cacheE = pack();
   const wordsOf = fr => fr.toLowerCase().split(/\s*[\/,;]\s*/).map(x => x.replace(/\([^)]*\)|[.!?…]/g, '').trim()).filter(Boolean);
   const DECKS = {
     quotidien: { home: '#expressions/quotidien', back: 'Expressions du quotidien', store: 'cinq', ask: 'Que dis-tu ?', groups: () => VOISINES,
       all: () => cacheQ(typeof data === 'object' ? data.quotidien?.entries : null, list => (list || []).filter(e => FICHES[e.id]).map(e => ({ ...e, say: e.en, word: FICHES[e.id][0], cue: FICHES[e.id][1], line: e.en, lineFr: e.fr }))) },
     methode: { home: '#expressions', back: 'Expressions de la méthode', store: 'cinqMethode', ask: 'Comment dit-on ?', lessons: true, groups: () => typeof CinqMethode === 'object' ? CinqMethode.voisines : [],
       all: () => cacheM(typeof data === 'object' && typeof CinqMethode === 'object' ? data.expressions : null, list => (list || []).map((x, i) => ({ id: x.id, en: x.expression, fr: x.fr, note: x.note || '', lesson: Number(x.source.match(/N(\d+)/)[1]), order: Number(x.source.match(/S(\d+)/)?.[1] || 0),
-        say: x.expression.replace(/\s*\([^)]*\)/g, '').replace(/\s*\+.*$/, '').replace(/\s*\.\.\.\s*(?=[?!\/]|$)/g, '').replace(/\s*\/\s*/g, ', ').replace(/\s*\.\.\.\s*/g, ', ').trim(), word: CinqMethode.mots[i], cue: x.fr, line: x.exemple.en, lineFr: x.exemple.fr })).filter(e => e.word).sort((a, b) => a.lesson - b.lesson || a.order - b.order)) }
+        say: x.expression.replace(/\s*\([^)]*\)/g, '').replace(/\s*\+.*$/, '').replace(/\s*\.\.\.\s*(?=[?!\/]|$)/g, '').replace(/\s*\/\s*/g, ', ').replace(/\s*\.\.\.\s*/g, ', ').trim(), word: CinqMethode.mots[i], cue: x.fr, line: x.exemple.en, lineFr: x.exemple.fr })).filter(e => e.word).sort((a, b) => a.lesson - b.lesson || a.order - b.order)) },
+    ecosse: { home: '#ecosse', back: 'Retour à l’Écosse', store: 'cinqEcosse', ask: 'Comment dit-on là-bas ?', words: true, groups: () => VOISINS_ECOSSE,
+      all: () => cacheE(typeof EcosseView === 'object' ? EcosseView.words : null, list => (list || []).map(scottish)) }
   };
   let deck = DECKS.quotidien;
   const sessions = {};
@@ -152,10 +167,10 @@ const CinqView = (() => {
   }
   const word = id => entry(id).word, text = id => entry(id).en;
   // Majuscule du premier mot retirée partout : elle trahirait la réponse.
-  const small = id => word(id).toLowerCase();
+  const small = id => entry(id).label || word(id).toLowerCase(), sense = id => entry(id).fr;
   function ask(type, id, near) {
-    const value = type === 'complete' ? small : text;
-    return { type, id, choices: shuffle([id, ...others(id, near, value)]).map(x => ({ id: x, label: value(x) })), done: false, ok: false };
+    const listen = type !== 'complete' && !!entry(id).listen, value = type === 'complete' ? small : listen ? sense : text;
+    return { type, id, listen, choices: shuffle([id, ...others(id, near, value)]).map(x => ({ id: x, label: value(x) })), done: false, ok: false };
   }
   function start() {
     const p = progress(), here = new Set(within().map(e => e.id)), review = shuffle(p.ratees.filter(id => here.has(id))).slice(0, 5); let five = pickFive(p), again = false;
@@ -189,22 +204,22 @@ const CinqView = (() => {
     if (!x) return end();
     const same = s.steps.filter(y => y.type === x.type), e = entry(x.id), last = s.index + 1 === s.steps.length;
     const head = `<p class="gq-progress">${NAMES[x.type]} · ${same.indexOf(x) + 1} sur ${same.length}<span class="gq-bar" aria-hidden="true"><span style="width:${Math.round(100 * s.index / s.steps.length)}%"></span></span></p>`;
-    if (x.type === 'voir') return `${s.index ? '' : picker()}${head}<h2 id="cinq-title" class="cinq-new" tabindex="-1">${english(e.en, e.say)}</h2><p class="cinq-fr" lang="fr">${esc(e.fr)}</p>${deck.lessons ? `<p class="cinq-lesson-line"><span class="muted">Leçon ${e.lesson}</span>${place(e.line, e.say) < 0 || e.line.length > e.say.length + 1 ? `<span>${english(e.line)}</span><span lang="fr">${esc(e.lineFr)}</span>` : ''}</p>` : `<p>${esc(e.usage)}</p>`}${e.note ? `<p class="gp-note">${esc(e.note)}</p>` : ''}${e.caution ? `<p class="gp-note"><strong>À savoir :</strong> ${esc(e.caution)}</p>` : ''}${foot(same.at(-1) === x ? 'À toi de jouer →' : 'Suite →')}`;
-    const title = x.type === 'complete' ? 'Quel mot manque ?' : deck.ask;
-    const cue = x.type === 'complete' ? `${gap(x)}<p class="gq-fr" lang="fr">${esc(e.lineFr)}</p>` : `<p class="cinq-scene" lang="fr">${esc(e.cue)}</p>`;
-    const choices = `<div class="gq-choices${x.type === 'complete' ? ' court' : ''}">${x.choices.map((c, i) => `<button type="button" lang="en-GB" data-cinq="choose" data-n="${i}"${x.done ? ` disabled${c.id === x.id ? ' class="is-good"' : i === x.chosen ? ' class="is-bad"' : ''}` : ''}>${esc(c.label)}</button>`).join('')}</div>`;
-    return `${s.index || x.done ? '' : picker()}${head}<h2 id="cinq-title" tabindex="-1">${title}</h2>${cue}${choices}${x.done ? `<p class="gq-verdict ${x.ok ? 'is-good' : 'is-bad'}" id="cinq-verdict" tabindex="-1">${x.ok ? '✓ Juste.' : '✗ C’était :'}</p><ul class="gq-list">${line(deck.lessons && x.type === 'complete' ? { en: e.line, fr: `${e.en} : ${e.fr}` } : e)}</ul>${foot(last ? 'Voir le résultat →' : 'Suite →')}` : ''}`;
+    if (x.type === 'voir') return `${s.index ? '' : picker()}${head}<h2 id="cinq-title" class="cinq-new" tabindex="-1">${english(e.en, e.say)}</h2><p class="cinq-fr" lang="fr">${esc(e.fr)}</p>${deck.words ? `<p class="cinq-lesson-line"><span class="muted">${e.listen ? 'À comprendre' : 'À dire'}</span><span>${english(e.line)}</span><span lang="fr">${esc(e.lineFr)}</span></p>` : deck.lessons ? `<p class="cinq-lesson-line"><span class="muted">Leçon ${e.lesson}</span>${place(e.line, e.say) < 0 || e.line.length > e.say.length + 1 ? `<span>${english(e.line)}</span><span lang="fr">${esc(e.lineFr)}</span>` : ''}</p>` : `<p>${esc(e.usage)}</p>`}${e.note ? `<p class="gp-note">${esc(e.note)}</p>` : ''}${e.caution ? `<p class="gp-note"><strong>À savoir :</strong> ${esc(e.caution)}</p>` : ''}${foot(same.at(-1) === x ? 'À toi de jouer →' : 'Suite →')}`;
+    const title = x.type === 'complete' ? 'Quel mot manque ?' : x.listen ? 'Que veut dire ce mot ?' : deck.ask;
+    const cue = x.type === 'complete' ? `${gap(x)}<p class="gq-fr" lang="fr">${esc(e.hint || e.lineFr)}</p>` : x.listen ? `<p class="cinq-new">${english(e.en, e.say)}</p>` : `<p class="cinq-scene" lang="fr">${esc(e.cue)}</p>`;
+    const choices = `<div class="gq-choices${x.type === 'complete' ? ' court' : ''}">${x.choices.map((c, i) => `<button type="button" lang="${x.listen ? 'fr' : 'en-GB'}" data-cinq="choose" data-n="${i}"${x.done ? ` disabled${c.id === x.id ? ' class="is-good"' : i === x.chosen ? ' class="is-bad"' : ''}` : ''}>${esc(c.label)}</button>`).join('')}</div>`;
+    return `${s.index || x.done ? '' : picker()}${head}<h2 id="cinq-title" tabindex="-1">${title}</h2>${cue}${choices}${x.done ? `<p class="gq-verdict ${x.ok ? 'is-good' : 'is-bad'}" id="cinq-verdict" tabindex="-1">${x.ok ? '✓ Juste.' : '✗ C’était :'}</p><ul class="gq-list">${line((deck.lessons || deck.words) && x.type === 'complete' ? { en: e.line, fr: `${e.en} : ${e.fr}` } : e)}</ul>${foot(last ? 'Voir le résultat →' : 'Suite →')}` : ''}`;
   }
   function end() {
     const s = sessions.now, p = progress(), here = new Set(within().map(e => e.id)), total = here.size, seen = p.appris.filter(id => here.has(id)).length, missed = [...s.missed];
     const good = s.five.filter(id => !s.missed.has(id)), list = ids => `<ul class="gq-list">${ids.map(id => line(entry(id))).join('')}</ul>`;
-    return `<h2 id="cinq-title" tabindex="-1">${missed.length ? 'Terminé' : 'Sans faute !'}</h2><p class="gq-score">${seen} ${seen > 1 ? 'expressions apprises' : 'expression apprise'} sur ${total}${deck.lessons ? `, jusqu’à la leçon ${limit()}` : ''}${seen === total ? ' : tu as fait le tour !' : ''}</p>${picker()}
-      ${missed.length ? `<h2>À revoir la prochaine fois</h2>${list(missed)}` : ''}${good.length ? `<h2>Bien retenues</h2>${list(good)}` : ''}${foot('Encore cinq →')}`;
+    return `<h2 id="cinq-title" tabindex="-1">${missed.length ? 'Terminé' : 'Sans faute !'}</h2><p class="gq-score">${seen} ${deck.words ? seen > 1 ? 'mots appris' : 'mot appris' : seen > 1 ? 'expressions apprises' : 'expression apprise'} sur ${total}${deck.lessons ? `, jusqu’à la leçon ${limit()}` : ''}${seen === total ? ' : tu as fait le tour !' : ''}</p>${picker()}
+      ${missed.length ? `<h2>À revoir la prochaine fois</h2>${list(missed)}` : ''}${good.length ? `<h2>Bien ${deck.words ? 'retenus' : 'retenues'}</h2>${list(good)}` : ''}${foot('Encore cinq →')}`;
   }
   function render(key = 'quotidien') {
     deck = DECKS[key];
     if (!sessions.now || finished()) start();
-    return `<div class="cinq"><p><a class="return-pill rp-expressions" data-page-return href="${deck.home}"><span class="rp-arrow" aria-hidden="true">←</span>${deck.back}</a></p><h1>Cinq à la fois</h1><section class="gp-section gq" id="cinq-root">${body()}</section></div>`;
+    return `<div class="cinq"><p><a class="return-pill ${deck.words ? 'rp-ecosse' : 'rp-expressions'}" data-page-return href="${deck.home}"><span class="rp-arrow" aria-hidden="true">←</span>${deck.back}</a></p><h1>Cinq à la fois</h1><section class="gp-section gq" id="cinq-root">${body()}</section></div>`;
   }
   // Invitation en haut des collections De la méthode et Quotidien.
   function banner(key = 'quotidien') {
@@ -212,9 +227,10 @@ const CinqView = (() => {
     const before = deck; deck = DECKS[key];
     const here = new Set(within().map(e => e.id)), n = progress().appris.filter(id => here.has(id)).length, total = here.size, upto = deck.lessons ? `, jusqu’à la leçon ${limit()}` : '';
     deck = before;
-    return `<a class="cinq-banner" href="#expressions/${key}/cinq"><strong>Cinq à la fois →</strong><span>${n ? `${n} sur ${total} apprises${upto}. ` : ''}${n === total ? 'Revois-les cinq par cinq.' : 'Découvre cinq expressions, puis retrouve-les tout de suite.'}</span></a>`;
+    const words = DECKS[key].words, what = words ? 'mots' : 'expressions';
+    return `<a class="${words ? 'eco-banner' : 'cinq-banner'}" href="${words ? '#ecosse/cinq' : `#expressions/${key}/cinq`}"><strong>Cinq à la fois →</strong><span>${n ? `${n} sur ${total} ${words ? 'appris' : 'apprises'}${upto}. ` : ''}${n === total ? 'Revois-les cinq par cinq.' : `Découvre cinq ${what}, puis retrouve-les tout de suite.`}</span></a>`;
   }
-  const say = () => { const x = current(); if (x?.type === 'voir') { const e = entry(x.id); LessonAudio.play([{ text: e.say }, ...(deck.lessons && e.line !== e.say ? [{ text: e.line }] : [])]); } };
+  const say = () => { const x = current(); if (x?.type === 'voir') { const e = entry(x.id); LessonAudio.play([{ text: e.say }, ...((deck.lessons || deck.words) && e.line !== e.say ? [{ text: e.line }] : [])]); } };
   // Une étape remonte si elle dépasse du bas de l'écran ou passe sous la barre du bouton ; après une réponse, juste ce qu'il faut.
   function fit(answer) {
     const root = document.querySelector('#cinq-root'); if (!root) return;

@@ -15,6 +15,9 @@ const ContextNavigation=(()=>{
     if(tab==='grammaire'&&id)return ['prepositions','verbes'].includes(id)?'Retour au tableau':id==='precis'?(!detail||detail==='presentation'?'Retour à la présentation':detail==='annexes'?'Retour aux tableaux':'Retour au précis'):id==='francais'?'Retour à la comparaison':'Retour à la fiche';
     if(tab==='expressions'&&detail==='cinq')return 'Retour à l’exercice';
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier','particules'].includes(id)))return 'Retour à l’expression';
+    if(tab==='ecosse'&&id==='cinq')return 'Retour à l’exercice';
+    if(tab==='ecosse'&&id==='accent')return 'Retour à l’accent';
+    if(tab==='ecosse'&&id==='sur-place')return 'Retour à « Sur place »';
     if(tab==='guide'&&id)return ({lexique:'Retour au lexique',vocabulaire:'Retour au vocabulaire',tableaux:'Retour aux tableaux',grammaire:'Retour à la grammaire pour parler',tri:'Retour à l’exercice',eclair:'Retour à l’exercice',trous:'Retour à l’exercice',ordre:'Retour à l’exercice',repondre:'Retour à l’exercice',dialogue:'Retour à l’exercice'})[id]||'Retour à la situation';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',ecosse:'Retour à l’Écosse',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){

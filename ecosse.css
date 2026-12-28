@@ -25,3 +25,22 @@
 .eco-note{margin:8px 0 0;font-size:15px;color:var(--muted)}
 @media(max-width:600px){.eco-chips{gap:6px}.eco-chip{padding:8px 11px;font-size:15px}}
 .rh-body .card.ecosse{--c:#3d5f78}
+/* L'accent */
+.eco-banners{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 16px}
+.eco-banner{display:grid;align-content:start;gap:4px;padding:16px 20px;border:2px solid #9db8cb;border-radius:12px;background:#f2f7fa;color:var(--ink);text-decoration:none}.eco-banner:hover{background:#e6eff5}
+.eco-banner strong{color:#3d5f78;font-size:18px}.eco-banner span{color:var(--muted);font-size:15px}
+.ecosse h2{margin:28px 0 12px}
+.eco-sound{margin:0 0 12px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.eco-sound h3{margin:0 0 6px;font-size:20px;color:var(--ink)}.eco-sound p{margin:0}.eco-sound .eco-note{margin-top:10px}.eco-sound .eco-note a{color:#3d5f78;text-decoration:underline;text-underline-offset:3px}
+.eco-sound ul,.eco-places{margin:0;padding:0;list-style:none}.eco-sound ul{margin-top:8px}
+.eco-sound li{display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:12px;align-items:baseline;padding:5px 0}.eco-sound li+li{border-top:1px solid var(--line)}
+.ecosse .eco-places{margin-top:12px;padding:4px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.eco-places li{display:grid;grid-template-columns:minmax(120px,150px) minmax(140px,170px) 1fr;gap:4px 12px;align-items:baseline;padding:9px 0}.eco-places li+li{border-top:1px solid var(--line)}
+.eco-places small{font-size:15px;color:var(--muted)}
+.eco-ask>div{padding:10px 0}.eco-ask>div+div{border-top:1px solid var(--line)}.eco-ask p{margin:0}.eco-ask .fr{font-size:16px;color:var(--muted)}
+@media(max-width:600px){.eco-banners{display:flex;flex-wrap:wrap;gap:8px}.eco-banner{flex:1 1 auto;padding:11px 14px;text-align:center}.eco-banner span{display:none}}
+/* Sur place */
+.eco-folds{display:grid;gap:12px}.eco-folds .gp-fold{background:var(--surface)}
+.eco-folds h4{margin:18px 0 4px;font-size:16px;color:#3d5f78}.eco-folds .gp-fold-body>h4:first-child{margin-top:4px}
+.ecosse .eco-tips{margin:6px 0 0;padding:0;list-style:none}.eco-lead a{color:#3d5f78;text-decoration:underline;text-underline-offset:3px}.eco-tips li+li{margin-top:8px}
+@media(max-width:600px){.eco-sound li{grid-template-columns:84px 1fr}.eco-places li{grid-template-columns:1fr 1.15fr}.eco-places small{grid-column:1/-1}}
