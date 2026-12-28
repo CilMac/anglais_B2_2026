@@ -132,13 +132,16 @@ const ExpressionView=(()=>{
     if(!hasExtras())return '';
     return `<div class="expression-collections" role="group" aria-label="Collection d’expressions">${Object.entries(collections).map(([key,c])=>`<a class="expression-collection-button" href="${key==='methode'?'#expressions':`#expressions/${key}`}" aria-pressed="${current===key}" ${current===key?'aria-current="page"':''}>${esc(c.title)}</a>`).join('')}</div>`;
   }
+  // Exercice « Cinq à la fois » (expressions-cinq.js).
+  const cinq=()=>collection()==='quotidien'&&route().detail==='cinq'&&typeof CinqView!=='undefined'&&CinqView.ready();
   function render(){
+    if(cinq())return CinqView.render();
     const current=collection();
     if(current!=='methode'){
       const c=collections[current],v=extraState[current];
       const selected=route().detail;
       const categories=[...new Set(extraItems(current).map(r=>r.cat))].sort((a,b)=>a.localeCompare(b,'fr'));
-      return intro('Expressions',c.subtitle,'Comprendre · Échanger',false,'expressions')+`<div class="toolbar expressions-tools">${switcher(current)}${selected?`<a class="return-pill rp-expressions" data-page-return href="#expressions/${current}"><span class="rp-arrow" aria-hidden="true">←</span>${c.all}</a>`:`<input id="expression-search" type="search" aria-label="Rechercher : ${c.label.toLowerCase()}" placeholder="Anglais, français, situation ou nuance…" value="${esc(v.query)}">${fold('expressions',`<select id="expression-category" aria-label="Catégorie d’expressions"><option value="">Toutes les catégories</option>${categories.map(x=>`<option value="${esc(x)}" ${v.category===x?'selected':''}>${esc(x)}</option>`).join('')}</select><label><input type="checkbox" id="expression-favorites" ${v.favorites?'checked':''}> Mes favoris</label><button id="expression-reset" type="button">Effacer les filtres</button>`)}`}</div><p class="muted expression-help">${c.help}</p><div id="expression-results">${results()}</div>`;
+      return intro('Expressions',c.subtitle,'Comprendre · Échanger',false,'expressions')+`<div class="toolbar expressions-tools">${switcher(current)}${selected?`<a class="return-pill rp-expressions" data-page-return href="#expressions/${current}"><span class="rp-arrow" aria-hidden="true">←</span>${c.all}</a>`:`<input id="expression-search" type="search" aria-label="Rechercher : ${c.label.toLowerCase()}" placeholder="Anglais, français, situation ou nuance…" value="${esc(v.query)}">${fold('expressions',`<select id="expression-category" aria-label="Catégorie d’expressions"><option value="">Toutes les catégories</option>${categories.map(x=>`<option value="${esc(x)}" ${v.category===x?'selected':''}>${esc(x)}</option>`).join('')}</select><label><input type="checkbox" id="expression-favorites" ${v.favorites?'checked':''}> Mes favoris</label><button id="expression-reset" type="button">Effacer les filtres</button>`)}`}</div>${current==='quotidien'&&!selected&&typeof CinqView!=='undefined'?CinqView.banner():''}<p class="muted expression-help">${c.help}</p><div id="expression-results">${results()}</div>`;
     }
     const selected=!EXTRAS.includes(route().id)&&route().id;
     const available=[...new Set(items().map(r=>r.lesson).filter(Boolean))].sort((a,b)=>Number(a.slice(1))-Number(b.slice(1)));
@@ -174,6 +177,7 @@ const ExpressionView=(()=>{
     });
   }
   function afterRender(){
+    if(route().tab==='expressions'&&cinq()){CinqView.afterRender();return;}
     if(window.ContextNavigation||!returnState)return;
     if(location.hash===returnState.destination){
       const card=document.getElementById(`${route().id}-${route().detail}`);

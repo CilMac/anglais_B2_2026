@@ -304,6 +304,21 @@ const AtelierView=(()=>{
     </section>`;
   }
 
+  // Barre du bas, toujours visible (28 décembre 2026, demande de CilMac) : le bouton de la question ou l'estimation, puis la navigation.
+  const reveal=label=>`<button type="button" class="atelier-primary" data-atelier="reveal">${label}</button>`;
+  const estimate=label=>{const v=session.verdicts.get(session.index);return `<div class="atelier-verdict" role="group" aria-label="Ton estimation"><button type="button" data-atelier="known" aria-pressed="${v==='known'}">${label}</button><button type="button" data-atelier="review" aria-pressed="${v==='review'}">À revoir</button></div>`;};
+  const foot=middle=>`<div class="atelier-foot">${middle?`<div class="atelier-foot-main">${middle}</div>`:''}<div class="atelier-nav">
+        <button type="button" data-atelier="prev" ${session.index?'':'disabled'}>← Précédente</button>
+        <button type="button" data-atelier="settings">Changer de réglages</button>
+        <button type="button" data-atelier="next">${session.index+1<session.items.length?'Suivante →':'Terminer'}</button>
+      </div></div>`;
+  // Place la question, puis la réponse, au-dessus de la barre du bas ; appelé deux fois, car le bandeau du haut rétrécit au défilement et le micro s'ajoute après.
+  function place(root){
+    const bar=root.querySelector('.atelier-foot,.atelier-summary .atelier-actions'),section=bar?.closest('section');if(!bar)return;
+    const answer=root.querySelector('.atelier-answer'),last=answer||bar.previousElementSibling,card=root.querySelector('.atelier-question .atelier-card'),over=last.getBoundingClientRect().bottom+12-(innerHeight-bar.offsetHeight),dock=Math.max(0,document.querySelector('.navigation-dock')?.getBoundingClientRect().bottom||0)+6,at=el=>el.getBoundingClientRect().top-dock,top=at(answer||section);
+    if(over>0)scrollBy(0,answer?Math.min(over,top):card?Math.max(top,Math.min(over,at(card))):top);else if(!answer&&top<0)scrollBy(0,top);
+  }
+
   const dirBadge=toEn=>`<span class="atelier-dir">${toEn?'Français → anglais':'Anglais → français'}</span>`;
   function question(){
     const s=session,item=s.items[s.index],shown=s.revealed.has(s.index),typed=s.typed.get(s.index)||'',verdict=s.verdicts.get(s.index);
@@ -319,10 +334,6 @@ const AtelierView=(()=>{
         ${c?`<div class="atelier-compare">${toEn?remarks(c):''}${c.same?'<p class="atelier-same">Tous tes mots correspondent à ceux de la leçon.</p>':`<p><span class="atelier-compare-label">Ta réponse</span> <span ${toEn?'lang="en-GB"':'lang="fr"'}>${marked(typed,c.typed,'atelier-extra')}</span></p><p><span class="atelier-compare-label">La leçon</span> <span ${toEn?'lang="en-GB"':'lang="fr"'}>${marked(shownText(expected),c.expected,'atelier-missing')}</span></p><p class="atelier-hint">Surligné : les mots qui diffèrent. Une autre traduction peut être juste aussi.</p>`}</div>`:''}
         ${item.note?`<p class="atelier-note">${esc(item.note)}</p>`:''}
         <p><a class="result-link" href="#lecons/${esc(item.lesson)}/${esc(item.line)}">Voir dans la leçon ${lessonNumber(item.lesson)} · ${esc(item.line)}</a></p>
-        <div class="atelier-verdict" role="group" aria-label="Ton estimation">
-          <button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button>
-          <button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button>
-        </div>
       </div>`;
     }
     return `<section class="panel atelier-question atelier-traduire" aria-labelledby="atelier-q-title">
@@ -334,12 +345,8 @@ const AtelierView=(()=>{
       </div>
       <label class="atelier-typed-label" for="atelier-typed">Ta traduction <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label>
       <textarea id="atelier-typed" rows="2" ${toEn?'lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off"':'lang="fr"'} ${shown?'readonly':''}>${esc(typed)}</textarea>
-      ${shown?answer:'<div class="atelier-actions"><button type="button" class="atelier-primary" data-atelier="reveal">Voir la réponse</button></div>'}
-      <div class="atelier-nav">
-        <button type="button" data-atelier="prev" ${s.index?'':'disabled'}>← Précédente</button>
-        <button type="button" data-atelier="settings">Changer de réglages</button>
-        <button type="button" data-atelier="next">${s.index+1<s.items.length?'Suivante →':'Terminer'}</button>
-      </div>
+      ${answer}
+      ${foot(shown?estimate('Je savais'):reveal('Voir la réponse'))}
     </section>`;
   }
 
@@ -357,11 +364,7 @@ const AtelierView=(()=>{
         ${example}
         ${item.note?`<p class="atelier-note">${esc(item.note)}</p>`:''}
         <p><a class="result-link" href="${esc(item.href)}">Voir la fiche · ${esc(item.ref)}</a></p>
-        <div class="atelier-verdict" role="group" aria-label="Ton estimation">
-          <button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button>
-          <button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button>
-        </div>
-      </div>`:'<div class="atelier-actions"><button type="button" class="atelier-primary" data-atelier="reveal">Retourner la carte</button></div>';
+      </div>`:'';
     return `<section class="panel atelier-question atelier-word atelier-mots" aria-labelledby="atelier-q-title">
       <div class="atelier-progress"><span id="atelier-q-title" tabindex="-1">Carte ${s.index+1} sur ${s.items.length}</span><span class="atelier-bar" aria-hidden="true"><span style="width:${Math.round(100*s.index/s.items.length)}%"></span></span></div>
       <p class="atelier-context">${esc(s.label)}</p>
@@ -370,11 +373,7 @@ const AtelierView=(()=>{
         ${prompt}${hint}
       </div>
       ${answer}
-      <div class="atelier-nav">
-        <button type="button" data-atelier="prev" ${s.index?'':'disabled'}>← Précédente</button>
-        <button type="button" data-atelier="settings">Changer de réglages</button>
-        <button type="button" data-atelier="next">${s.index+1<s.items.length?'Suivante →':'Terminer'}</button>
-      </div>
+      ${foot(shown?estimate('Je savais'):reveal('Retourner la carte'))}
     </section>`;
   }
 
@@ -392,10 +391,7 @@ const AtelierView=(()=>{
         ${c?`<div class="atelier-compare">${dictee?remarks(c,true):''}${c.same?`<p class="atelier-same">${dictee?'Tous tes mots correspondent à la réplique.':'Tous tes mots correspondent à la traduction de la leçon.'}</p>`:`<p><span class="atelier-compare-label">Ta réponse</span> <span lang="${dictee?'en-GB':'fr'}">${marked(typed,c.typed,'atelier-extra')}</span></p><p><span class="atelier-compare-label">La leçon</span> <span lang="${dictee?'en-GB':'fr'}">${marked(shownText(expected),c.expected,'atelier-missing')}</span></p><p class="atelier-hint">${dictee?'Surligné : les mots qui diffèrent.':'Surligné : les mots qui diffèrent. Un autre sens bien formulé peut être juste aussi.'}</p>`}</div>`:''}
         ${item.note?`<p class="atelier-note">${esc(item.note)}</p>`:''}
         <p><a class="result-link" href="${esc(item.href)}">Voir dans la leçon ${lessonNumber(item.lesson)} · ${esc(item.line)}</a></p>
-        ${dictee?autoNote(s,'J’avais compris'):''}<div class="atelier-verdict" role="group" aria-label="Ton estimation">
-          <button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">J’avais compris</button>
-          <button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button>
-        </div>
+        ${dictee?autoNote(s,'J’avais compris'):''}
       </div>`;
     }
     return `<section class="panel atelier-question atelier-listen atelier-ecouter" aria-labelledby="atelier-q-title">
@@ -410,12 +406,8 @@ const AtelierView=(()=>{
       </div>
       <label class="atelier-typed-label" for="atelier-typed">${dictee?'Ce que tu entends':'Ce que tu comprends'} <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label>
       <textarea id="atelier-typed" rows="2" ${dictee?'lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off"':'lang="fr"'} ${shown?'readonly':''}>${esc(typed)}</textarea>
-      ${shown?answer:'<div class="atelier-actions"><button type="button" class="atelier-primary" data-atelier="reveal">Révéler le texte</button></div>'}
-      <div class="atelier-nav">
-        <button type="button" data-atelier="prev" ${s.index?'':'disabled'}>← Précédente</button>
-        <button type="button" data-atelier="settings">Changer de réglages</button>
-        <button type="button" data-atelier="next">${s.index+1<s.items.length?'Suivante →':'Terminer'}</button>
-      </div>
+      ${answer}
+      ${foot(shown?estimate('J’avais compris'):reveal('Révéler le texte'))}
     </section>`;
   }
 
@@ -440,11 +432,7 @@ const AtelierView=(()=>{
         <p class="atelier-card-hint">${esc(item.title)}</p>
       </div>
       ${choices}${answer}
-      <div class="atelier-nav">
-        <button type="button" data-atelier="prev" ${s.index?'':'disabled'}>← Précédente</button>
-        <button type="button" data-atelier="settings">Changer de réglages</button>
-        <button type="button" data-atelier="next">${s.index+1<s.items.length?'Suivante →':'Terminer'}</button>
-      </div>
+      ${foot('')}
     </section>`;
   }
 
@@ -457,11 +445,11 @@ const AtelierView=(()=>{
     if(item.kind==='verbes'){
       const v=item.verb,typed=s.typed.get(s.index)||'',forms=[v.base,v.preterit,v.participe],says=verbSay(v);
       card=`<p class="eyebrow">Donne le prétérit, puis le participe passé</p><p class="atelier-prompt atelier-prompt-en">${english(v.base)}</p><p class="atelier-gap-fr" lang="fr">${esc(v.fr)}</p>`;
-      body=`<label class="atelier-typed-label" for="atelier-typed">Les deux formes, à la suite <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label><textarea id="atelier-typed" rows="1" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" ${shown?'readonly':''}>${esc(typed)}</textarea>${shown?'':'<div class="atelier-actions"><button type="button" class="atelier-primary" data-atelier="reveal">Voir la réponse</button></div>'}`;
+      body=`<label class="atelier-typed-label" for="atelier-typed">Les deux formes, à la suite <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label><textarea id="atelier-typed" rows="1" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" ${shown?'readonly':''}>${esc(typed)}</textarea>`;
       if(shown)answer=`<div class="atelier-answer"><p class="eyebrow">Base, prétérit, participe passé</p><p class="atelier-solution atelier-forms">${forms.map((f,k)=>english(f,says[k])).join('<span aria-hidden="true">·</span>')}</p>
         ${v.base==='read'?'<p class="atelier-note">Au passé, read s’écrit pareil mais se prononce comme « red ».</p>':''}${v.remarque?`<p class="atelier-note">${GrammarView.inline(v.remarque)}</p>`:''}
         <p class="atelier-links"><a class="result-link" href="${esc(item.href)}">Voir le tableau des verbes irréguliers</a><a class="result-link" href="#dictionnaire/${esc(v.id)}">Dictionnaire · ${esc(v.base)}</a></p>
-        ${autoNote(s,'Je savais')}<div class="atelier-verdict" role="group" aria-label="Ton estimation"><button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button><button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button></div></div>`;
+        ${autoNote(s,'Je savais')}</div>`;
     }else if(item.kind==='qcm'){
       const chosen=s.choice.get(s.index),good=item.q.bonne_reponse;
       card=`<p class="eyebrow">QCM de la fiche</p><p class="atelier-prompt" lang="fr">${esc(item.q.consigne)}</p>`;
@@ -474,17 +462,17 @@ const AtelierView=(()=>{
         <p class="atelier-gap-fr" lang="fr">${esc(item.fr)}</p>${item.targetFr?`<p class="atelier-card-hint">Le passage : « ${esc(item.targetFr)} »</p>`:''}`;
       if(item.kind==='ordre'){
         const used=new Set(s.order.get(s.index)||[]),tiles=s.tiles.get(s.index);
-        body=shown?'':`<div class="atelier-tiles" role="group" aria-label="Mots à placer">${tiles.map((w,k)=>used.has(k)?'':`<button type="button" class="atelier-tile" data-atelier="tile" data-arg="${k}" lang="en-GB">${esc(w)}</button>`).join('')}</div><div class="atelier-actions"><button type="button" data-atelier="untile-all" ${used.size?'':'disabled'}>Effacer</button></div>`;
+        body=shown?'':`<div class="atelier-tiles" role="group" aria-label="Mots à placer">${tiles.map((w,k)=>used.has(k)?'':`<button type="button" class="atelier-tile" data-atelier="tile" data-arg="${k}" lang="en-GB">${esc(w)}</button>`).join('')}</div>`;
       }else{
         const typed=s.typed.get(s.index)||'';
-        body=`<label class="atelier-typed-label" for="atelier-typed">Le passage manquant <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label><textarea id="atelier-typed" rows="1" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" ${shown?'readonly':''}>${esc(typed)}</textarea>${shown?'':'<div class="atelier-actions"><button type="button" class="atelier-primary" data-atelier="reveal">Voir la réponse</button></div>'}`;
+        body=`<label class="atelier-typed-label" for="atelier-typed">Le passage manquant <span class="muted">(facultatif : tu peux aussi répondre de tête)</span></label><textarea id="atelier-typed" rows="1" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" ${shown?'readonly':''}>${esc(typed)}</textarea>`;
       }
       if(shown){
         let check='';
         if(item.kind==='trous'){const typed=s.typed.get(s.index)||'';const c=typed.trim()?compare(typed,item.target):null;
           if(c)check=`<div class="atelier-compare">${remarks(c)}${c.same?'<p class="atelier-same">Tous tes mots correspondent au passage.</p>':`<p><span class="atelier-compare-label">Ta réponse</span> <span lang="en-GB">${marked(typed,c.typed,'atelier-extra')}</span></p><p><span class="atelier-compare-label">La leçon</span> <span lang="en-GB">${marked(item.target,c.expected,'atelier-missing')}</span></p><p class="atelier-hint">Surligné : les mots qui diffèrent.</p>`}</div>`;}
         answer=`<div class="atelier-answer">${item.kind==='ordre'?autoVerdict:''}<p class="eyebrow">La phrase de la leçon</p><p class="atelier-solution">${english(item.en)}</p><p class="atelier-target">Le passage : <strong lang="en-GB">${esc(item.target)}</strong></p>${check}${item.comment?`<p class="atelier-note">${esc(item.comment)}</p>`:''}${links}
-          ${item.kind==='trous'?`${autoNote(s,'Je savais')}<div class="atelier-verdict" role="group" aria-label="Ton estimation"><button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button><button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button></div>`:''}</div>`;
+          ${item.kind==='trous'?autoNote(s,'Je savais'):''}</div>`;
       }
     }
     return `<section class="panel atelier-question atelier-grammar atelier-grammaire" aria-labelledby="atelier-q-title">
@@ -492,11 +480,7 @@ const AtelierView=(()=>{
       <p class="atelier-context">${esc(s.label)}</p>
       <div class="atelier-card">${card}<p class="atelier-card-hint">${esc(item.kind==='verbes'?(shown?item.groupTitle:''):item.sheetTitle)}</p></div>
       ${body}${answer}
-      <div class="atelier-nav">
-        <button type="button" data-atelier="prev" ${s.index?'':'disabled'}>← Précédente</button>
-        <button type="button" data-atelier="settings">Changer de réglages</button>
-        <button type="button" data-atelier="next">${s.index+1<s.items.length?'Suivante →':'Terminer'}</button>
-      </div>
+      ${foot(['trous','verbes'].includes(item.kind)?(shown?estimate('Je savais'):reveal('Voir la réponse')):item.kind==='ordre'&&!shown?`<button type="button" data-atelier="untile-all" ${s.order.get(s.index)?.length?'':'disabled'}>Effacer</button>`:'')}
     </section>`;
   }
 
@@ -529,7 +513,7 @@ const AtelierView=(()=>{
     const root=document.querySelector('#atelier-root');if(!root)return;
     root.innerHTML=inner();
     fillSums(root);
-    if(focus){const el=root.querySelector(focus);if(el){el.focus({preventScroll:true});el.closest('section')?.scrollIntoView({block:'nearest'});}}
+    if(focus){const el=root.querySelector(focus);if(el){el.focus({preventScroll:true});if(root.querySelector('.atelier-foot,.atelier-summary')){place(root);if(typeof setTimeout==='function')for(const ms of [50,160])setTimeout(()=>{if(root.isConnected)place(root);},ms);}else el.closest('section')?.scrollIntoView({block:'nearest'});}}
   }
   function afterRender(){fillSums(document.querySelector('#atelier-root'));}
 

@@ -425,7 +425,9 @@ const GuideExercices = (() => {
   }
   const keyOf = x => typeof x === 'string' ? x : x.q || (x.repliques ? `${x.page}/${x.titre}` : x.row.id || x.row.en);
   // Au hasard parmi ce qui n'a jamais été vu ; quand le tour est fait, au hasard dans la moitié vue il y a le plus longtemps.
-  function draw(deck, list, n) {
+  // Une même question présente dans deux situations (« Have you booked? ») ne compte qu'une fois par séance.
+  function draw(deck, all, n) {
+    const list = [...new Map(shuffle(all).map(x => [keyOf(x), x])).values()];
     const old = new Map(seen(deck).map((k, i) => [k, i])), fresh = shuffle(list.filter(x => !old.has(keyOf(x)))).slice(0, n), rest = n - fresh.length;
     if (rest <= 0) return fresh;
     const again = list.filter(x => old.has(keyOf(x))).sort((a, b) => old.get(keyOf(a)) - old.get(keyOf(b)));

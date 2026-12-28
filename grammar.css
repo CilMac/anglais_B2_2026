@@ -97,3 +97,6 @@ a.grammar-external{color:#415f66;text-decoration:underline;text-underline-offset
 /* Sur téléphone, chaque préposition devient un bloc : rien à faire glisser. */
 @media(max-width:760px){.prepositions-table{min-width:0}.prepositions-table,.prepositions-table tbody,.prepositions-table tr,.prepositions-table th,.prepositions-table td{display:block;width:auto!important}.prepositions-table thead{display:none}.prepositions-table tbody tr{border-bottom:1px solid #c7cdbf;padding:6px 0}.prepositions-table tbody th,.prepositions-table tbody td{border-bottom:0;padding:4px 10px}.prepositions-table .table-theme{padding:0}.prepositions-table .table-theme th{padding:10px}}
 @media(max-width:760px){.verbs-table{min-width:0}.verbs-table .demo-cell .english-audio,.verbs-table td .english-audio{font-size:18px}}
+/* « Suivant » toujours visible dans « À toi de jouer » (28 décembre 2026, demande de CilMac). */
+#demo-exercise .pager{position:sticky;bottom:0;z-index:2;margin:14px 0 0;padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--surface)}
+#demo-exercise #demo-feedback{scroll-margin-bottom:90px}
