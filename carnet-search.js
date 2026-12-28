@@ -4,8 +4,8 @@
 const CarnetSearch=(()=>{
  // Ordre des onglets : le dictionnaire d'abord, c'est la réponse la plus directe à « que veut dire ce mot ? ».
  // Grammaire et Guide ne s’affichent qu’une fois leur contenu chargé.
- const labels={dictionnaire:'Dictionnaire',lecons:'Leçons',expressions:'Expressions',grammaire:'Grammaire',guide:'Guide'};
- const sources=()=>Object.fromEntries(Object.entries(labels).filter(([s])=>s==='grammaire'?GrammarView.count:s==='guide'?GuideParler.ready:true));
+ const labels={dictionnaire:'Dictionnaire',lecons:'Leçons',expressions:'Expressions',grammaire:'Grammaire',guide:'Guide',ecosse:'Écosse'};
+ const sources=()=>Object.fromEntries(Object.entries(labels).filter(([s])=>s==='grammaire'?GrammarView.count:s==='guide'?GuideParler.ready:s==='ecosse'?typeof EcosseView!=='undefined'&&EcosseView.ready:true));
  const kinds={phrase:'Phrases',mot:'Mots',tableau:'Tableaux',explication:'Explications',exercice:'Exercices'};
  // don’t, won’t, isn’t : un seul mot (« dont », « wont »…), sinon « won’t » passerait pour won (win).
  const joinNot=s=>s.replace(/(\p{L})n['’]t(?!\p{L})/gu,'$1nt');
@@ -140,10 +140,11 @@ const CarnetSearch=(()=>{
   const expressions=Object.entries(collections).filter(([id])=>id==='methode'||expr.some(d=>collectionOf(d)===id)).map(([id,label])=>{const list=expr.filter(d=>collectionOf(d)===id);return {id,label,total:list.length,categories:[...count(list.filter(d=>d.category),d=>d.category)].sort((a,b)=>a[0].localeCompare(b[0],'fr'))};});
   const grammar=[];for(const d of gram){const family=d.location.split(' · ').slice(1).join(' · ');let g=grammar.find(x=>x.label===family);if(!g)grammar.push(g={label:family,sheets:[]});g.sheets.push(d);}
   const guide=GuideParler.catalog();
+  const ecosse=[];for(const d of docs)if(d.source==='ecosse'){let g=ecosse.find(x=>x.label===d.category);if(!g)ecosse.push(g={label:d.category,words:[]});g.words.push(d);}
   return {
    dictionary:{total:dict.length,letters:[...letters].sort((a,b)=>a[0].localeCompare(b[0])),families:families.filter(([id])=>fam.get(id)).map(([id,label])=>({id,label,total:fam.get(id)}))},
    lessons:lessons.map(l=>({id:l.id,number:Number(l.id.slice(1)),title:l.title,fr:l.fr,sentences:l.rows.length})),
-   expressions,grammar,guide
+   expressions,grammar,guide,ecosse
   };
  }
  // Liste à parcourir : {source:'dictionnaire', letter|family} ou {source:'expressions', collection, category?}.

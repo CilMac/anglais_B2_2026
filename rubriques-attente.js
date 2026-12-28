@@ -2,6 +2,7 @@
    Ce fichier tient sa place dans la navigation. Le Guide lui-même est dans guide-parler.js, ses textes dans guide_anglais.json. */
 const ATTENTES = {
   guide: ['Cette rubrique attend son contenu.', 'Le contenu du guide de conversation n’est pas disponible dans cette version du carnet.'],
+  ecosse: ['Cette rubrique attend son contenu.', 'Les mots d’Écosse ne sont pas disponibles dans cette version du carnet.'],
 };
 function enAttente(title, rubric) {
   const [lead, text] = ATTENTES[rubric];
