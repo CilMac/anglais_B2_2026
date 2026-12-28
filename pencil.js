@@ -42,5 +42,10 @@
   addEventListener('touchstart', e => { const t = stylus(e); if (t) down(e.target, t.clientX, t.clientY); }, { passive: true });
   addEventListener('touchmove', e => { if (pen?.answer && stylus(e) && e.cancelable) e.preventDefault(); }, { passive: false });
   addEventListener('touchend', e => { const t = stylus(e); if (t) up(t.clientX, t.clientY); });
+  // Encadrement de l'élément sélectionné (demande de CilMac, 28 décembre 2026) : jamais au doigt, au Pencil ni à la souris ;
+  // seulement quand on se déplace avec la touche Tab. La règle est dans style.css et mode-emploi.html (html.is-keyboard).
+  const keyboard = on => document.documentElement?.classList.toggle('is-keyboard', on);
+  addEventListener('keydown', e => { if (e.key === 'Tab') keyboard(true); }, true);
+  for (const type of ['pointerdown', 'touchstart']) addEventListener(type, () => keyboard(false), { capture: true, passive: true });
   addEventListener('click', e => { if (!e.isTrusted) return; cancelRelay(); if (wait(handled) < 500) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
 })();
