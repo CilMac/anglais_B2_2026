@@ -1,6 +1,9 @@
-/* Cinq à la fois (28 décembre 2026, demande de CilMac) : apprendre les expressions du quotidien cinq par cinq, #expressions/quotidien/cinq.
+/* Cinq à la fois (28 décembre 2026, demande de CilMac) : apprendre les expressions cinq par cinq :
+   celles du quotidien (#expressions/quotidien/cinq) et celles de la méthode (#expressions/methode/cinq, expressions-cinq-methode.js).
    Une séance : revoir les ratées, découvrir cinq expressions, les retrouver d'après une situation, compléter le mot manquant.
-   On n'interroge jamais sur une expression qui n'a pas encore été montrée. Suivi gardé dans settings.cinq. */
+   On n'interroge jamais sur une expression qui n'a pas encore été montrée. Suivi gardé dans settings.cinq et settings.cinqMethode.
+   Quotidien : on retrouve l'expression d'après une situation. Méthode : d'après le français, puis dans la phrase de la leçon ;
+   dans l'ordre des leçons, jusqu'à celle qu'on choisit. */
 const CinqView = (() => {
   // Mot à retrouver, puis situation : écrits et relus un par un ; la situation ne donne ni l'anglais ni la traduction.
   const FICHES = {
@@ -97,33 +100,57 @@ const CinqView = (() => {
   };
   // Expressions voisines : jamais proposées ensemble, deux réponses pourraient convenir.
   const VOISINES = `Q006 Q027 Q075 Q077|Q040 Q064 Q065|Q037 Q061 Q070|Q009 Q081 Q082 Q038|Q060 Q061 Q082|Q001 Q002 Q044 Q066 Q067|Q016 Q086 Q087|Q003 Q004 Q023 Q024 Q025 Q068 Q069|Q003 Q026|Q008 Q014 Q032 Q059 Q089 Q090|Q007 Q029 Q027|Q034 Q076 Q030|Q048 Q049 Q079 Q051|Q040 Q041 Q042 Q085 Q015|Q011 Q012 Q074 Q056 Q055|Q030 Q031|Q012 Q078|Q019 Q035|Q005 Q017 Q020 Q021 Q072|Q018 Q071|Q046 Q047|Q039 Q073|Q010 Q080|Q013 Q014 Q041|Q042 Q063|Q036 Q086|Q022 Q070|Q024 Q043 Q045|Q033 Q063|Q028 Q088|Q077 Q078|Q058 Q089|Q083 Q084|Q002 Q023`.split('|').map(g => g.split(' '));
-  const close = (a, b) => VOISINES.some(g => g.includes(a) && g.includes(b));
   const shuffle = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-  const HOME = '#expressions/quotidien';
-  let session = null;
-  const all = () => (typeof data === 'object' && data.quotidien?.entries || []).filter(e => FICHES[e.id]);
-  const entry = id => all().find(e => e.id === id);
-  const ready = () => all().length >= 5;
+  // Chaque collection : ses fiches { id, en, fr, say, cue, word, line, lineFr, … }, ses voisines, sa place dans les réglages.
+  const pack = (() => { let source = null, made = null; return (from, make) => (from !== source && (source = from, made = make(from)), made); });
+  const cacheQ = pack(), cacheM = pack();
+  const wordsOf = fr => fr.toLowerCase().split(/\s*[\/,;]\s*/).map(x => x.replace(/\([^)]*\)|[.!?…]/g, '').trim()).filter(Boolean);
+  const DECKS = {
+    quotidien: { home: '#expressions/quotidien', back: 'Expressions du quotidien', store: 'cinq', ask: 'Que dis-tu ?', groups: () => VOISINES,
+      all: () => cacheQ(typeof data === 'object' ? data.quotidien?.entries : null, list => (list || []).filter(e => FICHES[e.id]).map(e => ({ ...e, say: e.en, word: FICHES[e.id][0], cue: FICHES[e.id][1], line: e.en, lineFr: e.fr }))) },
+    methode: { home: '#expressions', back: 'Expressions de la méthode', store: 'cinqMethode', ask: 'Comment dit-on ?', lessons: true, groups: () => typeof CinqMethode === 'object' ? CinqMethode.voisines : [],
+      all: () => cacheM(typeof data === 'object' && typeof CinqMethode === 'object' ? data.expressions : null, list => (list || []).map((x, i) => ({ id: x.id, en: x.expression, fr: x.fr, note: x.note || '', lesson: Number(x.source.match(/N(\d+)/)[1]), order: Number(x.source.match(/S(\d+)/)?.[1] || 0),
+        say: x.expression.replace(/\s*\([^)]*\)/g, '').replace(/\s*\+.*$/, '').replace(/\s*\.\.\.\s*(?=[?!\/]|$)/g, '').replace(/\s*\/\s*/g, ', ').replace(/\s*\.\.\.\s*/g, ', ').trim(), word: CinqMethode.mots[i], cue: x.fr, line: x.exemple.en, lineFr: x.exemple.fr })).filter(e => e.word).sort((a, b) => a.lesson - b.lesson || a.order - b.order)) }
+  };
+  let deck = DECKS.quotidien;
+  const sessions = {};
+  Object.defineProperty(sessions, 'now', { get: () => sessions[deck.store], set: v => { sessions[deck.store] = v; } });
+  const all = () => deck.all(), entry = id => all().find(e => e.id === id);
+  const ready = (key = 'quotidien') => !!DECKS[key] && DECKS[key].all().length >= 5;
+  // Voisines, ou une traduction en commun : deux réponses pourraient convenir.
+  function close(a, b) {
+    if (deck.groups().some(g => g.includes(a) && g.includes(b))) return true;
+    const x = wordsOf(entry(a)?.fr || ''), y = wordsOf(entry(b)?.fr || '');
+    return x.some(w => y.includes(w));
+  }
+  // Jusqu'à quelle leçon (méthode) : le choix gardé, sinon celui de l'Atelier.
+  const lessons = () => Array.from({ length: all().at(-1).lesson }, (_, i) => i + 1);
+  function limit() {
+    if (!deck.lessons) return Infinity;
+    const wish = Number(settings[deck.store]?.jusqua) || Number(settings.atelier?.to) || 10;
+    return Math.min(Math.max(Math.round(wish), all()[0].lesson), all().at(-1).lesson);
+  }
+  const within = () => { const max = limit(); return deck.lessons ? all().filter(e => e.lesson <= max) : all(); };
   // appris : vues jusqu'au bout, de la plus ancienne à la plus récente ; ratees : à revoir au début de la prochaine séance.
   function progress() {
-    const known = new Set(all().map(e => e.id)), list = v => Array.isArray(v) ? [...new Set(v)].filter(id => known.has(id)) : [];
-    return { appris: list(settings.cinq?.appris), ratees: list(settings.cinq?.ratees) };
+    const known = new Set(all().map(e => e.id)), list = v => Array.isArray(v) ? [...new Set(v)].filter(id => known.has(id)) : [], kept = settings[deck.store];
+    return { appris: list(kept?.appris), ratees: list(kept?.ratees), ...(Number(kept?.jusqua) ? { jusqua: Number(kept.jusqua) } : {}) };
   }
-  const keep = p => { settings.cinq = p; save(); };
+  const keep = p => { settings[deck.store] = p; save(); };
 
   function pickFive(p) {
-    const fresh = shuffle(all().map(e => e.id).filter(id => !p.appris.includes(id) && !p.ratees.includes(id))), out = [];
+    const left = within().map(e => e.id).filter(id => !p.appris.includes(id) && !p.ratees.includes(id)), fresh = deck.lessons ? left : shuffle(left), out = [];
     for (const id of fresh) if (out.length < 5 && !out.some(x => close(x, id))) out.push(id);
     for (const id of fresh) if (out.length < 5 && !out.includes(id)) out.push(id);
     return out;
   }
   // Deux autres réponses, prises d'abord dans la séance, puis parmi les expressions déjà apprises, sinon ailleurs ; jamais de voisines.
   function others(id, near, value) {
-    const pool = [...shuffle(near), ...shuffle(progress().appris), ...shuffle(all().map(e => e.id))], out = [];
+    const pool = [...shuffle(near), ...shuffle(progress().appris), ...shuffle(within().map(e => e.id)), ...shuffle(all().map(e => e.id))], out = [];
     for (const x of pool) if (out.length < 2 && x !== id && !close(x, id) && !out.some(y => value(y) === value(x)) && value(x).toLowerCase() !== value(id).toLowerCase()) out.push(x);
     return out;
   }
-  const word = id => FICHES[id][0], text = id => entry(id).en;
+  const word = id => entry(id).word, text = id => entry(id).en;
   // Majuscule du premier mot retirée partout : elle trahirait la réponse.
   const small = id => word(id).toLowerCase();
   function ask(type, id, near) {
@@ -131,80 +158,105 @@ const CinqView = (() => {
     return { type, id, choices: shuffle([id, ...others(id, near, value)]).map(x => ({ id: x, label: value(x) })), done: false, ok: false };
   }
   function start() {
-    const p = progress(), review = shuffle(p.ratees).slice(0, 5); let five = pickFive(p), again = false;
-    if (!five.length) { again = true; five = p.appris.filter(id => !review.includes(id)).slice(0, 5); }
+    const p = progress(), here = new Set(within().map(e => e.id)), review = shuffle(p.ratees.filter(id => here.has(id))).slice(0, 5); let five = pickFive(p), again = false;
+    if (!five.length) { again = true; five = p.appris.filter(id => here.has(id) && !review.includes(id)).slice(0, 5); }
     const steps = [...review.map(id => ask('revoir', id, review)), ...(again ? [] : five.map(id => ({ type: 'voir', id, done: true }))), ...shuffle(five).map(id => ask('retrouve', id, five)), ...shuffle(five).map(id => ask('complete', id, five))];
-    session = { steps, index: 0, five, again, review, missed: new Set() };
+    sessions.now = { steps, index: 0, five, again, review, missed: new Set() };
   }
-  const finished = () => session.index >= session.steps.length;
-  const current = () => session && !finished() ? session.steps[session.index] : null;
+  const finished = () => sessions.now.index >= sessions.now.steps.length;
+  const current = () => sessions.now && !finished() ? sessions.now.steps[sessions.now.index] : null;
 
   const NAMES = { revoir: 'À revoir', voir: 'Découvre', retrouve: 'Retrouve', complete: 'Complète' };
   const foot = label => `<div class="gq-foot"><button type="button" class="gq-main" data-cinq="next">${label}</button></div>`;
-  const line = e => `<li><span>${english(e.en)}</span><span class="gp-fr" lang="fr">${esc(e.fr)}</span></li>`;
+  const line = e => `<li><span>${english(e.en, e.say)}</span><span class="gp-fr" lang="fr">${esc(e.fr)}</span></li>`;
+  // Dernière apparition du mot entier ; sinon (wakey-wakey) la dernière tout court.
+  function place(line, w) {
+    for (let at = line.lastIndexOf(w); at >= 0; at = at ? line.lastIndexOf(w, at - 1) : -1) if (!/[\w'’-]/.test(line[at - 1] || ' ') && !/[\w'’-]/.test(line[at + w.length] || ' ')) return at;
+    return line.lastIndexOf(w);
+  }
   function gap(x) {
-    const en = text(x.id), at = en.lastIndexOf(word(x.id)), n = word(x.id).length;
+    const en = entry(x.id).line, n = word(x.id).length, at = place(en, word(x.id));
     return `<p class="gq-cue" lang="en-GB">${esc(en.slice(0, at))}${x.done ? `<b class="gq-gap">${esc(en.slice(at, at + n))}</b>` : '<span class="gq-gap" aria-label="mot manquant">&nbsp;</span>'}${esc(en.slice(at + n))}</p>`;
   }
+  // Méthode : le choix de la leçon, seulement en début et en fin de séance.
+  function picker() {
+    if (!deck.lessons) return '';
+    const max = limit();
+    return `<p class="cinq-lesson"><label for="cinq-lesson">Jusqu’à la leçon</label> <select id="cinq-lesson">${lessons().map(n => `<option value="${n}"${n === max ? ' selected' : ''}>${n}</option>`).join('')}</select></p>`;
+  }
   function body() {
-    const s = session, x = current();
+    const s = sessions.now, x = current();
     if (!x) return end();
     const same = s.steps.filter(y => y.type === x.type), e = entry(x.id), last = s.index + 1 === s.steps.length;
     const head = `<p class="gq-progress">${NAMES[x.type]} · ${same.indexOf(x) + 1} sur ${same.length}<span class="gq-bar" aria-hidden="true"><span style="width:${Math.round(100 * s.index / s.steps.length)}%"></span></span></p>`;
-    if (x.type === 'voir') return `${head}<h2 id="cinq-title" class="cinq-new" tabindex="-1">${english(e.en)}</h2><p class="cinq-fr" lang="fr">${esc(e.fr)}</p><p>${esc(e.usage)}</p><p class="gp-note">${esc(e.note)}</p>${e.caution ? `<p class="gp-note"><strong>À savoir :</strong> ${esc(e.caution)}</p>` : ''}${foot(same.at(-1) === x ? 'À toi de jouer →' : 'Suite →')}`;
-    const title = x.type === 'complete' ? 'Quel mot manque ?' : 'Que dis-tu ?';
-    const cue = x.type === 'complete' ? `${gap(x)}<p class="gq-fr" lang="fr">${esc(e.fr)}</p>` : `<p class="cinq-scene" lang="fr">${esc(FICHES[x.id][1])}</p>`;
+    if (x.type === 'voir') return `${s.index ? '' : picker()}${head}<h2 id="cinq-title" class="cinq-new" tabindex="-1">${english(e.en, e.say)}</h2><p class="cinq-fr" lang="fr">${esc(e.fr)}</p>${deck.lessons ? `<p class="cinq-lesson-line"><span class="muted">Leçon ${e.lesson}</span>${place(e.line, e.say) < 0 || e.line.length > e.say.length + 1 ? `<span>${english(e.line)}</span><span lang="fr">${esc(e.lineFr)}</span>` : ''}</p>` : `<p>${esc(e.usage)}</p>`}${e.note ? `<p class="gp-note">${esc(e.note)}</p>` : ''}${e.caution ? `<p class="gp-note"><strong>À savoir :</strong> ${esc(e.caution)}</p>` : ''}${foot(same.at(-1) === x ? 'À toi de jouer →' : 'Suite →')}`;
+    const title = x.type === 'complete' ? 'Quel mot manque ?' : deck.ask;
+    const cue = x.type === 'complete' ? `${gap(x)}<p class="gq-fr" lang="fr">${esc(e.lineFr)}</p>` : `<p class="cinq-scene" lang="fr">${esc(e.cue)}</p>`;
     const choices = `<div class="gq-choices${x.type === 'complete' ? ' court' : ''}">${x.choices.map((c, i) => `<button type="button" lang="en-GB" data-cinq="choose" data-n="${i}"${x.done ? ` disabled${c.id === x.id ? ' class="is-good"' : i === x.chosen ? ' class="is-bad"' : ''}` : ''}>${esc(c.label)}</button>`).join('')}</div>`;
-    return `${head}<h2 id="cinq-title" tabindex="-1">${title}</h2>${cue}${choices}${x.done ? `<p class="gq-verdict ${x.ok ? 'is-good' : 'is-bad'}" id="cinq-verdict" tabindex="-1">${x.ok ? '✓ Juste.' : '✗ C’était :'}</p><ul class="gq-list">${line(e)}</ul>${foot(last ? 'Voir le résultat →' : 'Suite →')}` : ''}`;
+    return `${s.index || x.done ? '' : picker()}${head}<h2 id="cinq-title" tabindex="-1">${title}</h2>${cue}${choices}${x.done ? `<p class="gq-verdict ${x.ok ? 'is-good' : 'is-bad'}" id="cinq-verdict" tabindex="-1">${x.ok ? '✓ Juste.' : '✗ C’était :'}</p><ul class="gq-list">${line(deck.lessons && x.type === 'complete' ? { en: e.line, fr: `${e.en} : ${e.fr}` } : e)}</ul>${foot(last ? 'Voir le résultat →' : 'Suite →')}` : ''}`;
   }
   function end() {
-    const s = session, p = progress(), total = all().length, seen = p.appris.length, missed = [...s.missed];
+    const s = sessions.now, p = progress(), here = new Set(within().map(e => e.id)), total = here.size, seen = p.appris.filter(id => here.has(id)).length, missed = [...s.missed];
     const good = s.five.filter(id => !s.missed.has(id)), list = ids => `<ul class="gq-list">${ids.map(id => line(entry(id))).join('')}</ul>`;
-    return `<h2 id="cinq-title" tabindex="-1">${missed.length ? 'Terminé' : 'Sans faute !'}</h2><p class="gq-score">${seen} ${seen > 1 ? 'expressions apprises' : 'expression apprise'} sur ${total}${seen === total ? ' : tu as fait le tour !' : ''}</p>
+    return `<h2 id="cinq-title" tabindex="-1">${missed.length ? 'Terminé' : 'Sans faute !'}</h2><p class="gq-score">${seen} ${seen > 1 ? 'expressions apprises' : 'expression apprise'} sur ${total}${deck.lessons ? `, jusqu’à la leçon ${limit()}` : ''}${seen === total ? ' : tu as fait le tour !' : ''}</p>${picker()}
       ${missed.length ? `<h2>À revoir la prochaine fois</h2>${list(missed)}` : ''}${good.length ? `<h2>Bien retenues</h2>${list(good)}` : ''}${foot('Encore cinq →')}`;
   }
-  function render() {
-    if (!session || finished()) start();
-    return `<div class="cinq"><p><a class="return-pill rp-expressions" data-page-return href="${HOME}"><span class="rp-arrow" aria-hidden="true">←</span>Expressions du quotidien</a></p><h1>Cinq à la fois</h1><section class="gp-section gq" id="cinq-root">${body()}</section></div>`;
+  function render(key = 'quotidien') {
+    deck = DECKS[key];
+    if (!sessions.now || finished()) start();
+    return `<div class="cinq"><p><a class="return-pill rp-expressions" data-page-return href="${deck.home}"><span class="rp-arrow" aria-hidden="true">←</span>${deck.back}</a></p><h1>Cinq à la fois</h1><section class="gp-section gq" id="cinq-root">${body()}</section></div>`;
   }
-  // Invitation en haut de la collection Quotidien.
-  function banner() {
-    if (!ready()) return '';
-    const n = progress().appris.length, total = all().length;
-    return `<a class="cinq-banner" href="${HOME}/cinq"><strong>Cinq à la fois →</strong><span>${n ? `${n} sur ${total} apprises. ` : ''}${n === total ? 'Revois-les cinq par cinq.' : 'Découvre cinq expressions, puis retrouve-les tout de suite.'}</span></a>`;
+  // Invitation en haut des collections De la méthode et Quotidien.
+  function banner(key = 'quotidien') {
+    if (!ready(key)) return '';
+    const before = deck; deck = DECKS[key];
+    const here = new Set(within().map(e => e.id)), n = progress().appris.filter(id => here.has(id)).length, total = here.size, upto = deck.lessons ? `, jusqu’à la leçon ${limit()}` : '';
+    deck = before;
+    return `<a class="cinq-banner" href="#expressions/${key}/cinq"><strong>Cinq à la fois →</strong><span>${n ? `${n} sur ${total} apprises${upto}. ` : ''}${n === total ? 'Revois-les cinq par cinq.' : 'Découvre cinq expressions, puis retrouve-les tout de suite.'}</span></a>`;
   }
-  const say = () => { const x = current(); if (x?.type === 'voir') LessonAudio.play([{ text: text(x.id) }]); };
-  // Une étape se place en haut si elle dépasserait du bas de l'écran.
-  function fit() {
+  const say = () => { const x = current(); if (x?.type === 'voir') { const e = entry(x.id); LessonAudio.play([{ text: e.say }, ...(deck.lessons && e.line !== e.say ? [{ text: e.line }] : [])]); } };
+  // Une étape remonte si elle dépasse du bas de l'écran ou passe sous la barre du bouton ; après une réponse, juste ce qu'il faut.
+  function fit(answer) {
     const root = document.querySelector('#cinq-root'); if (!root) return;
-    const lastChoice = [...root.querySelectorAll('[data-cinq="choose"]')].at(-1), floor = root.querySelector('.gq-foot')?.getBoundingClientRect().top ?? innerHeight;
-    if (root.getBoundingClientRect().top < 120 || lastChoice && lastChoice.getBoundingClientRect().bottom > floor) root.scrollIntoView({ block: 'start' });
+    const foot = root.querySelector('.gq-foot'), last = foot ? foot.previousElementSibling : root.lastElementChild;
+    const over = last.getBoundingClientRect().bottom + 8 - (innerHeight - (foot?.offsetHeight || 0));
+    const dock = Math.max(0, document.querySelector('.navigation-dock')?.getBoundingClientRect().bottom || 0) + 8, top = (answer || root).getBoundingClientRect().top - dock;
+    if (answer ? over > 0 : over > 0 && root.querySelector('.gq-progress') || top < 0) scrollBy(0, answer ? Math.min(over, top) : top);
   }
   function update(focus) {
     const root = document.querySelector('#cinq-root'); if (!root) return;
     root.innerHTML = body();
     const el = root.querySelector(focus); if (!el) return;
     el.focus({ preventScroll: true });
-    if (focus === '#cinq-verdict') el.scrollIntoView({ block: 'nearest' }); else fit();
+    // Deux fois : le bandeau du haut rétrécit quand la page défile.
+    const now = () => { if (el.isConnected) fit(focus === '#cinq-verdict' ? el : null); };
+    now(); setTimeout(now, 60);
   }
   function act(action, n) {
     const x = current();
     if (action === 'next') {
       if (x && !x.done) return;
-      LessonAudio.stop(); x ? session.index++ : start();
+      LessonAudio.stop(); x ? sessions.now.index++ : start();
       update('#cinq-title'); say(); return;
     }
     if (action !== 'choose' || !x || x.done || !x.choices[n]) return;
     x.chosen = n; x.ok = x.choices[n].id === x.id; x.done = true;
     const p = progress();
-    if (!x.ok) session.missed.add(x.id);
+    if (!x.ok) sessions.now.missed.add(x.id);
     if (x.type === 'revoir' && x.ok) p.ratees = p.ratees.filter(id => id !== x.id);
     // Apprise à sa dernière question ; une séance abandonnée avant la remontrera donc comme nouvelle.
-    if (x.type === 'complete') { p.appris = [...p.appris.filter(id => id !== x.id), x.id]; if (session.missed.has(x.id)) p.ratees = [...new Set([...p.ratees, x.id])]; }
+    if (x.type === 'complete') { p.appris = [...p.appris.filter(id => id !== x.id), x.id]; if (sessions.now.missed.has(x.id)) p.ratees = [...new Set([...p.ratees, x.id])]; }
     keep(p); update('#cinq-verdict');
-    x.ok ? LessonAudio.play([{ text: text(x.id) }]) : LessonAudio.wrong();
+    x.ok ? LessonAudio.play([{ text: x.type === 'complete' ? entry(x.id).line : entry(x.id).say }]) : LessonAudio.wrong();
   }
-  function afterRender() { say(); requestAnimationFrame(() => requestAnimationFrame(fit)); }
+  function afterRender() { say(); setTimeout(fit, 60); setTimeout(fit, 160); }
   if (typeof document !== 'undefined') document.addEventListener('click', e => { const b = e.target.closest?.('[data-cinq]'); if (b) act(b.dataset.cinq, Number(b.dataset.n)); });
-  return { ready, render, banner, afterRender, _test: { FICHES, VOISINES, close, act, start, body, progress, word, get session() { return session; } } };
+  // Changer de leçon : en début de séance, on en tire une autre ; à la fin, « Encore cinq » en tiendra compte.
+  if (typeof document !== 'undefined') document.addEventListener('change', e => {
+    if (e.target.id !== 'cinq-lesson') return;
+    keep({ ...progress(), jusqua: Number(e.target.value) });
+    const over = finished(); if (!over) { LessonAudio.stop(); start(); }
+    update('#cinq-lesson'); if (!over) say();
+  });
+  return { ready, render, banner, afterRender, _test: { FICHES, VOISINES, close, act, start, body, progress, word, limit, within, place, entry, set deck(k) { deck = DECKS[k]; }, get session() { return sessions.now; } } };
 })();
