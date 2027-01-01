@@ -87,7 +87,7 @@ const GuideParler = (() => {
     const card = (href, titre, text, tint = '') => `<a class="gp-card"${tint ? ` data-tint="${tint}"` : ''} href="#guide/${href}"><strong>${esc(titre)} →</strong><span>${esc(text)}</span></a>`;
     const tools = [[GRAMMAR, `${points.length} points pour construire tes propres phrases, avec le piège à éviter pour chacun.`],
       [WORDS, `${allWords().length.toLocaleString('fr-FR')} mots et expressions, rangés en ${themes.length} thèmes.`],
-      [TABLES, `${tables.length} tableaux : questions, temps, quantités, sous-entendus, faux amis, pub, traditions, émotions, route et train, nombres, heure…`],
+      [TABLES, `${tables.length} tableaux : questions, temps, quantités, sous-entendus, faux amis, pub, traditions, émotions, route et train, vie pratique, nature, prononciation, nombres, heure…`],
       [LEXICON, 'Tous les mots du guide, du français à l’anglais ou l’inverse.']].map(([page, description]) => ({ ...page, description }));
     const families = [...new Set(situations.map(s => s.famille))].map(f => [f, situations.filter(s => s.famille === f)]);
     const panel = homeTab === 'exercices' ? training().home(card)
@@ -144,7 +144,7 @@ const GuideParler = (() => {
   document.addEventListener('input', e => { if (e.target.id === 'gp-table-search') { tableSearch.query = e.target.value; refreshTables(); } });
   function renderTables() {
     const body = `<div class="toolbar"><label for="gp-table-search">Chercher un tableau</label><input id="gp-table-search" type="search" value="${esc(tableSearch.query)}" placeholder="Durée, depuis, loaf, heure…"></div><div id="gp-tables">${tablesBody()}</div>`;
-    return frame(TABLES.titre, 'Mots et repères', 'Les repères à avoir sous la main. Clique sur l’anglais pour l’écouter.', body, `<p>Tableaux écrits pour ce carnet. Les phrases et les mots n’ont pas été relus par un enseignant. Les jours fériés, une partie des sous-entendus, l’argot de l’argent, les formules de lettre, les bières, les doses, les petits pains, les allergènes, les noms du pays, les années d’école, une partie des noms de lieux, les limites de vitesse, le stationnement, les carburants et les billets de train ont été vérifiés ici :</p><ul>${tableSources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul>`);
+    return frame(TABLES.titre, 'Mots et repères', 'Les repères à avoir sous la main. Clique sur l’anglais pour l’écouter.', body, `<p>Tableaux écrits pour ce carnet. Les phrases et les mots n’ont pas été relus par un enseignant. Les jours fériés, une partie des sous-entendus, l’argot de l’argent, les formules de lettre, les bières, les doses, les petits pains, les allergènes, les noms du pays, les années d’école, une partie des noms de lieux, les limites de vitesse, le stationnement, les carburants, les billets de train, les services de santé, les tarifs postaux, les dates des aliments, les noms du vent, les flèches des chemins et une partie de la prononciation ont été vérifiés ici :</p><ul>${tableSources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul>`);
   }
 
   // Lexique : classé sans tenir compte de l'article (« the », « to », « le », « un »…).

@@ -17284,6 +17284,2099 @@
    "empile": true
   },
   {
+   "id": "qui-soigne",
+   "titre": "Qui soigne quoi",
+   "famille": "Vie pratique",
+   "intro": "Du plus léger au plus grave. Dans le doute, et sans danger immédiat, appelle le 111.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "petit mal, conseil",
+     "en": "the pharmacist",
+     "fr": "le pharmacien, sans rendez-vous"
+    },
+    {
+     "signe": "ça dure, rien d’urgent",
+     "en": "a GP surgery",
+     "fr": "un cabinet de médecin généraliste"
+    },
+    {
+     "signe": "le soir ou le week-end",
+     "en": "an out-of-hours GP",
+     "fr": "un médecin de garde"
+    },
+    {
+     "signe": "urgent, sans danger de mort",
+     "en": "NHS 111",
+     "fr": "le service de conseil médical, jour et nuit"
+    },
+    {
+     "signe": "entorse, petite coupure",
+     "en": "a minor injuries unit",
+     "fr": "un centre pour les blessures légères"
+    },
+    {
+     "signe": "à voir dans la journée",
+     "en": "an urgent treatment centre",
+     "fr": "un centre de soins urgents"
+    },
+    {
+     "signe": "état sérieux",
+     "en": "A&E",
+     "fr": "les urgences de l’hôpital"
+    },
+    {
+     "signe": "danger de mort",
+     "en": "Call 999!",
+     "fr": "Appelez le 999 !"
+    },
+    {
+     "signe": "rage de dents",
+     "en": "an emergency dentist",
+     "fr": "un dentiste de garde"
+    },
+    {
+     "signe": "à l’hôpital",
+     "en": "a ward",
+     "fr": "un service, une salle d’hôpital"
+    },
+    {
+     "signe": "chez le spécialiste",
+     "en": "a consultant",
+     "fr": "un médecin spécialiste hospitalier"
+    }
+   ],
+   "note": "*NHS* : le service public de santé (*National Health Service*). L’organisation et les noms changent un peu en Écosse, au pays de Galles et en Irlande du Nord.",
+   "empile": true
+  },
+  {
+   "id": "decrire-douleur",
+   "titre": "Décrire une douleur",
+   "famille": "Vie pratique",
+   "intro": "Le mot juste aide le médecin. *It's* suffit pour commencer.",
+   "colonnes": [
+    "Sensation",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "sourde",
+     "en": "It's a dull ache.",
+     "fr": "C’est une douleur sourde."
+    },
+    {
+     "signe": "vive",
+     "en": "It's a sharp pain.",
+     "fr": "C’est une douleur vive."
+    },
+    {
+     "signe": "qui bat",
+     "en": "It's throbbing.",
+     "fr": "Ça me lance."
+    },
+    {
+     "signe": "brûlure",
+     "en": "It's a burning feeling.",
+     "fr": "C’est une sensation de brûlure."
+    },
+    {
+     "signe": "picotement",
+     "en": "I've got pins and needles.",
+     "fr": "J’ai des fourmis."
+    },
+    {
+     "signe": "démangeaison",
+     "en": "It's really itchy.",
+     "fr": "Ça me démange beaucoup."
+    },
+    {
+     "signe": "raideur",
+     "en": "My neck's stiff.",
+     "fr": "J’ai le cou raide."
+    },
+    {
+     "signe": "engourdi",
+     "en": "My fingers have gone numb.",
+     "fr": "Je ne sens plus mes doigts."
+    },
+    {
+     "signe": "au toucher",
+     "en": "It's tender when you press it.",
+     "fr": "C’est sensible quand on appuie."
+    },
+    {
+     "signe": "par moments",
+     "en": "It comes and goes.",
+     "fr": "Ça va et ça vient."
+    },
+    {
+     "signe": "sans arrêt",
+     "en": "It hurts all the time.",
+     "fr": "J’ai mal en permanence."
+    },
+    {
+     "signe": "depuis quand",
+     "en": "It started last night.",
+     "fr": "Ça a commencé hier soir."
+    },
+    {
+     "signe": "en mieux",
+     "en": "It's getting better.",
+     "fr": "Ça s’améliore."
+    },
+    {
+     "signe": "en pire",
+     "en": "It's getting worse.",
+     "fr": "Ça empire."
+    },
+    {
+     "signe": "combien",
+     "en": "About seven out of ten.",
+     "fr": "Environ sept sur dix."
+    }
+   ],
+   "note": "On te demandera souvent une note : *On a scale of one to ten, how bad is it?*",
+   "phrases": true
+  },
+  {
+   "id": "envoyer-courrier",
+   "titre": "Envoyer une lettre ou un colis",
+   "famille": "Vie pratique",
+   "intro": "Les services de la poste britannique (*Royal Mail*), du plus lent au plus sûr.",
+   "colonnes": [
+    "Délai annoncé",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "2 à 3 jours ouvrés",
+     "en": "second class",
+     "fr": "le tarif lent"
+    },
+    {
+     "signe": "le jour ouvré suivant, en principe",
+     "en": "first class",
+     "fr": "le tarif rapide"
+    },
+    {
+     "signe": "avec signature",
+     "en": "Signed For",
+     "fr": "remis contre signature"
+    },
+    {
+     "signe": "le lendemain, garanti",
+     "en": "Special Delivery",
+     "fr": "l’envoi garanti, pour ce qui est précieux ou pressé"
+    },
+    {
+     "signe": "pour la France",
+     "en": "international post",
+     "fr": "le courrier international"
+    },
+    {
+     "signe": "à remplir",
+     "en": "a customs form",
+     "fr": "une déclaration en douane"
+    },
+    {
+     "signe": "au guichet",
+     "en": "proof of postage",
+     "fr": "une preuve de dépôt"
+    },
+    {
+     "signe": "par internet",
+     "en": "a tracking number",
+     "fr": "un numéro de suivi"
+    },
+    {
+     "signe": "tu étais absent",
+     "en": "a missed delivery card",
+     "fr": "un avis de passage"
+    },
+    {
+     "signe": "à aller chercher",
+     "en": "a collection point",
+     "fr": "un point de retrait"
+    },
+    {
+     "signe": "fragile",
+     "en": "Handle with care.",
+     "fr": "Manipuler avec précaution."
+    }
+   ],
+   "note": "Le « lendemain » du tarif *first class* est un objectif, pas une promesse. Les timbres s’achètent aussi en supermarché.",
+   "empile": true
+  },
+  {
+   "id": "payer-banque",
+   "titre": "Payer et gérer son argent",
+   "famille": "Vie pratique",
+   "intro": "À la caisse, puis à la banque.",
+   "colonnes": [
+    "Ce que ça fait",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "on approche la carte",
+     "en": "contactless",
+     "fr": "le paiement sans contact"
+    },
+    {
+     "signe": "on tape son code",
+     "en": "chip and PIN",
+     "fr": "la carte à puce avec code"
+    },
+    {
+     "signe": "carte de débit",
+     "en": "a debit card",
+     "fr": "une carte à débit immédiat"
+    },
+    {
+     "signe": "argent rendu par la caisse",
+     "en": "cashback",
+     "fr": "un retrait d’espèces à la caisse du magasin"
+    },
+    {
+     "signe": "toujours le même montant",
+     "en": "a standing order",
+     "fr": "un virement permanent"
+    },
+    {
+     "signe": "le montant peut varier",
+     "en": "a direct debit",
+     "fr": "un prélèvement automatique"
+    },
+    {
+     "signe": "envoi ponctuel",
+     "en": "a bank transfer",
+     "fr": "un virement"
+    },
+    {
+     "signe": "pour recevoir un virement",
+     "en": "a sort code",
+     "fr": "le code à six chiffres de l’agence"
+    },
+    {
+     "signe": "compte de tous les jours",
+     "en": "a current account",
+     "fr": "un compte courant"
+    },
+    {
+     "signe": "compte d’épargne",
+     "en": "a savings account",
+     "fr": "un compte d’épargne"
+    },
+    {
+     "signe": "dans le rouge",
+     "en": "overdrawn",
+     "fr": "à découvert"
+    },
+    {
+     "signe": "frais",
+     "en": "a transaction fee",
+     "fr": "des frais par opération"
+    },
+    {
+     "signe": "le change",
+     "en": "the exchange rate",
+     "fr": "le taux de change"
+    }
+   ],
+   "note": "Si le terminal propose *Pay in euros?*, choisis plutôt les livres : le taux du commerçant est souvent moins bon. *Cashback* désigne aussi une remise versée après un achat.",
+   "empile": true
+  },
+  {
+   "id": "etiquettes-dates",
+   "titre": "Lire une étiquette au supermarché",
+   "famille": "Vie pratique",
+   "intro": "Deux dates à ne pas confondre : l’une protège ta santé, l’autre le goût.",
+   "colonnes": [
+    "Ce que ça veut dire",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "sécurité : ne pas dépasser",
+     "en": "use by",
+     "fr": "à consommer jusqu’au"
+    },
+    {
+     "signe": "qualité : encore bon après",
+     "en": "best before",
+     "fr": "à consommer de préférence avant le"
+    },
+    {
+     "signe": "qualité, fin de mois",
+     "en": "best before end",
+     "fr": "à consommer de préférence avant fin"
+    },
+    {
+     "signe": "pour le magasin",
+     "en": "display until",
+     "fr": "en rayon jusqu’au"
+    },
+    {
+     "signe": "après ouverture",
+     "en": "once opened, eat within three days",
+     "fr": "après ouverture, à consommer dans les trois jours"
+    },
+    {
+     "signe": "au frais",
+     "en": "keep refrigerated",
+     "fr": "à conserver au réfrigérateur"
+    },
+    {
+     "signe": "au sec",
+     "en": "store in a cool, dry place",
+     "fr": "à conserver dans un endroit frais et sec"
+    },
+    {
+     "signe": "à congeler",
+     "en": "suitable for home freezing",
+     "fr": "peut être congelé à la maison"
+    },
+    {
+     "signe": "prix cassé, date proche",
+     "en": "reduced to clear",
+     "fr": "prix réduit pour écouler le stock"
+    },
+    {
+     "signe": "deuxième à moitié prix",
+     "en": "buy one, get one half price",
+     "fr": "un acheté, le deuxième à moitié prix"
+    },
+    {
+     "signe": "avec la carte du magasin",
+     "en": "members' price",
+     "fr": "prix réservé aux porteurs de la carte"
+    },
+    {
+     "signe": "dans la limite du stock",
+     "en": "while stocks last",
+     "fr": "dans la limite des stocks disponibles"
+    }
+   ],
+   "note": "Après la date *use by*, on ne mange pas, on ne cuit pas et on ne congèle pas, même si l’aliment a l’air bon.",
+   "empile": true
+  },
+  {
+   "id": "types-logement",
+   "titre": "Maisons et appartements",
+   "famille": "Vie pratique",
+   "intro": "Le type de maison compte beaucoup au Royaume-Uni : il revient dans toutes les annonces.",
+   "colonnes": [
+    "À quoi ça ressemble",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "seule sur son terrain",
+     "en": "a detached house",
+     "fr": "une maison individuelle"
+    },
+    {
+     "signe": "collée d’un côté",
+     "en": "a semi-detached house",
+     "fr": "une maison jumelée"
+    },
+    {
+     "signe": "en rang, collée des deux côtés",
+     "en": "a terraced house",
+     "fr": "une maison mitoyenne"
+    },
+    {
+     "signe": "au bout du rang",
+     "en": "an end-of-terrace",
+     "fr": "la maison au bout de la rangée"
+    },
+    {
+     "signe": "sans étage",
+     "en": "a bungalow",
+     "fr": "une maison de plain-pied"
+    },
+    {
+     "signe": "petite et ancienne, à la campagne",
+     "en": "a cottage",
+     "fr": "une petite maison ancienne"
+    },
+    {
+     "signe": "une seule pièce",
+     "en": "a studio flat",
+     "fr": "un studio"
+    },
+    {
+     "signe": "une chambre chez quelqu’un",
+     "en": "a bedsit",
+     "fr": "une chambre meublée avec coin cuisine"
+    },
+    {
+     "signe": "au sous-sol",
+     "en": "a basement flat",
+     "fr": "un appartement en sous-sol"
+    },
+    {
+     "signe": "sur deux niveaux",
+     "en": "a maisonette",
+     "fr": "un duplex, souvent avec sa propre entrée"
+    },
+    {
+     "signe": "très haut",
+     "en": "a tower block",
+     "fr": "une tour d’habitation"
+    },
+    {
+     "signe": "logement social",
+     "en": "a council house",
+     "fr": "une maison louée par la commune"
+    },
+    {
+     "signe": "partagé",
+     "en": "a house share",
+     "fr": "une colocation"
+    }
+   ],
+   "note": "On dit *a semi* pour *a semi-detached house*. Les annonces comptent les chambres : *a three-bed semi*.",
+   "empile": true
+  },
+  {
+   "id": "taches-maison",
+   "titre": "Les tâches de la maison : do ou make ?",
+   "famille": "Vie pratique",
+   "intro": "Souvent *do* pour une corvée, *make* pour ce qu’on fabrique. Quelques verbes se passent des deux.",
+   "colonnes": [
+    "Verbe",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "do",
+     "en": "to do the washing-up",
+     "fr": "faire la vaisselle"
+    },
+    {
+     "signe": "do",
+     "en": "to do the laundry",
+     "fr": "faire la lessive"
+    },
+    {
+     "signe": "do",
+     "en": "to do the ironing",
+     "fr": "faire le repassage"
+    },
+    {
+     "signe": "do",
+     "en": "to do the hoovering",
+     "fr": "passer l’aspirateur"
+    },
+    {
+     "signe": "do",
+     "en": "to do the shopping",
+     "fr": "faire les courses"
+    },
+    {
+     "signe": "do",
+     "en": "to do some gardening",
+     "fr": "faire du jardinage"
+    },
+    {
+     "signe": "make",
+     "en": "to make the bed",
+     "fr": "faire le lit"
+    },
+    {
+     "signe": "make",
+     "en": "to make dinner",
+     "fr": "préparer le dîner"
+    },
+    {
+     "signe": "make",
+     "en": "to make a mess",
+     "fr": "mettre le bazar"
+    },
+    {
+     "signe": "autre",
+     "en": "to lay the table",
+     "fr": "mettre la table"
+    },
+    {
+     "signe": "autre",
+     "en": "to clear the table",
+     "fr": "débarrasser la table"
+    },
+    {
+     "signe": "autre",
+     "en": "to take the bins out",
+     "fr": "sortir les poubelles"
+    },
+    {
+     "signe": "autre",
+     "en": "to hang out the washing",
+     "fr": "étendre le linge"
+    },
+    {
+     "signe": "autre",
+     "en": "to mop the floor",
+     "fr": "passer la serpillière"
+    },
+    {
+     "signe": "autre",
+     "en": "to tidy up",
+     "fr": "ranger"
+    }
+   ],
+   "note": "*Washing-up* est la vaisselle, *washing* le linge. Un aspirateur se dit souvent *a hoover*, d’après la marque.",
+   "empile": true
+  },
+  {
+   "id": "ca-marche-plus",
+   "titre": "Ça ne marche plus",
+   "famille": "Vie pratique",
+   "intro": "À dire au propriétaire ou à la réception, avec le geste à tenter d’abord.",
+   "colonnes": [
+    "Ce qui cloche",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "courant",
+     "en": "There's a power cut.",
+     "fr": "Il y a une coupure de courant."
+    },
+    {
+     "signe": "disjoncteur",
+     "en": "The electricity has tripped.",
+     "fr": "Le disjoncteur a sauté."
+    },
+    {
+     "signe": "chaudière",
+     "en": "The boiler's packed up.",
+     "fr": "La chaudière a lâché."
+    },
+    {
+     "signe": "radiateur",
+     "en": "The radiator won't come on.",
+     "fr": "Le radiateur ne s’allume pas."
+    },
+    {
+     "signe": "robinet",
+     "en": "The tap's dripping.",
+     "fr": "Le robinet goutte."
+    },
+    {
+     "signe": "chasse d’eau",
+     "en": "The toilet won't flush.",
+     "fr": "La chasse d’eau ne marche pas."
+    },
+    {
+     "signe": "évier",
+     "en": "The sink's blocked.",
+     "fr": "L’évier est bouché."
+    },
+    {
+     "signe": "fuite",
+     "en": "There's water coming through the ceiling.",
+     "fr": "De l’eau coule du plafond."
+    },
+    {
+     "signe": "serrure",
+     "en": "The key's stuck in the lock.",
+     "fr": "La clé est coincée dans la serrure."
+    },
+    {
+     "signe": "machine",
+     "en": "The washing machine won't drain.",
+     "fr": "La machine à laver ne se vide pas."
+    },
+    {
+     "signe": "ordinateur",
+     "en": "My laptop has frozen.",
+     "fr": "Mon ordinateur est bloqué."
+    },
+    {
+     "signe": "à essayer",
+     "en": "Have you tried turning it off and on again?",
+     "fr": "Avez-vous essayé de l’éteindre et de le rallumer ?"
+    },
+    {
+     "signe": "à demander",
+     "en": "Could someone come and have a look?",
+     "fr": "Quelqu’un pourrait-il venir voir ?"
+    }
+   ],
+   "note": "*To pack up* : tomber en panne, familièrement. Plus neutre : *The boiler's not working.*",
+   "phrases": true
+  },
+  {
+   "id": "serveur-vocal",
+   "titre": "Le serveur vocal",
+   "famille": "Vie pratique",
+   "intro": "Ce que dit la machine avant que quelqu’un réponde.",
+   "colonnes": [
+    "Ce qu’il faut faire",
+    "On entend",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "choisir",
+     "en": "For opening times, press one.",
+     "fr": "Pour les horaires, tapez un."
+    },
+    {
+     "signe": "choisir",
+     "en": "For all other enquiries, please hold.",
+     "fr": "Pour toute autre demande, veuillez patienter."
+    },
+    {
+     "signe": "dièse",
+     "en": "Enter your number, followed by the hash key.",
+     "fr": "Composez votre numéro, puis la touche dièse."
+    },
+    {
+     "signe": "étoile",
+     "en": "To hear these options again, press star.",
+     "fr": "Pour réécouter ces choix, tapez étoile."
+    },
+    {
+     "signe": "attendre",
+     "en": "You are number three in the queue.",
+     "fr": "Vous êtes en troisième position dans la file."
+    },
+    {
+     "signe": "attendre",
+     "en": "All our lines are busy.",
+     "fr": "Toutes nos lignes sont occupées."
+    },
+    {
+     "signe": "attendre",
+     "en": "Your call is important to us.",
+     "fr": "Votre appel est important pour nous."
+    },
+    {
+     "signe": "savoir",
+     "en": "Calls may be recorded for training purposes.",
+     "fr": "Les appels peuvent être enregistrés à des fins de formation."
+    },
+    {
+     "signe": "parler",
+     "en": "Leave your name and number after the beep.",
+     "fr": "Laissez votre nom et votre numéro après le bip."
+    },
+    {
+     "signe": "rappeler",
+     "en": "Our offices are now closed.",
+     "fr": "Nos bureaux sont actuellement fermés."
+    },
+    {
+     "signe": "une personne",
+     "en": "I'm just putting you through.",
+     "fr": "Je vous mets en relation."
+    },
+    {
+     "signe": "une personne",
+     "en": "Can I put you on hold?",
+     "fr": "Puis-je vous mettre en attente ?"
+    }
+   ],
+   "note": "*Hash* est le dièse. *To hold* ou *to hold the line* : rester en ligne.",
+   "phrases": true
+  },
+  {
+   "id": "formulaires",
+   "titre": "Remplir un formulaire",
+   "famille": "Vie pratique",
+   "intro": "Les cases, dans l’ordre où elles viennent souvent.",
+   "colonnes": [
+    "Ce qu’on écrit",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "M., Mme…",
+     "en": "title",
+     "fr": "la civilité"
+    },
+    {
+     "signe": "Alex",
+     "en": "first name",
+     "fr": "le prénom"
+    },
+    {
+     "signe": "Martin",
+     "en": "surname",
+     "fr": "le nom de famille"
+    },
+    {
+     "signe": "autre prénom",
+     "en": "middle name",
+     "fr": "le deuxième prénom"
+    },
+    {
+     "signe": "jour/mois/année",
+     "en": "date of birth",
+     "fr": "la date de naissance"
+    },
+    {
+     "signe": "ville, pays",
+     "en": "place of birth",
+     "fr": "le lieu de naissance"
+    },
+    {
+     "signe": "French",
+     "en": "nationality",
+     "fr": "la nationalité"
+    },
+    {
+     "signe": "numéro et rue",
+     "en": "address line one",
+     "fr": "la première ligne d’adresse"
+    },
+    {
+     "signe": "où l’on habite",
+     "en": "country of residence",
+     "fr": "le pays de résidence"
+    },
+    {
+     "signe": "à prévenir",
+     "en": "next of kin",
+     "fr": "le plus proche parent"
+    },
+    {
+     "signe": "ton métier",
+     "en": "occupation",
+     "fr": "la profession"
+    },
+    {
+     "signe": "à cocher",
+     "en": "tick the box",
+     "fr": "cochez la case"
+    },
+    {
+     "signe": "en majuscules",
+     "en": "block capitals",
+     "fr": "en lettres capitales"
+    },
+    {
+     "signe": "sans objet",
+     "en": "N/A, not applicable",
+     "fr": "sans objet"
+    },
+    {
+     "signe": "obligatoire",
+     "en": "a required field",
+     "fr": "un champ obligatoire"
+    },
+    {
+     "signe": "en bas",
+     "en": "signature",
+     "fr": "la signature"
+    }
+   ],
+   "note": "La date s’écrit dans le même ordre qu’en France : 03/06 est le 3 juin. Aux États-Unis, ce serait le 6 mars.",
+   "empile": true
+  },
+  {
+   "id": "lavage-etiquettes",
+   "titre": "Laver sans rétrécir",
+   "famille": "Vie pratique",
+   "intro": "Ce qui est écrit sur les étiquettes des vêtements et les boutons de la machine.",
+   "colonnes": [
+    "Sujet",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "lavage",
+     "en": "machine washable",
+     "fr": "lavable en machine"
+    },
+    {
+     "signe": "lavage",
+     "en": "hand wash only",
+     "fr": "lavage à la main uniquement"
+    },
+    {
+     "signe": "lavage",
+     "en": "wash at thirty degrees",
+     "fr": "laver à 30 °C"
+    },
+    {
+     "signe": "lavage",
+     "en": "wash with similar colours",
+     "fr": "laver avec des couleurs semblables"
+    },
+    {
+     "signe": "séchage",
+     "en": "do not tumble dry",
+     "fr": "ne pas mettre au sèche-linge"
+    },
+    {
+     "signe": "séchage",
+     "en": "dry flat",
+     "fr": "sécher à plat"
+    },
+    {
+     "signe": "repassage",
+     "en": "cool iron",
+     "fr": "fer doux"
+    },
+    {
+     "signe": "produit",
+     "en": "do not bleach",
+     "fr": "ne pas utiliser d’eau de Javel"
+    },
+    {
+     "signe": "au pressing",
+     "en": "dry clean only",
+     "fr": "nettoyage à sec uniquement"
+    },
+    {
+     "signe": "machine",
+     "en": "a spin cycle",
+     "fr": "un essorage"
+    },
+    {
+     "signe": "machine",
+     "en": "fabric softener",
+     "fr": "de l’adoucissant"
+    },
+    {
+     "signe": "catastrophe",
+     "en": "My jumper's shrunk.",
+     "fr": "Mon pull a rétréci."
+    },
+    {
+     "signe": "catastrophe",
+     "en": "The colours have run.",
+     "fr": "Les couleurs ont déteint."
+    }
+   ],
+   "empile": true
+  },
+  {
+   "id": "pluie",
+   "titre": "Toutes les pluies",
+   "famille": "Nature",
+   "intro": "De trois gouttes au déluge.",
+   "colonnes": [
+    "Force",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "presque rien",
+     "en": "It's spitting.",
+     "fr": "Il tombe trois gouttes."
+    },
+    {
+     "signe": "très fine",
+     "en": "It's drizzling.",
+     "fr": "Il bruine."
+    },
+    {
+     "signe": "fine et trempante",
+     "en": "It's mizzling.",
+     "fr": "Il tombe un crachin. (surtout dans le Sud-Ouest)"
+    },
+    {
+     "signe": "passagère",
+     "en": "It's only a shower.",
+     "fr": "Ce n’est qu’une averse."
+    },
+    {
+     "signe": "par moments",
+     "en": "It's raining on and off.",
+     "fr": "Il pleut par intermittence."
+    },
+    {
+     "signe": "régulière",
+     "en": "It's raining steadily.",
+     "fr": "Il pleut sans discontinuer."
+    },
+    {
+     "signe": "forte",
+     "en": "It's pouring.",
+     "fr": "Il pleut à verse."
+    },
+    {
+     "signe": "très forte",
+     "en": "It's bucketing down.",
+     "fr": "Il pleut à seaux."
+    },
+    {
+     "signe": "très forte, familier",
+     "en": "It's chucking it down.",
+     "fr": "Il tombe des cordes."
+    },
+    {
+     "signe": "soudaine",
+     "en": "We got caught in a downpour.",
+     "fr": "Une pluie torrentielle nous a surpris."
+    },
+    {
+     "signe": "mêlée de neige",
+     "en": "It's sleeting.",
+     "fr": "Il tombe de la neige fondue."
+    },
+    {
+     "signe": "glace",
+     "en": "It's hailing.",
+     "fr": "Il grêle."
+    },
+    {
+     "signe": "après coup",
+     "en": "I'm soaked to the skin.",
+     "fr": "Je suis trempé jusqu’aux os."
+    }
+   ],
+   "note": "*It's raining cats and dogs* est dans tous les manuels, mais s’entend peu : *It's pouring* est bien plus courant.",
+   "phrases": true
+  },
+  {
+   "id": "parler-du-temps",
+   "titre": "Parler du temps avec un inconnu",
+   "famille": "Nature",
+   "intro": "La météo sert à engager la conversation. On répond en approuvant.",
+   "colonnes": [
+    "Le temps",
+    "On dit",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "beau",
+     "en": "Lovely day, isn't it?",
+     "fr": "Belle journée, n’est-ce pas ?"
+    },
+    {
+     "signe": "beau",
+     "en": "What a glorious morning!",
+     "fr": "Quelle matinée splendide !"
+    },
+    {
+     "signe": "correct",
+     "en": "Not bad for January.",
+     "fr": "Pas mal pour un mois de janvier."
+    },
+    {
+     "signe": "indécis",
+     "en": "It can't make up its mind.",
+     "fr": "Le temps n’arrive pas à se décider."
+    },
+    {
+     "signe": "ça se lève",
+     "en": "It's brightening up.",
+     "fr": "Ça s’éclaircit."
+    },
+    {
+     "signe": "ça se gâte",
+     "en": "It looks like rain.",
+     "fr": "On dirait qu’il va pleuvoir."
+    },
+    {
+     "signe": "gris",
+     "en": "It's a bit grey out there.",
+     "fr": "Il fait un peu gris dehors."
+    },
+    {
+     "signe": "frais",
+     "en": "It's a bit nippy.",
+     "fr": "Il fait frisquet."
+    },
+    {
+     "signe": "très froid",
+     "en": "It's absolutely freezing.",
+     "fr": "Il gèle."
+    },
+    {
+     "signe": "lourd",
+     "en": "It's very close today.",
+     "fr": "Il fait très lourd aujourd’hui."
+    },
+    {
+     "signe": "chaud",
+     "en": "It's boiling in here!",
+     "fr": "On étouffe, ici !"
+    },
+    {
+     "signe": "affreux",
+     "en": "Miserable weather, isn't it?",
+     "fr": "Quel temps affreux, n’est-ce pas ?"
+    },
+    {
+     "signe": "la réponse",
+     "en": "Yes, isn't it just!",
+     "fr": "Oh que oui !"
+    },
+    {
+     "signe": "la consolation",
+     "en": "At least it's not raining.",
+     "fr": "Au moins, il ne pleut pas."
+    }
+   ],
+   "note": "*Close*, pour le temps, veut dire « lourd, étouffant » et se prononce comme l’adjectif « proche ».",
+   "phrases": true
+  },
+  {
+   "id": "vent",
+   "titre": "Le vent, de la brise à l’ouragan",
+   "famille": "Nature",
+   "intro": "L’échelle de Beaufort, celle des bulletins pour la mer.",
+   "colonnes": [
+    "Force",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "0",
+     "en": "calm",
+     "fr": "calme"
+    },
+    {
+     "signe": "2",
+     "en": "a light breeze",
+     "fr": "une légère brise"
+    },
+    {
+     "signe": "3",
+     "en": "a gentle breeze",
+     "fr": "une petite brise"
+    },
+    {
+     "signe": "4",
+     "en": "a moderate breeze",
+     "fr": "une jolie brise"
+    },
+    {
+     "signe": "5",
+     "en": "a fresh breeze",
+     "fr": "une bonne brise"
+    },
+    {
+     "signe": "6",
+     "en": "a strong breeze",
+     "fr": "un vent frais"
+    },
+    {
+     "signe": "7",
+     "en": "a near gale",
+     "fr": "un grand frais"
+    },
+    {
+     "signe": "8",
+     "en": "a gale",
+     "fr": "un coup de vent"
+    },
+    {
+     "signe": "9",
+     "en": "a severe gale",
+     "fr": "un fort coup de vent"
+    },
+    {
+     "signe": "10",
+     "en": "a storm",
+     "fr": "une tempête"
+    },
+    {
+     "signe": "11",
+     "en": "a violent storm",
+     "fr": "une violente tempête"
+    },
+    {
+     "signe": "12",
+     "en": "hurricane force",
+     "fr": "un ouragan"
+    },
+    {
+     "signe": "en rafale",
+     "en": "a gust of wind",
+     "fr": "une rafale"
+    },
+    {
+     "signe": "dans la conversation",
+     "en": "It's blowing a gale.",
+     "fr": "Il souffle très fort."
+    }
+   ],
+   "note": "Attention à l’ordre : en anglais, *a fresh breeze* est une bonne brise, pas un petit air frais.",
+   "empile": true
+  },
+  {
+   "id": "alertes-meteo",
+   "titre": "Les alertes et les dangers",
+   "famille": "Nature",
+   "intro": "Les alertes météo britanniques ont trois couleurs, sans orange ni vert.",
+   "colonnes": [
+    "Niveau ou danger",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "jaune",
+     "en": "a yellow warning",
+     "fr": "une alerte jaune : se tenir au courant"
+    },
+    {
+     "signe": "ambre",
+     "en": "an amber warning",
+     "fr": "une alerte ambre : prévoir de changer ses plans"
+    },
+    {
+     "signe": "rouge",
+     "en": "a red warning",
+     "fr": "une alerte rouge : danger de mort possible"
+    },
+    {
+     "signe": "inondation possible",
+     "en": "a flood alert",
+     "fr": "une vigilance aux inondations"
+    },
+    {
+     "signe": "inondation attendue",
+     "en": "a flood warning",
+     "fr": "une alerte aux inondations"
+    },
+    {
+     "signe": "route",
+     "en": "black ice",
+     "fr": "le verglas"
+    },
+    {
+     "signe": "route",
+     "en": "surface water",
+     "fr": "de l’eau sur la chaussée"
+    },
+    {
+     "signe": "visibilité",
+     "en": "dense fog",
+     "fr": "un brouillard épais"
+    },
+    {
+     "signe": "ciel",
+     "en": "thunder and lightning",
+     "fr": "le tonnerre et les éclairs"
+    },
+    {
+     "signe": "neige",
+     "en": "a blizzard",
+     "fr": "un blizzard"
+    },
+    {
+     "signe": "neige",
+     "en": "a snowdrift",
+     "fr": "une congère"
+    },
+    {
+     "signe": "chaleur",
+     "en": "a heatwave",
+     "fr": "une vague de chaleur"
+    },
+    {
+     "signe": "été sec",
+     "en": "a hosepipe ban",
+     "fr": "une interdiction d’arroser au tuyau"
+    }
+   ],
+   "note": "*Thunder* est le bruit, *lightning* l’éclair. Les deux s’emploient sans *a*.",
+   "empile": true
+  },
+  {
+   "id": "relief",
+   "titre": "Le relief a ses mots locaux",
+   "famille": "Nature",
+   "intro": "La même chose change de nom selon la région.",
+   "colonnes": [
+    "Où on le dit",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "partout",
+     "en": "a hill",
+     "fr": "une colline"
+    },
+    {
+     "signe": "partout",
+     "en": "a mountain",
+     "fr": "une montagne"
+    },
+    {
+     "signe": "partout",
+     "en": "a valley",
+     "fr": "une vallée"
+    },
+    {
+     "signe": "nord de l’Angleterre",
+     "en": "a fell",
+     "fr": "une montagne ou une lande d’altitude"
+    },
+    {
+     "signe": "Yorkshire",
+     "en": "a dale",
+     "fr": "une vallée"
+    },
+    {
+     "signe": "pays de Galles",
+     "en": "a cwm",
+     "fr": "un cirque, une vallée encaissée"
+    },
+    {
+     "signe": "sud de l’Angleterre",
+     "en": "the downs",
+     "fr": "des collines de craie"
+    },
+    {
+     "signe": "Devon, Yorkshire",
+     "en": "a moor",
+     "fr": "une lande"
+    },
+    {
+     "signe": "Devon",
+     "en": "a tor",
+     "fr": "un amas rocheux au sommet"
+    },
+    {
+     "signe": "Norfolk",
+     "en": "the Broads",
+     "fr": "un réseau de rivières et de lacs peu profonds"
+    },
+    {
+     "signe": "est de l’Angleterre",
+     "en": "the fens",
+     "fr": "des plaines humides asséchées"
+    },
+    {
+     "signe": "partout",
+     "en": "a cliff",
+     "fr": "une falaise"
+    },
+    {
+     "signe": "partout",
+     "en": "a cave",
+     "fr": "une grotte"
+    }
+   ],
+   "note": "*A cave* est une grotte ; une cave se dit *a cellar*. Les mots écossais sont dans l’onglet Écosse.",
+   "empile": true
+  },
+  {
+   "id": "eaux",
+   "titre": "L’eau, du filet à la mer",
+   "famille": "Nature",
+   "intro": "Du plus petit au plus grand.",
+   "colonnes": [
+    "Taille ou lieu",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "elle sort de terre",
+     "en": "a spring",
+     "fr": "une source"
+    },
+    {
+     "signe": "petit cours d’eau",
+     "en": "a stream",
+     "fr": "un ruisseau"
+    },
+    {
+     "signe": "petit, surtout dans le nord",
+     "en": "a beck",
+     "fr": "un ruisseau"
+    },
+    {
+     "signe": "cours d’eau",
+     "en": "a river",
+     "fr": "une rivière ou un fleuve"
+    },
+    {
+     "signe": "construit",
+     "en": "a canal",
+     "fr": "un canal"
+    },
+    {
+     "signe": "elle tombe",
+     "en": "a waterfall",
+     "fr": "une cascade"
+    },
+    {
+     "signe": "petite étendue",
+     "en": "a puddle",
+     "fr": "une flaque"
+    },
+    {
+     "signe": "dans un jardin",
+     "en": "a pond",
+     "fr": "une mare, un étang"
+    },
+    {
+     "signe": "grande étendue",
+     "en": "a lake",
+     "fr": "un lac"
+    },
+    {
+     "signe": "retenue",
+     "en": "a reservoir",
+     "fr": "un lac de barrage"
+    },
+    {
+     "signe": "terrain gorgé d’eau",
+     "en": "a bog",
+     "fr": "une tourbière"
+    },
+    {
+     "signe": "rivière et mer",
+     "en": "an estuary",
+     "fr": "un estuaire"
+    },
+    {
+     "signe": "côte",
+     "en": "a cove",
+     "fr": "une crique"
+    },
+    {
+     "signe": "côte",
+     "en": "a bay",
+     "fr": "une baie"
+    },
+    {
+     "signe": "au bord de l’eau",
+     "en": "the shore",
+     "fr": "le rivage"
+    }
+   ],
+   "note": "Dans la région des lacs, beaucoup de lacs s’appellent *water* ou *mere* : *Ullswater*, *Windermere*.",
+   "empile": true
+  },
+  {
+   "id": "chemins",
+   "titre": "Qui peut passer sur ce chemin ?",
+   "famille": "Nature",
+   "intro": "En Angleterre et au pays de Galles, la couleur de la flèche le dit.",
+   "colonnes": [
+    "Repère",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "flèche jaune",
+     "en": "a public footpath",
+     "fr": "un sentier pour les piétons seulement"
+    },
+    {
+     "signe": "flèche bleue",
+     "en": "a bridleway",
+     "fr": "un chemin pour piétons, cavaliers et cyclistes"
+    },
+    {
+     "signe": "flèche violette",
+     "en": "a restricted byway",
+     "fr": "un chemin sans véhicule à moteur"
+    },
+    {
+     "signe": "flèche rouge",
+     "en": "a byway open to all traffic",
+     "fr": "un chemin ouvert à tous, moteurs compris"
+    },
+    {
+     "signe": "longue distance",
+     "en": "a National Trail",
+     "fr": "un grand sentier balisé"
+    },
+    {
+     "signe": "propriété privée",
+     "en": "a permissive path",
+     "fr": "un passage toléré par le propriétaire"
+    },
+    {
+     "signe": "pour franchir une clôture",
+     "en": "a stile",
+     "fr": "un échalier"
+    },
+    {
+     "signe": "une personne à la fois",
+     "en": "a kissing gate",
+     "fr": "un portillon que le bétail ne passe pas"
+    },
+    {
+     "signe": "pour les voitures, pas les vaches",
+     "en": "a cattle grid",
+     "fr": "une grille au sol contre le bétail"
+    },
+    {
+     "signe": "ce qu’on suit",
+     "en": "a waymark",
+     "fr": "une balise"
+    },
+    {
+     "signe": "à respecter",
+     "en": "Please close the gate.",
+     "fr": "Refermez la barrière, s’il vous plaît."
+    },
+    {
+     "signe": "à respecter",
+     "en": "Keep your dog on a lead.",
+     "fr": "Tenez votre chien en laisse."
+    }
+   ],
+   "note": "En Écosse, la règle est différente : le droit d’accès vaut sur la plupart des terres et des eaux, à pied ou à vélo, si l’on se conduit de façon responsable. Les véhicules à moteur n’y ont pas droit.",
+   "empile": true
+  },
+  {
+   "id": "randonnee",
+   "titre": "En randonnée",
+   "famille": "Nature",
+   "intro": "Avant de partir, en chemin et en croisant les autres.",
+   "colonnes": [
+    "Moment",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "préparer",
+     "en": "How long is the walk?",
+     "fr": "Combien de temps dure la balade ?"
+    },
+    {
+     "signe": "préparer",
+     "en": "Is it very steep?",
+     "fr": "Est-ce très raide ?"
+    },
+    {
+     "signe": "préparer",
+     "en": "Is the path well marked?",
+     "fr": "Le sentier est-il bien balisé ?"
+    },
+    {
+     "signe": "préparer",
+     "en": "Do we need walking boots?",
+     "fr": "Faut-il des chaussures de marche ?"
+    },
+    {
+     "signe": "en chemin",
+     "en": "Is this the right path to the lake?",
+     "fr": "Est-ce le bon sentier pour le lac ?"
+    },
+    {
+     "signe": "en chemin",
+     "en": "How far is it to the top?",
+     "fr": "Le sommet est-il encore loin ?"
+    },
+    {
+     "signe": "en chemin",
+     "en": "It's muddy after the gate.",
+     "fr": "C’est boueux après la barrière."
+    },
+    {
+     "signe": "en chemin",
+     "en": "Shall we stop for a breather?",
+     "fr": "On s’arrête pour souffler ?"
+    },
+    {
+     "signe": "en croisant",
+     "en": "Morning! Lovely spot, isn't it?",
+     "fr": "Bonjour ! Bel endroit, n’est-ce pas ?"
+    },
+    {
+     "signe": "ennui",
+     "en": "I've twisted my ankle.",
+     "fr": "Je me suis tordu la cheville."
+    },
+    {
+     "signe": "ennui",
+     "en": "We've lost the path.",
+     "fr": "Nous avons perdu le sentier."
+    },
+    {
+     "signe": "retour",
+     "en": "I've got blisters.",
+     "fr": "J’ai des ampoules."
+    },
+    {
+     "signe": "retour",
+     "en": "The view was worth it.",
+     "fr": "La vue en valait la peine."
+    }
+   ],
+   "note": "En danger en montagne : 999 ou 112, demande *police*, puis *mountain rescue*.",
+   "phrases": true
+  },
+  {
+   "id": "ferme",
+   "titre": "Les animaux de la ferme",
+   "famille": "Nature",
+   "intro": "Mâle, femelle et petit ont souvent trois mots sans rapport.",
+   "colonnes": [
+    "Mâle, femelle",
+    "Le petit",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "bull, cow",
+     "en": "a calf",
+     "fr": "un veau"
+    },
+    {
+     "signe": "ram, ewe",
+     "en": "a lamb",
+     "fr": "un agneau"
+    },
+    {
+     "signe": "boar, sow",
+     "en": "a piglet",
+     "fr": "un porcelet"
+    },
+    {
+     "signe": "stallion, mare",
+     "en": "a foal",
+     "fr": "un poulain"
+    },
+    {
+     "signe": "billy goat, nanny goat",
+     "en": "a kid",
+     "fr": "un chevreau"
+    },
+    {
+     "signe": "cockerel, hen",
+     "en": "a chick",
+     "fr": "un poussin"
+    },
+    {
+     "signe": "drake, duck",
+     "en": "a duckling",
+     "fr": "un caneton"
+    },
+    {
+     "signe": "gander, goose",
+     "en": "a gosling",
+     "fr": "un oison"
+    },
+    {
+     "signe": "dog, bitch",
+     "en": "a puppy",
+     "fr": "un chiot"
+    },
+    {
+     "signe": "tom, queen",
+     "en": "a kitten",
+     "fr": "un chaton"
+    },
+    {
+     "signe": "buck, doe",
+     "en": "a baby rabbit",
+     "fr": "un lapereau"
+    }
+   ],
+   "note": "Les parents, à écouter : *bull*, *cow*, *ram*, *ewe*, *boar*, *sow*, *stallion*, *mare*, *billy goat*, *nanny goat*, *cockerel*, *hen*, *drake*, *duck*, *gander*, *goose*, *dog*, *bitch*, *tom*, *queen*, *buck*, *doe*. Un mouton se dit *sheep*, invariable : *one sheep, two sheep*. À table, le nom change : *beef*, *pork*, *lamb*, *mutton*.",
+   "empile": true
+  },
+  {
+   "id": "cris",
+   "titre": "Les animaux parlent anglais",
+   "famille": "Nature",
+   "intro": "Le verbe, et ce qu’un enfant britannique imite.",
+   "colonnes": [
+    "Il fait",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "woof",
+     "en": "Dogs bark.",
+     "fr": "Les chiens aboient."
+    },
+    {
+     "signe": "miaow",
+     "en": "Cats miaow.",
+     "fr": "Les chats miaulent."
+    },
+    {
+     "signe": "purr",
+     "en": "Cats purr.",
+     "fr": "Les chats ronronnent."
+    },
+    {
+     "signe": "moo",
+     "en": "Cows moo.",
+     "fr": "Les vaches meuglent."
+    },
+    {
+     "signe": "baa",
+     "en": "Sheep bleat.",
+     "fr": "Les moutons bêlent."
+    },
+    {
+     "signe": "neigh",
+     "en": "Horses neigh.",
+     "fr": "Les chevaux hennissent."
+    },
+    {
+     "signe": "oink",
+     "en": "Pigs grunt.",
+     "fr": "Les cochons grognent."
+    },
+    {
+     "signe": "quack",
+     "en": "Ducks quack.",
+     "fr": "Les canards cancanent."
+    },
+    {
+     "signe": "cluck",
+     "en": "Hens cluck.",
+     "fr": "Les poules gloussent."
+    },
+    {
+     "signe": "cock-a-doodle-doo",
+     "en": "Cockerels crow.",
+     "fr": "Les coqs chantent."
+    },
+    {
+     "signe": "tweet",
+     "en": "Birds chirp.",
+     "fr": "Les oiseaux gazouillent."
+    },
+    {
+     "signe": "twit-twoo",
+     "en": "Owls hoot.",
+     "fr": "Les chouettes hululent."
+    },
+    {
+     "signe": "ribbit",
+     "en": "Frogs croak.",
+     "fr": "Les grenouilles coassent."
+    },
+    {
+     "signe": "buzz",
+     "en": "Bees buzz.",
+     "fr": "Les abeilles bourdonnent."
+    },
+    {
+     "signe": "hiss",
+     "en": "Snakes hiss.",
+     "fr": "Les serpents sifflent."
+    }
+   ],
+   "phrases": true
+  },
+  {
+   "id": "animaux-sauvages",
+   "titre": "Les animaux sauvages",
+   "famille": "Nature",
+   "intro": "Ceux qu’on peut croiser en Grande-Bretagne, et où.",
+   "colonnes": [
+    "Où le voir",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "jardins, au crépuscule",
+     "en": "a hedgehog",
+     "fr": "un hérisson"
+    },
+    {
+     "signe": "partout, même à Londres",
+     "en": "a fox",
+     "fr": "un renard"
+    },
+    {
+     "signe": "bois, la nuit",
+     "en": "a badger",
+     "fr": "un blaireau"
+    },
+    {
+     "signe": "parcs et jardins",
+     "en": "a grey squirrel",
+     "fr": "un écureuil gris"
+    },
+    {
+     "signe": "Écosse et quelques îles",
+     "en": "a red squirrel",
+     "fr": "un écureuil roux"
+    },
+    {
+     "signe": "champs",
+     "en": "a hare",
+     "fr": "un lièvre"
+    },
+    {
+     "signe": "terriers",
+     "en": "a rabbit",
+     "fr": "un lapin"
+    },
+    {
+     "signe": "bois et landes",
+     "en": "a deer",
+     "fr": "un cerf, un chevreuil ou un daim"
+    },
+    {
+     "signe": "rivières et côtes",
+     "en": "an otter",
+     "fr": "une loutre"
+    },
+    {
+     "signe": "rivières",
+     "en": "a beaver",
+     "fr": "un castor, réintroduit"
+    },
+    {
+     "signe": "murs et jardins",
+     "en": "a mole",
+     "fr": "une taupe"
+    },
+    {
+     "signe": "au crépuscule",
+     "en": "a bat",
+     "fr": "une chauve-souris"
+    },
+    {
+     "signe": "côtes",
+     "en": "a seal",
+     "fr": "un phoque"
+    },
+    {
+     "signe": "au large",
+     "en": "a dolphin",
+     "fr": "un dauphin"
+    },
+    {
+     "signe": "landes, au soleil",
+     "en": "an adder",
+     "fr": "une vipère, seul serpent venimeux du pays"
+    }
+   ],
+   "note": "*Deer* est invariable : *two deer*. *A bat* est aussi une batte de cricket.",
+   "empile": true
+  },
+  {
+   "id": "oiseaux",
+   "titre": "Les oiseaux",
+   "famille": "Nature",
+   "intro": "Le rouge-gorge est l’oiseau de Noël, sur toutes les cartes.",
+   "colonnes": [
+    "Où le voir",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "jardins",
+     "en": "a robin",
+     "fr": "un rouge-gorge"
+    },
+    {
+     "signe": "jardins",
+     "en": "a blackbird",
+     "fr": "un merle"
+    },
+    {
+     "signe": "jardins",
+     "en": "a blue tit",
+     "fr": "une mésange bleue"
+    },
+    {
+     "signe": "haies",
+     "en": "a wren",
+     "fr": "un troglodyte mignon"
+    },
+    {
+     "signe": "villes",
+     "en": "a pigeon",
+     "fr": "un pigeon"
+    },
+    {
+     "signe": "toits et fils",
+     "en": "a swallow",
+     "fr": "une hirondelle"
+    },
+    {
+     "signe": "partout",
+     "en": "a magpie",
+     "fr": "une pie"
+    },
+    {
+     "signe": "champs",
+     "en": "a crow",
+     "fr": "une corneille"
+    },
+    {
+     "signe": "campagne, la nuit",
+     "en": "a barn owl",
+     "fr": "une chouette effraie"
+    },
+    {
+     "signe": "ciel",
+     "en": "a kestrel",
+     "fr": "un faucon crécerelle"
+    },
+    {
+     "signe": "ciel",
+     "en": "a red kite",
+     "fr": "un milan royal"
+    },
+    {
+     "signe": "étangs",
+     "en": "a swan",
+     "fr": "un cygne"
+    },
+    {
+     "signe": "rivières",
+     "en": "a kingfisher",
+     "fr": "un martin-pêcheur"
+    },
+    {
+     "signe": "bords de l’eau",
+     "en": "a heron",
+     "fr": "un héron"
+    },
+    {
+     "signe": "ports",
+     "en": "a seagull",
+     "fr": "une mouette ou un goéland"
+    },
+    {
+     "signe": "falaises, en été",
+     "en": "a puffin",
+     "fr": "un macareux"
+    },
+    {
+     "signe": "Tour de Londres",
+     "en": "a raven",
+     "fr": "un grand corbeau"
+    }
+   ],
+   "note": "Selon la légende, le royaume tomberait si les corbeaux quittaient la Tour de Londres. En ville côtière, surveille tes frites : les goélands les volent.",
+   "empile": true
+  },
+  {
+   "id": "petites-betes",
+   "titre": "Les petites bêtes",
+   "famille": "Nature",
+   "intro": "Inoffensives, utiles ou pénibles.",
+   "colonnes": [
+    "Ce qu’elle fait",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "utile",
+     "en": "a bee",
+     "fr": "une abeille"
+    },
+    {
+     "signe": "utile",
+     "en": "a bumblebee",
+     "fr": "un bourdon"
+    },
+    {
+     "signe": "utile",
+     "en": "a ladybird",
+     "fr": "une coccinelle"
+    },
+    {
+     "signe": "utile",
+     "en": "an earthworm",
+     "fr": "un ver de terre"
+    },
+    {
+     "signe": "jolie",
+     "en": "a butterfly",
+     "fr": "un papillon"
+    },
+    {
+     "signe": "la nuit",
+     "en": "a moth",
+     "fr": "un papillon de nuit, une mite"
+    },
+    {
+     "signe": "inoffensive",
+     "en": "a spider",
+     "fr": "une araignée"
+    },
+    {
+     "signe": "inoffensive",
+     "en": "a daddy longlegs",
+     "fr": "une tipule, ou « cousin »"
+    },
+    {
+     "signe": "au jardin",
+     "en": "a snail",
+     "fr": "un escargot"
+    },
+    {
+     "signe": "au jardin",
+     "en": "a slug",
+     "fr": "une limace"
+    },
+    {
+     "signe": "en file",
+     "en": "an ant",
+     "fr": "une fourmi"
+    },
+    {
+     "signe": "elle pique",
+     "en": "a wasp",
+     "fr": "une guêpe"
+    },
+    {
+     "signe": "il pique",
+     "en": "a mosquito",
+     "fr": "un moustique"
+    },
+    {
+     "signe": "elle mord et s’accroche",
+     "en": "a tick",
+     "fr": "une tique"
+    },
+    {
+     "signe": "à dire",
+     "en": "I've been stung by a wasp.",
+     "fr": "Une guêpe m’a piqué."
+    },
+    {
+     "signe": "à dire",
+     "en": "I've been bitten all over.",
+     "fr": "Je me suis fait piquer de partout."
+    }
+   ],
+   "note": "*To sting* (*stung*) : avec un dard, pour la guêpe ou l’ortie. *To bite* (*bitten*) : avec la bouche, pour le moustique ou la tique. *Ladybird* se dit *ladybug* aux États-Unis.",
+   "empile": true
+  },
+  {
+   "id": "arbres-fleurs",
+   "titre": "Les arbres et les fleurs",
+   "famille": "Nature",
+   "intro": "Ceux qui reviennent dans les noms de pubs, de rues et sur les cartes.",
+   "colonnes": [
+    "Repère",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "arbre",
+     "en": "an oak",
+     "fr": "un chêne"
+    },
+    {
+     "signe": "arbre",
+     "en": "a beech",
+     "fr": "un hêtre"
+    },
+    {
+     "signe": "arbre",
+     "en": "a birch",
+     "fr": "un bouleau"
+    },
+    {
+     "signe": "arbre",
+     "en": "an ash",
+     "fr": "un frêne"
+    },
+    {
+     "signe": "cimetières",
+     "en": "a yew",
+     "fr": "un if"
+    },
+    {
+     "signe": "marrons",
+     "en": "a horse chestnut",
+     "fr": "un marronnier"
+    },
+    {
+     "signe": "bord de l’eau",
+     "en": "a willow",
+     "fr": "un saule"
+    },
+    {
+     "signe": "Noël",
+     "en": "holly",
+     "fr": "du houx"
+    },
+    {
+     "signe": "murs",
+     "en": "ivy",
+     "fr": "du lierre"
+    },
+    {
+     "signe": "janvier, février",
+     "en": "a snowdrop",
+     "fr": "un perce-neige"
+    },
+    {
+     "signe": "mars",
+     "en": "a daffodil",
+     "fr": "une jonquille"
+    },
+    {
+     "signe": "avril, mai",
+     "en": "a bluebell",
+     "fr": "une jacinthe des bois"
+    },
+    {
+     "signe": "pelouses",
+     "en": "a daisy",
+     "fr": "une pâquerette"
+    },
+    {
+     "signe": "pelouses",
+     "en": "a buttercup",
+     "fr": "un bouton d’or"
+    },
+    {
+     "signe": "été",
+     "en": "a foxglove",
+     "fr": "une digitale, toxique"
+    },
+    {
+     "signe": "novembre, au revers",
+     "en": "a poppy",
+     "fr": "un coquelicot"
+    },
+    {
+     "signe": "landes, fin d’été",
+     "en": "heather",
+     "fr": "de la bruyère"
+    },
+    {
+     "signe": "ça pique",
+     "en": "stinging nettles",
+     "fr": "des orties"
+    },
+    {
+     "signe": "contre les orties",
+     "en": "a dock leaf",
+     "fr": "une feuille de patience, remède populaire"
+    }
+   ],
+   "note": "Le coquelicot en papier se porte avant le 11 novembre, en mémoire des soldats tombés. Avec les marrons, *conkers*, les enfants font des duels.",
+   "empile": true
+  },
+  {
    "id": "nombres",
    "titre": "Les nombres",
    "famille": "Nombres et mesures",
@@ -18086,6 +20179,791 @@
    ]
   },
   {
+   "id": "lettres-muettes",
+   "titre": "Les lettres muettes",
+   "famille": "Prononciation",
+   "intro": "Elles s’écrivent, mais ne s’entendent pas.",
+   "colonnes": [
+    "Lettre muette",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "k devant n",
+     "en": "knee",
+     "fr": "le genou"
+    },
+    {
+     "signe": "k devant n",
+     "en": "knock",
+     "fr": "frapper à la porte"
+    },
+    {
+     "signe": "w devant r",
+     "en": "write",
+     "fr": "écrire"
+    },
+    {
+     "signe": "w devant r",
+     "en": "wrong",
+     "fr": "faux"
+    },
+    {
+     "signe": "w",
+     "en": "answer",
+     "fr": "répondre"
+    },
+    {
+     "signe": "w",
+     "en": "sword",
+     "fr": "une épée"
+    },
+    {
+     "signe": "b après m",
+     "en": "lamb",
+     "fr": "l’agneau"
+    },
+    {
+     "signe": "b après m",
+     "en": "climb",
+     "fr": "grimper"
+    },
+    {
+     "signe": "b devant t",
+     "en": "doubt",
+     "fr": "le doute"
+    },
+    {
+     "signe": "b devant t",
+     "en": "debt",
+     "fr": "une dette"
+    },
+    {
+     "signe": "l",
+     "en": "half",
+     "fr": "la moitié"
+    },
+    {
+     "signe": "l",
+     "en": "talk",
+     "fr": "parler"
+    },
+    {
+     "signe": "l",
+     "en": "calm",
+     "fr": "calme"
+    },
+    {
+     "signe": "l",
+     "en": "salmon",
+     "fr": "le saumon"
+    },
+    {
+     "signe": "t",
+     "en": "listen",
+     "fr": "écouter"
+    },
+    {
+     "signe": "t",
+     "en": "castle",
+     "fr": "un château"
+    },
+    {
+     "signe": "t",
+     "en": "whistle",
+     "fr": "siffler"
+    },
+    {
+     "signe": "h",
+     "en": "hour",
+     "fr": "une heure"
+    },
+    {
+     "signe": "h",
+     "en": "honest",
+     "fr": "honnête"
+    },
+    {
+     "signe": "g devant n",
+     "en": "sign",
+     "fr": "un panneau"
+    },
+    {
+     "signe": "gh",
+     "en": "daughter",
+     "fr": "une fille (de ses parents)"
+    },
+    {
+     "signe": "gh",
+     "en": "eight",
+     "fr": "huit"
+    },
+    {
+     "signe": "n après m",
+     "en": "autumn",
+     "fr": "l’automne"
+    },
+    {
+     "signe": "p",
+     "en": "receipt",
+     "fr": "un ticket de caisse"
+    },
+    {
+     "signe": "p",
+     "en": "psychology",
+     "fr": "la psychologie"
+    },
+    {
+     "signe": "s",
+     "en": "island",
+     "fr": "une île"
+    },
+    {
+     "signe": "s",
+     "en": "aisle",
+     "fr": "une allée, un couloir"
+    },
+    {
+     "signe": "u",
+     "en": "building",
+     "fr": "un bâtiment"
+    },
+    {
+     "signe": "c",
+     "en": "scissors",
+     "fr": "des ciseaux"
+    }
+   ],
+   "note": "Presque partout ailleurs, le *~h* du début se souffle : *house*, *hotel*, *happy*. Les exceptions sont rares : *hour*, *honest*, *honour*, *heir*.",
+   "empile": true
+  },
+  {
+   "id": "syllabes-avalees",
+   "titre": "Les syllabes avalées",
+   "famille": "Prononciation",
+   "intro": "On écrit plus de syllabes qu’on n’en dit. Le son français est approximatif.",
+   "colonnes": [
+    "À peu près",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "kamf-te-beul",
+     "en": "comfortable",
+     "fr": "confortable"
+    },
+    {
+     "signe": "vedj-te-beul",
+     "en": "vegetable",
+     "fr": "un légume"
+    },
+    {
+     "signe": "tchok-lit",
+     "en": "chocolate",
+     "fr": "le chocolat"
+    },
+    {
+     "signe": "ouènz-dé",
+     "en": "Wednesday",
+     "fr": "mercredi"
+    },
+    {
+     "signe": "inn-trest-ing",
+     "en": "interesting",
+     "fr": "intéressant"
+    },
+    {
+     "signe": "dif-rent",
+     "en": "different",
+     "fr": "différent"
+    },
+    {
+     "signe": "fév-rit",
+     "en": "favourite",
+     "fr": "préféré"
+    },
+    {
+     "signe": "biz-niss",
+     "en": "business",
+     "fr": "les affaires"
+    },
+    {
+     "signe": "fam-li",
+     "en": "family",
+     "fr": "la famille"
+    },
+    {
+     "signe": "èv-ri",
+     "en": "every",
+     "fr": "chaque"
+    },
+    {
+     "signe": "sèv-rel",
+     "en": "several",
+     "fr": "plusieurs"
+    },
+    {
+     "signe": "iv-ning",
+     "en": "evening",
+     "fr": "le soir"
+    },
+    {
+     "signe": "kam-ra",
+     "en": "camera",
+     "fr": "un appareil photo"
+    },
+    {
+     "signe": "mèd-sin",
+     "en": "medicine",
+     "fr": "un médicament"
+    },
+    {
+     "signe": "tèm-pre-tcheu",
+     "en": "temperature",
+     "fr": "la température"
+    },
+    {
+     "signe": "strô-bri",
+     "en": "strawberry",
+     "fr": "une fraise"
+    },
+    {
+     "signe": "djènn-re-li",
+     "en": "generally",
+     "fr": "généralement"
+    },
+    {
+     "signe": "miz-reu-beul",
+     "en": "miserable",
+     "fr": "malheureux"
+    },
+    {
+     "signe": "ka-beud",
+     "en": "cupboard",
+     "fr": "un placard"
+    }
+   ],
+   "note": "En parlant lentement, certains Britanniques remettent la syllabe. La syllabe accentuée, elle, ne disparaît jamais.",
+   "empile": true
+  },
+  {
+   "id": "accent-mot",
+   "titre": "Où tombe l’accent",
+   "famille": "Prononciation",
+   "intro": "Une syllabe est plus forte et plus longue que les autres, ici en capitales. La fin du mot la fait souvent bouger.",
+   "colonnes": [
+    "Fin du mot",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "point de départ",
+     "en": "photograph",
+     "fr": "une photographie (PHO‑to‑graph)"
+    },
+    {
+     "signe": "-graphy : troisième syllabe en partant de la fin",
+     "en": "photography",
+     "fr": "la photographie (pho‑TOG‑ra‑phy)"
+    },
+    {
+     "signe": "-ic : juste avant",
+     "en": "photographic",
+     "fr": "photographique (pho‑to‑GRAPH‑ic)"
+    },
+    {
+     "signe": "point de départ",
+     "en": "economy",
+     "fr": "l’économie (e‑CON‑o‑my)"
+    },
+    {
+     "signe": "-ic : juste avant",
+     "en": "economic",
+     "fr": "économique (e‑co‑NOM‑ic)"
+    },
+    {
+     "signe": "-tion : juste avant",
+     "en": "information",
+     "fr": "des renseignements (in‑for‑MA‑tion)"
+    },
+    {
+     "signe": "-tion : juste avant",
+     "en": "education",
+     "fr": "l’enseignement (ed‑u‑CA‑tion)"
+    },
+    {
+     "signe": "-sion : juste avant",
+     "en": "decision",
+     "fr": "une décision (de‑CI‑sion)"
+    },
+    {
+     "signe": "-ity : juste avant",
+     "en": "university",
+     "fr": "une université (u‑ni‑VER‑si‑ty)"
+    },
+    {
+     "signe": "-ity : juste avant",
+     "en": "electricity",
+     "fr": "l’électricité (e‑lec‑TRI‑ci‑ty)"
+    },
+    {
+     "signe": "-logy : troisième syllabe en partant de la fin",
+     "en": "biology",
+     "fr": "la biologie (bi‑OL‑o‑gy)"
+    },
+    {
+     "signe": "-ee : sur la fin",
+     "en": "employee",
+     "fr": "un salarié (em‑ploy‑EE)"
+    },
+    {
+     "signe": "-eer : sur la fin",
+     "en": "engineer",
+     "fr": "un ingénieur (en‑gi‑NEER)"
+    },
+    {
+     "signe": "-ese : sur la fin",
+     "en": "Japanese",
+     "fr": "japonais (ja‑pa‑NESE)"
+    },
+    {
+     "signe": "-er, -ful, -ness : rien ne bouge",
+     "en": "beautiful",
+     "fr": "beau (BEAU‑ti‑ful)"
+    },
+    {
+     "signe": "deux noms collés : le premier",
+     "en": "a bookshop",
+     "fr": "une librairie (BOOK‑shop)"
+    },
+    {
+     "signe": "exception en -ic",
+     "en": "politics",
+     "fr": "la politique (POL‑i‑tics)"
+    }
+   ],
+   "note": "Un Britannique comprend mieux un son imparfait qu’un accent mal placé. En français, on appuie sur la fin : en anglais, c’est souvent le début.",
+   "empile": true
+  },
+  {
+   "id": "memes-lettres",
+   "titre": "Mêmes lettres, sons différents",
+   "famille": "Prononciation",
+   "intro": "Inutile de chercher la règle : écoute les mots côte à côte.",
+   "colonnes": [
+    "Lettres et son",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "ough, comme « ô » qui glisse",
+     "en": "though",
+     "fr": "bien que"
+    },
+    {
+     "signe": "ough, comme « ou »",
+     "en": "through",
+     "fr": "à travers"
+    },
+    {
+     "signe": "ough, comme « of »",
+     "en": "cough",
+     "fr": "tousser"
+    },
+    {
+     "signe": "ough, comme « aff »",
+     "en": "enough",
+     "fr": "assez"
+    },
+    {
+     "signe": "ough, comme « o » long",
+     "en": "thought",
+     "fr": "pensa"
+    },
+    {
+     "signe": "ough, comme « aou »",
+     "en": "a bough",
+     "fr": "une grosse branche"
+    },
+    {
+     "signe": "ea, comme « i » long",
+     "en": "eat",
+     "fr": "manger"
+    },
+    {
+     "signe": "ea, comme « è »",
+     "en": "bread",
+     "fr": "le pain"
+    },
+    {
+     "signe": "ea, comme « éï »",
+     "en": "break",
+     "fr": "casser"
+    },
+    {
+     "signe": "ea, comme « ieu »",
+     "en": "hear",
+     "fr": "entendre"
+    },
+    {
+     "signe": "ea, comme « èeu »",
+     "en": "bear",
+     "fr": "un ours"
+    },
+    {
+     "signe": "ea, comme « eu » long",
+     "en": "heard",
+     "fr": "entendit"
+    },
+    {
+     "signe": "ea, comme « a » long",
+     "en": "heart",
+     "fr": "le cœur"
+    },
+    {
+     "signe": "oo, comme « ou » long",
+     "en": "food",
+     "fr": "la nourriture"
+    },
+    {
+     "signe": "oo, comme « ou » bref",
+     "en": "good",
+     "fr": "bon"
+    },
+    {
+     "signe": "oo, comme « a » bref",
+     "en": "blood",
+     "fr": "le sang"
+    },
+    {
+     "signe": "oo, comme « o » long",
+     "en": "door",
+     "fr": "une porte"
+    },
+    {
+     "signe": "o, comme « a » bref",
+     "en": "love",
+     "fr": "l’amour"
+    },
+    {
+     "signe": "o, comme « ou » long",
+     "en": "move",
+     "fr": "bouger"
+    },
+    {
+     "signe": "o, qui glisse",
+     "en": "home",
+     "fr": "la maison, chez soi"
+    },
+    {
+     "signe": "ow, comme « aou »",
+     "en": "now",
+     "fr": "maintenant"
+    },
+    {
+     "signe": "ow, qui glisse",
+     "en": "know",
+     "fr": "savoir"
+    },
+    {
+     "signe": "i, comme « aï »",
+     "en": "five",
+     "fr": "cinq"
+    },
+    {
+     "signe": "i bref",
+     "en": "give",
+     "fr": "donner"
+    }
+   ],
+   "note": "Les sons français sont approximatifs : fie-toi à la voix. Pour t’entraîner à distinguer deux sons, va dans l’Atelier, « Écouter », puis « Sons proches ».",
+   "empile": true
+  },
+  {
+   "id": "meme-son",
+   "titre": "Même son, orthographe différente",
+   "famille": "Prononciation",
+   "intro": "Chaque ligne se prononce de la même façon : seul le sens de la phrase tranche.",
+   "colonnes": [
+    "Repère",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "à eux, là, ils sont",
+     "en": "their, there, they're",
+     "fr": "leur, là, ils sont"
+    },
+    {
+     "signe": "à toi, tu es",
+     "en": "your, you're",
+     "fr": "ton, tu es"
+    },
+    {
+     "signe": "à lui, c’est",
+     "en": "its, it's",
+     "fr": "son, c’est"
+    },
+    {
+     "signe": "temps, choix",
+     "en": "weather, whether",
+     "fr": "le temps qu’il fait, si"
+    },
+    {
+     "signe": "entier, trou",
+     "en": "whole, hole",
+     "fr": "entier, un trou"
+    },
+    {
+     "signe": "non, savoir",
+     "en": "no, know",
+     "fr": "non, savoir"
+    },
+    {
+     "signe": "droite, écrire",
+     "en": "right, write",
+     "fr": "droite, écrire"
+    },
+    {
+     "signe": "acheter, par",
+     "en": "buy, by, bye",
+     "fr": "acheter, par, au revoir"
+    },
+    {
+     "signe": "ici, entendre",
+     "en": "here, hear",
+     "fr": "ici, entendre"
+    },
+    {
+     "signe": "mer, voir",
+     "en": "sea, see",
+     "fr": "la mer, voir"
+    },
+    {
+     "signe": "rencontre, viande",
+     "en": "meet, meat",
+     "fr": "rencontrer, la viande"
+    },
+    {
+     "signe": "fils, soleil",
+     "en": "son, sun",
+     "fr": "un fils, le soleil"
+    },
+    {
+     "signe": "fleur, farine",
+     "en": "flower, flour",
+     "fr": "une fleur, la farine"
+    },
+    {
+     "signe": "semaine, faible",
+     "en": "week, weak",
+     "fr": "une semaine, faible"
+    },
+    {
+     "signe": "paix, morceau",
+     "en": "peace, piece",
+     "fr": "la paix, un morceau"
+    },
+    {
+     "signe": "paire, poire",
+     "en": "pair, pear",
+     "fr": "une paire, une poire"
+    },
+    {
+     "signe": "attendre, poids",
+     "en": "wait, weight",
+     "fr": "attendre, le poids"
+    },
+    {
+     "signe": "tarif, juste",
+     "en": "fare, fair",
+     "fr": "le prix du trajet, juste"
+    },
+    {
+     "signe": "pause, frein",
+     "en": "break, brake",
+     "fr": "une pause, un frein"
+    },
+    {
+     "signe": "pieu, bifteck",
+     "en": "stake, steak",
+     "fr": "un pieu, un bifteck"
+    },
+    {
+     "signe": "taille, gâchis",
+     "en": "waist, waste",
+     "fr": "la taille, le gaspillage"
+    },
+    {
+     "signe": "nuit, chevalier",
+     "en": "night, knight",
+     "fr": "la nuit, un chevalier"
+    },
+    {
+     "signe": "britannique",
+     "en": "court, caught",
+     "fr": "un tribunal, attrapa"
+    }
+   ],
+   "note": "La dernière ligne vaut pour l’accent du sud de l’Angleterre : en Écosse, le *~r* de *court* s’entend.",
+   "empile": true
+  },
+  {
+   "id": "faux-jumeaux",
+   "titre": "Écrits comme en français, dits autrement",
+   "famille": "Prononciation",
+   "intro": "Des mots que tu connais déjà, et que personne ne comprendra dits à la française. Le son est approximatif.",
+   "colonnes": [
+    "À peu près",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "ho-TÈL, h soufflé",
+     "en": "hotel",
+     "fr": "un hôtel"
+    },
+    {
+     "signe": "VIL-idj",
+     "en": "village",
+     "fr": "un village"
+    },
+    {
+     "signe": "IM-idj",
+     "en": "image",
+     "fr": "une image"
+    },
+    {
+     "signe": "MÈS-idj",
+     "en": "message",
+     "fr": "un message"
+    },
+    {
+     "signe": "OR-indj",
+     "en": "orange",
+     "fr": "une orange"
+    },
+    {
+     "signe": "TÉÏ-beul",
+     "en": "table",
+     "fr": "une table"
+    },
+    {
+     "signe": "MÈN-iou",
+     "en": "menu",
+     "fr": "un menu"
+    },
+    {
+     "signe": "frout",
+     "en": "fruit",
+     "fr": "un fruit"
+    },
+    {
+     "signe": "djouss",
+     "en": "juice",
+     "fr": "du jus"
+    },
+    {
+     "signe": "souit",
+     "en": "suite",
+     "fr": "une suite"
+    },
+    {
+     "signe": "MIN-it",
+     "en": "minute",
+     "fr": "une minute"
+    },
+    {
+     "signe": "BIS-kit",
+     "en": "biscuit",
+     "fr": "un biscuit"
+    },
+    {
+     "signe": "gaïd",
+     "en": "guide",
+     "fr": "un guide"
+    },
+    {
+     "signe": "SAÏ-ens",
+     "en": "science",
+     "fr": "la science"
+    },
+    {
+     "signe": "MASS-eul",
+     "en": "muscle",
+     "fr": "un muscle"
+    },
+    {
+     "signe": "THI-e-te",
+     "en": "theatre",
+     "fr": "un théâtre"
+    },
+    {
+     "signe": "miou-ZI-eum",
+     "en": "museum",
+     "fr": "un musée"
+    },
+    {
+     "signe": "pe-LISS",
+     "en": "police",
+     "fr": "la police"
+    },
+    {
+     "signe": "YOU-rep",
+     "en": "Europe",
+     "fr": "l’Europe"
+    },
+    {
+     "signe": "PAR-iss",
+     "en": "Paris",
+     "fr": "Paris"
+    },
+    {
+     "signe": "RÈSS-i-pi",
+     "en": "recipe",
+     "fr": "une recette"
+    },
+    {
+     "signe": "FOR-in",
+     "en": "foreign",
+     "fr": "étranger"
+    },
+    {
+     "signe": "di-ZEUT",
+     "en": "dessert",
+     "fr": "un dessert"
+    },
+    {
+     "signe": "DÈZ-eut",
+     "en": "desert",
+     "fr": "un désert"
+    },
+    {
+     "signe": "kiou",
+     "en": "queue",
+     "fr": "une file d’attente"
+    },
+    {
+     "signe": "KEU-nel",
+     "en": "colonel",
+     "fr": "un colonel"
+    },
+    {
+     "signe": "lèf-TÈN-ent",
+     "en": "lieutenant",
+     "fr": "un lieutenant, au Royaume-Uni"
+    }
+   ],
+   "note": "Les terminaisons en *~-age* se disent le plus souvent « idj » : *luggage*, *cottage*, *package*.",
+   "empile": true
+  },
+  {
    "id": "epeler",
    "titre": "Épeler",
    "famille": "Lire et épeler",
@@ -18537,6 +21415,38 @@
   {
    "titre": "ORR, les billets de train",
    "url": "https://www.orr.gov.uk/buying-train-ticket"
+  },
+  {
+   "titre": "NHS, quand appeler le 111",
+   "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/"
+  },
+  {
+   "titre": "Royal Mail, envoyer au Royaume-Uni",
+   "url": "https://www.royalmail.com/sending/uk"
+  },
+  {
+   "titre": "Food Standards Agency, les dates sur les aliments",
+   "url": "https://www.food.gov.uk/safety-hygiene/best-before-and-use-by-dates"
+  },
+  {
+   "titre": "Met Office, l’échelle de Beaufort",
+   "url": "https://weather.metoffice.gov.uk/guides/coast-and-sea/beaufort-scale"
+  },
+  {
+   "titre": "Comté de Buckingham, les flèches des chemins",
+   "url": "https://www.buckinghamshire.gov.uk/environment/countryside-and-public-rights-of-way/public-rights-of-way/signs-on-public-rights-of-way"
+  },
+  {
+   "titre": "Scottish Outdoor Access Code",
+   "url": "https://www.outdooraccess-scotland.scot/"
+  },
+  {
+   "titre": "EnglishClub, l’accent des mots",
+   "url": "https://englishclub.com/pronunciation/word-stress-rules.htm"
+  },
+  {
+   "titre": "EnglishClub, les homophones",
+   "url": "https://englishclub.com/pronunciation/homophones-list.htm"
   }
  ]
 }
