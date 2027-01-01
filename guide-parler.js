@@ -185,6 +185,22 @@ const GuideParler = (() => {
       <details class="guide-about"><summary>À propos de cette page</summary><p>Les règles et les phrases ont été écrites pour ce carnet, sans relecture par un enseignant. Les fiches de la rubrique Grammaire détaillent les nuances et citent leurs sources.</p></details></div>`;
   }
 
+  // « Les tableaux utiles », en bas de chaque situation, du plus proche au plus large.
+  const TABLEAUX_UTILES = {
+    'premiers-contacts': ['toutes-faites', 'sorry', 'politesse', 'petits-mots', 'parler-du-temps', 'sous-entendus'],
+    'se-presenter': ['metiers', 'situation-travail', 'relations', 'etapes-vie', 'caractere', 'apparence', 'habitants'],
+    'invitations': ['accord', 'compliments', 'noms-repas', 'the', 'traditions', 'noel', 'textos', 'heure'],
+    'transports': ['billets-train', 'annonces', 'monter-descendre', 'aeroport', 'louer-voiture', 'carburant', 'routes-vitesses', 'se-garer'],
+    'en-ville': ['espace', 'gps', 'passages-pietons', 'panneaux', 'villes-pieges', 'mesures'],
+    'pub-restaurant': ['commander-pub', 'bieres', 'cuissons', 'plats-decodes', 'desserts-decodes', 'fromages', 'oeufs-facons', 'allergies'],
+    'logement': ['types-logement', 'ca-marche-plus', 'taches-maison', 'lavage-etiquettes', 'noms-repas', 'temperatures'],
+    'achats': ['prix', 'quantites', 'etiquettes-dates', 'argent-familier', 'payer-banque', 'petits-pains', 'mesures'],
+    'visites-loisirs': ['traditions', 'histoire', 'quatre-nations', 'randonnee', 'chemins', 'relief', 'oiseaux', 'feries'],
+    'sante': ['qui-soigne', 'decrire-douleur', 'allergies', 'petites-betes', 'temperatures'],
+    'imprevus': ['panne', 'ca-marche-plus', 'alertes-meteo', 'qui-soigne', 'panneaux', 'formulaires'],
+    'telephone-services': ['serveur-vocal', 'epeler', 'envoyer-courrier', 'payer-banque', 'formulaires', 'courrier', 'abreviations']
+  };
+  const usefulTables = id => (TABLEAUX_UTILES[id] || []).map(x => tables.find(t => t.id === x)).filter(Boolean);
   function render(id) {
     if (!has(id)) return home();   // accueil, et adresses de l’ancien guide (#guide/12)
     if (id === GRAMMAR.id) return renderGrammar();
@@ -204,6 +220,7 @@ const GuideParler = (() => {
       ${section(s.dialogues.length > 1 ? 'Les dialogues' : 'Le dialogue', 'À écouter d’un bout à l’autre', s.dialogues.map((d, i) => fold(esc(d.titre), count(d.repliques.length, 'réplique', 'répliques'), `${listen(`d${i + 1}`, 'Écouter le dialogue')}<ul class="gp-list">${d.repliques.map(r => line(r, `<span class="gp-who${r.qui === 'Toi' ? ' gp-you' : ''}">${esc(r.qui)}</span>`)).join('')}</ul>`)).join(''))}
       ${section('Le bon ton et les usages', '', `<div class="gp-tone">${s.ton.map((t, i) => `<h3 id="gp-${s.id}-ton-${i + 1}">${esc(t.titre)}</h3><ul>${t.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>`).join('')}</div>`)}
       ${section('Les mots utiles', `${s.mots.reduce((n, g) => n + g.lignes.length, 0)} mots et expressions`, `<div class="gp-words">${s.mots.map(g => fold(esc(g.titre), count(g.lignes.length, 'mot', 'mots'), `<ul>${g.lignes.map(wordLine).join('')}</ul>`)).join('')}</div>`)}
+      ${section('Les tableaux utiles', count(usefulTables(s.id).length, 'tableau', 'tableaux'), `<ul class="gp-also">${usefulTables(s.id).map(t => `<li><a href="#guide/tableaux/gp-tableaux-${t.id}">${esc(t.titre)} →</a></li>`).join('')}</ul>`)}
       <details class="guide-about"><summary>Sources des informations pratiques</summary><p>Les phrases, dialogues et explications ont été écrits pour ce carnet, sans relecture par un enseignant. Les usages et les règles viennent de :</p><ul>${s.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a></li>`).join('')}</ul></details></div>`;
   }
 
