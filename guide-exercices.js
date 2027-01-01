@@ -189,10 +189,6 @@ const GuideExercices = (() => {
       if (lv === 'moyen') return { ask: 'Que dit-on en toutes lettres ?', cue: r.signe, ...choices(r.en, other.map(x => x.en), 4, 'en-GB'), row: r };
       return written('Écris-la en toutes lettres, en anglais.', `${r.signe} · ${r.fr}`, r);
     },
-    tailles(lv) {
-      if (lv !== 'difficile') return fromRow('tailles', 'Quelle est cette taille en France ?', 'fr', lv);
-      const r = pick(rows('tailles')); return { ask: 'Quelle taille demandes-tu au Royaume-Uni ?', cue: `Vêtement pour femme, ${r.fr} en France`, typed: 'nombre', hint: 'Exemple : 10', accept: t => digits(t) === r.signe, solution: r.signe, row: r };
-    },
   };
   const question = (id, lv) => ({ type: 'eclair', table: id, ...QUESTIONS[id](lv), done: false, ok: false });
 

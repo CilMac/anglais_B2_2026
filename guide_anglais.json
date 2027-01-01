@@ -11025,8 +11025,6268 @@
  ],
  "tableaux": [
   {
+   "id": "questionner",
+   "titre": "Les mots pour questionner",
+   "famille": "Les indispensables",
+   "intro": "Un mot pour chaque question. *How* se combine : *how much*, *how long*, *how often*…",
+   "colonnes": [
+    "Mot",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "who",
+     "en": "Who's that?",
+     "fr": "Qui est-ce ?"
+    },
+    {
+     "signe": "what",
+     "en": "What's this called?",
+     "fr": "Comment ça s’appelle ?"
+    },
+    {
+     "signe": "which",
+     "en": "Which one do you prefer?",
+     "fr": "Lequel préfères-tu ?"
+    },
+    {
+     "signe": "where",
+     "en": "Where's the way out?",
+     "fr": "Où est la sortie ?"
+    },
+    {
+     "signe": "when",
+     "en": "When does it start?",
+     "fr": "Quand est-ce que ça commence ?"
+    },
+    {
+     "signe": "why",
+     "en": "Why is it closed?",
+     "fr": "Pourquoi est-ce fermé ?"
+    },
+    {
+     "signe": "whose",
+     "en": "Whose coat is this?",
+     "fr": "À qui est ce manteau ?"
+    },
+    {
+     "signe": "how",
+     "en": "How does this work?",
+     "fr": "Comment ça marche ?"
+    },
+    {
+     "signe": "how much",
+     "en": "How much do I owe you?",
+     "fr": "Combien je vous dois ?"
+    },
+    {
+     "signe": "how many",
+     "en": "How many stops is it?",
+     "fr": "C’est à combien d’arrêts ?"
+    },
+    {
+     "signe": "how long",
+     "en": "How long is the film?",
+     "fr": "Combien de temps dure le film ?"
+    },
+    {
+     "signe": "how far",
+     "en": "How far is it from here?",
+     "fr": "C’est à quelle distance d’ici ?"
+    },
+    {
+     "signe": "how often",
+     "en": "How often do you see them?",
+     "fr": "Tu les vois tous les combien ?"
+    },
+    {
+     "signe": "how old",
+     "en": "How old is this church?",
+     "fr": "De quand date cette église ?"
+    },
+    {
+     "signe": "what time",
+     "en": "What time did you get up?",
+     "fr": "À quelle heure t’es-tu levé ?"
+    },
+    {
+     "signe": "what kind of",
+     "en": "What kind of cheese is it?",
+     "fr": "Quelle sorte de fromage est-ce ?"
+    },
+    {
+     "signe": "what … like",
+     "en": "What's the weather like?",
+     "fr": "Quel temps fait-il ?"
+    },
+    {
+     "signe": "how come",
+     "en": "How come it's free?",
+     "fr": "Comment ça se fait que c’est gratuit ?"
+    }
+   ],
+   "note": "*Which* fait choisir dans une liste connue, *what* laisse la question ouverte. *How come* est familier et garde l’ordre d’une phrase simple : *how come it's free?*",
+   "phrases": true
+  },
+  {
+   "id": "espace",
+   "titre": "Se repérer dans l’espace",
+   "famille": "Les indispensables",
+   "intro": "Le petit mot qui dit où ça se trouve, puis celui qui dit par où passer.",
+   "colonnes": [
+    "Mot",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "in",
+     "en": "The keys are in the drawer.",
+     "fr": "Les clés sont dans le tiroir."
+    },
+    {
+     "signe": "on",
+     "en": "Your glasses are on the table.",
+     "fr": "Tes lunettes sont sur la table."
+    },
+    {
+     "signe": "at",
+     "en": "I'm at the bus stop.",
+     "fr": "Je suis à l’arrêt de bus."
+    },
+    {
+     "signe": "under",
+     "en": "The dog's under the table.",
+     "fr": "Le chien est sous la table."
+    },
+    {
+     "signe": "above",
+     "en": "There's a flat above the shop.",
+     "fr": "Il y a un appartement au-dessus du magasin."
+    },
+    {
+     "signe": "below",
+     "en": "The car park is below the hotel.",
+     "fr": "Le parking est au-dessous de l’hôtel."
+    },
+    {
+     "signe": "next to",
+     "en": "The bank is next to the post office.",
+     "fr": "La banque est à côté de la poste."
+    },
+    {
+     "signe": "near",
+     "en": "We're staying near the harbour.",
+     "fr": "Nous logeons près du port."
+    },
+    {
+     "signe": "opposite",
+     "en": "The pub is opposite the church.",
+     "fr": "Le pub est en face de l’église."
+    },
+    {
+     "signe": "in front of",
+     "en": "There's a taxi in front of the hotel.",
+     "fr": "Il y a un taxi devant l’hôtel."
+    },
+    {
+     "signe": "behind",
+     "en": "The garden is behind the house.",
+     "fr": "Le jardin est derrière la maison."
+    },
+    {
+     "signe": "between",
+     "en": "It's between the bakery and the chemist's.",
+     "fr": "C’est entre la boulangerie et la pharmacie."
+    },
+    {
+     "signe": "at the end of",
+     "en": "The toilets are at the end of the corridor.",
+     "fr": "Les toilettes sont au bout du couloir."
+    },
+    {
+     "signe": "on the corner",
+     "en": "There's a café on the corner.",
+     "fr": "Il y a un café au coin de la rue."
+    },
+    {
+     "signe": "through",
+     "en": "Go through the gate.",
+     "fr": "Passez par le portail."
+    },
+    {
+     "signe": "across",
+     "en": "We walked across the bridge.",
+     "fr": "Nous avons traversé le pont à pied."
+    },
+    {
+     "signe": "along",
+     "en": "Walk along the river.",
+     "fr": "Longez la rivière."
+    },
+    {
+     "signe": "past",
+     "en": "Go past the school.",
+     "fr": "Passez devant l’école."
+    },
+    {
+     "signe": "towards",
+     "en": "Head towards the station.",
+     "fr": "Allez en direction de la gare."
+    },
+    {
+     "signe": "upstairs",
+     "en": "Your room is upstairs.",
+     "fr": "Votre chambre est à l’étage."
+    },
+    {
+     "signe": "downstairs",
+     "en": "Breakfast is served downstairs.",
+     "fr": "Le petit déjeuner est servi en bas."
+    }
+   ],
+   "note": "Ne confonds pas *in front of* (devant) et *opposite* (en face, de l’autre côté de la rue).",
+   "phrases": true
+  },
+  {
+   "id": "situer-temps",
+   "titre": "Se repérer dans le temps",
+   "famille": "Les indispensables",
+   "intro": "Le français dit souvent « pendant », « depuis » ou « dans » là où l’anglais choisit entre plusieurs mots.",
+   "colonnes": [
+    "Mot",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "at",
+     "en": "The shop opens at nine.",
+     "fr": "Le magasin ouvre à neuf heures."
+    },
+    {
+     "signe": "on",
+     "en": "We're leaving on Friday.",
+     "fr": "Nous partons vendredi."
+    },
+    {
+     "signe": "in (mois)",
+     "en": "We're coming back in June.",
+     "fr": "Nous revenons en juin."
+    },
+    {
+     "signe": "in (délai)",
+     "en": "The train leaves in ten minutes.",
+     "fr": "Le train part dans dix minutes."
+    },
+    {
+     "signe": "since",
+     "en": "I've been here since Monday.",
+     "fr": "Je suis ici depuis lundi."
+    },
+    {
+     "signe": "for (depuis)",
+     "en": "I've been here for three days.",
+     "fr": "Je suis ici depuis trois jours."
+    },
+    {
+     "signe": "for (pendant)",
+     "en": "We stayed there for a week.",
+     "fr": "Nous y sommes restés pendant une semaine."
+    },
+    {
+     "signe": "during",
+     "en": "It rained during the night.",
+     "fr": "Il a plu pendant la nuit."
+    },
+    {
+     "signe": "while",
+     "en": "I read while you were asleep.",
+     "fr": "J’ai lu pendant que tu dormais."
+    },
+    {
+     "signe": "ago",
+     "en": "We met ten years ago.",
+     "fr": "Nous nous sommes rencontrés il y a dix ans."
+    },
+    {
+     "signe": "until",
+     "en": "The bar's open until eleven.",
+     "fr": "Le bar est ouvert jusqu’à onze heures."
+    },
+    {
+     "signe": "by",
+     "en": "You need to check out by ten.",
+     "fr": "Il faut libérer la chambre à dix heures au plus tard."
+    },
+    {
+     "signe": "from … to",
+     "en": "We're open from nine to five.",
+     "fr": "Nous sommes ouverts de neuf heures à cinq heures."
+    },
+    {
+     "signe": "before",
+     "en": "Let's eat before the film.",
+     "fr": "Mangeons avant le film."
+    },
+    {
+     "signe": "after",
+     "en": "What are you doing after lunch?",
+     "fr": "Que fais-tu après le déjeuner ?"
+    },
+    {
+     "signe": "as soon as",
+     "en": "Call me as soon as you arrive.",
+     "fr": "Appelle-moi dès que tu arrives."
+    },
+    {
+     "signe": "already",
+     "en": "We've already paid.",
+     "fr": "Nous avons déjà payé."
+    },
+    {
+     "signe": "yet",
+     "en": "Is it ready yet?",
+     "fr": "Est-ce que c’est prêt, maintenant ?"
+    },
+    {
+     "signe": "still",
+     "en": "Are you still hungry?",
+     "fr": "As-tu encore faim ?"
+    },
+    {
+     "signe": "on time",
+     "en": "The train was on time.",
+     "fr": "Le train était à l’heure."
+    },
+    {
+     "signe": "in time",
+     "en": "We got there just in time.",
+     "fr": "Nous sommes arrivés juste à temps."
+    }
+   ],
+   "note": "*Until* dure jusqu’à l’heure dite ; *by* fixe une limite à ne pas dépasser. Avec *since*, donne le point de départ ; avec *for*, la durée.",
+   "phrases": true
+  },
+  {
+   "id": "durees",
+   "titre": "Les durées",
+   "famille": "Les indispensables",
+   "intro": "D’un instant à une éternité.",
+   "colonnes": [
+    "Durée",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "un instant",
+     "en": "Just a moment, please.",
+     "fr": "Un instant, s’il vous plaît."
+    },
+    {
+     "signe": "30 secondes",
+     "en": "I'll be thirty seconds.",
+     "fr": "J’en ai pour trente secondes."
+    },
+    {
+     "signe": "2 min",
+     "en": "I'll be with you in a couple of minutes.",
+     "fr": "Je suis à vous dans deux minutes."
+    },
+    {
+     "signe": "15 min",
+     "en": "It's a quarter of an hour's walk.",
+     "fr": "C’est à un quart d’heure à pied."
+    },
+    {
+     "signe": "30 min",
+     "en": "The next one's in half an hour.",
+     "fr": "Le prochain est dans une demi-heure."
+    },
+    {
+     "signe": "45 min",
+     "en": "It takes three quarters of an hour.",
+     "fr": "Ça prend trois quarts d’heure."
+    },
+    {
+     "signe": "1 h 30",
+     "en": "The film lasts an hour and a half.",
+     "fr": "Le film dure une heure et demie."
+    },
+    {
+     "signe": "la journée",
+     "en": "We've been walking all day.",
+     "fr": "Nous avons marché toute la journée."
+    },
+    {
+     "signe": "la nuit",
+     "en": "I was awake all night.",
+     "fr": "Je n’ai pas dormi de la nuit."
+    },
+    {
+     "signe": "2 ou 3 jours",
+     "en": "We're here for a couple of days.",
+     "fr": "Nous sommes ici pour deux ou trois jours."
+    },
+    {
+     "signe": "14 jours",
+     "en": "We're on holiday for a fortnight.",
+     "fr": "Nous sommes en vacances pour quinze jours."
+    },
+    {
+     "signe": "6 mois",
+     "en": "She lived here for six months.",
+     "fr": "Elle a vécu ici six mois."
+    },
+    {
+     "signe": "18 mois",
+     "en": "They spent eighteen months in London.",
+     "fr": "Ils ont passé un an et demi à Londres."
+    },
+    {
+     "signe": "10 ans",
+     "en": "It hasn't changed for a decade.",
+     "fr": "Ça n’a pas changé depuis dix ans."
+    },
+    {
+     "signe": "un moment",
+     "en": "We had to wait a while.",
+     "fr": "Nous avons dû attendre un moment."
+    },
+    {
+     "signe": "longtemps",
+     "en": "I haven't seen you for ages!",
+     "fr": "Ça fait une éternité que je ne t’ai pas vu !"
+    },
+    {
+     "signe": "en un rien de temps",
+     "en": "We'll be there in no time.",
+     "fr": "Nous y serons en un rien de temps."
+    }
+   ],
+   "note": "*A fortnight* se dit tous les jours au Royaume-Uni, mais presque jamais aux États-Unis. *A couple of* veut dire deux, ou quelques-uns.",
+   "phrases": true
+  },
+  {
+   "id": "frequence",
+   "titre": "À quelle fréquence",
+   "famille": "Les indispensables",
+   "intro": "Du plus fréquent au plus rare, puis les habitudes qu’on peut compter.",
+   "colonnes": [
+    "Mot",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "always",
+     "en": "I always have tea in the morning.",
+     "fr": "Je prends toujours du thé le matin."
+    },
+    {
+     "signe": "nearly always",
+     "en": "It's nearly always busy.",
+     "fr": "Il y a presque toujours du monde."
+    },
+    {
+     "signe": "usually",
+     "en": "We usually eat at seven.",
+     "fr": "D’habitude, nous mangeons à sept heures."
+    },
+    {
+     "signe": "often",
+     "en": "Do you often come here?",
+     "fr": "Viens-tu souvent ici ?"
+    },
+    {
+     "signe": "sometimes",
+     "en": "It sometimes snows in April.",
+     "fr": "Il neige parfois en avril."
+    },
+    {
+     "signe": "occasionally",
+     "en": "I occasionally cook.",
+     "fr": "Je cuisine à l’occasion."
+    },
+    {
+     "signe": "rarely",
+     "en": "They rarely go out.",
+     "fr": "Ils sortent rarement."
+    },
+    {
+     "signe": "hardly ever",
+     "en": "It hardly ever snows here.",
+     "fr": "Il ne neige presque jamais ici."
+    },
+    {
+     "signe": "never",
+     "en": "I've never been to Wales.",
+     "fr": "Je ne suis jamais allé au pays de Galles."
+    },
+    {
+     "signe": "every day",
+     "en": "I study English every day.",
+     "fr": "J’étudie l’anglais tous les jours."
+    },
+    {
+     "signe": "every other day",
+     "en": "They deliver every other day.",
+     "fr": "Ils livrent un jour sur deux."
+    },
+    {
+     "signe": "every ten minutes",
+     "en": "There's a tram every ten minutes.",
+     "fr": "Il y a un tram toutes les dix minutes."
+    },
+    {
+     "signe": "once a week",
+     "en": "The market is once a week.",
+     "fr": "Il y a marché une fois par semaine."
+    },
+    {
+     "signe": "twice a month",
+     "en": "We meet twice a month.",
+     "fr": "Nous nous voyons deux fois par mois."
+    },
+    {
+     "signe": "three times a year",
+     "en": "He visits three times a year.",
+     "fr": "Il vient trois fois par an."
+    },
+    {
+     "signe": "on Sundays",
+     "en": "It's closed on Sundays.",
+     "fr": "C’est fermé le dimanche."
+    },
+    {
+     "signe": "now and then",
+     "en": "We go there now and then.",
+     "fr": "Nous y allons de temps en temps."
+    }
+   ],
+   "note": "*Always*, *often* ou *never* se placent avant le verbe, mais après *be* : *I always have tea*, *it's always busy*.",
+   "phrases": true
+  },
+  {
+   "id": "quantites",
+   "titre": "Les quantités et les emballages",
+   "famille": "Les indispensables",
+   "intro": "L’anglais aime préciser : *a loaf of bread*, et non *a bread*. Le mot de quantité porte le pluriel : *two loaves of bread*.",
+   "colonnes": [
+    "Produit",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "pain",
+     "en": "a loaf of bread",
+     "fr": "un pain"
+    },
+    {
+     "signe": "pain de mie",
+     "en": "a slice of toast",
+     "fr": "une tranche de pain grillé"
+    },
+    {
+     "signe": "petit pain",
+     "en": "half a dozen bread rolls",
+     "fr": "une demi-douzaine de petits pains"
+    },
+    {
+     "signe": "œufs",
+     "en": "a dozen eggs",
+     "fr": "une douzaine d’œufs"
+    },
+    {
+     "signe": "beurre",
+     "en": "a knob of butter",
+     "fr": "une noix de beurre"
+    },
+    {
+     "signe": "lait",
+     "en": "a pint of milk",
+     "fr": "une pinte de lait (57 cl)"
+    },
+    {
+     "signe": "lait dans le thé",
+     "en": "a drop of milk",
+     "fr": "une goutte de lait"
+    },
+    {
+     "signe": "thé",
+     "en": "a cup of tea",
+     "fr": "une tasse de thé"
+    },
+    {
+     "signe": "thé pour deux",
+     "en": "a pot of tea",
+     "fr": "une théière de thé"
+    },
+    {
+     "signe": "eau",
+     "en": "a glass of water",
+     "fr": "un verre d’eau"
+    },
+    {
+     "signe": "eau du robinet",
+     "en": "a jug of tap water",
+     "fr": "une carafe d’eau du robinet"
+    },
+    {
+     "signe": "bière",
+     "en": "half a pint of lager",
+     "fr": "un demi de blonde (28 cl)"
+    },
+    {
+     "signe": "vin",
+     "en": "a bottle of red wine",
+     "fr": "une bouteille de vin rouge"
+    },
+    {
+     "signe": "confiture",
+     "en": "a jar of jam",
+     "fr": "un pot de confiture"
+    },
+    {
+     "signe": "yaourt",
+     "en": "a pot of yoghurt",
+     "fr": "un pot de yaourt"
+    },
+    {
+     "signe": "soupe",
+     "en": "a tin of soup",
+     "fr": "une boîte de soupe"
+    },
+    {
+     "signe": "boisson",
+     "en": "a can of lemonade",
+     "fr": "une canette de limonade"
+    },
+    {
+     "signe": "jus d’orange",
+     "en": "a carton of orange juice",
+     "fr": "une brique de jus d’orange"
+    },
+    {
+     "signe": "chips",
+     "en": "a packet of crisps",
+     "fr": "un paquet de chips"
+    },
+    {
+     "signe": "bonbons",
+     "en": "a bag of sweets",
+     "fr": "un sachet de bonbons"
+    },
+    {
+     "signe": "chocolat",
+     "en": "a bar of chocolate",
+     "fr": "une tablette de chocolat"
+    },
+    {
+     "signe": "chocolats",
+     "en": "a box of chocolates",
+     "fr": "une boîte de chocolats"
+    },
+    {
+     "signe": "gâteau",
+     "en": "a piece of cake",
+     "fr": "une part de gâteau"
+    },
+    {
+     "signe": "jambon",
+     "en": "two slices of ham",
+     "fr": "deux tranches de jambon"
+    },
+    {
+     "signe": "fromage",
+     "en": "a bit of cheese",
+     "fr": "un peu de fromage"
+    },
+    {
+     "signe": "sel",
+     "en": "a pinch of salt",
+     "fr": "une pincée de sel"
+    },
+    {
+     "signe": "raisin",
+     "en": "a bunch of grapes",
+     "fr": "une grappe de raisin"
+    },
+    {
+     "signe": "fleurs",
+     "en": "a bunch of flowers",
+     "fr": "un bouquet de fleurs"
+    },
+    {
+     "signe": "dentifrice",
+     "en": "a tube of toothpaste",
+     "fr": "un tube de dentifrice"
+    },
+    {
+     "signe": "papier",
+     "en": "a sheet of paper",
+     "fr": "une feuille de papier"
+    },
+    {
+     "signe": "chaussures",
+     "en": "a pair of shoes",
+     "fr": "une paire de chaussures"
+    },
+    {
+     "signe": "conseil",
+     "en": "a piece of advice",
+     "fr": "un conseil"
+    }
+   ],
+   "note": "Une boîte de conserve est *a tin*, une canette *a can*. *Advice* ne se compte pas : on dit *a piece of advice*. *A piece of cake* veut aussi dire « un jeu d’enfant ».",
+   "empile": true
+  },
+  {
+   "id": "accord",
+   "titre": "D’accord, pas d’accord",
+   "famille": "Les indispensables",
+   "intro": "Du oui franc au non poli. Un *no* tout seul paraît sec : on l’adoucit.",
+   "colonnes": [
+    "Ton",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Oui franc",
+     "en": "Absolutely!",
+     "fr": "Absolument !"
+    },
+    {
+     "signe": "Oui franc",
+     "en": "Definitely.",
+     "fr": "Sans aucun doute."
+    },
+    {
+     "signe": "Oui franc",
+     "en": "I couldn't agree more.",
+     "fr": "Je suis entièrement d’accord."
+    },
+    {
+     "signe": "Oui franc",
+     "en": "That's a great idea.",
+     "fr": "C’est une excellente idée."
+    },
+    {
+     "signe": "Oui",
+     "en": "You're right.",
+     "fr": "Tu as raison."
+    },
+    {
+     "signe": "Oui",
+     "en": "That makes sense.",
+     "fr": "Ça se tient."
+    },
+    {
+     "signe": "Oui",
+     "en": "That's fine by me.",
+     "fr": "Ça me va."
+    },
+    {
+     "signe": "Oui mou",
+     "en": "I suppose so.",
+     "fr": "Je suppose que oui."
+    },
+    {
+     "signe": "Oui mou",
+     "en": "If you like.",
+     "fr": "Si tu veux."
+    },
+    {
+     "signe": "Oui, mais",
+     "en": "That's true, but it's a long way.",
+     "fr": "C’est vrai, mais c’est loin."
+    },
+    {
+     "signe": "Oui, mais",
+     "en": "I see what you mean, but I'm not convinced.",
+     "fr": "Je vois ce que tu veux dire, mais je ne suis pas convaincu."
+    },
+    {
+     "signe": "Entre deux",
+     "en": "It depends.",
+     "fr": "Ça dépend."
+    },
+    {
+     "signe": "Entre deux",
+     "en": "I'm not sure about that.",
+     "fr": "Je n’en suis pas si sûr."
+    },
+    {
+     "signe": "Entre deux",
+     "en": "I don't mind.",
+     "fr": "Ça m’est égal."
+    },
+    {
+     "signe": "Non poli",
+     "en": "I'm afraid I don't agree.",
+     "fr": "Je crains de ne pas être d’accord."
+    },
+    {
+     "signe": "Non poli",
+     "en": "I don't really think so.",
+     "fr": "Je ne crois pas vraiment."
+    },
+    {
+     "signe": "Non poli",
+     "en": "I'd rather not.",
+     "fr": "Je préférerais éviter."
+    },
+    {
+     "signe": "Non franc",
+     "en": "Not at all.",
+     "fr": "Pas du tout."
+    },
+    {
+     "signe": "Non franc",
+     "en": "No way!",
+     "fr": "Pas question !"
+    }
+   ],
+   "note": "*I don't mind* veut dire que tout te va. *I don't care*, « je m’en fiche », peut blesser. *No way!* est réservé aux proches.",
+   "phrases": true
+  },
+  {
+   "id": "petits-mots",
+   "titre": "Les petits mots qui rythment la conversation",
+   "famille": "Les indispensables",
+   "intro": "Ils ne se traduisent pas mot à mot : ils gagnent du temps, changent de sujet ou adoucissent.",
+   "colonnes": [
+    "On s’en sert pour",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Hésiter",
+     "en": "Well, let me think.",
+     "fr": "Eh bien, laisse-moi réfléchir."
+    },
+    {
+     "signe": "Hésiter",
+     "en": "It's sort of sweet.",
+     "fr": "C’est un peu sucré, en quelque sorte."
+    },
+    {
+     "signe": "Rectifier",
+     "en": "Actually, I'm French.",
+     "fr": "En fait, je suis français."
+    },
+    {
+     "signe": "Préciser",
+     "en": "I mean the one on the left.",
+     "fr": "Je veux dire celui de gauche."
+    },
+    {
+     "signe": "Compléter",
+     "en": "By the way, where's Emma?",
+     "fr": "Au fait, où est Emma ?"
+    },
+    {
+     "signe": "Abréger",
+     "en": "Anyway, I should go.",
+     "fr": "Bon, il faut que j’y aille."
+    },
+    {
+     "signe": "Démarrer",
+     "en": "Right, shall we go?",
+     "fr": "Bon, on y va ?"
+    },
+    {
+     "signe": "Conclure",
+     "en": "So, that's settled, then.",
+     "fr": "Alors, c’est réglé."
+    },
+    {
+     "signe": "Faire confirmer",
+     "en": "It's this way, isn't it?",
+     "fr": "C’est par ici, non ?"
+    },
+    {
+     "signe": "Montrer qu’on suit",
+     "en": "Oh, really?",
+     "fr": "Ah bon ?"
+    },
+    {
+     "signe": "Montrer qu’on suit",
+     "en": "I see.",
+     "fr": "Je vois."
+    },
+    {
+     "signe": "S’étonner",
+     "en": "Oh, I didn't know that!",
+     "fr": "Ah, je ne savais pas !"
+    },
+    {
+     "signe": "Se réjouir",
+     "en": "That's brilliant!",
+     "fr": "C’est génial !"
+    },
+    {
+     "signe": "Féliciter",
+     "en": "Well done!",
+     "fr": "Bravo !"
+    },
+    {
+     "signe": "Compatir",
+     "en": "Oh dear, what a shame.",
+     "fr": "Oh là là, quel dommage."
+    },
+    {
+     "signe": "Compatir",
+     "en": "I'm sorry to hear that.",
+     "fr": "Je suis désolé de l’apprendre."
+    },
+    {
+     "signe": "Admettre",
+     "en": "Fair enough.",
+     "fr": "Je comprends, ça se défend."
+    },
+    {
+     "signe": "Nuancer",
+     "en": "To be honest, I'm a bit tired.",
+     "fr": "Pour être franc, je suis un peu fatigué."
+    },
+    {
+     "signe": "Insister",
+     "en": "I really do like it.",
+     "fr": "Ça me plaît vraiment."
+    },
+    {
+     "signe": "Rassurer",
+     "en": "No worries.",
+     "fr": "Pas de souci."
+    },
+    {
+     "signe": "Remercier vite",
+     "en": "Cheers!",
+     "fr": "Merci ! (aussi « santé ! »)"
+    }
+   ],
+   "note": "Faux ami : *actually* ne veut pas dire « actuellement », mais « en fait ». Pour « actuellement », dis *at the moment*.",
+   "phrases": true
+  },
+  {
+   "id": "toutes-faites",
+   "titre": "Les phrases toutes faites",
+   "famille": "Les indispensables",
+   "intro": "Courtes, prêtes à servir, à savoir sans réfléchir.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Demander",
+     "en": "Is there a toilet I could use?",
+     "fr": "Y a-t-il des toilettes que je pourrais utiliser ?"
+    },
+    {
+     "signe": "Demander",
+     "en": "Could I have this one, please?",
+     "fr": "Je pourrais avoir celui-ci, s’il vous plaît ?"
+    },
+    {
+     "signe": "Demander",
+     "en": "Is it all right if I sit here?",
+     "fr": "Je peux m’asseoir ici ?"
+    },
+    {
+     "signe": "Demander",
+     "en": "Would you mind taking a photo of us?",
+     "fr": "Cela vous ennuierait de nous prendre en photo ?"
+    },
+    {
+     "signe": "Comprendre",
+     "en": "What does that mean?",
+     "fr": "Qu’est-ce que ça veut dire ?"
+    },
+    {
+     "signe": "Comprendre",
+     "en": "What's the word for this?",
+     "fr": "Comment s’appelle ceci ?"
+    },
+    {
+     "signe": "Comprendre",
+     "en": "Is that right?",
+     "fr": "C’est bien ça ?"
+    },
+    {
+     "signe": "Offrir",
+     "en": "After you.",
+     "fr": "Après vous."
+    },
+    {
+     "signe": "Offrir",
+     "en": "There you go.",
+     "fr": "Et voilà."
+    },
+    {
+     "signe": "Offrir",
+     "en": "Help yourself.",
+     "fr": "Servez-vous."
+    },
+    {
+     "signe": "Accepter",
+     "en": "Yes, please.",
+     "fr": "Oui, volontiers."
+    },
+    {
+     "signe": "Refuser",
+     "en": "No, thank you. I'm fine.",
+     "fr": "Non merci, ça va."
+    },
+    {
+     "signe": "Hésiter",
+     "en": "I haven't decided yet.",
+     "fr": "Je n’ai pas encore choisi."
+    },
+    {
+     "signe": "Passer",
+     "en": "Excuse me, could I get past?",
+     "fr": "Pardon, je peux passer ?"
+    },
+    {
+     "signe": "S’excuser",
+     "en": "Sorry to bother you.",
+     "fr": "Excusez-moi de vous déranger."
+    },
+    {
+     "signe": "Répondre à un merci",
+     "en": "My pleasure.",
+     "fr": "Avec plaisir."
+    },
+    {
+     "signe": "Répondre à une excuse",
+     "en": "That's all right.",
+     "fr": "Ce n’est rien."
+    },
+    {
+     "signe": "Rassurer",
+     "en": "Don't worry about it.",
+     "fr": "Ne vous en faites pas."
+    },
+    {
+     "signe": "Attendre",
+     "en": "I won't be long.",
+     "fr": "Je n’en ai pas pour longtemps."
+    },
+    {
+     "signe": "Prendre congé",
+     "en": "See you later!",
+     "fr": "À plus tard !"
+    },
+    {
+     "signe": "Prendre congé",
+     "en": "It was nice to meet you.",
+     "fr": "J’ai été ravi de faire votre connaissance."
+    }
+   ],
+   "note": "*Yes, please* et *no, thank you* : un *yes* ou un *no* tout seul surprend à table ou dans un magasin.",
+   "phrases": true
+  },
+  {
+   "id": "sous-entendus",
+   "titre": "Ce qu’on dit, ce qu’on veut dire",
+   "famille": "Parler comme un Britannique",
+   "intro": "Les Britanniques atténuent volontiers, en bien comme en mal. Le ton et le contexte comptent autant que les mots : c’est une tendance, pas un code secret.",
+   "colonnes": [
+    "Sens probable",
+    "On dit",
+    "Mot à mot"
+   ],
+   "lignes": [
+    {
+     "signe": "C’est très bien",
+     "en": "Not bad at all.",
+     "fr": "Pas mal du tout."
+    },
+    {
+     "signe": "C’est correct, sans plus",
+     "en": "It's quite good.",
+     "fr": "C’est assez bien."
+    },
+    {
+     "signe": "Ça ne me plaît pas",
+     "en": "It's not really my cup of tea.",
+     "fr": "Ce n’est pas vraiment ma tasse de thé."
+    },
+    {
+     "signe": "Je n’y crois guère",
+     "en": "That's an interesting idea.",
+     "fr": "C’est une idée intéressante."
+    },
+    {
+     "signe": "C’est risqué",
+     "en": "That's a brave decision.",
+     "fr": "C’est une décision courageuse."
+    },
+    {
+     "signe": "Je ne suis pas d’accord du tout",
+     "en": "With the greatest respect, I disagree.",
+     "fr": "Avec tout le respect que je vous dois, je ne suis pas d’accord."
+    },
+    {
+     "signe": "C’est un vrai problème",
+     "en": "We've got a slight problem.",
+     "fr": "Nous avons un léger problème."
+    },
+    {
+     "signe": "Je suis très mécontent",
+     "en": "I'm a bit disappointed.",
+     "fr": "Je suis un peu déçu."
+    },
+    {
+     "signe": "C’est franchement mauvais",
+     "en": "It could be better.",
+     "fr": "Ça pourrait être mieux."
+    },
+    {
+     "signe": "Ça va mal",
+     "en": "Things aren't ideal.",
+     "fr": "La situation n’est pas idéale."
+    },
+    {
+     "signe": "Il pleut à verse",
+     "en": "It's a bit damp out there.",
+     "fr": "C’est un peu humide dehors."
+    },
+    {
+     "signe": "Je vais très bien, ou je n’en dis pas plus",
+     "en": "Mustn't grumble.",
+     "fr": "Il ne faut pas se plaindre."
+    },
+    {
+     "signe": "Sans doute jamais",
+     "en": "I'll bear it in mind.",
+     "fr": "J’y penserai."
+    },
+    {
+     "signe": "Ce n’est pas une invitation ferme",
+     "en": "You must come for dinner.",
+     "fr": "Il faut que vous veniez dîner."
+    },
+    {
+     "signe": "C’est non",
+     "en": "I'll see what I can do, but I can't promise.",
+     "fr": "Je vais voir ce que je peux faire, mais je ne promets rien."
+    },
+    {
+     "signe": "Il est temps de partir",
+     "en": "Well, I mustn't keep you.",
+     "fr": "Bon, je ne veux pas vous retenir."
+    }
+   ],
+   "note": "*You must come for dinner* n’est une vraie invitation que si l’on te propose un jour. Et *quite* change de force devant un adjectif absolu : *quite right*, « tout à fait juste ».",
+   "phrases": true
+  },
+  {
+   "id": "sorry",
+   "titre": "Les mille vies de « sorry »",
+   "famille": "Parler comme un Britannique",
+   "intro": "Un seul mot pour s’excuser, aborder, faire répéter ou contredire.",
+   "colonnes": [
+    "On s’en sert pour",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "S’excuser",
+     "en": "I'm so sorry I'm late.",
+     "fr": "Je suis vraiment désolé d’être en retard."
+    },
+    {
+     "signe": "S’excuser à peine",
+     "en": "Oops, sorry!",
+     "fr": "Oups, pardon !"
+    },
+    {
+     "signe": "Aborder",
+     "en": "Sorry, is this the queue?",
+     "fr": "Pardon, c’est bien la file d’attente ?"
+    },
+    {
+     "signe": "Faire répéter",
+     "en": "Sorry, what was that?",
+     "fr": "Pardon, vous disiez ?"
+    },
+    {
+     "signe": "Se frayer un chemin",
+     "en": "Sorry, can I just squeeze past?",
+     "fr": "Pardon, je peux me faufiler ?"
+    },
+    {
+     "signe": "Interrompre",
+     "en": "Sorry to interrupt.",
+     "fr": "Désolé de vous interrompre."
+    },
+    {
+     "signe": "Se corriger",
+     "en": "On Tuesday, sorry, Thursday.",
+     "fr": "Mardi, pardon, jeudi."
+    },
+    {
+     "signe": "Refuser",
+     "en": "Sorry, I can't make it.",
+     "fr": "Désolé, je ne pourrai pas venir."
+    },
+    {
+     "signe": "Contredire",
+     "en": "Sorry, but that's not right.",
+     "fr": "Désolé, mais c’est inexact."
+    },
+    {
+     "signe": "Se plaindre",
+     "en": "Sorry, but I ordered the soup.",
+     "fr": "Excusez-moi, mais j’avais commandé la soupe."
+    },
+    {
+     "signe": "Compatir",
+     "en": "I'm sorry for your loss.",
+     "fr": "Toutes mes condoléances."
+    },
+    {
+     "signe": "On t’a bousculé",
+     "en": "Sorry!",
+     "fr": "Pardon ! (souvent dit aussi par celui qu’on bouscule)"
+    }
+   ],
+   "note": "*Sorry?* avec la voix qui monte fait répéter ; *sorry* avec la voix qui descend s’excuse.",
+   "phrases": true
+  },
+  {
+   "id": "politesse",
+   "titre": "La même demande, de sèche à très polie",
+   "famille": "Parler comme un Britannique",
+   "intro": "Plus la phrase est longue et indirecte, plus elle est polie. La bonne note avec un inconnu : *could you*.",
+   "colonnes": [
+    "Ton",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Un ordre",
+     "en": "Shut the door!",
+     "fr": "Ferme la porte !"
+    },
+    {
+     "signe": "Sec",
+     "en": "Shut the door, please.",
+     "fr": "Ferme la porte, s’il te plaît."
+    },
+    {
+     "signe": "Entre proches",
+     "en": "Can you shut the door?",
+     "fr": "Tu peux fermer la porte ?"
+    },
+    {
+     "signe": "Poli, avec tous",
+     "en": "Could you shut the door, please?",
+     "fr": "Pourriez-vous fermer la porte, s’il vous plaît ?"
+    },
+    {
+     "signe": "Très poli",
+     "en": "Would you mind shutting the door?",
+     "fr": "Cela vous ennuierait de fermer la porte ?"
+    },
+    {
+     "signe": "Très poli",
+     "en": "Could you possibly shut the door?",
+     "fr": "Vous serait-il possible de fermer la porte ?"
+    },
+    {
+     "signe": "À l’excès",
+     "en": "I was wondering if you could shut the door.",
+     "fr": "Je me demandais si vous pourriez fermer la porte."
+    },
+    {
+     "signe": "Je veux, sec",
+     "en": "I want a coffee.",
+     "fr": "Je veux un café."
+    },
+    {
+     "signe": "Je voudrais",
+     "en": "I'd like a coffee, please.",
+     "fr": "Je voudrais un café, s’il vous plaît."
+    },
+    {
+     "signe": "Au comptoir",
+     "en": "Can I get a coffee, please?",
+     "fr": "Je peux avoir un café, s’il vous plaît ?"
+    },
+    {
+     "signe": "Plus soigné",
+     "en": "Could I have a coffee, please?",
+     "fr": "Pourrais-je avoir un café, s’il vous plaît ?"
+    },
+    {
+     "signe": "Ne fais pas ça, sec",
+     "en": "Don't smoke here.",
+     "fr": "Ne fumez pas ici."
+    },
+    {
+     "signe": "Ne fais pas ça, poli",
+     "en": "Would you mind not smoking here?",
+     "fr": "Cela vous ennuierait de ne pas fumer ici ?"
+    }
+   ],
+   "note": "Après *would you mind*, le verbe prend *~-ing*. Pour accepter, on répond *not at all* ou *of course not* : « non, ça ne m’ennuie pas ».",
+   "phrases": true
+  },
+  {
+   "id": "gb-us",
+   "titre": "Britannique ou américain ?",
+   "famille": "Parler comme un Britannique",
+   "intro": "D’abord le mot américain, celui des films ; puis, en vert, celui qu’on attend au Royaume-Uni.",
+   "colonnes": [
+    "Aux États-Unis",
+    "Au Royaume-Uni",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "apartment",
+     "en": "a flat",
+     "fr": "un appartement"
+    },
+    {
+     "signe": "elevator",
+     "en": "a lift",
+     "fr": "un ascenseur"
+    },
+    {
+     "signe": "first floor",
+     "en": "the ground floor",
+     "fr": "le rez-de-chaussée"
+    },
+    {
+     "signe": "second floor",
+     "en": "the first floor",
+     "fr": "le premier étage"
+    },
+    {
+     "signe": "restroom",
+     "en": "the toilets",
+     "fr": "les toilettes"
+    },
+    {
+     "signe": "faucet",
+     "en": "a tap",
+     "fr": "un robinet"
+    },
+    {
+     "signe": "trash",
+     "en": "rubbish",
+     "fr": "les ordures"
+    },
+    {
+     "signe": "trash can",
+     "en": "a bin",
+     "fr": "une poubelle"
+    },
+    {
+     "signe": "closet",
+     "en": "a wardrobe",
+     "fr": "une armoire, une penderie"
+    },
+    {
+     "signe": "vacation",
+     "en": "a holiday",
+     "fr": "des vacances"
+    },
+    {
+     "signe": "fall",
+     "en": "autumn",
+     "fr": "l’automne"
+    },
+    {
+     "signe": "line",
+     "en": "a queue",
+     "fr": "une file d’attente"
+    },
+    {
+     "signe": "subway",
+     "en": "the underground",
+     "fr": "le métro"
+    },
+    {
+     "signe": "sidewalk",
+     "en": "the pavement",
+     "fr": "le trottoir"
+    },
+    {
+     "signe": "truck",
+     "en": "a lorry",
+     "fr": "un camion"
+    },
+    {
+     "signe": "gas",
+     "en": "petrol",
+     "fr": "l’essence"
+    },
+    {
+     "signe": "parking lot",
+     "en": "a car park",
+     "fr": "un parking"
+    },
+    {
+     "signe": "highway",
+     "en": "a motorway",
+     "fr": "une autoroute"
+    },
+    {
+     "signe": "traffic circle",
+     "en": "a roundabout",
+     "fr": "un rond-point"
+    },
+    {
+     "signe": "trunk",
+     "en": "the boot",
+     "fr": "le coffre de la voiture"
+    },
+    {
+     "signe": "hood",
+     "en": "the bonnet",
+     "fr": "le capot"
+    },
+    {
+     "signe": "license plate",
+     "en": "a number plate",
+     "fr": "une plaque d’immatriculation"
+    },
+    {
+     "signe": "round-trip ticket",
+     "en": "a return ticket",
+     "fr": "un aller-retour"
+    },
+    {
+     "signe": "one-way ticket",
+     "en": "a single ticket",
+     "fr": "un aller simple"
+    },
+    {
+     "signe": "cell phone",
+     "en": "a mobile",
+     "fr": "un téléphone portable"
+    },
+    {
+     "signe": "check",
+     "en": "the bill",
+     "fr": "l’addition"
+    },
+    {
+     "signe": "fries",
+     "en": "chips",
+     "fr": "les frites"
+    },
+    {
+     "signe": "chips",
+     "en": "crisps",
+     "fr": "les chips"
+    },
+    {
+     "signe": "cookie",
+     "en": "a biscuit",
+     "fr": "un biscuit"
+    },
+    {
+     "signe": "candy",
+     "en": "sweets",
+     "fr": "des bonbons"
+    },
+    {
+     "signe": "eggplant",
+     "en": "an aubergine",
+     "fr": "une aubergine"
+    },
+    {
+     "signe": "zucchini",
+     "en": "a courgette",
+     "fr": "une courgette"
+    },
+    {
+     "signe": "pants",
+     "en": "trousers",
+     "fr": "un pantalon"
+    },
+    {
+     "signe": "sweater",
+     "en": "a jumper",
+     "fr": "un pull"
+    },
+    {
+     "signe": "sneakers",
+     "en": "trainers",
+     "fr": "des baskets"
+    },
+    {
+     "signe": "flashlight",
+     "en": "a torch",
+     "fr": "une lampe de poche"
+    },
+    {
+     "signe": "soccer",
+     "en": "football",
+     "fr": "le football"
+    },
+    {
+     "signe": "movie theater",
+     "en": "the cinema",
+     "fr": "le cinéma"
+    },
+    {
+     "signe": "drugstore",
+     "en": "a chemist's",
+     "fr": "une pharmacie"
+    },
+    {
+     "signe": "mail",
+     "en": "the post",
+     "fr": "le courrier"
+    },
+    {
+     "signe": "zip code",
+     "en": "a postcode",
+     "fr": "un code postal"
+    }
+   ],
+   "note": "Un Britannique comprend les deux. Trois pièges : *chips*, *pants* (le slip au Royaume-Uni) et *first floor*, le premier étage au Royaume-Uni, le rez-de-chaussée aux États-Unis.",
+   "empile": true
+  },
+  {
+   "id": "faux-amis",
+   "titre": "Les faux amis",
+   "famille": "Parler comme un Britannique",
+   "intro": "Ils ressemblent au français, mais disent autre chose.",
+   "colonnes": [
+    "Le piège",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "eventually ≠ éventuellement",
+     "en": "We got there eventually.",
+     "fr": "Nous avons fini par y arriver."
+    },
+    {
+     "signe": "possibly = éventuellement",
+     "en": "We could possibly go by train.",
+     "fr": "Nous pourrions éventuellement y aller en train."
+    },
+    {
+     "signe": "actually ≠ actuellement",
+     "en": "It's actually quite easy.",
+     "fr": "En fait, c’est assez facile."
+    },
+    {
+     "signe": "currently = actuellement",
+     "en": "The lift is currently out of order.",
+     "fr": "L’ascenseur est actuellement en panne."
+    },
+    {
+     "signe": "sensible ≠ sensible",
+     "en": "Wear sensible shoes.",
+     "fr": "Mets des chaussures pratiques."
+    },
+    {
+     "signe": "sensitive = sensible",
+     "en": "I've got sensitive skin.",
+     "fr": "J’ai la peau sensible."
+    },
+    {
+     "signe": "library ≠ librairie",
+     "en": "I borrowed it from the library.",
+     "fr": "Je l’ai emprunté à la bibliothèque."
+    },
+    {
+     "signe": "bookshop = librairie",
+     "en": "Is there a good bookshop in town?",
+     "fr": "Y a-t-il une bonne librairie en ville ?"
+    },
+    {
+     "signe": "journey ≠ journée",
+     "en": "Have a safe journey!",
+     "fr": "Bon voyage !"
+    },
+    {
+     "signe": "to attend ≠ attendre",
+     "en": "I attended the meeting.",
+     "fr": "J’ai assisté à la réunion."
+    },
+    {
+     "signe": "to assist ≠ assister à",
+     "en": "A member of staff will assist you.",
+     "fr": "Un membre du personnel va vous aider."
+    },
+    {
+     "signe": "to rest ≠ rester",
+     "en": "You should rest for a bit.",
+     "fr": "Tu devrais te reposer un peu."
+    },
+    {
+     "signe": "to stay = rester",
+     "en": "I'd like to stay here.",
+     "fr": "J’aimerais rester ici."
+    },
+    {
+     "signe": "to pass an exam ≠ passer un examen",
+     "en": "She passed her exam!",
+     "fr": "Elle a réussi son examen !"
+    },
+    {
+     "signe": "to sit an exam = passer un examen",
+     "en": "He's sitting an exam tomorrow.",
+     "fr": "Il passe un examen demain."
+    },
+    {
+     "signe": "to demand ≠ demander",
+     "en": "They're demanding an explanation.",
+     "fr": "Ils exigent une explication."
+    },
+    {
+     "signe": "to ask = demander",
+     "en": "Let's ask someone.",
+     "fr": "Demandons à quelqu’un."
+    },
+    {
+     "signe": "chance ≠ chance",
+     "en": "There's a good chance of rain.",
+     "fr": "Il y a de fortes probabilités de pluie."
+    },
+    {
+     "signe": "luck = chance",
+     "en": "What a stroke of luck!",
+     "fr": "Quel coup de chance !"
+    },
+    {
+     "signe": "lecture ≠ lecture",
+     "en": "The lecture starts at ten.",
+     "fr": "La conférence commence à dix heures."
+    },
+    {
+     "signe": "delay ≠ délai",
+     "en": "There's a ten-minute delay.",
+     "fr": "Il y a dix minutes de retard."
+    },
+    {
+     "signe": "money ≠ monnaie",
+     "en": "I haven't got much money.",
+     "fr": "Je n’ai pas beaucoup d’argent."
+    },
+    {
+     "signe": "deception ≠ déception",
+     "en": "It was pure deception.",
+     "fr": "C’était de la pure tromperie."
+    },
+    {
+     "signe": "disappointment = déception",
+     "en": "What a disappointment!",
+     "fr": "Quelle déception !"
+    },
+    {
+     "signe": "envy ≠ envie de",
+     "en": "They were green with envy.",
+     "fr": "Ils étaient verts de jalousie."
+    },
+    {
+     "signe": "grapes ≠ grappes",
+     "en": "These grapes are delicious.",
+     "fr": "Ce raisin est délicieux."
+    },
+    {
+     "signe": "prune ≠ prune",
+     "en": "I don't like prunes.",
+     "fr": "Je n’aime pas les pruneaux."
+    },
+    {
+     "signe": "raisin ≠ raisin",
+     "en": "There are raisins in the cake.",
+     "fr": "Il y a des raisins secs dans le gâteau."
+    },
+    {
+     "signe": "preservatives ≠ préservatifs",
+     "en": "It contains no preservatives.",
+     "fr": "Ça ne contient pas de conservateurs."
+    },
+    {
+     "signe": "pretend ≠ prétendre",
+     "en": "He pretended to be asleep.",
+     "fr": "Il a fait semblant de dormir."
+    }
+   ],
+   "note": "À gauche du signe, le mot anglais ; à droite, le mot français. ≠ montre le piège, = le mot qu’il te faut.",
+   "phrases": true
+  },
+  {
+   "id": "argent-familier",
+   "titre": "L’argent, familièrement",
+   "famille": "Parler comme un Britannique",
+   "intro": "À comprendre plus qu’à employer. *Quid* et *grand* ne prennent pas de *~-s*.",
+   "colonnes": [
+    "Somme",
+    "On dit",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "£1",
+     "en": "a quid",
+     "fr": "une livre"
+    },
+    {
+     "signe": "£5",
+     "en": "a fiver",
+     "fr": "un billet de cinq"
+    },
+    {
+     "signe": "£10",
+     "en": "a tenner",
+     "fr": "un billet de dix"
+    },
+    {
+     "signe": "£20",
+     "en": "twenty quid",
+     "fr": "vingt livres"
+    },
+    {
+     "signe": "£25",
+     "en": "a pony",
+     "fr": "vingt-cinq livres (argot de Londres)"
+    },
+    {
+     "signe": "£500",
+     "en": "a monkey",
+     "fr": "cinq cents livres (argot de Londres)"
+    },
+    {
+     "signe": "£1,000",
+     "en": "a grand",
+     "fr": "mille livres"
+    },
+    {
+     "signe": "£3,000",
+     "en": "three grand",
+     "fr": "trois mille livres"
+    },
+    {
+     "signe": "l’argent",
+     "en": "cash",
+     "fr": "du liquide"
+    },
+    {
+     "signe": "l’argent",
+     "en": "dosh",
+     "fr": "du fric"
+    },
+    {
+     "signe": "fauché",
+     "en": "skint",
+     "fr": "fauché, sans un sou"
+    },
+    {
+     "signe": "pas cher",
+     "en": "a bargain",
+     "fr": "une affaire"
+    },
+    {
+     "signe": "trop cher",
+     "en": "a rip-off",
+     "fr": "une arnaque"
+    },
+    {
+     "signe": "très cher",
+     "en": "it costs a bomb",
+     "fr": "ça coûte les yeux de la tête"
+    },
+    {
+     "signe": "dépenser trop",
+     "en": "to splash out",
+     "fr": "faire une folie"
+    },
+    {
+     "signe": "partager",
+     "en": "to go halves",
+     "fr": "partager moitié-moitié"
+    }
+   ],
+   "note": "Les *pony* et *monkey* s’entendent surtout dans les films et aux courses. *Quid*, *fiver* et *tenner* se disent partout, tous les jours."
+  },
+  {
+   "id": "textos",
+   "titre": "Les abréviations des messages",
+   "famille": "Parler comme un Britannique",
+   "intro": "Entre proches seulement. Un *x* à la fin d’un message est une bise.",
+   "colonnes": [
+    "On écrit",
+    "En toutes lettres",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "thx",
+     "en": "thanks",
+     "fr": "merci"
+    },
+    {
+     "signe": "pls",
+     "en": "please",
+     "fr": "s’il te plaît"
+    },
+    {
+     "signe": "np",
+     "en": "no problem",
+     "fr": "pas de problème"
+    },
+    {
+     "signe": "u",
+     "en": "you",
+     "fr": "tu, toi"
+    },
+    {
+     "signe": "r u",
+     "en": "are you",
+     "fr": "es-tu"
+    },
+    {
+     "signe": "gr8",
+     "en": "great",
+     "fr": "super"
+    },
+    {
+     "signe": "l8r",
+     "en": "later",
+     "fr": "plus tard"
+    },
+    {
+     "signe": "2moro",
+     "en": "tomorrow",
+     "fr": "demain"
+    },
+    {
+     "signe": "btw",
+     "en": "by the way",
+     "fr": "au fait"
+    },
+    {
+     "signe": "tbh",
+     "en": "to be honest",
+     "fr": "pour être franc"
+    },
+    {
+     "signe": "imo",
+     "en": "in my opinion",
+     "fr": "à mon avis"
+    },
+    {
+     "signe": "idk",
+     "en": "I don't know",
+     "fr": "je ne sais pas"
+    },
+    {
+     "signe": "omw",
+     "en": "on my way",
+     "fr": "j’arrive, je suis en route"
+    },
+    {
+     "signe": "brb",
+     "en": "be right back",
+     "fr": "je reviens tout de suite"
+    },
+    {
+     "signe": "ttyl",
+     "en": "talk to you later",
+     "fr": "à plus tard"
+    },
+    {
+     "signe": "lol",
+     "en": "laughing out loud",
+     "fr": "mort de rire"
+    },
+    {
+     "signe": "fyi",
+     "en": "for your information",
+     "fr": "pour information"
+    },
+    {
+     "signe": "tbc",
+     "en": "to be confirmed",
+     "fr": "à confirmer"
+    },
+    {
+     "signe": "RSVP",
+     "en": "please reply",
+     "fr": "réponse souhaitée"
+    },
+    {
+     "signe": "x",
+     "en": "a kiss",
+     "fr": "une bise"
+    }
+   ],
+   "note": "*RSVP*, emprunté au français, et *FYI* s’emploient aussi dans un courriel ordinaire. *LOL* ne veut pas dire *lots of love*, malgré une confusion célèbre.",
+   "empile": true
+  },
+  {
+   "id": "courrier",
+   "titre": "Ouvrir et fermer une lettre ou un courriel",
+   "famille": "Parler comme un Britannique",
+   "intro": "On assortit la fin au début. Dans un courriel, *Kind regards* convient presque toujours.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Début, inconnu",
+     "en": "Dear Sir or Madam,",
+     "fr": "Madame, Monsieur,"
+    },
+    {
+     "signe": "Début, nom connu",
+     "en": "Dear Mr Evans,",
+     "fr": "Monsieur,"
+    },
+    {
+     "signe": "Début, entre les deux",
+     "en": "Dear Susan,",
+     "fr": "Chère Susan,"
+    },
+    {
+     "signe": "Début, amical",
+     "en": "Hi Tom,",
+     "fr": "Salut Tom,"
+    },
+    {
+     "signe": "Écrire pour",
+     "en": "I'm writing to ask about your prices.",
+     "fr": "Je vous écris pour connaître vos tarifs."
+    },
+    {
+     "signe": "Remercier",
+     "en": "Thank you for your email.",
+     "fr": "Merci pour votre courriel."
+    },
+    {
+     "signe": "Demander",
+     "en": "I'd be grateful if you could confirm my booking.",
+     "fr": "Je vous serais reconnaissant de confirmer ma réservation."
+    },
+    {
+     "signe": "Joindre",
+     "en": "Please find attached a copy of my passport.",
+     "fr": "Veuillez trouver ci-joint une copie de mon passeport."
+    },
+    {
+     "signe": "S’excuser",
+     "en": "Apologies for the late reply.",
+     "fr": "Toutes mes excuses pour cette réponse tardive."
+    },
+    {
+     "signe": "Relancer",
+     "en": "I was wondering if you'd had a chance to read my email.",
+     "fr": "Je me demandais si vous aviez pu lire mon courriel."
+    },
+    {
+     "signe": "Avant de finir",
+     "en": "Please let me know if you need anything else.",
+     "fr": "N’hésitez pas à me dire s’il vous faut autre chose."
+    },
+    {
+     "signe": "Avant de finir, amical",
+     "en": "Looking forward to seeing you!",
+     "fr": "J’ai hâte de te voir !"
+    },
+    {
+     "signe": "Fin, après « Dear Sir or Madam »",
+     "en": "Yours faithfully,",
+     "fr": "Veuillez agréer mes salutations distinguées."
+    },
+    {
+     "signe": "Fin, après un nom",
+     "en": "Yours sincerely,",
+     "fr": "Veuillez agréer mes salutations distinguées."
+    },
+    {
+     "signe": "Fin, courriel poli",
+     "en": "Kind regards,",
+     "fr": "Cordialement,"
+    },
+    {
+     "signe": "Fin, amical",
+     "en": "All the best,",
+     "fr": "Amicalement,"
+    },
+    {
+     "signe": "Fin, proches",
+     "en": "Lots of love,",
+     "fr": "Je t’embrasse,"
+    }
+   ],
+   "note": "L’usage traditionnel distingue *Yours faithfully* et *Yours sincerely*, surtout dans les lettres. Les Américains écrivent *Sincerely*.",
+   "phrases": true
+  },
+  {
+   "id": "bieres",
+   "titre": "Les bières et les cidres",
+   "famille": "À table et au pub",
+   "intro": "Au pub, demande d’abord un style, puis une taille : *a pint of bitter, please*.",
+   "colonnes": [
+    "En bref",
+    "Au comptoir",
+    "Ce que c’est"
+   ],
+   "lignes": [
+    {
+     "signe": "ambrée, peu gazeuse",
+     "en": "bitter",
+     "fr": "la bière traditionnelle anglaise, amère, servie fraîche mais pas glacée"
+    },
+    {
+     "signe": "ambrée, plus forte",
+     "en": "best bitter",
+     "fr": "une « bitter » un peu plus forte"
+    },
+    {
+     "signe": "douce, souvent brune",
+     "en": "mild",
+     "fr": "une bière peu amère, souvent légère en alcool"
+    },
+    {
+     "signe": "dorée",
+     "en": "golden ale",
+     "fr": "une bière dorée, plus légère en malt et souvent fruitée"
+    },
+    {
+     "signe": "blonde houblonnée",
+     "en": "pale ale",
+     "fr": "une bière claire, houblonnée"
+    },
+    {
+     "signe": "très houblonnée",
+     "en": "IPA",
+     "fr": "India pale ale, plus amère et plus aromatique"
+    },
+    {
+     "signe": "brune",
+     "en": "porter",
+     "fr": "une bière brune aux notes de malt grillé, née à Londres"
+    },
+    {
+     "signe": "noire",
+     "en": "stout",
+     "fr": "une bière presque noire, au goût de torréfié, comme la Guinness"
+    },
+    {
+     "signe": "blonde, froide",
+     "en": "lager",
+     "fr": "une blonde gazeuse, servie froide"
+    },
+    {
+     "signe": "de blé",
+     "en": "wheat beer",
+     "fr": "une bière de blé, souvent trouble"
+    },
+    {
+     "signe": "au tonneau",
+     "en": "real ale",
+     "fr": "une bière qui finit de fermenter dans son tonneau, tirée à la pompe à main"
+    },
+    {
+     "signe": "sans alcool",
+     "en": "alcohol-free beer",
+     "fr": "de la bière sans alcool"
+    },
+    {
+     "signe": "cidre sec",
+     "en": "dry cider",
+     "fr": "du cidre sec"
+    },
+    {
+     "signe": "cidre doux",
+     "en": "sweet cider",
+     "fr": "du cidre doux"
+    },
+    {
+     "signe": "cidre trouble",
+     "en": "scrumpy",
+     "fr": "un cidre fermier du sud-ouest de l’Angleterre, trouble et fort"
+    },
+    {
+     "signe": "poiré",
+     "en": "perry",
+     "fr": "du poiré, à base de poires"
+    },
+    {
+     "signe": "moitié-moitié",
+     "en": "a shandy",
+     "fr": "un panaché, bière et limonade"
+    },
+    {
+     "signe": "avec du cassis",
+     "en": "cider and black",
+     "fr": "du cidre avec un trait de sirop de cassis"
+    }
+   ],
+   "note": "*Cider* est toujours alcoolisé au Royaume-Uni. *On draught* ou *on tap* veut dire « à la pression ».",
+   "empile": true
+  },
+  {
+   "id": "commander-pub",
+   "titre": "Commander au pub",
+   "famille": "À table et au pub",
+   "intro": "De la taille du verre à la dernière commande.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Choisir",
+     "en": "What have you got on tap?",
+     "fr": "Qu’avez-vous à la pression ?"
+    },
+    {
+     "signe": "Goûter",
+     "en": "Could I try a little of this one?",
+     "fr": "Je pourrais goûter un peu de celle-ci ?"
+    },
+    {
+     "signe": "Une pinte, 57 cl",
+     "en": "A pint of lager, please.",
+     "fr": "Une pinte de blonde, s’il vous plaît."
+    },
+    {
+     "signe": "Un demi, 28 cl",
+     "en": "Just a half for me.",
+     "fr": "Juste un demi pour moi."
+    },
+    {
+     "signe": "Un tiers, 19 cl",
+     "en": "Do you do thirds?",
+     "fr": "Servez-vous des tiers de pinte ?"
+    },
+    {
+     "signe": "Petit verre de vin",
+     "en": "A small glass of white, please.",
+     "fr": "Un petit verre de blanc, s’il vous plaît."
+    },
+    {
+     "signe": "Grand verre de vin",
+     "en": "A large glass of red, please.",
+     "fr": "Un grand verre de rouge, s’il vous plaît."
+    },
+    {
+     "signe": "Un alcool fort",
+     "en": "A single whisky, please.",
+     "fr": "Un whisky simple, s’il vous plaît."
+    },
+    {
+     "signe": "Double dose",
+     "en": "Make it a double.",
+     "fr": "Mettez-m’en un double."
+    },
+    {
+     "signe": "Avec glaçons",
+     "en": "With ice and lemon, please.",
+     "fr": "Avec des glaçons et du citron, s’il vous plaît."
+    },
+    {
+     "signe": "Sans eau ni glaçons",
+     "en": "I'll have it neat.",
+     "fr": "Je le prends sec."
+    },
+    {
+     "signe": "Sans alcool",
+     "en": "What soft drinks do you do?",
+     "fr": "Qu’avez-vous sans alcool ?"
+    },
+    {
+     "signe": "Offrir",
+     "en": "This one's on me.",
+     "fr": "Celle-ci est pour moi."
+    },
+    {
+     "signe": "Ta tournée",
+     "en": "Whose round is it?",
+     "fr": "C’est à qui de payer la tournée ?"
+    },
+    {
+     "signe": "La même chose",
+     "en": "Same again, please.",
+     "fr": "La même chose, s’il vous plaît."
+    },
+    {
+     "signe": "Ouvrir une note",
+     "en": "Can I start a tab?",
+     "fr": "Je peux ouvrir une note ?"
+    },
+    {
+     "signe": "Manger",
+     "en": "Are you still serving food?",
+     "fr": "Servez-vous encore à manger ?"
+    },
+    {
+     "signe": "Ton numéro",
+     "en": "We're on table twelve.",
+     "fr": "Nous sommes à la table douze."
+    },
+    {
+     "signe": "Dernière tournée",
+     "en": "Last orders, please!",
+     "fr": "Dernières commandes ! (crié au bar avant la fermeture)"
+    },
+    {
+     "signe": "Trinquer",
+     "en": "Cheers, everyone!",
+     "fr": "Santé, tout le monde !"
+    }
+   ],
+   "note": "Le gin, le rhum, la vodka et le whisky se servent par dose de 25 ou de 35 ml, selon l’établissement.",
+   "phrases": true
+  },
+  {
+   "id": "cuissons",
+   "titre": "Comment c’est cuit",
+   "famille": "À table et au pub",
+   "intro": "D’abord la viande, du plus saignant au plus cuit, puis les façons de cuire.",
+   "colonnes": [
+    "Cuisson",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "viande, 1",
+     "en": "blue",
+     "fr": "bleu"
+    },
+    {
+     "signe": "viande, 2",
+     "en": "rare",
+     "fr": "saignant"
+    },
+    {
+     "signe": "viande, 3",
+     "en": "medium rare",
+     "fr": "entre saignant et à point"
+    },
+    {
+     "signe": "viande, 4",
+     "en": "medium",
+     "fr": "à point"
+    },
+    {
+     "signe": "viande, 5",
+     "en": "medium well",
+     "fr": "entre à point et bien cuit"
+    },
+    {
+     "signe": "viande, 6",
+     "en": "well done",
+     "fr": "bien cuit"
+    },
+    {
+     "signe": "au four, viande",
+     "en": "roast beef",
+     "fr": "du rosbif"
+    },
+    {
+     "signe": "au four, sans graisse",
+     "en": "baked potatoes",
+     "fr": "des pommes de terre au four"
+    },
+    {
+     "signe": "au gril",
+     "en": "grilled fish",
+     "fr": "du poisson grillé"
+    },
+    {
+     "signe": "à la poêle",
+     "en": "pan-fried salmon",
+     "fr": "du saumon à la poêle"
+    },
+    {
+     "signe": "à la friture",
+     "en": "deep-fried prawns",
+     "fr": "des crevettes frites"
+    },
+    {
+     "signe": "pané",
+     "en": "breaded chicken",
+     "fr": "du poulet pané"
+    },
+    {
+     "signe": "en beignet",
+     "en": "battered cod",
+     "fr": "du cabillaud en beignet"
+    },
+    {
+     "signe": "au barbecue",
+     "en": "barbecued ribs",
+     "fr": "des travers au barbecue"
+    },
+    {
+     "signe": "mijoté",
+     "en": "slow-cooked lamb",
+     "fr": "de l’agneau mijoté longuement"
+    },
+    {
+     "signe": "braisé",
+     "en": "braised beef",
+     "fr": "du bœuf braisé"
+    },
+    {
+     "signe": "en purée",
+     "en": "mashed swede",
+     "fr": "une purée de rutabaga"
+    },
+    {
+     "signe": "râpé",
+     "en": "grated cheese",
+     "fr": "du fromage râpé"
+    },
+    {
+     "signe": "haché",
+     "en": "minced beef",
+     "fr": "du bœuf haché"
+    },
+    {
+     "signe": "cru",
+     "en": "raw oysters",
+     "fr": "des huîtres crues"
+    }
+   ],
+   "note": "Dans un pub, un burger arrive souvent bien cuit d’office.",
+   "empile": true
+  },
+  {
+   "id": "oeufs-facons",
+   "titre": "Les œufs, façon par façon",
+   "famille": "À table et au pub",
+   "intro": "Au petit déjeuner, on te demandera : *How would you like your eggs?*",
+   "colonnes": [
+    "Façon",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "au plat, jaune coulant",
+     "en": "fried, with a runny yolk",
+     "fr": "au plat, avec le jaune coulant"
+    },
+    {
+     "signe": "au plat, retourné",
+     "en": "fried, over easy",
+     "fr": "retourné, jaune encore coulant (plutôt américain)"
+    },
+    {
+     "signe": "à la coque",
+     "en": "a boiled egg with soldiers",
+     "fr": "un œuf à la coque avec des mouillettes"
+    },
+    {
+     "signe": "dur",
+     "en": "an egg mayo sandwich",
+     "fr": "un sandwich à l’œuf dur et à la mayonnaise"
+    },
+    {
+     "signe": "brouillé",
+     "en": "scrambled eggs on toast",
+     "fr": "des œufs brouillés sur du pain grillé"
+    },
+    {
+     "signe": "poché",
+     "en": "eggs Benedict",
+     "fr": "œufs pochés, jambon et sauce hollandaise sur un petit pain rond"
+    },
+    {
+     "signe": "poché, sans viande",
+     "en": "eggs Florentine",
+     "fr": "œufs pochés, épinards et sauce hollandaise"
+    },
+    {
+     "signe": "poché, au saumon",
+     "en": "eggs Royale",
+     "fr": "œufs pochés, saumon fumé et sauce hollandaise"
+    },
+    {
+     "signe": "omelette",
+     "en": "a cheese omelette",
+     "fr": "une omelette au fromage"
+    },
+    {
+     "signe": "mariné",
+     "en": "a pickled egg",
+     "fr": "un œuf dur au vinaigre, grignotage de pub"
+    },
+    {
+     "signe": "élevage en plein air",
+     "en": "free-range eggs",
+     "fr": "des œufs de poules élevées en plein air"
+    }
+   ],
+   "note": "Les *soldiers* sont des bâtonnets de pain beurré, à tremper dans le jaune.",
+   "empile": true
+  },
+  {
+   "id": "pommes-de-terre",
+   "titre": "La pomme de terre dans tous ses états",
+   "famille": "À table et au pub",
+   "intro": "Elle accompagne presque tout, et change souvent de nom.",
+   "colonnes": [
+    "Forme",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "frites épaisses",
+     "en": "chunky chips",
+     "fr": "de grosses frites"
+    },
+    {
+     "signe": "frites fines",
+     "en": "skinny fries",
+     "fr": "des frites fines, à l’américaine"
+    },
+    {
+     "signe": "frites de patate douce",
+     "en": "sweet potato fries",
+     "fr": "des frites de patate douce"
+    },
+    {
+     "signe": "purée",
+     "en": "creamy mash",
+     "fr": "une purée onctueuse"
+    },
+    {
+     "signe": "au four, entière",
+     "en": "a jacket potato with beans",
+     "fr": "une pomme de terre au four avec des haricots à la tomate"
+    },
+    {
+     "signe": "au four, croustillante",
+     "en": "roast potatoes",
+     "fr": "des pommes de terre rôties, avec le rôti du dimanche"
+    },
+    {
+     "signe": "nouvelles",
+     "en": "new potatoes",
+     "fr": "des pommes de terre nouvelles"
+    },
+    {
+     "signe": "à l’eau",
+     "en": "boiled potatoes",
+     "fr": "des pommes de terre à l’eau"
+    },
+    {
+     "signe": "en quartiers",
+     "en": "potato wedges",
+     "fr": "des quartiers de pomme de terre épicés"
+    },
+    {
+     "signe": "galette râpée",
+     "en": "a hash brown",
+     "fr": "une galette de pommes de terre râpées, au petit déjeuner"
+    },
+    {
+     "signe": "en gratin",
+     "en": "dauphinoise potatoes",
+     "fr": "un gratin dauphinois"
+    },
+    {
+     "signe": "froides",
+     "en": "potato salad",
+     "fr": "une salade de pommes de terre"
+    },
+    {
+     "signe": "entre deux pains",
+     "en": "a chip butty",
+     "fr": "un sandwich aux frites"
+    },
+    {
+     "signe": "en sachet",
+     "en": "ready salted crisps",
+     "fr": "des chips nature, salées"
+    }
+   ],
+   "note": "*Salt and vinegar?* te demandera-t-on au *chippy* : du sel et du vinaigre sur tes frites ?",
+   "empile": true
+  },
+  {
+   "id": "fromages",
+   "titre": "Les fromages",
+   "famille": "À table et au pub",
+   "intro": "À goûter sur un plateau, avec des crackers et du chutney : *a cheeseboard*.",
+   "colonnes": [
+    "Goût",
+    "En anglais",
+    "Ce que c’est"
+   ],
+   "lignes": [
+    {
+     "signe": "doux",
+     "en": "mild Cheddar",
+     "fr": "un cheddar jeune et doux"
+    },
+    {
+     "signe": "corsé",
+     "en": "mature Cheddar",
+     "fr": "un cheddar affiné, plus corsé"
+    },
+    {
+     "signe": "très corsé",
+     "en": "extra mature Cheddar",
+     "fr": "un cheddar longuement affiné"
+    },
+    {
+     "signe": "bleu",
+     "en": "Stilton",
+     "fr": "un bleu anglais, servi traditionnellement avec du porto"
+    },
+    {
+     "signe": "bleu, doux",
+     "en": "Shropshire Blue",
+     "fr": "un bleu à pâte orangée"
+    },
+    {
+     "signe": "orangé",
+     "en": "Red Leicester",
+     "fr": "une pâte ferme et orangée, au goût de noisette"
+    },
+    {
+     "signe": "friable",
+     "en": "Cheshire",
+     "fr": "une pâte friable, un peu salée"
+    },
+    {
+     "signe": "friable, doux",
+     "en": "Wensleydale",
+     "fr": "un fromage du Yorkshire, parfois aux canneberges"
+    },
+    {
+     "signe": "crémeux, acidulé",
+     "en": "Caerphilly",
+     "fr": "un fromage gallois, friable et acidulé"
+    },
+    {
+     "signe": "coulant",
+     "en": "Cornish Brie",
+     "fr": "un brie de Cornouailles"
+    },
+    {
+     "signe": "aux orties",
+     "en": "Cornish Yarg",
+     "fr": "un fromage enveloppé de feuilles d’ortie"
+    },
+    {
+     "signe": "fort",
+     "en": "Stinking Bishop",
+     "fr": "un fromage très odorant, lavé au poiré"
+    },
+    {
+     "signe": "à tartiner",
+     "en": "cream cheese",
+     "fr": "du fromage frais à tartiner"
+    },
+    {
+     "signe": "en grains",
+     "en": "cottage cheese",
+     "fr": "du fromage blanc en grains"
+    },
+    {
+     "signe": "de chèvre",
+     "en": "goat's cheese",
+     "fr": "du fromage de chèvre"
+    }
+   ],
+   "note": "Au Royaume-Uni, le fromage vient souvent après le dessert, ou à sa place. Attention à la prononciation : *Leicester* se dit « lesteur ».",
+   "empile": true
+  },
+  {
+   "id": "the",
+   "titre": "Le thé",
+   "famille": "À table et au pub",
+   "intro": "Sans précision, *tea* est un thé noir, servi avec du lait froid.",
+   "colonnes": [
+    "Pour",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Proposer",
+     "en": "Fancy a cuppa?",
+     "fr": "Une tasse de thé, ça te dit ?"
+    },
+    {
+     "signe": "Proposer",
+     "en": "Shall I put the kettle on?",
+     "fr": "Je mets de l’eau à chauffer ?"
+    },
+    {
+     "signe": "On te demande",
+     "en": "How do you take it?",
+     "fr": "Tu le prends comment ?"
+    },
+    {
+     "signe": "On te demande",
+     "en": "Milk and sugar?",
+     "fr": "Du lait et du sucre ?"
+    },
+    {
+     "signe": "Avec du lait",
+     "en": "White, no sugar, please.",
+     "fr": "Avec du lait, sans sucre, s’il te plaît."
+    },
+    {
+     "signe": "Nature",
+     "en": "Black, please.",
+     "fr": "Nature, sans lait, s’il te plaît."
+    },
+    {
+     "signe": "Un sucre",
+     "en": "White with one, please.",
+     "fr": "Avec du lait et un sucre, s’il te plaît."
+    },
+    {
+     "signe": "Peu de lait",
+     "en": "Just a splash of milk.",
+     "fr": "Juste une goutte de lait."
+    },
+    {
+     "signe": "Fort",
+     "en": "I like it strong.",
+     "fr": "Je l’aime fort."
+    },
+    {
+     "signe": "Léger",
+     "en": "Not too strong for me.",
+     "fr": "Pas trop fort pour moi."
+    },
+    {
+     "signe": "Très fort",
+     "en": "A builder's tea, please.",
+     "fr": "Un thé bien fort, avec lait et souvent sucre, s’il vous plaît."
+    },
+    {
+     "signe": "Laisser infuser",
+     "en": "Let it brew for a few minutes.",
+     "fr": "Laisse-le infuser quelques minutes."
+    },
+    {
+     "signe": "Sans théine",
+     "en": "Do you have any decaf tea?",
+     "fr": "Avez-vous du thé sans théine ?"
+    },
+    {
+     "signe": "Tisane",
+     "en": "I'd prefer a herbal tea.",
+     "fr": "Je préférerais une tisane."
+    },
+    {
+     "signe": "Tremper",
+     "en": "Can I dunk my biscuit?",
+     "fr": "Je peux tremper mon biscuit ?"
+    },
+    {
+     "signe": "Un autre",
+     "en": "Another cup?",
+     "fr": "Encore une tasse ?"
+    },
+    {
+     "signe": "Goûter",
+     "en": "A cream tea for two, please.",
+     "fr": "Un thé avec scones, crème épaisse et confiture pour deux, s’il vous plaît."
+    }
+   ],
+   "note": "*Cream tea* n’est pas un thé à la crème : ce sont des scones. En Cornouailles, la confiture d’abord ; dans le Devon, la crème d’abord.",
+   "phrases": true
+  },
+  {
+   "id": "noms-repas",
+   "titre": "Le nom des repas",
+   "famille": "À table et au pub",
+   "intro": "Il change avec la région et le milieu : si l’on t’invite à *tea*, demande l’heure.",
+   "colonnes": [
+    "Vers",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "8 h",
+     "en": "a full English breakfast",
+     "fr": "un petit déjeuner complet : œufs, bacon, saucisse, haricots…"
+    },
+    {
+     "signe": "8 h, léger",
+     "en": "a continental breakfast",
+     "fr": "un petit déjeuner continental"
+    },
+    {
+     "signe": "10 h 30",
+     "en": "brunch",
+     "fr": "un brunch"
+    },
+    {
+     "signe": "11 h",
+     "en": "elevenses",
+     "fr": "la pause de onze heures, avec un biscuit"
+    },
+    {
+     "signe": "12 h 30",
+     "en": "a packed lunch",
+     "fr": "un déjeuner emporté, sandwich et fruit"
+    },
+    {
+     "signe": "12 h 30, rapide",
+     "en": "a meal deal",
+     "fr": "une formule sandwich, boisson et encas, au supermarché"
+    },
+    {
+     "signe": "midi, Nord",
+     "en": "dinner",
+     "fr": "le déjeuner, pour beaucoup de gens du Nord"
+    },
+    {
+     "signe": "dimanche midi",
+     "en": "a Sunday roast",
+     "fr": "le rôti du dimanche, avec légumes et sauce"
+    },
+    {
+     "signe": "16 h",
+     "en": "afternoon tea",
+     "fr": "thé, petits sandwichs, scones et gâteaux"
+    },
+    {
+     "signe": "18 h, Nord",
+     "en": "tea",
+     "fr": "le repas du soir, surtout dans le Nord"
+    },
+    {
+     "signe": "18 h, hôtel ancien",
+     "en": "high tea",
+     "fr": "un repas chaud pris tôt, avec du thé"
+    },
+    {
+     "signe": "19 h 30",
+     "en": "dinner",
+     "fr": "le dîner, surtout dans le Sud"
+    },
+    {
+     "signe": "tard",
+     "en": "a light supper",
+     "fr": "un souper léger"
+    },
+    {
+     "signe": "à emporter",
+     "en": "a takeaway",
+     "fr": "un repas à emporter"
+    }
+   ],
+   "note": "*Tea* désigne donc la boisson, le goûter ou le repas du soir. À l’école, *school dinners* veut dire la cantine, à midi.",
+   "empile": true
+  },
+  {
+   "id": "plats-decodes",
+   "titre": "Les plats au nom trompeur",
+   "famille": "À table et au pub",
+   "intro": "Le nom ne dit pas toujours ce qu’il y a dans l’assiette.",
+   "colonnes": [
+    "On croit",
+    "Au menu",
+    "En réalité"
+   ],
+   "lignes": [
+    {
+     "signe": "un crapaud",
+     "en": "toad in the hole",
+     "fr": "des saucisses cuites dans une pâte à crêpe épaisse, au four"
+    },
+    {
+     "signe": "des détonations",
+     "en": "sausage and mash",
+     "fr": "la même chose que « bangers and mash » : saucisses et purée"
+    },
+    {
+     "signe": "un berger",
+     "en": "shepherd's pie",
+     "fr": "un hachis parmentier à l’agneau"
+    },
+    {
+     "signe": "un cottage",
+     "en": "cottage pie",
+     "fr": "un hachis parmentier au bœuf"
+    },
+    {
+     "signe": "un laboureur",
+     "en": "a ploughman's lunch",
+     "fr": "une assiette froide : fromage, pain, pickles, parfois du jambon"
+    },
+    {
+     "signe": "un lapin",
+     "en": "Welsh rabbit",
+     "fr": "du pain grillé au fromage, sans lapin"
+    },
+    {
+     "signe": "un gâteau sucré",
+     "en": "Yorkshire puddings",
+     "fr": "des petits soufflés de pâte à crêpe, servis avec le rôti"
+    },
+    {
+     "signe": "un dessert noir",
+     "en": "a slice of black pudding",
+     "fr": "une tranche de boudin noir"
+    },
+    {
+     "signe": "un pâté de poisson",
+     "en": "fish pie",
+     "fr": "du poisson en sauce sous une purée"
+    },
+    {
+     "signe": "une étoile",
+     "en": "stargazy pie",
+     "fr": "une tourte de Cornouailles d’où sortent des têtes de sardines"
+    },
+    {
+     "signe": "un doigt",
+     "en": "fish fingers",
+     "fr": "des bâtonnets de poisson pané"
+    },
+    {
+     "signe": "des couvertures",
+     "en": "pigs in blankets",
+     "fr": "des petites saucisses entourées de bacon, à Noël"
+    },
+    {
+     "signe": "des anges",
+     "en": "angels on horseback",
+     "fr": "des huîtres entourées de bacon"
+    },
+    {
+     "signe": "des pois",
+     "en": "mushy peas",
+     "fr": "une purée de pois, avec le fish and chips"
+    },
+    {
+     "signe": "une bataille",
+     "en": "a beef Wellington",
+     "fr": "un filet de bœuf en croûte"
+    },
+    {
+     "signe": "un couronnement",
+     "en": "coronation chicken",
+     "fr": "du poulet froid, mayonnaise au curry"
+    },
+    {
+     "signe": "de la viande hachée",
+     "en": "mincemeat",
+     "fr": "un mélange de fruits secs et d’épices, pour les tartelettes de Noël"
+    },
+    {
+     "signe": "une salade de chou",
+     "en": "coleslaw",
+     "fr": "du chou et des carottes râpés, à la mayonnaise"
+    }
+   ],
+   "note": "Un *pie* est une tourte ou un plat couvert de purée. *Pudding* peut être salé (*black pudding*) ou sucré.",
+   "empile": true
+  },
+  {
+   "id": "desserts-decodes",
+   "titre": "Les desserts",
+   "famille": "À table et au pub",
+   "intro": "Presque tous se commandent avec de la crème anglaise chaude, *custard*, ou une boule de glace.",
+   "colonnes": [
+    "Genre",
+    "En anglais",
+    "Ce que c’est"
+   ],
+   "lignes": [
+    {
+     "signe": "chaud, caramel",
+     "en": "sticky toffee pudding",
+     "fr": "un gâteau moelleux aux dattes, nappé de sauce au caramel"
+    },
+    {
+     "signe": "chaud, aux fruits",
+     "en": "apple crumble",
+     "fr": "un crumble aux pommes"
+    },
+    {
+     "signe": "chaud, à la vapeur",
+     "en": "spotted dick",
+     "fr": "un gâteau vapeur aux raisins secs"
+    },
+    {
+     "signe": "chaud, roulé",
+     "en": "jam roly-poly",
+     "fr": "un gâteau roulé à la confiture"
+    },
+    {
+     "signe": "chaud, au pain",
+     "en": "bread and butter pudding",
+     "fr": "des tranches de pain beurré cuites dans une crème, avec des raisins secs"
+    },
+    {
+     "signe": "chaud, au lait",
+     "en": "rice pudding",
+     "fr": "du riz au lait"
+    },
+    {
+     "signe": "chaud, tarte",
+     "en": "treacle tart",
+     "fr": "une tarte au sirop de sucre"
+    },
+    {
+     "signe": "chaud, de Noël",
+     "en": "Christmas pudding",
+     "fr": "un gâteau de fruits secs et d’épices, parfois flambé"
+    },
+    {
+     "signe": "froid, meringue",
+     "en": "Eton mess",
+     "fr": "des fraises, de la crème et de la meringue écrasées"
+    },
+    {
+     "signe": "froid, banane",
+     "en": "banoffee pie",
+     "fr": "une tarte à la banane, au caramel et à la crème"
+    },
+    {
+     "signe": "froid, d’été",
+     "en": "summer pudding",
+     "fr": "du pain imbibé de jus de fruits rouges"
+    },
+    {
+     "signe": "froid, crème",
+     "en": "lemon posset",
+     "fr": "une crème au citron"
+    },
+    {
+     "signe": "froid, gâteau",
+     "en": "a Victoria sponge",
+     "fr": "une génoise à la confiture et à la crème"
+    },
+    {
+     "signe": "avec le thé",
+     "en": "carrot cake",
+     "fr": "un gâteau à la carotte, glaçage au fromage frais"
+    },
+    {
+     "signe": "avec le thé",
+     "en": "shortbread",
+     "fr": "des sablés écossais au beurre"
+    },
+    {
+     "signe": "avec le thé",
+     "en": "a flapjack",
+     "fr": "une barre d’avoine au sirop (aux États-Unis, une crêpe)"
+    },
+    {
+     "signe": "chaud, beurré",
+     "en": "a crumpet",
+     "fr": "une petite galette épaisse à trous, grillée et beurrée"
+    },
+    {
+     "signe": "aux raisins",
+     "en": "a hot cross bun",
+     "fr": "une brioche aux épices marquée d’une croix, à Pâques"
+    }
+   ],
+   "note": "*Afters* et *sweet* veulent aussi dire « dessert », familièrement.",
+   "empile": true
+  },
+  {
+   "id": "petits-pains",
+   "titre": "Le petit pain change de nom",
+   "famille": "À table et au pub",
+   "intro": "Le même petit pain rond, d’une région à l’autre. *Roll* est compris partout.",
+   "colonnes": [
+    "Où",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "partout",
+     "en": "a bread roll",
+     "fr": "un petit pain"
+    },
+    {
+     "signe": "Nord-Ouest",
+     "en": "a barm cake",
+     "fr": "un petit pain"
+    },
+    {
+     "signe": "Est des Midlands",
+     "en": "a cob",
+     "fr": "un petit pain"
+    },
+    {
+     "signe": "Écosse, Ouest des Midlands",
+     "en": "a bap",
+     "fr": "un petit pain, souvent mou"
+    },
+    {
+     "signe": "Nord-Est",
+     "en": "a bun",
+     "fr": "un petit pain (ailleurs, plutôt une brioche)"
+    },
+    {
+     "signe": "Yorkshire",
+     "en": "a breadcake",
+     "fr": "un petit pain"
+    },
+    {
+     "signe": "Coventry, Liverpool",
+     "en": "a batch",
+     "fr": "un petit pain"
+    },
+    {
+     "signe": "garni, familier",
+     "en": "a bacon butty",
+     "fr": "un sandwich au bacon"
+    },
+    {
+     "signe": "garni, familier",
+     "en": "a bacon sarnie",
+     "fr": "un sandwich au bacon"
+    },
+    {
+     "signe": "très garni",
+     "en": "a doorstep sandwich",
+     "fr": "un sandwich aux tranches très épaisses"
+    }
+   ],
+   "note": "Ce sont des tendances, pas des frontières : plusieurs mots cohabitent dans chaque région.",
+   "empile": true
+  },
+  {
+   "id": "allergies",
+   "titre": "Les allergies et les régimes",
+   "famille": "À table et au pub",
+   "intro": "Les 14 allergènes que tout restaurant doit pouvoir signaler, puis les régimes. Commence par *I'm allergic to*…",
+   "colonnes": [
+    "Numéro ou régime",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "1",
+     "en": "celery",
+     "fr": "le céleri"
+    },
+    {
+     "signe": "2",
+     "en": "cereals containing gluten",
+     "fr": "les céréales contenant du gluten"
+    },
+    {
+     "signe": "3",
+     "en": "crustaceans",
+     "fr": "les crustacés"
+    },
+    {
+     "signe": "4",
+     "en": "eggs",
+     "fr": "les œufs"
+    },
+    {
+     "signe": "5",
+     "en": "fish",
+     "fr": "le poisson"
+    },
+    {
+     "signe": "6",
+     "en": "lupin",
+     "fr": "le lupin"
+    },
+    {
+     "signe": "7",
+     "en": "milk",
+     "fr": "le lait"
+    },
+    {
+     "signe": "8",
+     "en": "molluscs",
+     "fr": "les mollusques"
+    },
+    {
+     "signe": "9",
+     "en": "mustard",
+     "fr": "la moutarde"
+    },
+    {
+     "signe": "10",
+     "en": "tree nuts",
+     "fr": "les fruits à coque"
+    },
+    {
+     "signe": "11",
+     "en": "peanuts",
+     "fr": "les arachides, les cacahuètes"
+    },
+    {
+     "signe": "12",
+     "en": "sesame",
+     "fr": "le sésame"
+    },
+    {
+     "signe": "13",
+     "en": "soya",
+     "fr": "le soja"
+    },
+    {
+     "signe": "14",
+     "en": "sulphites",
+     "fr": "les sulfites"
+    },
+    {
+     "signe": "sans gluten",
+     "en": "gluten-free",
+     "fr": "sans gluten"
+    },
+    {
+     "signe": "sans lactose",
+     "en": "lactose-free",
+     "fr": "sans lactose"
+    },
+    {
+     "signe": "sans produits laitiers",
+     "en": "dairy-free",
+     "fr": "sans produits laitiers"
+    },
+    {
+     "signe": "végétarien (v)",
+     "en": "suitable for vegetarians",
+     "fr": "convient aux végétariens"
+    },
+    {
+     "signe": "végétalien (ve, vg)",
+     "en": "plant-based",
+     "fr": "d’origine végétale"
+    },
+    {
+     "signe": "des traces",
+     "en": "may contain nuts",
+     "fr": "peut contenir des fruits à coque"
+    },
+    {
+     "signe": "halal, casher",
+     "en": "halal or kosher",
+     "fr": "halal ou casher"
+    }
+   ],
+   "note": "En cas d’allergie grave, dis-le à chaque commande : *I've got a severe nut allergy*.",
+   "empile": true
+  },
+  {
+   "id": "pays-noms",
+   "titre": "Royaume-Uni, Grande-Bretagne ou Angleterre ?",
+   "famille": "Le pays",
+   "intro": "Trois noms, trois territoires. Dire *England* pour tout le pays froisse les Écossais, les Gallois et les Nord-Irlandais.",
+   "colonnes": [
+    "Ce que ça couvre",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "l’État, quatre nations",
+     "en": "the United Kingdom, the UK",
+     "fr": "le Royaume-Uni : Angleterre, Écosse, pays de Galles et Irlande du Nord"
+    },
+    {
+     "signe": "la grande île",
+     "en": "Great Britain",
+     "fr": "la Grande-Bretagne : Angleterre, Écosse et pays de Galles"
+    },
+    {
+     "signe": "une seule nation",
+     "en": "England",
+     "fr": "l’Angleterre"
+    },
+    {
+     "signe": "une autre nation",
+     "en": "Scotland",
+     "fr": "l’Écosse"
+    },
+    {
+     "signe": "une autre nation",
+     "en": "Wales",
+     "fr": "le pays de Galles"
+    },
+    {
+     "signe": "une autre nation",
+     "en": "Northern Ireland",
+     "fr": "l’Irlande du Nord"
+    },
+    {
+     "signe": "un État voisin",
+     "en": "the Republic of Ireland",
+     "fr": "la République d’Irlande, indépendante, en euros"
+    },
+    {
+     "signe": "toutes les îles",
+     "en": "the British Isles",
+     "fr": "les îles Britanniques, Irlande comprise (terme mal aimé en Irlande)"
+    },
+    {
+     "signe": "hors du Royaume-Uni",
+     "en": "the Isle of Man",
+     "fr": "l’île de Man, dépendance de la Couronne"
+    },
+    {
+     "signe": "hors du Royaume-Uni",
+     "en": "the Channel Islands",
+     "fr": "les îles Anglo-Normandes, dépendances de la Couronne"
+    },
+    {
+     "signe": "un morceau d’Angleterre",
+     "en": "the Midlands",
+     "fr": "le centre de l’Angleterre"
+    },
+    {
+     "signe": "un morceau d’Angleterre",
+     "en": "the Home Counties",
+     "fr": "les comtés autour de Londres"
+    },
+    {
+     "signe": "une région sans bord net",
+     "en": "the West Country",
+     "fr": "le sud-ouest de l’Angleterre"
+    },
+    {
+     "signe": "une région sans bord net",
+     "en": "the North",
+     "fr": "le Nord de l’Angleterre"
+    }
+   ],
+   "note": "Pour ne froisser personne : *the UK*. Une adresse, elle, se termine par *United Kingdom*.",
+   "empile": true
+  },
+  {
+   "id": "quatre-nations",
+   "titre": "Les quatre nations",
+   "famille": "Le pays",
+   "intro": "Une capitale, un saint patron et un emblème pour chacune.",
+   "colonnes": [
+    "Nation",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Angleterre",
+     "en": "London",
+     "fr": "Londres, la capitale"
+    },
+    {
+     "signe": "Angleterre",
+     "en": "St George's Day",
+     "fr": "la Saint-Georges, le 23 avril (non férié)"
+    },
+    {
+     "signe": "Angleterre",
+     "en": "a red rose",
+     "fr": "une rose rouge"
+    },
+    {
+     "signe": "Angleterre",
+     "en": "the English",
+     "fr": "les Anglais"
+    },
+    {
+     "signe": "Écosse",
+     "en": "Edinburgh",
+     "fr": "Édimbourg, la capitale"
+    },
+    {
+     "signe": "Écosse",
+     "en": "St Andrew's Day",
+     "fr": "la Saint-André, le 30 novembre"
+    },
+    {
+     "signe": "Écosse",
+     "en": "a thistle",
+     "fr": "un chardon"
+    },
+    {
+     "signe": "Écosse",
+     "en": "the Scots",
+     "fr": "les Écossais"
+    },
+    {
+     "signe": "Pays de Galles",
+     "en": "Cardiff",
+     "fr": "Cardiff, la capitale"
+    },
+    {
+     "signe": "Pays de Galles",
+     "en": "St David's Day",
+     "fr": "la Saint-David, le 1er mars (non férié)"
+    },
+    {
+     "signe": "Pays de Galles",
+     "en": "a daffodil or a leek",
+     "fr": "une jonquille ou un poireau"
+    },
+    {
+     "signe": "Pays de Galles",
+     "en": "the Welsh",
+     "fr": "les Gallois"
+    },
+    {
+     "signe": "Irlande du Nord",
+     "en": "Belfast",
+     "fr": "Belfast, la capitale"
+    },
+    {
+     "signe": "Irlande du Nord",
+     "en": "St Patrick's Day",
+     "fr": "la Saint-Patrick, le 17 mars"
+    },
+    {
+     "signe": "Irlande du Nord",
+     "en": "a shamrock",
+     "fr": "un trèfle"
+    },
+    {
+     "signe": "Irlande du Nord",
+     "en": "the Northern Irish",
+     "fr": "les Nord-Irlandais"
+    },
+    {
+     "signe": "Le drapeau commun",
+     "en": "the Union Jack",
+     "fr": "le drapeau du Royaume-Uni, où le pays de Galles n’apparaît pas"
+    }
+   ],
+   "note": "*Scotch* ne se dit que pour quelques produits, comme le whisky. Pour les gens : *Scottish* ou *the Scots*.",
+   "empile": true
+  },
+  {
+   "id": "villes-pieges",
+   "titre": "Les lieux qui se prononcent mal",
+   "famille": "Le pays",
+   "intro": "L’orthographe ne dit pas tout : beaucoup de lettres s’avalent. Le son français est approximatif, écoute plutôt l’anglais.",
+   "colonnes": [
+    "Le piège",
+    "Écoute",
+    "À peu près"
+   ],
+   "lignes": [
+    {
+     "signe": "-cester avalé",
+     "en": "Leicester",
+     "fr": "lesteur"
+    },
+    {
+     "signe": "-cester avalé",
+     "en": "Gloucester",
+     "fr": "glosteur"
+    },
+    {
+     "signe": "-cester avalé",
+     "en": "Worcester",
+     "fr": "wousteur"
+    },
+    {
+     "signe": "-cester entier",
+     "en": "Cirencester",
+     "fr": "saïreunsesteur"
+    },
+    {
+     "signe": "w muet",
+     "en": "Greenwich",
+     "fr": "grènitch"
+    },
+    {
+     "signe": "w muet",
+     "en": "Norwich",
+     "fr": "noritch"
+    },
+    {
+     "signe": "w muet",
+     "en": "Warwick",
+     "fr": "worik"
+    },
+    {
+     "signe": "w muet",
+     "en": "Southwark",
+     "fr": "sadheuk"
+    },
+    {
+     "signe": "w muet",
+     "en": "Berwick",
+     "fr": "bèrik"
+    },
+    {
+     "signe": "w muet",
+     "en": "Keswick",
+     "fr": "kèzik"
+    },
+    {
+     "signe": "plusieurs muettes",
+     "en": "Alnwick",
+     "fr": "anik"
+    },
+    {
+     "signe": "-burgh",
+     "en": "Edinburgh",
+     "fr": "èdinnbreu"
+    },
+    {
+     "signe": "-bury",
+     "en": "Salisbury",
+     "fr": "sôlzbri"
+    },
+    {
+     "signe": "-ham",
+     "en": "Birmingham",
+     "fr": "beurminngueum"
+    },
+    {
+     "signe": "-ham",
+     "en": "Durham",
+     "fr": "dareum"
+    },
+    {
+     "signe": "-mouth",
+     "en": "Plymouth",
+     "fr": "plimeuth"
+    },
+    {
+     "signe": "th comme t",
+     "en": "the Thames",
+     "fr": "tèmz"
+    },
+    {
+     "signe": "s muet",
+     "en": "Carlisle",
+     "fr": "kâlaïl"
+    },
+    {
+     "signe": "e comme a",
+     "en": "Derby",
+     "fr": "dâbi"
+    },
+    {
+     "signe": "ea comme è",
+     "en": "Reading",
+     "fr": "rèding"
+    },
+    {
+     "signe": "à la française, mais non",
+     "en": "Beaulieu",
+     "fr": "biouli"
+    },
+    {
+     "signe": "à la française, mais non",
+     "en": "Belvoir",
+     "fr": "bîveur"
+    },
+    {
+     "signe": "tout se mange",
+     "en": "Marylebone",
+     "fr": "mârlibeun"
+    },
+    {
+     "signe": "tout se mange",
+     "en": "Mousehole",
+     "fr": "maouzeul"
+    },
+    {
+     "signe": "l muet",
+     "en": "Holborn",
+     "fr": "hôbeun"
+    }
+   ],
+   "note": "Dans *~-shire*, comme *Yorkshire*, la fin se dit « cheu », jamais « chaïeur ».",
+   "empile": true
+  },
+  {
+   "id": "lire-les-lieux",
+   "titre": "Ce que racontent les noms de lieux",
+   "famille": "Le pays",
+   "intro": "La fin du nom trahit souvent son âge : romain, saxon ou viking. C’est une tendance, pas une règle.",
+   "colonnes": [
+    "La fin",
+    "Par exemple",
+    "Ce qu’elle veut dire"
+   ],
+   "lignes": [
+    {
+     "signe": "-chester, -cester",
+     "en": "Manchester",
+     "fr": "un fort romain"
+    },
+    {
+     "signe": "-ham",
+     "en": "Nottingham",
+     "fr": "un village, parfois un pré au bord de l’eau"
+    },
+    {
+     "signe": "-ton",
+     "en": "Brighton",
+     "fr": "une ferme, un domaine"
+    },
+    {
+     "signe": "-by",
+     "en": "Whitby",
+     "fr": "une ferme ou un village, chez les Vikings"
+    },
+    {
+     "signe": "-thorpe",
+     "en": "Scunthorpe",
+     "fr": "un hameau, chez les Vikings"
+    },
+    {
+     "signe": "-wick, -wich",
+     "en": "Norwich",
+     "fr": "une ferme spécialisée, un lieu de commerce"
+    },
+    {
+     "signe": "-ford",
+     "en": "Oxford",
+     "fr": "un gué"
+    },
+    {
+     "signe": "-bridge",
+     "en": "Cambridge",
+     "fr": "un pont"
+    },
+    {
+     "signe": "-mouth",
+     "en": "Bournemouth",
+     "fr": "une embouchure"
+    },
+    {
+     "signe": "-bury, -borough",
+     "en": "Canterbury",
+     "fr": "une place forte"
+    },
+    {
+     "signe": "-pool",
+     "en": "Liverpool",
+     "fr": "un bassin, une crique"
+    },
+    {
+     "signe": "-minster",
+     "en": "Westminster",
+     "fr": "une église, un monastère"
+    },
+    {
+     "signe": "aber-",
+     "en": "Aberdeen",
+     "fr": "une embouchure, en Écosse et au pays de Galles"
+    },
+    {
+     "signe": "inver-",
+     "en": "Inverness",
+     "fr": "une embouchure, en gaélique"
+    },
+    {
+     "signe": "llan-",
+     "en": "Llandudno",
+     "fr": "une église, en gallois"
+    },
+    {
+     "signe": "glen",
+     "en": "Glencoe",
+     "fr": "une vallée, en gaélique"
+    },
+    {
+     "signe": "loch",
+     "en": "Loch Lomond",
+     "fr": "un lac ou un bras de mer, en Écosse"
+    },
+    {
+     "signe": "ben",
+     "en": "Ben Nevis",
+     "fr": "une montagne, en gaélique"
+    }
+   ],
+   "note": "Les noms en *~-by* et *~-thorpe* se trouvent surtout au nord et à l’est, là où les Vikings se sont installés.",
+   "empile": true
+  },
+  {
+   "id": "habitants",
+   "titre": "Le surnom des habitants",
+   "famille": "Le pays",
+   "intro": "Chaque grande ville a le sien, et souvent son accent.",
+   "colonnes": [
+    "Ville ou région",
+    "On est",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Londres",
+     "en": "a Londoner",
+     "fr": "un Londonien"
+    },
+    {
+     "signe": "Londres, à l’est",
+     "en": "a Cockney",
+     "fr": "un habitant de l’East End, à l’accent populaire"
+    },
+    {
+     "signe": "Liverpool",
+     "en": "a Scouser",
+     "fr": "un habitant de Liverpool, d’après un ragoût, le « scouse »"
+    },
+    {
+     "signe": "Manchester",
+     "en": "a Mancunian",
+     "fr": "un habitant de Manchester"
+    },
+    {
+     "signe": "Newcastle",
+     "en": "a Geordie",
+     "fr": "un habitant de Newcastle et des bords de la Tyne"
+    },
+    {
+     "signe": "Sunderland",
+     "en": "a Mackem",
+     "fr": "un habitant de Sunderland, à ne pas appeler « Geordie »"
+    },
+    {
+     "signe": "Birmingham",
+     "en": "a Brummie",
+     "fr": "un habitant de Birmingham"
+    },
+    {
+     "signe": "Glasgow",
+     "en": "a Glaswegian",
+     "fr": "un habitant de Glasgow"
+    },
+    {
+     "signe": "Aberdeen",
+     "en": "an Aberdonian",
+     "fr": "un habitant d’Aberdeen"
+    },
+    {
+     "signe": "Cornouailles",
+     "en": "a Cornishman",
+     "fr": "un Cornouaillais"
+    },
+    {
+     "signe": "Yorkshire",
+     "en": "a Yorkshireman",
+     "fr": "un homme du Yorkshire"
+    },
+    {
+     "signe": "Yorkshire",
+     "en": "a Yorkshirewoman",
+     "fr": "une femme du Yorkshire"
+    },
+    {
+     "signe": "Liverpool, officiel",
+     "en": "a Liverpudlian",
+     "fr": "un habitant de Liverpool"
+    }
+   ],
+   "note": "Ces surnoms sont en général portés avec fierté. Reste prudent quand même : laisse les gens se les donner eux-mêmes.",
+   "empile": true
+  },
+  {
+   "id": "ecole",
+   "titre": "L’école",
+   "famille": "Le pays",
+   "intro": "En Angleterre, l’école est obligatoire à partir de 5 ans. L’Écosse, le pays de Galles et l’Irlande du Nord ont leur propre système.",
+   "colonnes": [
+    "Âge ou équivalent",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "3 à 4 ans",
+     "en": "nursery",
+     "fr": "l’école maternelle"
+    },
+    {
+     "signe": "4 à 5 ans",
+     "en": "Reception",
+     "fr": "la première année d’école"
+    },
+    {
+     "signe": "5 à 11 ans",
+     "en": "primary school",
+     "fr": "l’école primaire, de Year 1 à Year 6"
+    },
+    {
+     "signe": "11 à 16 ans",
+     "en": "secondary school",
+     "fr": "le collège et le début du lycée, de Year 7 à Year 11"
+    },
+    {
+     "signe": "16 ans",
+     "en": "GCSEs",
+     "fr": "les examens de fin de Year 11, un par matière"
+    },
+    {
+     "signe": "16 à 18 ans",
+     "en": "sixth form",
+     "fr": "la première et la terminale"
+    },
+    {
+     "signe": "18 ans",
+     "en": "A-levels",
+     "fr": "l’équivalent du bac, en trois ou quatre matières"
+    },
+    {
+     "signe": "en Écosse",
+     "en": "Highers",
+     "fr": "l’examen écossais qui ouvre l’université"
+    },
+    {
+     "signe": "après le bac",
+     "en": "university, or uni",
+     "fr": "l’université, la fac"
+    },
+    {
+     "signe": "diplôme en 3 ans",
+     "en": "a bachelor's degree",
+     "fr": "une licence"
+    },
+    {
+     "signe": "entre deux",
+     "en": "a gap year",
+     "fr": "une année de coupure avant les études"
+    },
+    {
+     "signe": "gratuite",
+     "en": "a state school",
+     "fr": "une école publique"
+    },
+    {
+     "signe": "payante",
+     "en": "a private school",
+     "fr": "une école privée"
+    },
+    {
+     "signe": "payante, prestigieuse",
+     "en": "a public school",
+     "fr": "une école privée très chère, malgré son nom"
+    },
+    {
+     "signe": "sur concours",
+     "en": "a grammar school",
+     "fr": "un établissement public qui sélectionne ses élèves"
+    },
+    {
+     "signe": "l’enseignant chef",
+     "en": "the head teacher",
+     "fr": "le directeur ou la directrice"
+    },
+    {
+     "signe": "trois par an",
+     "en": "a term",
+     "fr": "un trimestre"
+    },
+    {
+     "signe": "au milieu du trimestre",
+     "en": "half-term",
+     "fr": "une semaine de vacances"
+    },
+    {
+     "signe": "la tenue",
+     "en": "a school uniform",
+     "fr": "un uniforme scolaire"
+    },
+    {
+     "signe": "à midi",
+     "en": "school dinners",
+     "fr": "la cantine"
+    }
+   ],
+   "note": "Le grand piège : *a public school* est une école privée. L’école publique se dit *a state school*.",
+   "empile": true
+  },
+  {
+   "id": "institutions",
+   "titre": "Le roi, le Parlement et les autres",
+   "famille": "Le pays",
+   "intro": "Les noms qu’on entend aux informations.",
+   "colonnes": [
+    "Rôle",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "chef de l’État",
+     "en": "the King",
+     "fr": "le roi"
+    },
+    {
+     "signe": "chef du gouvernement",
+     "en": "the Prime Minister",
+     "fr": "le Premier ministre"
+    },
+    {
+     "signe": "sa résidence",
+     "en": "Number Ten",
+     "fr": "le 10 Downing Street, et donc le gouvernement"
+    },
+    {
+     "signe": "chambre élue",
+     "en": "the House of Commons",
+     "fr": "la Chambre des communes, 650 députés"
+    },
+    {
+     "signe": "chambre non élue",
+     "en": "the House of Lords",
+     "fr": "la Chambre des lords"
+    },
+    {
+     "signe": "un élu",
+     "en": "an MP",
+     "fr": "un député"
+    },
+    {
+     "signe": "finances",
+     "en": "the Chancellor of the Exchequer",
+     "fr": "le ministre des Finances"
+    },
+    {
+     "signe": "affaires étrangères",
+     "en": "the Foreign Secretary",
+     "fr": "le ministre des Affaires étrangères"
+    },
+    {
+     "signe": "intérieur",
+     "en": "the Home Secretary",
+     "fr": "le ministre de l’Intérieur"
+    },
+    {
+     "signe": "en face",
+     "en": "the Opposition",
+     "fr": "l’opposition"
+    },
+    {
+     "signe": "Écosse",
+     "en": "the Scottish Parliament",
+     "fr": "le Parlement écossais, à Édimbourg"
+    },
+    {
+     "signe": "Pays de Galles",
+     "en": "the Senedd",
+     "fr": "le Parlement gallois, à Cardiff"
+    },
+    {
+     "signe": "Irlande du Nord",
+     "en": "the Northern Ireland Assembly",
+     "fr": "l’Assemblée d’Irlande du Nord, à Belfast"
+    },
+    {
+     "signe": "la ville, le comté",
+     "en": "the local council",
+     "fr": "la municipalité, le conseil local"
+    },
+    {
+     "signe": "le maire",
+     "en": "the mayor",
+     "fr": "le maire"
+    },
+    {
+     "signe": "impôt local",
+     "en": "council tax",
+     "fr": "l’impôt local sur le logement"
+    },
+    {
+     "signe": "voter",
+     "en": "a general election",
+     "fr": "des élections législatives"
+    },
+    {
+     "signe": "voter entre-temps",
+     "en": "a by-election",
+     "fr": "une élection partielle"
+    },
+    {
+     "signe": "les fonctionnaires",
+     "en": "the Civil Service",
+     "fr": "la fonction publique d’État"
+    },
+    {
+     "signe": "santé",
+     "en": "the NHS",
+     "fr": "le service public de santé"
+    }
+   ],
+   "note": "*The City* n’est pas la ville, mais le quartier des affaires de Londres. *Whitehall* désigne les ministères.",
+   "empile": true
+  },
+  {
+   "id": "traditions",
+   "titre": "Les fêtes et les traditions",
+   "famille": "Le pays",
+   "intro": "La plupart ne sont pas fériées, mais tout le monde les connaît.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "25 janvier",
+     "en": "Burns Night",
+     "fr": "en Écosse, soirée en l’honneur du poète Robert Burns, avec du haggis"
+    },
+    {
+     "signe": "14 février",
+     "en": "Valentine's Day",
+     "fr": "la Saint-Valentin, avec des cartes souvent anonymes"
+    },
+    {
+     "signe": "février ou mars",
+     "en": "Pancake Day",
+     "fr": "le Mardi gras, jour des crêpes"
+    },
+    {
+     "signe": "mars, parfois avril",
+     "en": "Mothering Sunday",
+     "fr": "la fête des Mères, pendant le carême"
+    },
+    {
+     "signe": "mars ou avril",
+     "en": "an Easter egg hunt",
+     "fr": "une chasse aux œufs de Pâques"
+    },
+    {
+     "signe": "1er avril",
+     "en": "April Fool!",
+     "fr": "Poisson d’avril ! (avant midi seulement)"
+    },
+    {
+     "signe": "1er mai",
+     "en": "a maypole",
+     "fr": "un mât de mai, avec danses et rubans"
+    },
+    {
+     "signe": "juin",
+     "en": "Trooping the Colour",
+     "fr": "le défilé militaire pour l’anniversaire officiel du roi"
+    },
+    {
+     "signe": "juin",
+     "en": "Glastonbury",
+     "fr": "un immense festival de musique, certaines années seulement"
+    },
+    {
+     "signe": "juin et juillet",
+     "en": "Wimbledon",
+     "fr": "le tournoi de tennis, avec fraises à la crème"
+    },
+    {
+     "signe": "août",
+     "en": "the Notting Hill Carnival",
+     "fr": "le carnaval caribéen de Londres, fin août"
+    },
+    {
+     "signe": "août",
+     "en": "the Edinburgh Fringe",
+     "fr": "le grand festival de spectacles d’Édimbourg"
+    },
+    {
+     "signe": "en été",
+     "en": "the village fete",
+     "fr": "la kermesse du village"
+    },
+    {
+     "signe": "31 octobre",
+     "en": "trick or treat?",
+     "fr": "des bonbons ou un sort ?"
+    },
+    {
+     "signe": "5 novembre",
+     "en": "Bonfire Night",
+     "fr": "la nuit des feux de joie et d’artifice, en souvenir de Guy Fawkes"
+    },
+    {
+     "signe": "novembre",
+     "en": "Remembrance Sunday",
+     "fr": "le dimanche du Souvenir, quand on porte un coquelicot"
+    },
+    {
+     "signe": "31 décembre",
+     "en": "Hogmanay",
+     "fr": "le réveillon du Nouvel An en Écosse"
+    },
+    {
+     "signe": "31 décembre, minuit",
+     "en": "Auld Lang Syne",
+     "fr": "« Ce n’est qu’un au revoir », chanté en se tenant les bras"
+    }
+   ],
+   "note": "*Mothering Sunday*, ou *Mother's Day*, tombe bien avant la fête des Mères française : pense à la carte !",
+   "empile": true
+  },
+  {
+   "id": "noel",
+   "titre": "Noël à la britannique",
+   "famille": "Le pays",
+   "intro": "De l’Avent au lendemain de Noël.",
+   "colonnes": [
+    "Moment",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "pour saluer",
+     "en": "Merry Christmas!",
+     "fr": "Joyeux Noël !"
+    },
+    {
+     "signe": "pour saluer",
+     "en": "Happy Christmas!",
+     "fr": "Joyeux Noël !"
+    },
+    {
+     "signe": "en décembre",
+     "en": "a Christmas card",
+     "fr": "une carte de Noël, envoyée à beaucoup de monde"
+    },
+    {
+     "signe": "en décembre",
+     "en": "a carol service",
+     "fr": "un office avec des chants de Noël"
+    },
+    {
+     "signe": "en décembre",
+     "en": "a nativity play",
+     "fr": "la crèche vivante des enfants de l’école"
+    },
+    {
+     "signe": "en famille",
+     "en": "a pantomime, or panto",
+     "fr": "un conte joué sur scène, comique, où le public crie"
+    },
+    {
+     "signe": "au travail",
+     "en": "Secret Santa",
+     "fr": "un tirage au sort de cadeaux entre collègues"
+    },
+    {
+     "signe": "24 décembre",
+     "en": "Father Christmas",
+     "fr": "le père Noël"
+    },
+    {
+     "signe": "24 décembre",
+     "en": "a stocking",
+     "fr": "une grande chaussette pour les petits cadeaux"
+    },
+    {
+     "signe": "à la porte",
+     "en": "a wreath",
+     "fr": "une couronne de Noël"
+    },
+    {
+     "signe": "sous le gui",
+     "en": "under the mistletoe",
+     "fr": "sous le gui, où l’on s’embrasse"
+    },
+    {
+     "signe": "à table",
+     "en": "a Christmas cracker",
+     "fr": "une papillote qu’on tire à deux et qui claque"
+    },
+    {
+     "signe": "à table",
+     "en": "a paper crown",
+     "fr": "une couronne en papier, trouvée dans le « cracker »"
+    },
+    {
+     "signe": "à table",
+     "en": "turkey with all the trimmings",
+     "fr": "la dinde avec toutes ses garnitures"
+    },
+    {
+     "signe": "à table",
+     "en": "Brussels sprouts",
+     "fr": "des choux de Bruxelles"
+    },
+    {
+     "signe": "à 15 heures",
+     "en": "the King's Speech",
+     "fr": "l’allocution du roi"
+    },
+    {
+     "signe": "26 décembre",
+     "en": "the Boxing Day sales",
+     "fr": "les soldes du lendemain de Noël"
+    },
+    {
+     "signe": "en janvier",
+     "en": "the January sales",
+     "fr": "les soldes de janvier"
+    }
+   ],
+   "note": "Le *~pantomime* n’a rien de muet. On y crie : *He's behind you!* (« Il est derrière toi ! »)",
+   "empile": true
+  },
+  {
+   "id": "histoire",
+   "titre": "Quelques dates d’histoire",
+   "famille": "Le pays",
+   "intro": "De quoi suivre une visite guidée.",
+   "colonnes": [
+    "Date",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "43",
+     "en": "the Roman invasion",
+     "fr": "l’invasion romaine"
+    },
+    {
+     "signe": "122",
+     "en": "Hadrian's Wall",
+     "fr": "le mur d’Hadrien, dont la construction commence"
+    },
+    {
+     "signe": "793",
+     "en": "the Viking raid on Lindisfarne",
+     "fr": "le raid viking sur Lindisfarne"
+    },
+    {
+     "signe": "1066",
+     "en": "the Battle of Hastings",
+     "fr": "la bataille de Hastings, gagnée par Guillaume le Conquérant"
+    },
+    {
+     "signe": "1215",
+     "en": "Magna Carta",
+     "fr": "la Grande Charte, qui limite le pouvoir du roi"
+    },
+    {
+     "signe": "1348",
+     "en": "the Black Death",
+     "fr": "la peste noire"
+    },
+    {
+     "signe": "1534",
+     "en": "the break with Rome",
+     "fr": "la rupture d’Henri VIII avec Rome"
+    },
+    {
+     "signe": "1588",
+     "en": "the Spanish Armada",
+     "fr": "l’Invincible Armada"
+    },
+    {
+     "signe": "1605",
+     "en": "the Gunpowder Plot",
+     "fr": "la conspiration des poudres"
+    },
+    {
+     "signe": "1642",
+     "en": "the Civil War",
+     "fr": "la guerre civile, qui commence"
+    },
+    {
+     "signe": "1666",
+     "en": "the Great Fire of London",
+     "fr": "le grand incendie de Londres"
+    },
+    {
+     "signe": "1707",
+     "en": "the Act of Union",
+     "fr": "l’union de l’Angleterre et de l’Écosse"
+    },
+    {
+     "signe": "1805",
+     "en": "the Battle of Trafalgar",
+     "fr": "la bataille de Trafalgar"
+    },
+    {
+     "signe": "1815",
+     "en": "the Battle of Waterloo",
+     "fr": "la bataille de Waterloo"
+    },
+    {
+     "signe": "1837 à 1901",
+     "en": "the Victorian era",
+     "fr": "l’époque victorienne"
+    },
+    {
+     "signe": "1940",
+     "en": "the Blitz",
+     "fr": "les bombardements allemands, qui commencent"
+    },
+    {
+     "signe": "1948",
+     "en": "the birth of the NHS",
+     "fr": "la création du service public de santé"
+    },
+    {
+     "signe": "1953",
+     "en": "the coronation of Elizabeth II",
+     "fr": "le couronnement d’Élisabeth II"
+    },
+    {
+     "signe": "2020",
+     "en": "Brexit",
+     "fr": "la sortie de l’Union européenne"
+    },
+    {
+     "signe": "2023",
+     "en": "the coronation of Charles III",
+     "fr": "le couronnement de Charles III"
+    }
+   ],
+   "note": "Les visites parlent par dynasties : *Norman*, *Tudor*, *Stuart*, *Georgian*, *Victorian*, *Edwardian*.",
+   "empile": true
+  },
+  {
+   "id": "metiers",
+   "titre": "Les métiers",
+   "famille": "Les gens",
+   "intro": "L’anglais met toujours *a* ou *an* devant le métier : *she's a nurse*. Presque tous les noms valent pour une femme comme pour un homme.",
+   "colonnes": [
+    "Où",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "santé",
+     "en": "a nurse",
+     "fr": "un infirmier, une infirmière"
+    },
+    {
+     "signe": "santé",
+     "en": "a midwife",
+     "fr": "une sage-femme"
+    },
+    {
+     "signe": "santé",
+     "en": "a surgeon",
+     "fr": "un chirurgien"
+    },
+    {
+     "signe": "santé",
+     "en": "a paramedic",
+     "fr": "un secouriste ambulancier"
+    },
+    {
+     "signe": "santé",
+     "en": "a vet",
+     "fr": "un vétérinaire"
+    },
+    {
+     "signe": "école",
+     "en": "a teacher",
+     "fr": "un professeur, un instituteur"
+    },
+    {
+     "signe": "école",
+     "en": "a lecturer",
+     "fr": "un enseignant à l’université"
+    },
+    {
+     "signe": "bâtiment",
+     "en": "a builder",
+     "fr": "un maçon, un entrepreneur"
+    },
+    {
+     "signe": "bâtiment",
+     "en": "a plumber",
+     "fr": "un plombier"
+    },
+    {
+     "signe": "bâtiment",
+     "en": "an electrician",
+     "fr": "un électricien"
+    },
+    {
+     "signe": "bâtiment",
+     "en": "a joiner",
+     "fr": "un menuisier"
+    },
+    {
+     "signe": "bureau",
+     "en": "an accountant",
+     "fr": "un comptable"
+    },
+    {
+     "signe": "bureau",
+     "en": "a civil servant",
+     "fr": "un fonctionnaire d’État"
+    },
+    {
+     "signe": "bureau",
+     "en": "an engineer",
+     "fr": "un ingénieur, ou un technicien"
+    },
+    {
+     "signe": "bureau",
+     "en": "a software developer",
+     "fr": "un développeur"
+    },
+    {
+     "signe": "droit",
+     "en": "a solicitor",
+     "fr": "un avocat conseil, qui fait aussi office de notaire"
+    },
+    {
+     "signe": "droit",
+     "en": "a barrister",
+     "fr": "un avocat plaidant, en perruque au tribunal"
+    },
+    {
+     "signe": "droit",
+     "en": "a judge",
+     "fr": "un juge"
+    },
+    {
+     "signe": "commerce",
+     "en": "a shop assistant",
+     "fr": "un vendeur, une vendeuse"
+    },
+    {
+     "signe": "commerce",
+     "en": "a hairdresser",
+     "fr": "un coiffeur, une coiffeuse"
+    },
+    {
+     "signe": "commerce",
+     "en": "an estate agent",
+     "fr": "un agent immobilier"
+    },
+    {
+     "signe": "bouche",
+     "en": "a chef",
+     "fr": "un cuisinier, un chef"
+    },
+    {
+     "signe": "bouche",
+     "en": "a butcher",
+     "fr": "un boucher"
+    },
+    {
+     "signe": "bouche",
+     "en": "a baker",
+     "fr": "un boulanger"
+    },
+    {
+     "signe": "route",
+     "en": "a lorry driver",
+     "fr": "un chauffeur routier"
+    },
+    {
+     "signe": "route",
+     "en": "a postman or postwoman",
+     "fr": "un facteur, une factrice"
+    },
+    {
+     "signe": "route",
+     "en": "a mechanic",
+     "fr": "un mécanicien"
+    },
+    {
+     "signe": "secours",
+     "en": "a police officer",
+     "fr": "un policier, une policière"
+    },
+    {
+     "signe": "secours",
+     "en": "a firefighter",
+     "fr": "un pompier"
+    },
+    {
+     "signe": "terre et mer",
+     "en": "a farmer",
+     "fr": "un agriculteur"
+    },
+    {
+     "signe": "terre et mer",
+     "en": "a fisherman",
+     "fr": "un pêcheur"
+    },
+    {
+     "signe": "lettres",
+     "en": "a journalist",
+     "fr": "un journaliste"
+    },
+    {
+     "signe": "lettres",
+     "en": "a librarian",
+     "fr": "un bibliothécaire"
+    }
+   ],
+   "note": "*A chef* cuisine ; notre « chef » de bureau est *a boss* ou *a manager*. *An engineer* peut être celui qui répare ta chaudière.",
+   "empile": true
+  },
+  {
+   "id": "situation-travail",
+   "titre": "Où en est-on dans le travail",
+   "famille": "Les gens",
+   "intro": "Une situation se dit souvent avec *be* et un adjectif, sans *a*.",
+   "colonnes": [
+    "Situation",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "à plein temps",
+     "en": "I work full-time.",
+     "fr": "Je travaille à plein temps."
+    },
+    {
+     "signe": "à mi-temps",
+     "en": "She works part-time.",
+     "fr": "Elle travaille à temps partiel."
+    },
+    {
+     "signe": "à son compte",
+     "en": "She's self-employed.",
+     "fr": "Elle est à son compte."
+    },
+    {
+     "signe": "indépendant",
+     "en": "He's a freelance designer.",
+     "fr": "Il est graphiste indépendant."
+    },
+    {
+     "signe": "à la maison",
+     "en": "I work from home on Fridays.",
+     "fr": "Je télétravaille le vendredi."
+    },
+    {
+     "signe": "de nuit",
+     "en": "They work nights.",
+     "fr": "Ils travaillent de nuit."
+    },
+    {
+     "signe": "à la retraite",
+     "en": "My wife's retired.",
+     "fr": "Ma femme est à la retraite."
+    },
+    {
+     "signe": "bientôt",
+     "en": "I'm retiring next year.",
+     "fr": "Je prends ma retraite l’an prochain."
+    },
+    {
+     "signe": "au chômage",
+     "en": "He's out of work at the moment.",
+     "fr": "Il est sans emploi en ce moment."
+    },
+    {
+     "signe": "licencié (économique)",
+     "en": "She was made redundant.",
+     "fr": "Elle a été licenciée pour raison économique."
+    },
+    {
+     "signe": "renvoyé",
+     "en": "He got the sack.",
+     "fr": "Il s’est fait virer."
+    },
+    {
+     "signe": "en congé",
+     "en": "I'm off this week.",
+     "fr": "Je suis en congé cette semaine."
+    },
+    {
+     "signe": "en arrêt maladie",
+     "en": "She's off sick.",
+     "fr": "Elle est en arrêt maladie."
+    },
+    {
+     "signe": "en congé maternité",
+     "en": "My sister's on maternity leave.",
+     "fr": "Ma sœur est en congé maternité."
+    },
+    {
+     "signe": "bénévole",
+     "en": "I volunteer at a charity shop.",
+     "fr": "Je suis bénévole dans une boutique solidaire."
+    },
+    {
+     "signe": "en apprentissage",
+     "en": "He's an apprentice.",
+     "fr": "Il est apprenti."
+    }
+   ],
+   "note": "*Self-employed* décrit un statut, *freelance* une façon de travailler. Pour demander son métier à quelqu’un : *What do you do?*",
+   "phrases": true
+  },
+  {
+   "id": "caractere",
+   "titre": "Le caractère",
+   "famille": "Les gens",
+   "intro": "Deux à deux, le trait et son contraire.",
+   "colonnes": [
+    "Plutôt",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "qualité",
+     "en": "kind",
+     "fr": "gentil"
+    },
+    {
+     "signe": "défaut",
+     "en": "unkind",
+     "fr": "méchant, peu gentil"
+    },
+    {
+     "signe": "qualité",
+     "en": "generous",
+     "fr": "généreux"
+    },
+    {
+     "signe": "défaut",
+     "en": "stingy",
+     "fr": "radin"
+    },
+    {
+     "signe": "qualité",
+     "en": "patient",
+     "fr": "patient"
+    },
+    {
+     "signe": "défaut",
+     "en": "short-tempered",
+     "fr": "soupe au lait, colérique"
+    },
+    {
+     "signe": "qualité",
+     "en": "hard-working",
+     "fr": "travailleur"
+    },
+    {
+     "signe": "défaut",
+     "en": "lazy",
+     "fr": "paresseux"
+    },
+    {
+     "signe": "qualité",
+     "en": "honest",
+     "fr": "honnête"
+    },
+    {
+     "signe": "défaut",
+     "en": "dishonest",
+     "fr": "malhonnête"
+    },
+    {
+     "signe": "qualité",
+     "en": "reliable",
+     "fr": "fiable"
+    },
+    {
+     "signe": "défaut",
+     "en": "unreliable",
+     "fr": "peu fiable"
+    },
+    {
+     "signe": "qualité",
+     "en": "modest",
+     "fr": "modeste"
+    },
+    {
+     "signe": "défaut",
+     "en": "big-headed",
+     "fr": "qui a la grosse tête"
+    },
+    {
+     "signe": "qualité",
+     "en": "easy-going",
+     "fr": "facile à vivre"
+    },
+    {
+     "signe": "défaut",
+     "en": "fussy",
+     "fr": "difficile, tatillon"
+    },
+    {
+     "signe": "qualité",
+     "en": "cheerful",
+     "fr": "de bonne humeur, gai"
+    },
+    {
+     "signe": "défaut",
+     "en": "grumpy",
+     "fr": "grincheux"
+    },
+    {
+     "signe": "qualité",
+     "en": "thoughtful",
+     "fr": "attentionné, prévenant"
+    },
+    {
+     "signe": "défaut",
+     "en": "selfish",
+     "fr": "égoïste"
+    },
+    {
+     "signe": "qualité",
+     "en": "open-minded",
+     "fr": "ouvert d’esprit"
+    },
+    {
+     "signe": "défaut",
+     "en": "narrow-minded",
+     "fr": "étroit d’esprit"
+    },
+    {
+     "signe": "neutre",
+     "en": "outgoing",
+     "fr": "extraverti, sociable"
+    },
+    {
+     "signe": "neutre",
+     "en": "shy",
+     "fr": "timide"
+    },
+    {
+     "signe": "neutre",
+     "en": "chatty",
+     "fr": "bavard"
+    },
+    {
+     "signe": "neutre",
+     "en": "quiet",
+     "fr": "calme, peu bavard"
+    },
+    {
+     "signe": "neutre",
+     "en": "stubborn",
+     "fr": "têtu"
+    },
+    {
+     "signe": "neutre",
+     "en": "down-to-earth",
+     "fr": "qui a les pieds sur terre"
+    },
+    {
+     "signe": "très british",
+     "en": "witty",
+     "fr": "qui a de l’esprit"
+    },
+    {
+     "signe": "très british",
+     "en": "cheeky",
+     "fr": "effronté, mais drôle"
+    },
+    {
+     "signe": "très british",
+     "en": "nosy",
+     "fr": "trop curieux, indiscret"
+    }
+   ],
+   "note": "*What's she like?* demande le caractère : « Comment est-elle ? ». *Gentle* n’est pas « gentil », mais « doux ».",
+   "empile": true
+  },
+  {
+   "id": "emotions",
+   "titre": "Les émotions, du tiède au brûlant",
+   "famille": "Les gens",
+   "intro": "Chaque famille va du plus léger au plus fort.",
+   "colonnes": [
+    "Émotion",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "joie, 1",
+     "en": "pleased",
+     "fr": "content"
+    },
+    {
+     "signe": "joie, 2",
+     "en": "delighted",
+     "fr": "ravi"
+    },
+    {
+     "signe": "joie, 3",
+     "en": "over the moon",
+     "fr": "aux anges"
+    },
+    {
+     "signe": "joie, familier",
+     "en": "chuffed",
+     "fr": "super content"
+    },
+    {
+     "signe": "tristesse, 1",
+     "en": "a bit down",
+     "fr": "un peu déprimé"
+    },
+    {
+     "signe": "tristesse, 2",
+     "en": "upset",
+     "fr": "bouleversé, contrarié"
+    },
+    {
+     "signe": "tristesse, 3",
+     "en": "heartbroken",
+     "fr": "le cœur brisé"
+    },
+    {
+     "signe": "tristesse, familier",
+     "en": "gutted",
+     "fr": "dégoûté, très déçu"
+    },
+    {
+     "signe": "colère, 1",
+     "en": "annoyed",
+     "fr": "agacé"
+    },
+    {
+     "signe": "colère, 2",
+     "en": "angry",
+     "fr": "en colère"
+    },
+    {
+     "signe": "colère, 3",
+     "en": "furious",
+     "fr": "furieux"
+    },
+    {
+     "signe": "colère, familier",
+     "en": "fuming",
+     "fr": "fou de rage"
+    },
+    {
+     "signe": "peur, 1",
+     "en": "nervous",
+     "fr": "inquiet, qui a le trac"
+    },
+    {
+     "signe": "peur, 2",
+     "en": "scared",
+     "fr": "effrayé"
+    },
+    {
+     "signe": "peur, 3",
+     "en": "terrified",
+     "fr": "terrifié"
+    },
+    {
+     "signe": "surprise, 1",
+     "en": "surprised",
+     "fr": "surpris"
+    },
+    {
+     "signe": "surprise, 2",
+     "en": "amazed",
+     "fr": "stupéfait"
+    },
+    {
+     "signe": "surprise, 3",
+     "en": "speechless",
+     "fr": "sans voix"
+    },
+    {
+     "signe": "surprise, familier",
+     "en": "gobsmacked",
+     "fr": "sidéré"
+    },
+    {
+     "signe": "fatigue, 1",
+     "en": "tired",
+     "fr": "fatigué"
+    },
+    {
+     "signe": "fatigue, 2",
+     "en": "exhausted",
+     "fr": "épuisé"
+    },
+    {
+     "signe": "fatigue, familier",
+     "en": "knackered",
+     "fr": "crevé"
+    },
+    {
+     "signe": "fatigue, familier",
+     "en": "shattered",
+     "fr": "lessivé"
+    },
+    {
+     "signe": "gêne, 1",
+     "en": "uncomfortable",
+     "fr": "mal à l’aise"
+    },
+    {
+     "signe": "gêne, 2",
+     "en": "embarrassed",
+     "fr": "gêné"
+    },
+    {
+     "signe": "gêne, 3",
+     "en": "mortified",
+     "fr": "mort de honte"
+    }
+   ],
+   "note": "*Nervous* ne veut pas dire « énervé », mais « inquiet ». Avec les mots les plus forts, dis *absolutely* et non *very* : *absolutely furious*. *Knackered* reste entre amis.",
+   "empile": true
+  },
+  {
+   "id": "ed-ing",
+   "titre": "Ennuyé ou ennuyeux ?",
+   "famille": "Les gens",
+   "intro": "En *~-ed*, ce que la personne ressent ; en *~-ing*, ce qui le provoque. *I'm boring* veut dire « je suis ennuyeux » !",
+   "colonnes": [
+    "Terminaison",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "-ed, je ressens",
+     "en": "I'm bored.",
+     "fr": "Je m’ennuie."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "This film is boring.",
+     "fr": "Ce film est ennuyeux."
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "We were very tired.",
+     "fr": "Nous étions très fatigués."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "It was a tiring journey.",
+     "fr": "C’était un trajet fatigant."
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "Are you interested in history?",
+     "fr": "T’intéresses-tu à l’histoire ?"
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "What an interesting museum!",
+     "fr": "Quel musée intéressant !"
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "I was disappointed by the meal.",
+     "fr": "J’ai été déçu par le repas."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "The weather was disappointing.",
+     "fr": "Le temps a été décevant."
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "She's excited about the trip.",
+     "fr": "Elle se réjouit du voyage."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "That's exciting news!",
+     "fr": "Voilà une nouvelle enthousiasmante !"
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "I'm a bit confused.",
+     "fr": "Je suis un peu perdu."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "These signs are confusing.",
+     "fr": "Ces panneaux prêtent à confusion."
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "I was so embarrassed!",
+     "fr": "J’étais tellement gêné !"
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "It was an embarrassing mistake.",
+     "fr": "C’était une erreur gênante."
+    },
+    {
+     "signe": "-ed, je ressens",
+     "en": "You look relaxed.",
+     "fr": "Tu as l’air détendu."
+    },
+    {
+     "signe": "-ing, ça provoque",
+     "en": "We had a relaxing weekend.",
+     "fr": "Nous avons passé un week-end reposant."
+    }
+   ],
+   "note": "*Excited* veut dire « enthousiaste, impatient ». Il n’a rien d’agité.",
+   "phrases": true
+  },
+  {
+   "id": "apparence",
+   "titre": "Décrire quelqu’un",
+   "famille": "Les gens",
+   "intro": "*Be* pour la taille et l’âge, *have got* pour les cheveux et les yeux, *wear* pour ce qu’on porte.",
+   "colonnes": [
+    "On décrit",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "la taille",
+     "en": "He's quite tall.",
+     "fr": "Il est assez grand."
+    },
+    {
+     "signe": "la taille",
+     "en": "She's short.",
+     "fr": "Elle est petite."
+    },
+    {
+     "signe": "la taille",
+     "en": "I'm average height.",
+     "fr": "Je suis de taille moyenne."
+    },
+    {
+     "signe": "la silhouette",
+     "en": "He's slim.",
+     "fr": "Il est mince."
+    },
+    {
+     "signe": "la silhouette",
+     "en": "She's well built.",
+     "fr": "Elle est bien charpentée."
+    },
+    {
+     "signe": "la silhouette, poli",
+     "en": "He's a bit overweight.",
+     "fr": "Il est un peu enrobé."
+    },
+    {
+     "signe": "l’âge",
+     "en": "She's in her sixties.",
+     "fr": "Elle a la soixantaine."
+    },
+    {
+     "signe": "l’âge",
+     "en": "He's middle-aged.",
+     "fr": "Il est d’âge mûr."
+    },
+    {
+     "signe": "l’âge",
+     "en": "They're about my age.",
+     "fr": "Ils ont à peu près mon âge."
+    },
+    {
+     "signe": "les cheveux",
+     "en": "She's got long dark hair.",
+     "fr": "Elle a de longs cheveux bruns."
+    },
+    {
+     "signe": "les cheveux",
+     "en": "He's got curly hair.",
+     "fr": "Il a les cheveux bouclés."
+    },
+    {
+     "signe": "les cheveux",
+     "en": "He's going grey.",
+     "fr": "Il grisonne."
+    },
+    {
+     "signe": "les cheveux",
+     "en": "He's bald.",
+     "fr": "Il est chauve."
+    },
+    {
+     "signe": "les cheveux",
+     "en": "She's got a fringe.",
+     "fr": "Elle a une frange."
+    },
+    {
+     "signe": "les yeux",
+     "en": "He's got blue eyes.",
+     "fr": "Il a les yeux bleus."
+    },
+    {
+     "signe": "le visage",
+     "en": "She's got freckles.",
+     "fr": "Elle a des taches de rousseur."
+    },
+    {
+     "signe": "la barbe",
+     "en": "He's got a beard and a moustache.",
+     "fr": "Il a une barbe et une moustache."
+    },
+    {
+     "signe": "ce qu’il porte",
+     "en": "She wears glasses.",
+     "fr": "Elle porte des lunettes."
+    },
+    {
+     "signe": "ce qu’il porte",
+     "en": "He's wearing a green jumper.",
+     "fr": "Il porte un pull vert."
+    },
+    {
+     "signe": "la ressemblance",
+     "en": "You look like your mother.",
+     "fr": "Tu ressembles à ta mère."
+    },
+    {
+     "signe": "l’allure",
+     "en": "She looks tired.",
+     "fr": "Elle a l’air fatiguée."
+    },
+    {
+     "signe": "l’allure",
+     "en": "He's very smart today.",
+     "fr": "Il est très élégant aujourd’hui."
+    }
+   ],
+   "note": "*Hair* est au singulier : *her hair is long*. *Smart* veut dire « élégant » au Royaume-Uni, mais aussi « malin ». Évite *fat* et *old*, blessants.",
+   "phrases": true
+  },
+  {
+   "id": "etapes-vie",
+   "titre": "Les étapes de la vie",
+   "famille": "Les gens",
+   "intro": "De la naissance à la retraite, et après.",
+   "colonnes": [
+    "Étape",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "0 an",
+     "en": "to be born",
+     "fr": "naître"
+    },
+    {
+     "signe": "0 à 1 an",
+     "en": "a baby",
+     "fr": "un bébé"
+    },
+    {
+     "signe": "1 à 3 ans",
+     "en": "a toddler",
+     "fr": "un tout-petit qui commence à marcher"
+    },
+    {
+     "signe": "3 à 12 ans",
+     "en": "childhood",
+     "fr": "l’enfance"
+    },
+    {
+     "signe": "13 à 19 ans",
+     "en": "the teenage years",
+     "fr": "l’adolescence"
+    },
+    {
+     "signe": "18 ans",
+     "en": "to come of age",
+     "fr": "devenir majeur"
+    },
+    {
+     "signe": "les études",
+     "en": "to graduate",
+     "fr": "obtenir son diplôme universitaire"
+    },
+    {
+     "signe": "partir",
+     "en": "to leave home",
+     "fr": "quitter la maison familiale"
+    },
+    {
+     "signe": "travailler",
+     "en": "to get a job",
+     "fr": "trouver un emploi"
+    },
+    {
+     "signe": "aimer",
+     "en": "to fall in love",
+     "fr": "tomber amoureux"
+    },
+    {
+     "signe": "s’installer",
+     "en": "to move in together",
+     "fr": "emménager ensemble"
+    },
+    {
+     "signe": "se promettre",
+     "en": "to get engaged",
+     "fr": "se fiancer"
+    },
+    {
+     "signe": "s’unir",
+     "en": "to get married",
+     "fr": "se marier"
+    },
+    {
+     "signe": "avoir un enfant",
+     "en": "to have a baby",
+     "fr": "avoir un bébé"
+    },
+    {
+     "signe": "acheter",
+     "en": "to get on the property ladder",
+     "fr": "acheter son premier logement"
+    },
+    {
+     "signe": "vieillir",
+     "en": "middle age",
+     "fr": "l’âge mûr"
+    },
+    {
+     "signe": "s’arrêter",
+     "en": "to retire",
+     "fr": "prendre sa retraite"
+    },
+    {
+     "signe": "après 60 ou 65 ans",
+     "en": "a pensioner",
+     "fr": "un retraité, une retraitée"
+    },
+    {
+     "signe": "la descendance",
+     "en": "grandchildren",
+     "fr": "les petits-enfants"
+    },
+    {
+     "signe": "mourir, doux",
+     "en": "to pass away",
+     "fr": "s’éteindre, décéder"
+    },
+    {
+     "signe": "mourir",
+     "en": "to die",
+     "fr": "mourir"
+    },
+    {
+     "signe": "l’adieu",
+     "en": "a funeral",
+     "fr": "des obsèques"
+    }
+   ],
+   "note": "Pour l’âge : *I was born in 1960* et *I'm sixty-six*, jamais *I have*. *To pass away* est plus délicat que *to die*.",
+   "empile": true
+  },
+  {
+   "id": "relations",
+   "titre": "Les liens entre les gens",
+   "famille": "Les gens",
+   "intro": "Du simple collègue au grand amour.",
+   "colonnes": [
+    "Lien",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "travail",
+     "en": "a colleague",
+     "fr": "un collègue"
+    },
+    {
+     "signe": "travail, familier",
+     "en": "a workmate",
+     "fr": "un collègue, un copain de boulot"
+    },
+    {
+     "signe": "vague",
+     "en": "an acquaintance",
+     "fr": "une connaissance"
+    },
+    {
+     "signe": "amitié",
+     "en": "a close friend",
+     "fr": "un ami proche"
+    },
+    {
+     "signe": "amitié, familier",
+     "en": "a mate",
+     "fr": "un pote"
+    },
+    {
+     "signe": "logement",
+     "en": "a flatmate",
+     "fr": "un colocataire"
+    },
+    {
+     "signe": "amour",
+     "en": "a boyfriend or girlfriend",
+     "fr": "un petit ami, une petite amie"
+    },
+    {
+     "signe": "amour, neutre",
+     "en": "a partner",
+     "fr": "un compagnon, une compagne"
+    },
+    {
+     "signe": "fiancé",
+     "en": "a fiancé or fiancée",
+     "fr": "un fiancé, une fiancée"
+    },
+    {
+     "signe": "mariage",
+     "en": "a husband",
+     "fr": "un mari"
+    },
+    {
+     "signe": "mariage",
+     "en": "a wife",
+     "fr": "une femme, une épouse"
+    },
+    {
+     "signe": "mariage, familier",
+     "en": "my other half",
+     "fr": "ma moitié"
+    },
+    {
+     "signe": "séparés",
+     "en": "They've split up.",
+     "fr": "Ils se sont séparés."
+    },
+    {
+     "signe": "divorce",
+     "en": "divorced",
+     "fr": "divorcé"
+    },
+    {
+     "signe": "ancien",
+     "en": "my ex",
+     "fr": "mon ex"
+    },
+    {
+     "signe": "seul",
+     "en": "single",
+     "fr": "célibataire"
+    },
+    {
+     "signe": "veuvage",
+     "en": "a widow or widower",
+     "fr": "une veuve, un veuf"
+    },
+    {
+     "signe": "famille",
+     "en": "siblings",
+     "fr": "les frères et sœurs"
+    },
+    {
+     "signe": "famille",
+     "en": "a half-brother",
+     "fr": "un demi-frère"
+    },
+    {
+     "signe": "famille",
+     "en": "a stepson",
+     "fr": "un beau-fils (fils du conjoint)"
+    },
+    {
+     "signe": "enfant unique",
+     "en": "an only child",
+     "fr": "un enfant unique"
+    },
+    {
+     "signe": "parrainage",
+     "en": "a godmother",
+     "fr": "une marraine"
+    },
+    {
+     "signe": "parrainage",
+     "en": "a godfather",
+     "fr": "un parrain"
+    },
+    {
+     "signe": "s’entendre",
+     "en": "We get on well.",
+     "fr": "Nous nous entendons bien."
+    },
+    {
+     "signe": "se brouiller",
+     "en": "We've fallen out.",
+     "fr": "Nous nous sommes brouillés."
+    }
+   ],
+   "note": "*Partner* convient à tous les couples, mariés ou non. En affaires, c’est aussi un associé : le contexte tranche.",
+   "empile": true
+  },
+  {
+   "id": "compliments",
+   "titre": "Complimenter et répondre",
+   "famille": "Les gens",
+   "intro": "Les compliments restent simples, et l’on y répond par un remerciement, souvent avec une pointe de modestie.",
+   "colonnes": [
+    "Quand",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "Une tenue",
+     "en": "I love your coat!",
+     "fr": "J’adore ton manteau !"
+    },
+    {
+     "signe": "Une tenue",
+     "en": "That colour really suits you.",
+     "fr": "Cette couleur te va vraiment bien."
+    },
+    {
+     "signe": "L’allure",
+     "en": "You look great.",
+     "fr": "Tu as l’air en pleine forme."
+    },
+    {
+     "signe": "Un repas",
+     "en": "That was absolutely delicious.",
+     "fr": "C’était vraiment délicieux."
+    },
+    {
+     "signe": "Une maison",
+     "en": "What a lovely home you have!",
+     "fr": "Comme c’est joli chez vous !"
+    },
+    {
+     "signe": "Un jardin",
+     "en": "Your garden's looking wonderful.",
+     "fr": "Votre jardin est magnifique."
+    },
+    {
+     "signe": "Un travail",
+     "en": "You've done a great job.",
+     "fr": "Tu as fait de l’excellent travail."
+    },
+    {
+     "signe": "Une idée",
+     "en": "That's so clever!",
+     "fr": "C’est très astucieux !"
+    },
+    {
+     "signe": "Un enfant",
+     "en": "He's a credit to you.",
+     "fr": "Il vous fait honneur."
+    },
+    {
+     "signe": "Un service",
+     "en": "You've been so helpful.",
+     "fr": "Vous m’avez vraiment bien aidé."
+    },
+    {
+     "signe": "Répondre",
+     "en": "Thanks, that's nice of you.",
+     "fr": "Merci, c’est gentil à toi."
+    },
+    {
+     "signe": "Répondre",
+     "en": "Oh, this old thing?",
+     "fr": "Oh, cette vieillerie ?"
+    },
+    {
+     "signe": "Répondre",
+     "en": "I'm glad you like it.",
+     "fr": "Je suis content que ça te plaise."
+    },
+    {
+     "signe": "Renvoyer",
+     "en": "So do you!",
+     "fr": "Toi aussi !"
+    }
+   ],
+   "note": "*So do you!* répond à *you look great*. Évite de commenter le corps ou le poids, même en bien.",
+   "phrases": true
+  },
+  {
+   "id": "billets-train",
+   "titre": "Quel billet de train choisir",
+   "famille": "Se déplacer",
+   "intro": "Du moins cher au plus souple, en général.",
+   "colonnes": [
+    "Ses règles",
+    "On demande",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "un seul train, réservé d’avance",
+     "en": "an Advance ticket",
+     "fr": "un billet à prix réduit, valable dans ce train seulement"
+    },
+    {
+     "signe": "heures très creuses",
+     "en": "a Super Off-Peak ticket",
+     "fr": "un billet pour les heures les plus creuses"
+    },
+    {
+     "signe": "hors des heures de pointe",
+     "en": "an Off-Peak ticket",
+     "fr": "un billet pour les heures creuses"
+    },
+    {
+     "signe": "n’importe quel train",
+     "en": "an Anytime ticket",
+     "fr": "un billet valable à toute heure, le plus cher"
+    },
+    {
+     "signe": "aller et retour le même jour",
+     "en": "a day return",
+     "fr": "un aller-retour dans la journée"
+    },
+    {
+     "signe": "retour un autre jour",
+     "en": "an open return",
+     "fr": "un aller-retour à la date de retour libre"
+    },
+    {
+     "signe": "plusieurs voyages",
+     "en": "a day ticket",
+     "fr": "un forfait à la journée"
+    },
+    {
+     "signe": "pour payer moins",
+     "en": "a railcard",
+     "fr": "une carte de réduction annuelle"
+    },
+    {
+     "signe": "en deux morceaux",
+     "en": "split tickets",
+     "fr": "deux billets pour un même trajet, parfois moins chers"
+    },
+    {
+     "signe": "sans place attribuée",
+     "en": "an unreserved seat",
+     "fr": "une place non réservée"
+    },
+    {
+     "signe": "en cas de retard",
+     "en": "a Delay Repay claim",
+     "fr": "une demande de remboursement pour retard"
+    }
+   ],
+   "note": "Les heures creuses changent selon la ligne. Dans le doute : *Is this ticket valid on the next train?*",
+   "empile": true
+  },
+  {
+   "id": "annonces",
+   "titre": "Comprendre les annonces",
+   "famille": "Se déplacer",
+   "intro": "Dans les gares, les trains et le métro. Écoute d’abord, lis ensuite.",
+   "colonnes": [
+    "Où",
+    "On entend",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "quai",
+     "en": "The next train to arrive at platform two is the 10.15 to York.",
+     "fr": "Le prochain train à arriver voie deux est celui de 10 h 15 pour York."
+    },
+    {
+     "signe": "quai",
+     "en": "This train is for Leeds only.",
+     "fr": "Ce train va à Leeds sans arrêt intermédiaire."
+    },
+    {
+     "signe": "quai",
+     "en": "Please stand back from the platform edge.",
+     "fr": "Éloignez-vous de la bordure du quai, s’il vous plaît."
+    },
+    {
+     "signe": "quai",
+     "en": "This is a platform alteration.",
+     "fr": "Changement de quai."
+    },
+    {
+     "signe": "quai",
+     "en": "We apologise for the inconvenience.",
+     "fr": "Nous vous prions de nous excuser pour la gêne occasionnée."
+    },
+    {
+     "signe": "train",
+     "en": "Calling at Crewe, Chester and Bangor.",
+     "fr": "Ce train dessert Crewe, Chester et Bangor."
+    },
+    {
+     "signe": "train",
+     "en": "We will shortly be arriving at Bath Spa.",
+     "fr": "Nous arrivons bientôt à Bath Spa."
+    },
+    {
+     "signe": "train",
+     "en": "This train terminates here. All change, please.",
+     "fr": "Terminus. Tout le monde descend, s’il vous plaît."
+    },
+    {
+     "signe": "train",
+     "en": "This train divides at Preston.",
+     "fr": "Ce train se sépare en deux à Preston."
+    },
+    {
+     "signe": "train",
+     "en": "Please have your tickets ready.",
+     "fr": "Préparez vos billets, s’il vous plaît."
+    },
+    {
+     "signe": "métro",
+     "en": "Please move right down inside the carriage.",
+     "fr": "Avancez jusqu’au fond de la voiture, s’il vous plaît."
+    },
+    {
+     "signe": "métro",
+     "en": "Stand clear of the closing doors.",
+     "fr": "Attention à la fermeture des portes."
+    },
+    {
+     "signe": "métro",
+     "en": "There are severe delays on the Central line.",
+     "fr": "Fortes perturbations sur la ligne Central."
+    },
+    {
+     "signe": "métro",
+     "en": "There is a good service on all other lines.",
+     "fr": "Le trafic est normal sur les autres lignes."
+    },
+    {
+     "signe": "partout",
+     "en": "See it. Say it. Sorted.",
+     "fr": "Signalez ce qui vous paraît anormal. (annonce de sécurité)"
+    }
+   ],
+   "note": "*Calling at* annonce les arrêts. *Fast* ou *direct* : peu d’arrêts ou aucun ; *stopping service* : omnibus.",
+   "phrases": true
+  },
+  {
+   "id": "monter-descendre",
+   "titre": "Prendre, monter, changer, descendre",
+   "famille": "Se déplacer",
+   "intro": "Le français dit « prendre » ; l’anglais précise.",
+   "colonnes": [
+    "Verbe",
+    "En situation",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "to catch",
+     "en": "We caught the last bus.",
+     "fr": "Nous avons attrapé le dernier bus."
+    },
+    {
+     "signe": "to miss",
+     "en": "Hurry, or we'll miss it!",
+     "fr": "Dépêche-toi, ou nous allons le rater !"
+    },
+    {
+     "signe": "to take",
+     "en": "Take the number 12.",
+     "fr": "Prends le 12."
+    },
+    {
+     "signe": "to get on",
+     "en": "We got on at Victoria.",
+     "fr": "Nous sommes montés à Victoria."
+    },
+    {
+     "signe": "to get off",
+     "en": "Get off at the next stop.",
+     "fr": "Descends au prochain arrêt."
+    },
+    {
+     "signe": "to get in",
+     "en": "Get in, it's raining!",
+     "fr": "Monte, il pleut ! (voiture, taxi)"
+    },
+    {
+     "signe": "to get out of",
+     "en": "She got out of the taxi.",
+     "fr": "Elle est descendue du taxi."
+    },
+    {
+     "signe": "to change",
+     "en": "Change at Oxford Circus.",
+     "fr": "Change à Oxford Circus."
+    },
+    {
+     "signe": "to pick up",
+     "en": "I'll pick you up at six.",
+     "fr": "Je passe te prendre à six heures."
+    },
+    {
+     "signe": "to drop off",
+     "en": "Could you drop me off here?",
+     "fr": "Pourriez-vous me déposer ici ?"
+    },
+    {
+     "signe": "to give a lift",
+     "en": "Can I give you a lift?",
+     "fr": "Je te dépose ?"
+    },
+    {
+     "signe": "to board",
+     "en": "Passengers can now board.",
+     "fr": "Les passagers peuvent maintenant embarquer."
+    },
+    {
+     "signe": "to set off",
+     "en": "We set off early.",
+     "fr": "Nous sommes partis de bonne heure."
+    },
+    {
+     "signe": "to hail",
+     "en": "He hailed a black cab.",
+     "fr": "Il a hélé un taxi noir."
+    }
+   ],
+   "note": "*To give someone a lift* : emmener quelqu’un en voiture. *A lift* est aussi un ascenseur.",
+   "phrases": true
+  },
+  {
+   "id": "aeroport",
+   "titre": "À l’aéroport, étape par étape",
+   "famille": "Se déplacer",
+   "intro": "Dans l’ordre, de l’arrivée au terminal à la sortie.",
+   "colonnes": [
+    "Étape",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "1",
+     "en": "a terminal",
+     "fr": "une aérogare"
+    },
+    {
+     "signe": "2",
+     "en": "to check in",
+     "fr": "enregistrer"
+    },
+    {
+     "signe": "3",
+     "en": "to drop off a bag",
+     "fr": "déposer un bagage"
+    },
+    {
+     "signe": "4",
+     "en": "a trolley",
+     "fr": "un chariot à bagages"
+    },
+    {
+     "signe": "5",
+     "en": "a tray",
+     "fr": "un bac, au contrôle de sécurité"
+    },
+    {
+     "signe": "6",
+     "en": "the departure lounge",
+     "fr": "la salle d’embarquement"
+    },
+    {
+     "signe": "7",
+     "en": "a gate number",
+     "fr": "un numéro de porte"
+    },
+    {
+     "signe": "8",
+     "en": "boarding",
+     "fr": "l’embarquement"
+    },
+    {
+     "signe": "9",
+     "en": "cabin crew",
+     "fr": "l’équipage de cabine"
+    },
+    {
+     "signe": "10",
+     "en": "an overhead locker",
+     "fr": "un compartiment à bagages"
+    },
+    {
+     "signe": "11",
+     "en": "a layover",
+     "fr": "une escale, en attendant le vol suivant"
+    },
+    {
+     "signe": "12",
+     "en": "baggage reclaim",
+     "fr": "la livraison des bagages"
+    },
+    {
+     "signe": "13",
+     "en": "the carousel",
+     "fr": "le tapis à bagages"
+    },
+    {
+     "signe": "14",
+     "en": "the e-gates",
+     "fr": "les portiques automatiques de passeport"
+    },
+    {
+     "signe": "15",
+     "en": "the arrivals hall",
+     "fr": "le hall des arrivées"
+    }
+   ],
+   "note": "Sur un panneau : *Delayed* (retardé), *Cancelled* (annulé), *Boarding*, *Last call* (dernier appel), *Gate closed*.",
+   "empile": true
+  },
+  {
+   "id": "routes-vitesses",
+   "titre": "Les routes et leurs limites",
+   "famille": "Se déplacer",
+   "intro": "En miles à l’heure, sur des panneaux ronds. On roule à gauche et on double à droite.",
+   "colonnes": [
+    "Limite pour une voiture",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "70 mph (113 km/h)",
+     "en": "a motorway",
+     "fr": "une autoroute, numérotée en M et signalée en bleu"
+    },
+    {
+     "signe": "70 mph (113 km/h)",
+     "en": "a dual carriageway",
+     "fr": "une route à chaussées séparées"
+    },
+    {
+     "signe": "60 mph (97 km/h)",
+     "en": "a single carriageway",
+     "fr": "une route à chaussée unique, hors agglomération"
+    },
+    {
+     "signe": "30 mph (48 km/h)",
+     "en": "a built-up area",
+     "fr": "une agglomération, en Angleterre, en Écosse et en Irlande du Nord"
+    },
+    {
+     "signe": "20 mph (32 km/h)",
+     "en": "a built-up area in Wales",
+     "fr": "une agglomération au pays de Galles"
+    },
+    {
+     "signe": "20 mph (32 km/h), souvent",
+     "en": "a residential street",
+     "fr": "une rue résidentielle"
+    },
+    {
+     "signe": "rond blanc barré de noir",
+     "en": "the national speed limit",
+     "fr": "la limite nationale : 60 ou 70 selon la route"
+    },
+    {
+     "signe": "au pas",
+     "en": "a single-track road",
+     "fr": "une route à une voie, avec des refuges pour se croiser"
+    },
+    {
+     "signe": "à surveiller",
+     "en": "a speed camera",
+     "fr": "un radar"
+    },
+    {
+     "signe": "à surveiller",
+     "en": "average speed check",
+     "fr": "un contrôle de vitesse moyenne"
+    },
+    {
+     "signe": "payant",
+     "en": "a toll road",
+     "fr": "une route à péage, rare au Royaume-Uni"
+    }
+   ],
+   "note": "Ces limites valent sauf panneau contraire, et sont plus basses avec une remorque ou une caravane. Sur *a single-track road*, on s’arrête au refuge (*a passing place*) pour laisser passer, pas pour se garer.",
+   "empile": true
+  },
+  {
+   "id": "gps",
+   "titre": "Ce que dit le GPS",
+   "famille": "Se déplacer",
+   "intro": "Les ordres à comprendre sans réfléchir, volant à droite.",
+   "colonnes": [
+    "Ordre",
+    "On entend",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "tout droit",
+     "en": "Continue for two miles.",
+     "fr": "Continuez sur deux miles (3,2 km)."
+    },
+    {
+     "signe": "à gauche",
+     "en": "In three hundred yards, turn left.",
+     "fr": "Dans trois cents yards (275 m), tournez à gauche."
+    },
+    {
+     "signe": "file",
+     "en": "Keep in the left-hand lane.",
+     "fr": "Restez sur la file de gauche."
+    },
+    {
+     "signe": "file",
+     "en": "Get in lane.",
+     "fr": "Mettez-vous dans la bonne file."
+    },
+    {
+     "signe": "rond-point",
+     "en": "At the roundabout, take the second exit.",
+     "fr": "Au rond-point, prenez la deuxième sortie."
+    },
+    {
+     "signe": "rond-point",
+     "en": "Go all the way round.",
+     "fr": "Faites le tour complet."
+    },
+    {
+     "signe": "autoroute",
+     "en": "Join the motorway.",
+     "fr": "Entrez sur l’autoroute."
+    },
+    {
+     "signe": "autoroute",
+     "en": "Leave at junction nine.",
+     "fr": "Sortez à la sortie neuf."
+    },
+    {
+     "signe": "fourche",
+     "en": "Bear right.",
+     "fr": "Serrez à droite."
+    },
+    {
+     "signe": "demi-tour",
+     "en": "Turn around when possible.",
+     "fr": "Faites demi-tour dès que possible."
+    },
+    {
+     "signe": "feux",
+     "en": "Go straight on at the lights.",
+     "fr": "Allez tout droit aux feux."
+    },
+    {
+     "signe": "arrivée",
+     "en": "You have reached your destination.",
+     "fr": "Vous êtes arrivé à destination."
+    },
+    {
+     "signe": "arrivée",
+     "en": "Your destination is on the right.",
+     "fr": "Votre destination est sur la droite."
+    },
+    {
+     "signe": "nouvel itinéraire",
+     "en": "Recalculating.",
+     "fr": "Nouveau calcul de l’itinéraire."
+    }
+   ],
+   "note": "Au rond-point, on tourne dans le sens des aiguilles d’une montre, et on cède le passage à droite.",
+   "phrases": true
+  },
+  {
+   "id": "se-garer",
+   "titre": "Se garer sans amende",
+   "famille": "Se déplacer",
+   "intro": "Les lignes peintes au bord de la chaussée font la loi, avec le panneau voisin.",
+   "colonnes": [
+    "Ce que tu vois",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "deux lignes jaunes",
+     "en": "double yellow lines",
+     "fr": "stationnement interdit à toute heure, sauf panneau contraire"
+    },
+    {
+     "signe": "une ligne jaune",
+     "en": "a single yellow line",
+     "fr": "stationnement interdit aux heures du panneau"
+    },
+    {
+     "signe": "lignes rouges",
+     "en": "a red route",
+     "fr": "arrêt interdit, à toute heure si la ligne est double, sinon aux heures du panneau ; surtout à Londres"
+    },
+    {
+     "signe": "zigzags blancs",
+     "en": "zigzag lines",
+     "fr": "ni arrêt ni stationnement, près d’un passage piéton"
+    },
+    {
+     "signe": "quadrillage jaune",
+     "en": "a box junction",
+     "fr": "carrefour à ne pas bloquer"
+    },
+    {
+     "signe": "réservé aux riverains",
+     "en": "residents only",
+     "fr": "réservé aux habitants munis d’un permis"
+    },
+    {
+     "signe": "ticket à prendre",
+     "en": "pay and display",
+     "fr": "payer, puis poser le ticket derrière le pare-brise"
+    },
+    {
+     "signe": "payer par téléphone",
+     "en": "pay by app",
+     "fr": "payer avec une application"
+    },
+    {
+     "signe": "au-dehors de la ville",
+     "en": "park and ride",
+     "fr": "un parking relais, avec un bus pour le centre"
+    },
+    {
+     "signe": "durée limitée",
+     "en": "maximum stay two hours",
+     "fr": "deux heures au plus"
+    },
+    {
+     "signe": "pour handicapés",
+     "en": "a Blue Badge bay",
+     "fr": "une place réservée aux titulaires de la carte « Blue Badge »"
+    },
+    {
+     "signe": "l’amende",
+     "en": "a parking ticket",
+     "fr": "une contravention pour stationnement"
+    },
+    {
+     "signe": "à plusieurs étages",
+     "en": "a multi-storey car park",
+     "fr": "un parking à étages"
+    }
+   ],
+   "note": "*A parking ticket* est l’amende, pas le ticket de l’horodateur. *No waiting* sur un panneau veut dire « stationnement interdit ».",
+   "empile": true
+  },
+  {
+   "id": "carburant",
+   "titre": "À la station-service",
+   "famille": "Se déplacer",
+   "intro": "Attention : la couleur des pistolets peut différer de la France. Fie-toi au mot et à l’étiquette, jamais à la couleur.",
+   "colonnes": [
+    "À la pompe",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "rond E10",
+     "en": "unleaded petrol",
+     "fr": "de l’essence sans plomb 95"
+    },
+    {
+     "signe": "rond E5",
+     "en": "super unleaded",
+     "fr": "du sans-plomb 97 ou plus"
+    },
+    {
+     "signe": "carré B7",
+     "en": "diesel fuel",
+     "fr": "du gazole"
+    },
+    {
+     "signe": "voiture électrique",
+     "en": "a charging point",
+     "fr": "une borne de recharge"
+    },
+    {
+     "signe": "payer sur place",
+     "en": "pay at pump",
+     "fr": "paiement à la pompe, par carte"
+    },
+    {
+     "signe": "payer au magasin",
+     "en": "pay at the kiosk",
+     "fr": "paiement à la caisse"
+    },
+    {
+     "signe": "faire le plein",
+     "en": "Fill it up, please.",
+     "fr": "Le plein, s’il vous plaît."
+    },
+    {
+     "signe": "ton numéro",
+     "en": "Pump number four, please.",
+     "fr": "Pompe numéro quatre, s’il vous plaît."
+    },
+    {
+     "signe": "les pneus",
+     "en": "air and water",
+     "fr": "l’air et l’eau, pour les pneus et le radiateur"
+    },
+    {
+     "signe": "la bêtise",
+     "en": "I've put the wrong fuel in.",
+     "fr": "Je me suis trompé de carburant."
+    },
+    {
+     "signe": "sur l’autoroute",
+     "en": "motorway services",
+     "fr": "une aire de service"
+    }
+   ],
+   "note": "*Petrol* est l’essence, jamais le pétrole (*oil*). Le gazole s’appelle *diesel*.",
+   "empile": true
+  },
+  {
+   "id": "louer-voiture",
+   "titre": "Louer une voiture",
+   "famille": "Se déplacer",
+   "intro": "Les questions à poser avant de signer.",
+   "colonnes": [
+    "Sujet",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "réserver",
+     "en": "I've booked a car online.",
+     "fr": "J’ai réservé une voiture en ligne."
+    },
+    {
+     "signe": "la boîte",
+     "en": "Is it an automatic or a manual?",
+     "fr": "C’est une automatique ou une manuelle ?"
+    },
+    {
+     "signe": "la taille",
+     "en": "Have you got anything smaller?",
+     "fr": "Avez-vous quelque chose de plus petit ?"
+    },
+    {
+     "signe": "les conducteurs",
+     "en": "Can I add a second driver?",
+     "fr": "Puis-je ajouter un deuxième conducteur ?"
+    },
+    {
+     "signe": "l’assurance",
+     "en": "What does the insurance cover?",
+     "fr": "Que couvre l’assurance ?"
+    },
+    {
+     "signe": "la franchise",
+     "en": "How much is the excess?",
+     "fr": "À combien s’élève la franchise ?"
+    },
+    {
+     "signe": "la caution",
+     "en": "How much is the deposit?",
+     "fr": "À combien s’élève la caution ?"
+    },
+    {
+     "signe": "le kilométrage",
+     "en": "Is the mileage unlimited?",
+     "fr": "Le kilométrage est-il illimité ?"
+    },
+    {
+     "signe": "le carburant",
+     "en": "Do I return it with a full tank?",
+     "fr": "Je la rends avec le plein ?"
+    },
+    {
+     "signe": "les dégâts",
+     "en": "There's already a scratch here.",
+     "fr": "Il y a déjà une rayure ici."
+    },
+    {
+     "signe": "rendre",
+     "en": "Where do I drop the car off?",
+     "fr": "Où dois-je rendre la voiture ?"
+    },
+    {
+     "signe": "après l’heure",
+     "en": "Can I return it after hours?",
+     "fr": "Puis-je la rendre en dehors des heures d’ouverture ?"
+    }
+   ],
+   "note": "Photographie la voiture avant de partir. *The excess* est la franchise, la part qui reste à ta charge.",
+   "phrases": true
+  },
+  {
+   "id": "panne",
+   "titre": "En panne ou accroché",
+   "famille": "Se déplacer",
+   "intro": "À dire au téléphone au dépanneur, ou à l’autre conducteur.",
+   "colonnes": [
+    "Problème",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "en panne",
+     "en": "We've broken down on the motorway.",
+     "fr": "Nous sommes en panne sur l’autoroute."
+    },
+    {
+     "signe": "ne démarre pas",
+     "en": "It won't start.",
+     "fr": "Elle ne démarre pas."
+    },
+    {
+     "signe": "la batterie",
+     "en": "The battery's flat.",
+     "fr": "La batterie est à plat."
+    },
+    {
+     "signe": "le pneu",
+     "en": "One of the tyres is flat.",
+     "fr": "Un des pneus est à plat."
+    },
+    {
+     "signe": "plus d’essence",
+     "en": "We've run out of petrol.",
+     "fr": "Nous sommes en panne d’essence."
+    },
+    {
+     "signe": "un voyant",
+     "en": "There's a warning light on.",
+     "fr": "Il y a un voyant allumé."
+    },
+    {
+     "signe": "un bruit",
+     "en": "It's making a strange noise.",
+     "fr": "Elle fait un drôle de bruit."
+    },
+    {
+     "signe": "les clés",
+     "en": "The keys are locked inside.",
+     "fr": "Les clés sont enfermées à l’intérieur."
+    },
+    {
+     "signe": "la position",
+     "en": "We're on the A9, just north of Perth.",
+     "fr": "Nous sommes sur l’A9, juste au nord de Perth."
+    },
+    {
+     "signe": "le dépanneur",
+     "en": "Could you send a breakdown truck?",
+     "fr": "Pourriez-vous envoyer une dépanneuse ?"
+    },
+    {
+     "signe": "l’accrochage",
+     "en": "We've had a small accident.",
+     "fr": "Nous avons eu un petit accrochage."
+    },
+    {
+     "signe": "personne n’est blessé",
+     "en": "Nobody's hurt.",
+     "fr": "Personne n’est blessé."
+    },
+    {
+     "signe": "l’assurance",
+     "en": "Could we swap insurance details?",
+     "fr": "Pouvons-nous échanger nos coordonnées d’assurance ?"
+    },
+    {
+     "signe": "le garage",
+     "en": "How long will it take to fix?",
+     "fr": "Combien de temps prendra la réparation ?"
+    }
+   ],
+   "note": "En cas de blessé ou de danger : 999 ou 112. Sur l’autoroute, mets-toi derrière la glissière.",
+   "phrases": true
+  },
+  {
+   "id": "passages-pietons",
+   "titre": "Les passages piétons ont des noms d’animaux",
+   "famille": "Se déplacer",
+   "intro": "À pied, les voitures viennent d’abord de ta droite.",
+   "colonnes": [
+    "Comment il est",
+    "En anglais",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "bandes et boules jaunes",
+     "en": "a zebra crossing",
+     "fr": "sans feu : les voitures cèdent le passage"
+    },
+    {
+     "signe": "feu en face de toi",
+     "en": "a pelican crossing",
+     "fr": "avec bouton et feu, de l’autre côté de la rue"
+    },
+    {
+     "signe": "feu de ton côté",
+     "en": "a puffin crossing",
+     "fr": "avec bouton et feu, à côté de toi, au-dessus du bouton"
+    },
+    {
+     "signe": "piétons et cyclistes",
+     "en": "a toucan crossing",
+     "fr": "avec feu, partagé avec les vélos"
+    },
+    {
+     "signe": "piétons et cavaliers",
+     "en": "a pegasus crossing",
+     "fr": "avec feu, pour les chevaux, rare"
+    },
+    {
+     "signe": "au milieu de la rue",
+     "en": "a traffic island",
+     "fr": "un refuge pour piétons"
+    },
+    {
+     "signe": "sous la rue",
+     "en": "a pedestrian subway",
+     "fr": "un passage souterrain"
+    },
+    {
+     "signe": "devant l’école",
+     "en": "a lollipop lady",
+     "fr": "une dame qui fait traverser les enfants, avec sa pancarte ronde"
+    },
+    {
+     "signe": "le bonhomme",
+     "en": "the green man",
+     "fr": "le bonhomme vert"
+    }
+   ],
+   "note": "*Toucan* vient de *two can* : « deux peuvent » traverser, le piéton et le cycliste.",
+   "empile": true
+  },
+  {
    "id": "nombres",
    "titre": "Les nombres",
+   "famille": "Nombres et mesures",
    "intro": "De zéro au million. Après *hundred*, les Britanniques disent *and* : *a hundred and five*.",
    "colonnes": [
     "Nombre",
@@ -11215,6 +17475,7 @@
   {
    "id": "rangs",
    "titre": "Premier, deuxième, troisième",
+   "famille": "Nombres et mesures",
    "intro": "Pour les étages, les dates et les rues à prendre.",
    "colonnes": [
     "Rang",
@@ -11295,8 +17556,209 @@
    ]
   },
   {
+   "id": "prix",
+   "titre": "Les prix, les fractions et les calculs",
+   "famille": "Nombres et mesures",
+   "intro": "L’anglais inverse nos signes : un point pour les décimales, une virgule pour les milliers.",
+   "colonnes": [
+    "On écrit",
+    "On dit",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "£1",
+     "en": "a pound",
+     "fr": "une livre"
+    },
+    {
+     "signe": "50p",
+     "en": "fifty p",
+     "fr": "cinquante pence"
+    },
+    {
+     "signe": "£4.50",
+     "en": "four pounds fifty",
+     "fr": "quatre livres cinquante"
+    },
+    {
+     "signe": "£1,200",
+     "en": "one thousand two hundred pounds",
+     "fr": "mille deux cents livres"
+    },
+    {
+     "signe": "3.5",
+     "en": "three point five",
+     "fr": "trois virgule cinq"
+    },
+    {
+     "signe": "½",
+     "en": "a half",
+     "fr": "un demi"
+    },
+    {
+     "signe": "⅓",
+     "en": "a third",
+     "fr": "un tiers"
+    },
+    {
+     "signe": "¼",
+     "en": "a quarter",
+     "fr": "un quart"
+    },
+    {
+     "signe": "¾",
+     "en": "three quarters",
+     "fr": "trois quarts"
+    },
+    {
+     "signe": "10%",
+     "en": "ten per cent",
+     "fr": "dix pour cent"
+    },
+    {
+     "signe": "2 + 3",
+     "en": "two plus three",
+     "fr": "deux plus trois"
+    },
+    {
+     "signe": "9 − 4",
+     "en": "nine minus four",
+     "fr": "neuf moins quatre"
+    },
+    {
+     "signe": "6 × 2",
+     "en": "six times two",
+     "fr": "six fois deux"
+    },
+    {
+     "signe": "8 ÷ 4",
+     "en": "eight divided by four",
+     "fr": "huit divisé par quatre"
+    }
+   ]
+  },
+  {
+   "id": "mesures",
+   "titre": "Les mesures",
+   "famille": "Nombres et mesures",
+   "intro": "Le système métrique est enseigné et utilisé, mais ces unités restent vivantes : miles sur la route, pintes au pub, *stones* pour le poids des gens.",
+   "colonnes": [
+    "Abrégé",
+    "En anglais",
+    "Équivalent"
+   ],
+   "lignes": [
+    {
+     "signe": "in",
+     "en": "an inch",
+     "fr": "2,54 cm"
+    },
+    {
+     "signe": "ft",
+     "en": "a foot",
+     "fr": "30,48 cm"
+    },
+    {
+     "signe": "yd",
+     "en": "a yard",
+     "fr": "0,91 m"
+    },
+    {
+     "signe": "mi",
+     "en": "a mile",
+     "fr": "1,61 km"
+    },
+    {
+     "signe": "oz",
+     "en": "an ounce",
+     "fr": "28,35 g"
+    },
+    {
+     "signe": "lb",
+     "en": "a pound",
+     "fr": "454 g"
+    },
+    {
+     "signe": "st",
+     "en": "a stone",
+     "fr": "6,35 kg (14 pounds)"
+    },
+    {
+     "signe": "half",
+     "en": "half a pint",
+     "fr": "28 cl"
+    },
+    {
+     "signe": "pt",
+     "en": "a pint",
+     "fr": "57 cl"
+    },
+    {
+     "signe": "gal",
+     "en": "a gallon",
+     "fr": "4,55 l"
+    },
+    {
+     "signe": "30 mph",
+     "en": "thirty miles an hour",
+     "fr": "48 km/h"
+    },
+    {
+     "signe": "60 mph",
+     "en": "sixty miles an hour",
+     "fr": "97 km/h"
+    },
+    {
+     "signe": "70 mph",
+     "en": "seventy miles an hour",
+     "fr": "113 km/h"
+    }
+   ],
+   "note": "Au pluriel : *six feet*, *five foot six* pour une taille. La pinte britannique est plus grande que l’américaine."
+  },
+  {
+   "id": "temperatures",
+   "titre": "Les températures",
+   "famille": "Nombres et mesures",
+   "intro": "En degrés Celsius, comme chez nous.",
+   "colonnes": [
+    "On écrit",
+    "On dit",
+    "En français"
+   ],
+   "lignes": [
+    {
+     "signe": "−5 °C",
+     "en": "minus five",
+     "fr": "moins cinq"
+    },
+    {
+     "signe": "0 °C",
+     "en": "zero degrees",
+     "fr": "zéro degré"
+    },
+    {
+     "signe": "12 °C",
+     "en": "twelve degrees",
+     "fr": "douze degrés"
+    },
+    {
+     "signe": "25 °C",
+     "en": "twenty-five degrees",
+     "fr": "vingt-cinq degrés"
+    },
+    {
+     "signe": "37.5 °C",
+     "en": "thirty-seven point five",
+     "fr": "trente-sept cinq"
+    }
+   ]
+  },
+  {
    "id": "heure",
    "titre": "L’heure",
+   "famille": "Heure et calendrier",
    "intro": "On donne d’abord les minutes : *past* après l’heure, *to* avant la suivante.",
    "colonnes": [
     "Heure",
@@ -11375,6 +17837,7 @@
   {
    "id": "jours",
    "titre": "Les jours et les mois",
+   "famille": "Heure et calendrier",
    "intro": "Toujours avec une majuscule. On dit *on Monday*, mais *in January*.",
    "colonnes": [
     "Abrégé",
@@ -11483,6 +17946,7 @@
   {
    "id": "dates",
    "titre": "Les dates et les années",
+   "famille": "Heure et calendrier",
    "intro": "Au Royaume-Uni, le jour vient avant le mois, comme en France : 03/05 est le 3 mai.",
    "colonnes": [
     "On écrit",
@@ -11551,6 +18015,7 @@
   {
    "id": "feries",
    "titre": "Les jours fériés",
+   "famille": "Heure et calendrier",
    "intro": "Un jour férié s’appelle *a bank holiday*. S’il tombe un week-end, il est en général reporté au lundi ou au mardi suivant.",
    "colonnes": [
     "Quand",
@@ -11621,205 +18086,9 @@
    ]
   },
   {
-   "id": "prix",
-   "titre": "Les prix, les fractions et les calculs",
-   "intro": "L’anglais inverse nos signes : un point pour les décimales, une virgule pour les milliers.",
-   "colonnes": [
-    "On écrit",
-    "On dit",
-    "En français"
-   ],
-   "lignes": [
-    {
-     "signe": "£1",
-     "en": "a pound",
-     "fr": "une livre"
-    },
-    {
-     "signe": "50p",
-     "en": "fifty p",
-     "fr": "cinquante pence"
-    },
-    {
-     "signe": "£4.50",
-     "en": "four pounds fifty",
-     "fr": "quatre livres cinquante"
-    },
-    {
-     "signe": "£1,200",
-     "en": "one thousand two hundred pounds",
-     "fr": "mille deux cents livres"
-    },
-    {
-     "signe": "3.5",
-     "en": "three point five",
-     "fr": "trois virgule cinq"
-    },
-    {
-     "signe": "½",
-     "en": "a half",
-     "fr": "un demi"
-    },
-    {
-     "signe": "⅓",
-     "en": "a third",
-     "fr": "un tiers"
-    },
-    {
-     "signe": "¼",
-     "en": "a quarter",
-     "fr": "un quart"
-    },
-    {
-     "signe": "¾",
-     "en": "three quarters",
-     "fr": "trois quarts"
-    },
-    {
-     "signe": "10%",
-     "en": "ten per cent",
-     "fr": "dix pour cent"
-    },
-    {
-     "signe": "2 + 3",
-     "en": "two plus three",
-     "fr": "deux plus trois"
-    },
-    {
-     "signe": "9 − 4",
-     "en": "nine minus four",
-     "fr": "neuf moins quatre"
-    },
-    {
-     "signe": "6 × 2",
-     "en": "six times two",
-     "fr": "six fois deux"
-    },
-    {
-     "signe": "8 ÷ 4",
-     "en": "eight divided by four",
-     "fr": "huit divisé par quatre"
-    }
-   ]
-  },
-  {
-   "id": "mesures",
-   "titre": "Les mesures",
-   "intro": "Le système métrique est enseigné et utilisé, mais ces unités restent vivantes : miles sur la route, pintes au pub, *stones* pour le poids des gens.",
-   "colonnes": [
-    "Abrégé",
-    "En anglais",
-    "Équivalent"
-   ],
-   "lignes": [
-    {
-     "signe": "in",
-     "en": "an inch",
-     "fr": "2,54 cm"
-    },
-    {
-     "signe": "ft",
-     "en": "a foot",
-     "fr": "30,48 cm"
-    },
-    {
-     "signe": "yd",
-     "en": "a yard",
-     "fr": "0,91 m"
-    },
-    {
-     "signe": "mi",
-     "en": "a mile",
-     "fr": "1,61 km"
-    },
-    {
-     "signe": "oz",
-     "en": "an ounce",
-     "fr": "28,35 g"
-    },
-    {
-     "signe": "lb",
-     "en": "a pound",
-     "fr": "454 g"
-    },
-    {
-     "signe": "st",
-     "en": "a stone",
-     "fr": "6,35 kg (14 pounds)"
-    },
-    {
-     "signe": "half",
-     "en": "half a pint",
-     "fr": "28 cl"
-    },
-    {
-     "signe": "pt",
-     "en": "a pint",
-     "fr": "57 cl"
-    },
-    {
-     "signe": "gal",
-     "en": "a gallon",
-     "fr": "4,55 l"
-    },
-    {
-     "signe": "30 mph",
-     "en": "thirty miles an hour",
-     "fr": "48 km/h"
-    },
-    {
-     "signe": "60 mph",
-     "en": "sixty miles an hour",
-     "fr": "97 km/h"
-    },
-    {
-     "signe": "70 mph",
-     "en": "seventy miles an hour",
-     "fr": "113 km/h"
-    }
-   ],
-   "note": "Au pluriel : *six feet*, *five foot six* pour une taille. La pinte britannique est plus grande que l’américaine."
-  },
-  {
-   "id": "temperatures",
-   "titre": "Les températures",
-   "intro": "En degrés Celsius, comme chez nous.",
-   "colonnes": [
-    "On écrit",
-    "On dit",
-    "En français"
-   ],
-   "lignes": [
-    {
-     "signe": "−5 °C",
-     "en": "minus five",
-     "fr": "moins cinq"
-    },
-    {
-     "signe": "0 °C",
-     "en": "zero degrees",
-     "fr": "zéro degré"
-    },
-    {
-     "signe": "12 °C",
-     "en": "twelve degrees",
-     "fr": "douze degrés"
-    },
-    {
-     "signe": "25 °C",
-     "en": "twenty-five degrees",
-     "fr": "vingt-cinq degrés"
-    },
-    {
-     "signe": "37.5 °C",
-     "en": "thirty-seven point five",
-     "fr": "trente-sept cinq"
-    }
-   ]
-  },
-  {
    "id": "epeler",
    "titre": "Épeler",
+   "famille": "Lire et épeler",
    "intro": "Pour dicter un nom, on dit la lettre, ou *A for Alpha*. Le son français est approximatif : écoute plutôt l’anglais.",
    "colonnes": [
     "Lettre",
@@ -11963,6 +18232,7 @@
   {
    "id": "panneaux",
    "titre": "Les panneaux et les écriteaux",
+   "famille": "Lire et épeler",
    "intro": "",
    "colonnes": [
     "Où",
@@ -12105,11 +18375,13 @@
      "en": "congestion charge",
      "fr": "péage urbain, à Londres"
     }
-   ]
+   ],
+   "empile": true
   },
   {
    "id": "abreviations",
    "titre": "Les abréviations",
+   "famille": "Lire et épeler",
    "intro": "",
    "colonnes": [
     "On écrit",
@@ -12197,55 +18469,8 @@
      "en": "do it yourself",
      "fr": "le bricolage"
     }
-   ]
-  },
-  {
-   "id": "tailles",
-   "titre": "Les tailles de vêtements pour femme",
-   "intro": "En règle générale, ajoute 28 à la taille britannique pour obtenir la taille française.",
-   "colonnes": [
-    "Royaume-Uni",
-    "On dit",
-    "France"
    ],
-   "lignes": [
-    {
-     "signe": "6",
-     "en": "a size six",
-     "fr": "34"
-    },
-    {
-     "signe": "8",
-     "en": "a size eight",
-     "fr": "36"
-    },
-    {
-     "signe": "10",
-     "en": "a size ten",
-     "fr": "38"
-    },
-    {
-     "signe": "12",
-     "en": "a size twelve",
-     "fr": "40"
-    },
-    {
-     "signe": "14",
-     "en": "a size fourteen",
-     "fr": "42"
-    },
-    {
-     "signe": "16",
-     "en": "a size sixteen",
-     "fr": "44"
-    },
-    {
-     "signe": "18",
-     "en": "a size eighteen",
-     "fr": "46"
-    }
-   ],
-   "note": "Les tailles varient selon les marques. Pour les chaussures, les tables de conversion ne concordent pas entre elles : fie-toi à la pointure européenne souvent indiquée sur la boîte, ou essaie."
+   "empile": true
   }
  ],
  "sources_tableaux": [
@@ -12258,8 +18483,60 @@
    "url": "https://www.mygov.scot/scotland-bank-holidays"
   },
   {
-   "titre": "Foot Locker, les tailles de vêtements",
-   "url": "https://www.footlocker.co.uk/inspiration/a/uk-us-eu-clothing-size-guide.html"
+   "titre": "YouGov, ce que les Britanniques sous-entendent",
+   "url": "https://yougov.com/en-gb/articles/22271-half-americans-wouldnt-be-able-tell-british-person"
+  },
+  {
+   "titre": "World Wide Words, l’argent en argot",
+   "url": "https://www.worldwidewords.org/articles/money.htm"
+  },
+  {
+   "titre": "Université du Sussex, ouvrir et fermer une lettre",
+   "url": "https://www.sussex.ac.uk/informatics/punctuation/essaysandletters/letters"
+  },
+  {
+   "titre": "GOV.UK, les quantités servies au verre",
+   "url": "https://www.gov.uk/weights-measures-and-packaging-the-law/specified-quantities"
+  },
+  {
+   "titre": "CAMRA, les styles de bière",
+   "url": "https://members.camra.org.uk/learn-discover/the-basics/beer-styles/"
+  },
+  {
+   "titre": "YouGov, les noms du petit pain",
+   "url": "https://yougov.com/en-gb/articles/21204-cobs-buns-baps-or-barm-cakes-what-do-people-call-b"
+  },
+  {
+   "titre": "Food Standards Agency, les 14 allergènes",
+   "url": "https://www.food.gov.uk/business-guidance/food-allergen-labelling-and-information-requirements-technical-guidance-general-background-on-allergens"
+  },
+  {
+   "titre": "Ordnance Survey, Royaume-Uni, Grande-Bretagne et îles Britanniques",
+   "url": "https://www.ordnancesurvey.co.uk/blog/whats-the-difference-between-uk-britain-and-british-isles"
+  },
+  {
+   "titre": "GOV.UK, les années d’école",
+   "url": "https://www.gov.uk/national-curriculum"
+  },
+  {
+   "titre": "Université de Nottingham, le sens des noms de lieux",
+   "url": "https://kepn.nottingham.ac.uk"
+  },
+  {
+   "titre": "GOV.UK, les limites de vitesse",
+   "url": "https://www.gov.uk/speed-limits"
+  },
+  {
+   "titre": "GOV.UK, les marquages au sol",
+   "url": "https://www.gov.uk/guidance/the-highway-code/road-markings"
+  },
+  {
+   "titre": "GOV.UK, l’essence E10 et E5",
+   "url": "https://www.gov.uk/guidance/e10-petrol-explained"
+  },
+  {
+   "titre": "ORR, les billets de train",
+   "url": "https://www.orr.gov.uk/buying-train-ticket"
   }
  ]
 }

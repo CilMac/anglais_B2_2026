@@ -64,12 +64,17 @@
 .gp-table{width:100%;border-collapse:collapse;margin-top:10px}.gp-table th{text-align:left;font-size:15px;color:var(--muted);padding:6px 8px}
 .gp-table td{border-top:1px solid var(--line);padding:6px 8px;overflow-wrap:anywhere}.gp-table td:first-child{white-space:nowrap}.gp-table td:last-child{width:1%}.gp-table .english-audio{font-size:18px}
 .gp-section>.gp-note{margin:12px 0 0}
+.gp-tables{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.gp-family>.gp-tables{padding:4px 20px 18px}.gp-tables .gp-fold{background:var(--surface)}.gp-tables .gp-fold-body>.gp-note{margin:12px 0 0}
+@media(max-width:600px){.gp-family>.gp-tables{padding:0 8px 10px}}
 .gp-lexicon li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr) auto;gap:10px;align-items:center;padding:6px 8px;border-top:1px solid var(--line)}
 .gp-lexicon a{font-size:14px;color:var(--muted)}.gp-lexicon .english-audio{font-size:18px}
 @media(max-width:600px){.gp-table td,.gp-table th{padding:6px 4px}.gp-table td:first-child{white-space:normal}.gp-lexicon li{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.gp-lexicon a{grid-column:1/3;grid-row:2}}
 .gp-table tr.gp-found td{outline:0}
 .gp-lexicon-tools .guide-view-buttons button[aria-pressed=true]{background:#dfead5;border-color:#81966d;font-weight:600}
-@media(max-width:600px){.gp-table{min-width:0;table-layout:fixed;font-size:15px}.gp-table th,.gp-table td{min-width:0;white-space:normal;overflow-wrap:anywhere}.gp-table th{font-size:13px;overflow-wrap:normal}.gp-table th:nth-child(1){width:22%}.gp-table th:nth-child(4){width:50px}.gp-table td:first-child{overflow-wrap:normal}}
+@media(max-width:600px){.gp-table{min-width:0;table-layout:fixed;font-size:15px}.gp-table th,.gp-table td{min-width:0;white-space:normal;overflow-wrap:anywhere}.gp-table th{font-size:13px;overflow-wrap:normal}.gp-table th:nth-child(1){width:21%}.gp-table th:nth-child(2){width:33%}.gp-table td:first-child{font-size:13px}.gp-table:not(.is-phrases) .english-audio{font-size:16px}.gp-table td[lang=fr]{-webkit-hyphens:auto;hyphens:auto}.gp-table th:nth-child(4){width:50px}.gp-table td:first-child{overflow-wrap:normal}}
+@media(min-width:601px){.gp-table.is-phrases td:first-child{width:24%;white-space:normal;overflow-wrap:normal}}
+/* Tableaux de phrases sur iPhone : le mot, l'anglais puis le français, l'un sous l'autre. */
+@media(max-width:600px){.gp-table.is-phrases,.is-phrases tbody{display:block}.is-phrases thead{display:none}.is-phrases tr{display:grid;grid-template-columns:minmax(0,1fr) 50px;column-gap:8px;padding:8px 6px;border-top:1px solid var(--line)}.gp-table.is-phrases td{grid-column:1;border:0;padding:1px 0;-webkit-hyphens:manual;hyphens:manual}.gp-table.is-phrases td:first-child{font-size:14px;font-weight:600;color:var(--muted)}.gp-table.is-phrases td:last-child{grid-column:2;grid-row:1/span 3;width:auto;align-self:center}}
 .gp-show-fr{min-height:44px;padding:4px 10px;font-size:14px;line-height:1.3;color:var(--ink);background:var(--paper);border:1px dashed #b3b0a4;border-radius:8px}.gp [tabindex="-1"]:focus{outline:0}
 /* Recherche du Guide : filtres, et résultats sur peu de hauteur, l'étoile à droite. */
 .gp-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.gp-kinds button{min-height:44px}.gp-kinds small{color:var(--muted);font-size:14px;font-weight:400}
